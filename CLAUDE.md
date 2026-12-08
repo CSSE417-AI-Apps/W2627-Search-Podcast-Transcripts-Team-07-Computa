@@ -6,6 +6,7 @@ A public web app that searches podcast transcripts and jumps the audio player to
 
 - [Lab 1 instructions](https://github.com/CSSE417-AI-Apps/documents/blob/main/Labs/Lab_1_Search_Podcast_Transcripts.md) (still a draft: don't guess at missing milestones or grading; ask us).
 - [Phase 0 slides](https://github.com/CSSE417-AI-Apps/documents/blob/main/Slides/P1_Podcast_Search/Phase_0_Chunking_and_Vector_Search.md): the stage-by-stage design for s1–s6. **Follow them.** This file only records what's different for our team.
+
 ## Phases
 
 Phase 0 is RSS → transcripts → chunks → ChromaDB → command-line search. Phase 1 adds a local Flask app with Gemini; Phase 2 moves it to Firebase and Google Cloud. Each phase folder stands alone, and phase-specific notes go in a `CLAUDE.md` inside that folder.
@@ -32,7 +33,7 @@ Phase 0 is RSS → transcripts → chunks → ChromaDB → command-line search. 
 - **Top Traders Unplugged: only the 228 episodes with SRT.** With the other two shows that's ~480 episodes, past the slides' 200+.
 - **Transcript links are stored as `transcript_url` and `transcript_type`** (`vtt` or `srt`; both `null` when there's none) instead of the slides' `vtt_url`. s2 and s3 check the type, so a new format won't need a new field.
 - **`s1_discover` always re-downloads the feeds** and rewrites `episodes.json`, as the slides' notes say. Skipping would hide new episodes.
-- **Long or paid jobs:** see below. The slides' `device="mps"` for Whisper is Apple-only; the slides' notes say use `device="auto"` elsewhere and `small.en` on a CPU.
+- **Whisper device:** the slides' `device="mps"` is Apple-only; use `device="auto"`, and `small.en` on a CPU (as the slides' notes say).
 
 ## Environment and secrets
 
