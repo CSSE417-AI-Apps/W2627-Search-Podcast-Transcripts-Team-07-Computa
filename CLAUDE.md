@@ -16,13 +16,27 @@ I'm a student in CSSE 417 (Designing and Building AI Systems) at Rose-Hulman, wo
 - **Stay in scope.** Change only what the task needs. Don't rewrite teammates' code unless I ask. Flag anything that affects them.
 - **No secrets in the repo.** API keys and credentials go in a gitignored `.env`. This repo is public.
 
+## What's in the repo so far
+
+```
+.github/CODEOWNERS            every file is owned by all four teammates
+data/podcasts.json            the podcasts we index (hand-written, committed)
+data/<folder_name>/feed.xml   RSS feed downloaded by s1 (gitignored)
+phase0/s1_discover.py         step 1: download each podcast's RSS feed
+requirements.txt              Python dependencies (none yet)
+```
+
+- **Podcasts:** Top Traders Unplugged, Heart Rate Variability Podcast, Chat With Traders. `data/podcasts.json` is the source of truth. Each entry has exactly three fields: `folder_name`, `title`, `feed_url`. `folder_name` is also the name of that podcast's folder under `data/`.
+- **Running step 1:** `python3 phase0/s1_discover.py` from the repo root. It skips feeds that are already downloaded; `--force` downloads them again. If one feed fails, it reports it and moves on to the next.
+- **Dependencies:** `s1_discover.py` uses only the standard library (`urllib`, `json`, `argparse`, `pathlib`). When we add a third-party package, it goes in the root `requirements.txt`.
+
 ## Code style
 
 - Every Python script has a `main()` function and ends with `if __name__ == "__main__": main()`. Helper functions get short docstrings. Use this layout unless there's a good reason not to.
 
 ## Git rules (CSSE 417)
 
-- `main` is protected. Every change goes on a **branch** and reaches `main` through a **pull request** that my teammates approve (two approvals on a team of 3). If I'm about to work on `main`, remind me to make a branch first.
+- `main` is protected. Every change goes on a **branch** and reaches `main` through a **pull request** that my teammates approve (two approvals; there are four of us, per `.github/CODEOWNERS`). If I'm about to work on `main`, remind me to make a branch first.
 - Never try to get around these rules: no force-pushing, no pushing to `main`, and never suggest turning off or editing the ruleset.
 - Never run `git commit` or `git push`, and never create, approve or merge pull requests. The humans on this team do those in GitHub Desktop and on github.com.
 - Read-only git commands (`status`, `diff`, `log`, `fetch`) are fine.
