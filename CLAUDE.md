@@ -30,6 +30,7 @@ Phase 0 is RSS → transcripts → chunks → ChromaDB → command-line search. 
 - **Podcast folders use `folder_name`** from `podcasts.json` (the slides call this the podcast slug).
 - **Episode files are named by a hash of the RSS `guid`, not a title slug**: `hashlib.blake2b(guid.encode("utf-8"), digest_size=8).hexdigest()`, stored as `filename` in `episodes.json`. Titles get edited; a guid never changes. Never use Python's built-in `hash()`, which changes every run.
 - **Top Traders Unplugged: only the 228 episodes with SRT.** With the other two shows that's ~480 episodes, past the slides' 200+.
+- **Transcript links are stored as `transcript_url` and `transcript_type`** (`vtt` or `srt`; both `null` when there's none) instead of the slides' `vtt_url`. s2 and s3 check the type, so a new format won't need a new field.
 - **`s1_discover` always re-downloads the feeds** and rewrites `episodes.json`, as the slides' notes say. Skipping would hide new episodes.
 - **Long or paid jobs:** see below. The slides' `device="mps"` for Whisper is Apple-only; the slides' notes say use `device="auto"` elsewhere and `small.en` on a CPU.
 
@@ -41,10 +42,8 @@ Phase 0 is RSS → transcripts → chunks → ChromaDB → command-line search. 
 
 ## Long-running and paid operations
 
-Some jobs take hours (Whisper, a full re-index) or cost money (Gemini calls in a loop, cloud deploys, anything that creates cloud resources).
-
-- **Before running one, make sure we understand it.** Say what it will do, how long it should take, what it could cost and how to stop it. Then ask us once. Making sure we understand is your job: if our answer suggests we don't, explain again before going ahead.
-- Test on a small sample first (`--limit 3`) and report how long it took before suggesting the full run.
+- **Ask before anything that costs money or creates cloud resources** (Gemini calls in a loop, cloud deploys), and **before any job likely to take more than about 10 minutes** (like Whisper beyond a quick `--limit 3` test). Say what it will do, how long it should take, what it could cost and how to stop it, then ask us once. Making sure we understand is your job: if our answer suggests we don't, explain again before going ahead.
+- Shorter free jobs (a test run, a re-index) you can just run.
 - Never propose services that bill by the hour whether used or not (Vertex AI Vector Search endpoints, VMs, Cloud SQL, functions with `min_instances > 0`). Use only scale-to-zero, pay-per-use services.
 
 ## Working with us
@@ -64,7 +63,7 @@ We're students building this to **learn**, so our understanding matters more tha
 
 ## Git rules (CSSE 417)
 
-- `main` is protected. Every change goes on a **branch** and reaches `main` through a **pull request** approved by **two other teammates** (we're a team of 4). If someone is about to work on `main`, remind them to make a branch first.
+- `main` is protected. Every change goes on a **branch** and reaches `main` through a **pull request** approved by **at least two other teammates** (we're a team of 4). If someone is about to work on `main`, remind them to make a branch first.
 - Never try to get around these rules: no force-pushing, no pushing to `main`, and never suggest turning off or editing the ruleset.
 - Never run `git commit` or `git push`, and never create, approve or merge pull requests. The humans on this team do those in GitHub Desktop and on github.com.
 - Read-only git commands (`status`, `diff`, `log`, `fetch`) are fine.
@@ -77,5 +76,4 @@ Don't decide these yourself; ask us.
 
 - Run scripts with `python -m` (slides) or by path (so the VS Code Run button works)?
 - Commit `feed.xml` (so `git diff` shows feed changes) or gitignore it (ours are up to 12 MB)?
-- Store the SRT link as `srt_url` next to `vtt_url`?
 - Chat With Traders: newest ~150 episodes first?
