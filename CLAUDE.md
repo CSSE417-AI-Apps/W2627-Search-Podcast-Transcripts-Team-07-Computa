@@ -6,11 +6,9 @@ A public web app that searches podcast transcripts and jumps the audio player to
 
 - [Lab 1 instructions](https://github.com/CSSE417-AI-Apps/documents/blob/main/Labs/Lab_1_Search_Podcast_Transcripts.md) (still a draft: don't guess at missing milestones or grading; ask us).
 - [Phase 0 slides](https://github.com/CSSE417-AI-Apps/documents/blob/main/Slides/P1_Podcast_Search/Phase_0_Chunking_and_Vector_Search.md): the stage-by-stage design for s1–s6. **Follow them.** This file only records what's different for our team.
-- Team 01 Jarvis's [CLAUDE.md](https://github.com/CSSE417-AI-Apps/W2627-Search-Podcast-Transcripts-TEAM-01-Jarvis/blob/main/CLAUDE.md) is the instructors' reference team. Where the slides and Jarvis differ, ask us which to follow.
-
 ## Phases
 
-We're on **Phase 0**: RSS → transcripts → chunks → ChromaDB → command-line search. Phase 1 adds a local Flask app with Gemini; Phase 2 moves it to Firebase and Google Cloud. Each phase folder stands alone, and phase-specific notes go in a `CLAUDE.md` inside that folder.
+Phase 0 is RSS → transcripts → chunks → ChromaDB → command-line search. Phase 1 adds a local Flask app with Gemini; Phase 2 moves it to Firebase and Google Cloud. Each phase folder stands alone, and phase-specific notes go in a `CLAUDE.md` inside that folder.
 
 ## Podcasts
 
@@ -28,9 +26,9 @@ We're on **Phase 0**: RSS → transcripts → chunks → ChromaDB → command-li
 
 ## Pipeline: where we differ from the slides
 
-- **Scripts live in `phase_0_command_line_search/`**, as in the slides and Jarvis.
+- **Scripts live in `phase_0_command_line_search/`**, as in the slides.
 - **Podcast folders use `folder_name`** from `podcasts.json` (the slides call this the podcast slug).
-- **Episode files are named by a hash of the RSS `guid`, not a title slug** (same as Jarvis): `hashlib.blake2b(guid.encode("utf-8"), digest_size=8).hexdigest()`, stored as `filename` in `episodes.json`. Titles get edited; a guid never changes. Never use Python's built-in `hash()`, which changes every run.
+- **Episode files are named by a hash of the RSS `guid`, not a title slug**: `hashlib.blake2b(guid.encode("utf-8"), digest_size=8).hexdigest()`, stored as `filename` in `episodes.json`. Titles get edited; a guid never changes. Never use Python's built-in `hash()`, which changes every run.
 - **Top Traders Unplugged: only the 228 episodes with SRT.** With the other two shows that's ~480 episodes, past the slides' 200+.
 - **`s1_discover` always re-downloads the feeds** and rewrites `episodes.json`, as the slides' notes say. Skipping would hide new episodes.
 - **Long or paid jobs:** see below. The slides' `device="mps"` for Whisper is Apple-only; the slides' notes say use `device="auto"` elsewhere and `small.en` on a CPU.
@@ -77,7 +75,7 @@ We're students building this to **learn**, so our understanding matters more tha
 
 Don't decide these yourself; ask us.
 
-- Run scripts with `python -m` (slides) or by path (Jarvis, so the VS Code Run button works)?
-- Commit `feed.xml` (Jarvis) or gitignore it (PR #5; ours are up to 12 MB)?
+- Run scripts with `python -m` (slides) or by path (so the VS Code Run button works)?
+- Commit `feed.xml` (so `git diff` shows feed changes) or gitignore it (ours are up to 12 MB)?
 - Store the SRT link as `srt_url` next to `vtt_url`?
 - Chat With Traders: newest ~150 episodes first?
