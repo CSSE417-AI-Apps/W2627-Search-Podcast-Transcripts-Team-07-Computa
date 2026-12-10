@@ -1,13 +1,11 @@
 """Step 1: download each podcast's RSS feed listed in data/podcasts.json.
 
-Saves to data/<folder_name>/feed.xml. Existing feeds are skipped unless --force.
+Saves to data/<folder_name>/feed.xml. Always re-downloads, so new episodes show up.
 
 Usage (from the repo root):
-    python3 phase_0_command_line_search/s1_discover.py
-    python3 phase_0_command_line_search/s1_discover.py --force
+    python phase_0_command_line_search/s1_discover.py
 """
 
-import argparse
 import json
 import urllib.error
 import urllib.request
@@ -36,37 +34,27 @@ def download_feed(url):
         return response.read()
 
 
-def save_feed(podcast, force):
+def save_feed(podcast):
     """Download one podcast's feed to data/<folder_name>/feed.xml.
 
-    Returns "downloaded" or "skipped". Raises if the download fails.
+    Raises if the download fails.
     """
     out_path = DATA_DIR / podcast["folder_name"] / "feed.xml"
-    if out_path.exists() and not force:
-        return "skipped"
-
     feed_bytes = download_feed(podcast["feed_url"])
     out_path.parent.mkdir(parents=True, exist_ok=True)
     # Write raw bytes: the XML declares its own encoding, so we don't decode it.
     out_path.write_bytes(feed_bytes)
-    return "downloaded"
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Download podcast RSS feeds.")
-    parser.add_argument(
-        "--force", action="store_true", help="re-download feeds that already exist"
-    )
-    args = parser.parse_args()
-
     podcasts = load_podcasts(PODCASTS_FILE)
     failures = []
 
     for podcast in podcasts:
         name = podcast["folder_name"]
         try:
-            status = save_feed(podcast, args.force)
-            print(f"[{status}] {name}")
+            save_feed(podcast)
+            print(f"[downloaded] {name}")
         except (urllib.error.URLError, TimeoutError, OSError) as e:
             # URLError covers HTTPError (404, 500...) and DNS/connection problems.
             print(f"[FAILED] {name}: {e}")
