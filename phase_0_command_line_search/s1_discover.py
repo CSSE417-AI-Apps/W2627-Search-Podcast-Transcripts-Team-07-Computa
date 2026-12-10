@@ -47,9 +47,6 @@ def load_podcasts(path):
         return json.load(f)
 
 
-# ---------- fetch ----------
-
-
 def download_feed(url):
     """Fetch a feed URL and return its raw bytes. Raises on HTTP/network errors."""
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
@@ -82,9 +79,6 @@ def fetch_feeds(podcasts):
         except (urllib.error.URLError, TimeoutError, OSError) as e:
             # URLError covers HTTPError (404, 500...) and DNS/connection problems.
             print(f"[FAILED] {name}: {e}")
-
-
-# ---------- parse ----------
 
 
 def clean_text(text):
