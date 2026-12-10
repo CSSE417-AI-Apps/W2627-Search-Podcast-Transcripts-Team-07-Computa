@@ -76,5 +76,4 @@ We're students building this to **learn**, so our understanding matters more tha
 Don't decide these yourself; ask us.
 
 - Run scripts with `python -m` (slides) or by path (so the VS Code Run button works)?
-- Commit `feed.xml` (so `git diff` shows feed changes) or gitignore it (ours are up to 12 MB)?
 - Chat With Traders: newest ~150 episodes first?
