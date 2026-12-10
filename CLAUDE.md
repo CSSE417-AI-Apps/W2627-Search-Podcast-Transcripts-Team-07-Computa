@@ -28,9 +28,11 @@ Phase 0 is RSS → transcripts → chunks → ChromaDB → command-line search. 
 ## Pipeline: where we differ from the slides
 
 - **Scripts live in `phase_0_command_line_search/`**, as in the slides.
+- **Run scripts by path** from the repo root (`python phase_0_command_line_search/s1_discover.py`), not `python -m`, so the VS Code Run button works.
 - **Podcast folders use `folder_name`** from `podcasts.json` (the slides call this the podcast slug).
 - **Episode files are named by a hash of the RSS `guid`, not a title slug**: `hashlib.blake2b(guid.encode("utf-8"), digest_size=8).hexdigest()`, stored as `filename` in `episodes.json`. Titles get edited; a guid never changes. Never use Python's built-in `hash()`, which changes every run.
 - **Top Traders Unplugged: only the episodes with SRT** (229 on 2026-12-10). With the other two shows that's ~480 episodes, past the slides' 200+.
+- **Chat With Traders: only the newest ~150 episodes**, to keep the Whisper work manageable.
 - **Transcript links are stored as `transcript_url` and `transcript_type`** (`vtt` or `srt`; both `null` when there's none) instead of the slides' `vtt_url`. s2 and s3 check the type, so a new format won't need a new field.
 - **`s1_discover` always re-downloads the feeds** and rewrites `show.json` and `episodes.json`, like the course's example. Skipping would hide new episodes.
 - **Only commit a changed `feed.xml` when you mean to** (for example, to pick up new episodes). Each commit of the Top Traders feed adds about 13 MB to the repo's history.
@@ -71,11 +73,3 @@ We're students building this to **learn**, so our understanding matters more tha
 - Read-only git commands (`status`, `diff`, `log`, `fetch`) are fine.
 - You may resolve merge conflicts by editing the conflicted files. If you start a merge yourself, use `git merge --no-commit` so a human makes the merge commit.
 - When asked to review a pull request, write the review comments in chat for a human to edit and post. Do not post them.
-
-## Open questions for the team
-
-Don't decide these yourself; ask us.
-
-- Run scripts with `python -m` (slides) or by path (so the VS Code Run button works)?
-- Commit `feed.xml` (so `git diff` shows feed changes) or gitignore it (ours are up to 12 MB)?
-- Chat With Traders: newest ~150 episodes first?
