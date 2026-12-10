@@ -3,8 +3,8 @@
 Saves to data/<folder_name>/feed.xml. Existing feeds are skipped unless --force.
 
 Usage (from the repo root):
-    python3 phase0/s1_discover.py
-    python3 phase0/s1_discover.py --force
+    python3 phase_0_command_line_search/s1_discover.py
+    python3 phase_0_command_line_search/s1_discover.py --force
 """
 
 import argparse
@@ -13,7 +13,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-# Repo root is one level up from this file (phase0/ -> repo root).
+# Repo root is one level up from this file (phase_0_command_line_search/ -> repo root).
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data"
 PODCASTS_FILE = DATA_DIR / "podcasts.json"
