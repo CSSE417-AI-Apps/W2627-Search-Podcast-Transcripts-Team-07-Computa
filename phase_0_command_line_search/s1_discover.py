@@ -65,8 +65,11 @@ def save_feed(podcast):
     out_path = DATA_DIR / podcast["folder_name"] / "feed.xml"
     feed_bytes = download_feed(podcast["feed_url"])
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    # Write raw bytes: the XML declares its own encoding, so we don't decode it.
-    out_path.write_bytes(feed_bytes)
+    # Write raw bytes (the XML declares its own encoding) to feed.xml.part, then
+    # rename, so a crash mid-write never leaves a half-written feed.xml.
+    part_path = out_path.with_name("feed.xml.part")
+    part_path.write_bytes(feed_bytes)
+    part_path.replace(out_path)
 
 
 def fetch_feeds(podcasts):
