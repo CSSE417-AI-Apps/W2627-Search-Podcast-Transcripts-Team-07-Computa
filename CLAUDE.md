@@ -31,10 +31,11 @@ Phase 0 is RSS → transcripts → chunks → ChromaDB → command-line search. 
 - **Run scripts by path** from the repo root (`python phase_0_command_line_search/s1_discover.py`), not `python -m`, so the VS Code Run button works.
 - **Podcast folders use `folder_name`** from `podcasts.json` (the slides call this the podcast slug).
 - **Episode files are named by a hash of the RSS `guid`, not a title slug**: `hashlib.blake2b(guid.encode("utf-8"), digest_size=8).hexdigest()`, stored as `filename` in `episodes.json`. Titles get edited; a guid never changes. Never use Python's built-in `hash()`, which changes every run.
-- **Top Traders Unplugged: only the 228 episodes with SRT.** With the other two shows that's ~480 episodes, past the slides' 200+.
+- **Top Traders Unplugged: only the episodes with SRT** (229 on 2026-12-10). With the other two shows that's ~480 episodes, past the slides' 200+.
 - **Chat With Traders: only the newest ~150 episodes**, to keep the Whisper work manageable.
 - **Transcript links are stored as `transcript_url` and `transcript_type`** (`vtt` or `srt`; both `null` when there's none) instead of the slides' `vtt_url`. s2 and s3 check the type, so a new format won't need a new field.
-- **`s1_discover` always re-downloads the feeds** and rewrites `episodes.json`, as the slides' notes say. Skipping would hide new episodes.
+- **`s1_discover` always re-downloads the feeds** and rewrites `show.json` and `episodes.json`, like the course's example. Skipping would hide new episodes.
+- **Commit a podcast's `feed.xml`, `show.json` and `episodes.json` together or not at all.** After an s1 run, discard them unless you mean to pick up new episodes. Each commit of the Top Traders feed adds about 13 MB to the repo's history, and an `episodes.json` must match the `feed.xml` next to it.
 - **Whisper device:** the slides' `device="mps"` is Apple-only; use `device="auto"`, and `small.en` on a CPU (as the slides' notes say).
 
 ## Environment and secrets
