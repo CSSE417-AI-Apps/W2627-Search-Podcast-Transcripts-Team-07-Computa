@@ -4,18 +4,23 @@ For each podcast in data/podcasts.json, for each episode in data/<folder_name>/e
   - transcripts/<filename>.json exists        -> done already, skip
   - raw transcript or audio already downloaded -> skip
   - the feed links a transcript (VTT or SRT)   -> raw_transcripts/<filename>.vtt (or .srt)
-  - otherwise                                  -> audio/<filename>.mp3 (or .m4a, from audio_type)
+  - otherwise, only with --audio               -> audio/<filename>.mp3 (or .m4a, from audio_type)
+
+Audio is big, and only a podcast's owner needs it (to run Whisper), so it is
+downloaded only when you ask for it with --audio.
 
 Usage (from the repo root):
-    python phase_0_command_line_search/s2_download.py                      # every podcast
-    python phase_0_command_line_search/s2_download.py chat-with-traders    # one podcast
-    python phase_0_command_line_search/s2_download.py --limit 5            # quick test
-    python phase_0_command_line_search/s2_download.py --force              # download again
+    python phase_0_command_line_search/s2_download.py                              # transcripts, every podcast
+    python phase_0_command_line_search/s2_download.py tech-wont-save-us            # one podcast
+    python phase_0_command_line_search/s2_download.py chat-with-traders --audio    # your podcast's audio
+    python phase_0_command_line_search/s2_download.py --limit 5                    # quick test
+    python phase_0_command_line_search/s2_download.py --force                      # download again
 
 See README.md in this folder for long runs.
 """
 
 import argparse
+import http.client
 import json
 import mimetypes
 import sys
@@ -55,9 +60,11 @@ def load_json(path):
 
 
 def parse_args(podcast_names):
-    """Read the command line: an optional podcast name, --limit and --force."""
+    """Read the command line: an optional podcast name, --audio, --limit and --force."""
     parser = argparse.ArgumentParser(description="Download transcripts, or audio when there is none.")
     parser.add_argument("podcast", nargs="?", help="only this podcast (its folder_name)")
+    parser.add_argument("--audio", action="store_true",
+                        help="also download audio for episodes with no transcript (owners only)")
     parser.add_argument("--limit", type=int, help="download at most N episodes in total")
     parser.add_argument("--force", action="store_true", help="download again even if already there")
     args = parser.parse_args()
@@ -109,7 +116,7 @@ def plan_download(folder, episode):
     """Return (kind, url, destination path) for one episode, or None if it has no URL."""
     stem = episode["filename"]
     if episode.get("transcript_url"):
-        ext = "." + (episode.get("transcript_type") or "vtt")
+        ext = "." + episode["transcript_type"]  # s1 always sets it with transcript_url
         return "transcript", episode["transcript_url"], folder / "raw_transcripts" / f"{stem}{ext}"
     if episode.get("audio_url"):
         return "audio", episode["audio_url"], folder / "audio" / f"{stem}{audio_extension(episode)}"
@@ -124,9 +131,14 @@ def download(url, out_path):
     written = 0
     try:
         with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response, open(part_path, "wb") as f:
+            expected = response.headers.get("Content-Length")
             while chunk := response.read(CHUNK_BYTES):
                 f.write(chunk)
                 written += len(chunk)
+            # If the server hangs up early, read() just returns b"" instead of raising,
+            # so compare against the size the server promised.
+            if expected is not None and written != int(expected):
+                raise OSError(f"incomplete download: got {written} of {expected} bytes")
     except BaseException:
         # Covers network errors and Ctrl-C: never leave a half file behind.
         part_path.unlink(missing_ok=True)
@@ -151,16 +163,21 @@ def interleave(queues, limit):
 
 def print_summary(stats, seconds, total_bytes):
     """Print one row per podcast, then the run time and GB downloaded."""
-    header = f"{'Podcast':<34}{'Episodes':>9}{'Downloaded':>12}{'Skipped':>9}{'Failed':>8}"
+    header = (f"{'Podcast':<34}{'Episodes':>9}{'Downloaded':>12}{'Skipped':>9}"
+              f"{'Failed':>8}{'Need audio':>12}")
     print()
     print(header)
     print("-" * len(header))
     for name, s in stats.items():
-        print(f"{name:<34}{s['episodes']:>9}{s['downloaded']:>12}{s['skipped']:>9}{s['failed']:>8}")
+        print(f"{name:<34}{s['episodes']:>9}{s['downloaded']:>12}{s['skipped']:>9}"
+              f"{s['failed']:>8}{s['need_audio']:>12}")
     minutes, secs = divmod(int(seconds), 60)
     print()
     print(f"Run time: {minutes} min {secs} s")
     print(f"Downloaded: {total_bytes / 1e9:.2f} GB")
+    if any(s["need_audio"] for s in stats.values()):
+        print("Need audio: no transcript in the feed. If it's your podcast, rerun with")
+        print("  python phase_0_command_line_search/s2_download.py <podcast> --audio")
 
 
 def main():
@@ -184,7 +201,8 @@ def main():
             continue
 
         episodes = select_episodes(name, load_json(episodes_path))
-        s = stats[name] = {"episodes": len(episodes), "downloaded": 0, "skipped": 0, "failed": 0}
+        s = stats[name] = {"episodes": len(episodes), "downloaded": 0, "skipped": 0,
+                           "failed": 0, "need_audio": 0}
         queue = []
         for episode in episodes:
             if not args.force and already_have(folder, episode):
@@ -194,6 +212,9 @@ def main():
             if plan is None:
                 print(f"  [warning] {name}: no transcript_url or audio_url for '{episode['title']}'")
                 s["failed"] += 1
+                continue
+            if plan[0] == "audio" and not args.audio:
+                s["need_audio"] += 1  # only the podcast's owner downloads audio
                 continue
             queue.append((name, episode, *plan))
         queues.append(queue)
@@ -206,8 +227,10 @@ def main():
         prefix = f"[{i}/{len(jobs)}] {name} {out_path.name}"
         try:
             size = download(url, out_path)
-        except (urllib.error.URLError, TimeoutError, OSError, ValueError) as e:
-            # URLError covers HTTPError (404, 500...); ValueError covers a malformed URL.
+        except (urllib.error.URLError, TimeoutError, OSError, ValueError,
+                http.client.HTTPException) as e:
+            # URLError covers HTTPError (404, 500...); ValueError covers a malformed URL;
+            # HTTPException covers IncompleteRead (a chunked response cut off partway).
             print(f"{prefix} FAILED: {e}")
             stats[name]["failed"] += 1
             continue
