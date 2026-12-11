@@ -224,3 +224,11 @@ __marimo__/
 
 # Half-finished feed downloads from s1_discover
 data/*/feed.xml.part
+
+# Pipeline output that's big or quick to rebuild (Lab 1, "What to commit").
+# transcripts/ stays committed: Whisper takes hours to redo.
+data/*/audio/
+data/*/raw_transcripts/
+data/*/chunks/
+data/chromadb/
+data/logs/
