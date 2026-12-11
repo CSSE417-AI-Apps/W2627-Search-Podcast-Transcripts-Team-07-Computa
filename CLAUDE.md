@@ -20,6 +20,7 @@ Phase 0 is RSS → transcripts → chunks → ChromaDB → command-line search. 
 | Top Traders Unplugged (`top-traders-unplugged`) | 989 | 228 have **SRT**; 134 HTML only; the rest none |
 | Heart Rate Variability Podcast (`heart-rate-variability-podcast`) | 106 | 105 **VTT**; 1 has none (20 min) |
 | Chat With Traders (`chat-with-traders`) | 341 | None: audio only, so Whisper |
+| Tech Won't Save Us (`tech-wont-save-us`) | 375 | 374 **VTT**; 1 has none (checked 2026-12-11) |
 
 - **The slides only handle VTT.** Top Traders Unplugged's SRT needs its own reader in s3 that produces the same segments as the VTT reader. Its SRT uses commas in timestamps (`00:00:01,360`), wraps a cue over several lines, and has no speaker names.
 - One Heart Rate Variability episode is `audio/x-m4a`. Take the file extension from `audio_type`, as the slides say.
@@ -32,7 +33,8 @@ Phase 0 is RSS → transcripts → chunks → ChromaDB → command-line search. 
 - **Podcast folders use `folder_name`** from `podcasts.json` (the slides call this the podcast slug).
 - **Episode files are named by a hash of the RSS `guid`, not a title slug**: `hashlib.blake2b(guid.encode("utf-8"), digest_size=8).hexdigest()`, stored as `filename` in `episodes.json`. Titles get edited; a guid never changes. Never use Python's built-in `hash()`, which changes every run.
 - **Top Traders Unplugged: only the episodes with SRT** (229 on 2026-12-10). With the other two shows that's ~480 episodes, past the slides' 200+.
-- **Chat With Traders: only the newest ~150 episodes**, to keep the Whisper work manageable.
+- **Chat With Traders: only the newest 150 episodes**, to keep the Whisper work manageable.
+- **These two rules are hardcoded in `s2_download.py`** (`TRANSCRIPT_ONLY_PODCASTS` and `NEWEST_ONLY`). Change them there.
 - **Transcript links are stored as `transcript_url` and `transcript_type`** (`vtt` or `srt`; both `null` when there's none) instead of the slides' `vtt_url`. s2 and s3 check the type, so a new format won't need a new field.
 - **`s1_discover` always re-downloads the feeds** and rewrites `show.json` and `episodes.json`, like the course's example. Skipping would hide new episodes.
 - **Commit a podcast's `feed.xml`, `show.json` and `episodes.json` together or not at all.** After an s1 run, discard them unless you mean to pick up new episodes. Each commit of the Top Traders feed adds about 13 MB to the repo's history, and an `episodes.json` must match the `feed.xml` next to it.
