@@ -36,7 +36,8 @@ import sys
 import time
 from pathlib import Path
 
-# s2 decides which episodes we use (TTU: SRT only, CWT: a fixed date range); s3 uses the same rule.
+# s2 decides which episodes we use (fixed date ranges for CWT and TTU) and which go through Whisper
+# even with a feed transcript (TTU); s3 uses the same rules.
 from s2_download import WHISPER_PODCASTS, select_episodes
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
