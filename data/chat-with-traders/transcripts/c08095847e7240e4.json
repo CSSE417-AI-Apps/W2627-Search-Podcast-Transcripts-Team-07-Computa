@@ -1,0 +1,4752 @@
+{
+ "filename": "c08095847e7240e4",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: 209: Neeraj Monga – Contrarian Stances on Fundamental Inflection Points"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: For more than a decade, Neeraj Monga was Head of Research at Veritas—a Canadian independent equity research firm—where he published numerous stock reports that garnered plenty of attention from investors, analysts and media… Although it’s not the case he’s most proud of,"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Neeraj is perhaps best-known for revealing the shady dealings of Kingfisher Airlines—founded and lead by the larger-than-life billionaire, Vijay Mallya."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Neeraj’s damning report was ultimately the precursor to the airliners’ demise (and later became the focal point of a Netflix doco!) In this conversation with Neeraj, he recounts multiple stocks that he’s worked on and explains why he's often taking a contrarian stance, going against market"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "sentiment. Plus, we get into some broader topics around deep-dive research too. Learn more about your ad choices. Visit megaphone.fm/adchoices"
+  },
+  {
+   "start": 0.98,
+   "end": 3.26,
+   "speaker": null,
+   "text": "This episode is brought to you by Google Chrome."
+  },
+  {
+   "start": 3.48,
+   "end": 6.48,
+   "speaker": null,
+   "text": "You think you know a browser, but Gemini and Chrome, that's new."
+  },
+  {
+   "start": 6.76,
+   "end": 8.7,
+   "speaker": null,
+   "text": "It can help you with practically anything on the web,"
+  },
+  {
+   "start": 8.98,
+   "end": 12.38,
+   "speaker": null,
+   "text": "like restoring a vintage motorcycle from a 50-page restoration block,"
+  },
+  {
+   "start": 12.48,
+   "end": 15.44,
+   "speaker": null,
+   "text": "or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 15.88,
+   "end": 17.22,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 17.5,
+   "end": 19.26,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 19.62,
+   "end": 20.94,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 21.24,
+   "end": 24.56,
+   "speaker": null,
+   "text": "Check responses set up required, compatibility and availability varies 18+."
+  },
+  {
+   "start": 24.56,
+   "end": 28.52,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed."
+  },
+  {
+   "start": 28.8,
+   "end": 30.7,
+   "speaker": null,
+   "text": "You're ready to level up your business,"
+  },
+  {
+   "start": 30.7,
+   "end": 36.36,
+   "speaker": null,
+   "text": "but the pressure to find the right person to make that happen is intense. Indeed Sponsored Jobs can"
+  },
+  {
+   "start": 36.36,
+   "end": 41.78,
+   "speaker": null,
+   "text": "help carry the load. It boosts your job post to help it reach quality talent fast. Cut through"
+  },
+  {
+   "start": 41.78,
+   "end": 48.14,
+   "speaker": null,
+   "text": "the chaos with Indeed Sponsored Jobs. Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 48.56,
+   "end": 53.52,
+   "speaker": null,
+   "text": "Terms and conditions apply. Hiring now? Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 58.85,
+   "end": 63.69,
+   "speaker": null,
+   "text": "Markets, speculation, and risk. This is the Chat with Traders podcast,"
+  },
+  {
+   "start": 63.69,
+   "end": 73.47,
+   "speaker": null,
+   "text": "hosted by Aaron Fifield. My friends, welcome to episode 209, the final episode of 2020."
+  },
+  {
+   "start": 74.63,
+   "end": 81.19,
+   "speaker": null,
+   "text": "With me, I have equity research analyst and investment manager, Neeraj Monga. And I'll"
+  },
+  {
+   "start": 81.19,
+   "end": 87.23,
+   "speaker": null,
+   "text": "give you a quick backstory on how I actually came across Neeraj. So I was watching this Netflix"
+  },
+  {
+   "start": 87.23,
+   "end": 93.85,
+   "speaker": null,
+   "text": "series. It's called Bad Boy Billionaires India. And the first episode, it covers the rise and"
+  },
+  {
+   "start": 93.85,
+   "end": 102.79,
+   "speaker": null,
+   "text": "fall of Vijay Mallyar. Vijay is a high profile, larger than life entrepreneur in India, who after"
+  },
+  {
+   "start": 102.79,
+   "end": 108.89,
+   "speaker": null,
+   "text": "much success with other businesses, decided he was going to start Kingfisher Airlines,"
+  },
+  {
+   "start": 109.25,
+   "end": 116.15,
+   "speaker": null,
+   "text": "which went on to become a publicly traded company. Long story short, my guest Neeraj had"
+  },
+  {
+   "start": 116.15,
+   "end": 123.23,
+   "speaker": null,
+   "text": "suspicions about Kingfisher being a viable company. He did some digging, he then became convinced,"
+  },
+  {
+   "start": 123.23,
+   "end": 130.71,
+   "speaker": null,
+   "text": "and he published a report titled Pie in the Sky. This research report brought to light what was"
+  },
+  {
+   "start": 130.71,
+   "end": 137.31,
+   "speaker": null,
+   "text": "taking place behind the scenes of Kingfisher. Needless to say, it wasn't good, and it was all"
+  },
+  {
+   "start": 137.31,
+   "end": 143.39,
+   "speaker": null,
+   "text": "downhill from that point forward. So having watched this and seen Neeraj as the man largely"
+  },
+  {
+   "start": 143.39,
+   "end": 149.11,
+   "speaker": null,
+   "text": "responsible for having uncovered the dodgy operations of Kingfisher, which as you'll hear"
+  },
+  {
+   "start": 149.11,
+   "end": 154.67,
+   "speaker": null,
+   "text": "started from the top and trickled all the way down to the Indian banking system. I thought"
+  },
+  {
+   "start": 154.67,
+   "end": 161.83,
+   "speaker": null,
+   "text": "Neeraj would be a great person to chat with. To summarize Neeraj's professional experience,"
+  },
+  {
+   "start": 162.01,
+   "end": 169.01,
+   "speaker": null,
+   "text": "he spent 13 years as head of research at Veritas, a Canadian independent equity research firm,"
+  },
+  {
+   "start": 169.01,
+   "end": 176.89,
+   "speaker": null,
+   "text": "and then in 2015, he founded Antia Investments. Now, over the next 60 minutes or so, we go into"
+  },
+  {
+   "start": 176.89,
+   "end": 184.31,
+   "speaker": null,
+   "text": "many research-slash-analyst-related topics and talk specifically about several cases such as"
+  },
+  {
+   "start": 184.31,
+   "end": 191.73,
+   "speaker": null,
+   "text": "Neeraj's work on Kingfisher, Reliance Communications, BlackBerry, Yellow Pages, and everyone's"
+  },
+  {
+   "start": 191.73,
+   "end": 199.69,
+   "speaker": null,
+   "text": "favorite, Tesla. I'll leave it there, folks. Please enjoy this one. Here is episode 209 with"
+  },
+  {
+   "start": 199.69,
+   "end": 209.5,
+   "speaker": null,
+   "text": "Neeraj Monger. Today, you are the founder and principal of Antia, a money management firm."
+  },
+  {
+   "start": 209.96,
+   "end": 215.7,
+   "speaker": null,
+   "text": "Previously, though, I think you did around about 15 years at Veritas, which was an independent"
+  },
+  {
+   "start": 215.7,
+   "end": 221.68,
+   "speaker": null,
+   "text": "equity research firm. Is this where you got your start or how did you wind up becoming involved"
+  },
+  {
+   "start": 221.68,
+   "end": 224.32,
+   "speaker": null,
+   "text": "in research and analyst type of work?"
+  },
+  {
+   "start": 225.4,
+   "end": 232.66,
+   "speaker": null,
+   "text": "So Aaron, my first job was working for a newspaper called the Economic Times, which is the world's"
+  },
+  {
+   "start": 232.66,
+   "end": 236.1,
+   "speaker": null,
+   "text": "largest business daily published out of India."
+  },
+  {
+   "start": 237.18,
+   "end": 242.58,
+   "speaker": null,
+   "text": "And at the time when I graduated from my MBA program, master's program from University"
+  },
+  {
+   "start": 242.58,
+   "end": 250.38,
+   "speaker": null,
+   "text": "of Indore, they used to publish a product called the Investor's Guide, which was published"
+  },
+  {
+   "start": 250.38,
+   "end": 255.58,
+   "speaker": null,
+   "text": "weekly on mondays where they would discuss and highlight new ipos coming to the market"
+  },
+  {
+   "start": 255.58,
+   "end": 263.3,
+   "speaker": null,
+   "text": "as well as macroeconomic and investing related topics so that's where i got my start in writing"
+  },
+  {
+   "start": 263.3,
+   "end": 272.2,
+   "speaker": null,
+   "text": "about investing options and equities so that was 1995 okay and then when did you start at veritas"
+  },
+  {
+   "start": 272.2,
+   "end": 278.92,
+   "speaker": null,
+   "text": "how did that come about so then i moved to canada to do my mba at the richard ivy school of business"
+  },
+  {
+   "start": 278.92,
+   "end": 282.08,
+   "speaker": null,
+   "text": "at University of Western Ontario in 1998."
+  },
+  {
+   "start": 283.14,
+   "end": 285.1,
+   "speaker": null,
+   "text": "And then when I graduated from business school,"
+  },
+  {
+   "start": 285.28,
+   "end": 288.06,
+   "speaker": null,
+   "text": "I started at Bain & Company in strategy consulting"
+  },
+  {
+   "start": 288.06,
+   "end": 289.18,
+   "speaker": null,
+   "text": "where I worked for a year."
+  },
+  {
+   "start": 290.54,
+   "end": 293.54,
+   "speaker": null,
+   "text": "And at that time, there was this whole 2000-2001"
+  },
+  {
+   "start": 293.54,
+   "end": 296.42,
+   "speaker": null,
+   "text": "tech telecom bubble in North America, which bust."
+  },
+  {
+   "start": 297.0,
+   "end": 300.42,
+   "speaker": null,
+   "text": "I was part of the TMT strategy consulting practice at Bain."
+  },
+  {
+   "start": 300.94,
+   "end": 302.02,
+   "speaker": null,
+   "text": "But that didn't really matter"
+  },
+  {
+   "start": 302.02,
+   "end": 306.3,
+   "speaker": null,
+   "text": "because the entire office was rationalized"
+  },
+  {
+   "start": 306.3,
+   "end": 308.9,
+   "speaker": null,
+   "text": "and we went down from approximately 110 people"
+  },
+  {
+   "start": 308.9,
+   "end": 311.32,
+   "speaker": null,
+   "text": "to maybe 20 people in the office."
+  },
+  {
+   "start": 312.54,
+   "end": 316.68,
+   "speaker": null,
+   "text": "And when I was let go, I decided that I wanted to go back"
+  },
+  {
+   "start": 316.68,
+   "end": 321.1,
+   "speaker": null,
+   "text": "to doing what I really loved before I started in strategy consulting,"
+  },
+  {
+   "start": 321.9,
+   "end": 325.3,
+   "speaker": null,
+   "text": "which was equity investing and equity research."
+  },
+  {
+   "start": 326.12,
+   "end": 329.7,
+   "speaker": null,
+   "text": "And Veritas Investment Research was a startup."
+  },
+  {
+   "start": 329.7,
+   "end": 334.12,
+   "speaker": null,
+   "text": "It was founded by Michael Palmer, who had been an analyst on Bay Street"
+  },
+  {
+   "start": 334.12,
+   "end": 337.96,
+   "speaker": null,
+   "text": "for approximately 25 years before he founded Veritas,"
+  },
+  {
+   "start": 337.96,
+   "end": 343.54,
+   "speaker": null,
+   "text": "who was one of the leading consumer products analysts and I was the first employee there"
+  },
+  {
+   "start": 343.54,
+   "end": 349.96,
+   "speaker": null,
+   "text": "and that's how my journey into independent investment research in North America began."
+  },
+  {
+   "start": 350.76,
+   "end": 355.22,
+   "speaker": null,
+   "text": "Yeah right I had no idea you were the first employee there that's uh that's kind of cool."
+  },
+  {
+   "start": 356.44,
+   "end": 364.48,
+   "speaker": null,
+   "text": "Yeah so I ran the research department there for approximately seven years I became head of"
+  },
+  {
+   "start": 364.48,
+   "end": 371.14,
+   "speaker": null,
+   "text": "research at Veritas in around 2000 late 2006 early 2007 after having spent approximately five"
+  },
+  {
+   "start": 371.14,
+   "end": 376.6,
+   "speaker": null,
+   "text": "five and a half years working with Michael and then I along with Anthony Shalipati who is the"
+  },
+  {
+   "start": 376.6,
+   "end": 385.2,
+   "speaker": null,
+   "text": "president of Veritas right now we built the entire team I hired trained approximately 80 percent of"
+  },
+  {
+   "start": 385.2,
+   "end": 393.14,
+   "speaker": null,
+   "text": "the people that were there until in 2014 I decided that I wanted to move away from just writing more"
+  },
+  {
+   "start": 393.14,
+   "end": 400.04,
+   "speaker": null,
+   "text": "research and actually build a money management business. So this line of work, and here I'm"
+  },
+  {
+   "start": 400.04,
+   "end": 406.34,
+   "speaker": null,
+   "text": "talking about the research and analyst type work, it requires a very deep level understanding of"
+  },
+  {
+   "start": 406.34,
+   "end": 414.02,
+   "speaker": null,
+   "text": "company financials. How were you equipped for this? So my background is quantitative in the"
+  },
+  {
+   "start": 414.02,
+   "end": 417.7,
+   "speaker": null,
+   "text": "sense that I have an undergraduate degree in economics, I have a master's degree in finance,"
+  },
+  {
+   "start": 417.7,
+   "end": 421.3,
+   "speaker": null,
+   "text": "And obviously, I did an MBA at the Richard Ivey School of Business."
+  },
+  {
+   "start": 421.94,
+   "end": 427.42,
+   "speaker": null,
+   "text": "And I've always been interested in the world of investing and in the world of business."
+  },
+  {
+   "start": 428.22,
+   "end": 435.56,
+   "speaker": null,
+   "text": "I remember since grade nine in my school days, I used to read a magazine called The Business World, which was published in India."
+  },
+  {
+   "start": 436.1,
+   "end": 441.88,
+   "speaker": null,
+   "text": "And then Business Today came sometimes later and Business India, which was there as well."
+  },
+  {
+   "start": 441.88,
+   "end": 447.16,
+   "speaker": null,
+   "text": "So while I love playing cricket, as many people in your country love to do too."
+  },
+  {
+   "start": 447.7,
+   "end": 454.98,
+   "speaker": null,
+   "text": "But my spend outside of cricket and outside of schoolwork was spent reading business magazines and economists."
+  },
+  {
+   "start": 455.18,
+   "end": 462.8,
+   "speaker": null,
+   "text": "So that all gave me the background, which was needed from a macro standpoint to understand the world of business."
+  },
+  {
+   "start": 463.46,
+   "end": 475.08,
+   "speaker": null,
+   "text": "And with my ability to retain obscure pieces of information, some of those nuggets of information came in pretty handy later on in my life, in my professional career as a research analyst."
+  },
+  {
+   "start": 475.08,
+   "end": 479.56,
+   "speaker": null,
+   "text": "And then understanding the accounting part."
+  },
+  {
+   "start": 479.74,
+   "end": 494.18,
+   "speaker": null,
+   "text": "So one of the benefits of working at Veritas since inception, Veritas' inception and my career inception in research in North America, was that Anthony was an accountant with a background in forensics and we hired a couple of other people."
+  },
+  {
+   "start": 494.74,
+   "end": 500.5,
+   "speaker": null,
+   "text": "And over time working with them, I got to have a very good understanding of accounting."
+  },
+  {
+   "start": 500.5,
+   "end": 508.18,
+   "speaker": null,
+   "text": "thing. But more importantly, I learned that accounting matters, but it matters more to"
+  },
+  {
+   "start": 508.18,
+   "end": 514.2,
+   "speaker": null,
+   "text": "people who are non-accountants than to the accountants. Because what happens in financial"
+  },
+  {
+   "start": 514.2,
+   "end": 520.2,
+   "speaker": null,
+   "text": "statements is accountants go through a certain type of training, and then they are taught to"
+  },
+  {
+   "start": 520.2,
+   "end": 524.84,
+   "speaker": null,
+   "text": "actually implement that training in the process of either preparing those financial statements,"
+  },
+  {
+   "start": 524.84,
+   "end": 528.72,
+   "speaker": null,
+   "text": "auditing those financial statements, or understanding those financial statements."
+  },
+  {
+   "start": 528.72,
+   "end": 533.98,
+   "speaker": null,
+   "text": "so sometimes or many times the lack of perspective which is critical that this does not make sense"
+  },
+  {
+   "start": 533.98,
+   "end": 538.46,
+   "speaker": null,
+   "text": "even if the accounting says it's okay from a business standpoint this does not add up"
+  },
+  {
+   "start": 538.46,
+   "end": 545.34,
+   "speaker": null,
+   "text": "and therefore that's where a lot of differential value add comes in when other people read the"
+  },
+  {
+   "start": 545.34,
+   "end": 550.6,
+   "speaker": null,
+   "text": "financial statements and they think oh this makes sense and somebody else who does not agree with"
+  },
+  {
+   "start": 550.6,
+   "end": 559.4,
+   "speaker": null,
+   "text": "the accounting standard itself say well this does not make any sense who are you doing this research"
+  },
+  {
+   "start": 559.4,
+   "end": 565.86,
+   "speaker": null,
+   "text": "for because as i understand it you weren't doing this for your own investments you actually had a"
+  },
+  {
+   "start": 565.86,
+   "end": 571.92,
+   "speaker": null,
+   "text": "client base who was you know would purchase this research or would be a subscriber of veritas or"
+  },
+  {
+   "start": 571.92,
+   "end": 579.9,
+   "speaker": null,
+   "text": "i'm not sure the exact detail that's right so veritas product veritas till i worked there 2015"
+  },
+  {
+   "start": 579.9,
+   "end": 586.2,
+   "speaker": null,
+   "text": "even later up to 2018 perhaps veritas was never into money management we were a pure independent"
+  },
+  {
+   "start": 586.2,
+   "end": 592.52,
+   "speaker": null,
+   "text": "research house and our research was sold on a subscription basis only so there were no conflicts"
+  },
+  {
+   "start": 592.52,
+   "end": 597.84,
+   "speaker": null,
+   "text": "of interest ever and the clients would buy the research because it presented a differentiated"
+  },
+  {
+   "start": 597.84,
+   "end": 606.26,
+   "speaker": null,
+   "text": "view of the world on specifically on the stocks that were comprising the large cap north american"
+  },
+  {
+   "start": 606.26,
+   "end": 611.52,
+   "speaker": null,
+   "text": "primarily canadian market which would be approximately tsx 60 stocks i would say"
+  },
+  {
+   "start": 611.52,
+   "end": 615.68,
+   "speaker": null,
+   "text": "approximately 100 stocks that were large cap, say from between 2001"
+  },
+  {
+   "start": 615.68,
+   "end": 619.24,
+   "speaker": null,
+   "text": "to 2014 while I was there. That was the primary"
+  },
+  {
+   "start": 619.24,
+   "end": 623.6,
+   "speaker": null,
+   "text": "portfolio of securities that we covered"
+  },
+  {
+   "start": 623.6,
+   "end": 627.12,
+   "speaker": null,
+   "text": "and clients paid for that on a subscription basis."
+  },
+  {
+   "start": 627.12,
+   "end": 630.96,
+   "speaker": null,
+   "text": "So we were not front running in the sense that we didn't have any vested interest in saying"
+  },
+  {
+   "start": 630.96,
+   "end": 634.78,
+   "speaker": null,
+   "text": "a company is going to do well or it is not going to do well"
+  },
+  {
+   "start": 634.78,
+   "end": 638.7,
+   "speaker": null,
+   "text": "because we had money on the line. What mattered was purely"
+  },
+  {
+   "start": 638.7,
+   "end": 645.72,
+   "speaker": null,
+   "text": "differentiated opinion and it is very important that over a period of time in the stock market"
+  },
+  {
+   "start": 645.72,
+   "end": 650.36,
+   "speaker": null,
+   "text": "if you have a 60% hit rate you are a superstar because nobody can get everything all right all"
+  },
+  {
+   "start": 650.36,
+   "end": 658.42,
+   "speaker": null,
+   "text": "the time and differentiated opinion similarly that when clients read it they need to get a view which"
+  },
+  {
+   "start": 658.42,
+   "end": 664.2,
+   "speaker": null,
+   "text": "is even if it is not different from where the rest of the market is coming from it is still"
+  },
+  {
+   "start": 664.2,
+   "end": 667.06,
+   "speaker": null,
+   "text": "more value added than somewhere else that they might find."
+  },
+  {
+   "start": 668.78,
+   "end": 674.0,
+   "speaker": null,
+   "text": "And what's the profile of the typical client who would pay for this type of research?"
+  },
+  {
+   "start": 674.16,
+   "end": 679.58,
+   "speaker": null,
+   "text": "Was it more institutions or was there also some retail interest or was retail priced"
+  },
+  {
+   "start": 679.58,
+   "end": 679.84,
+   "speaker": null,
+   "text": "out?"
+  },
+  {
+   "start": 680.12,
+   "end": 683.32,
+   "speaker": null,
+   "text": "Like, yeah, what did the typical client look like?"
+  },
+  {
+   "start": 683.94,
+   "end": 686.14,
+   "speaker": null,
+   "text": "These are all institutional clients."
+  },
+  {
+   "start": 686.14,
+   "end": 691.58,
+   "speaker": null,
+   "text": "They're some of the world's largest institutional money managers, pension funds, mutual fund"
+  },
+  {
+   "start": 691.58,
+   "end": 692.06,
+   "speaker": null,
+   "text": "managers."
+  },
+  {
+   "start": 693.02,
+   "end": 694.06,
+   "speaker": null,
+   "text": "There are no hedge funds."
+  },
+  {
+   "start": 694.2,
+   "end": 703.94,
+   "speaker": null,
+   "text": "And so these are all very, very credible people who are usually by a long only, by a side, long only."
+  },
+  {
+   "start": 704.66,
+   "end": 711.66,
+   "speaker": null,
+   "text": "And obviously, people who are aware of the global investing landscape, they know Canada has some of the world's best managed and largest pension funds."
+  },
+  {
+   "start": 712.16,
+   "end": 718.94,
+   "speaker": null,
+   "text": "Canada Pension Plan, Ontario Teachers Pension Plan, Ontario Municipal Employment Retirement System, Alberta Teachers."
+  },
+  {
+   "start": 719.24,
+   "end": 722.04,
+   "speaker": null,
+   "text": "Canada has some of the world's largest and best pension plans."
+  },
+  {
+   "start": 722.04,
+   "end": 723.64,
+   "speaker": null,
+   "text": "And similarly, other money managers."
+  },
+  {
+   "start": 723.64,
+   "end": 725.96,
+   "speaker": null,
+   "text": "But these are all long-only institutional managers."
+  },
+  {
+   "start": 727.06,
+   "end": 731.78,
+   "speaker": null,
+   "text": "That's interesting because a lot of the high-profile cases"
+  },
+  {
+   "start": 731.78,
+   "end": 737.28,
+   "speaker": null,
+   "text": "which you're known for seem to be, I don't want to say short pieces,"
+  },
+  {
+   "start": 737.46,
+   "end": 741.36,
+   "speaker": null,
+   "text": "but more pieces which lean towards the negative side,"
+  },
+  {
+   "start": 741.5,
+   "end": 744.54,
+   "speaker": null,
+   "text": "saying that things aren't adding up at this company."
+  },
+  {
+   "start": 745.38,
+   "end": 747.18,
+   "speaker": null,
+   "text": "There seems to be some risks here."
+  },
+  {
+   "start": 748.26,
+   "end": 752.6,
+   "speaker": null,
+   "text": "How come long-only clients were interested in that sort of research?"
+  },
+  {
+   "start": 753.64,
+   "end": 761.32,
+   "speaker": null,
+   "text": "So, I think the short side gets a lot of media and makes a lot of noise."
+  },
+  {
+   "start": 761.86,
+   "end": 766.92,
+   "speaker": null,
+   "text": "But at the end of the day, if you're the world's greatest short investor, you only make 100%."
+  },
+  {
+   "start": 766.92,
+   "end": 771.46,
+   "speaker": null,
+   "text": "You can buy something for $100 and say it's worth zero and you make 100% on your money."
+  },
+  {
+   "start": 772.1,
+   "end": 772.46,
+   "speaker": null,
+   "text": "That's it."
+  },
+  {
+   "start": 772.9,
+   "end": 780.26,
+   "speaker": null,
+   "text": "But as long investors, they can make 10,000, 20,000, 30,000% over the period of 10 years if they got the stock right."
+  },
+  {
+   "start": 781.02,
+   "end": 782.22,
+   "speaker": null,
+   "text": "And that's how wealth is created."
+  },
+  {
+   "start": 783.2,
+   "end": 785.34,
+   "speaker": null,
+   "text": "So one of the golden rules of money management is"
+  },
+  {
+   "start": 785.34,
+   "end": 788.54,
+   "speaker": null,
+   "text": "that you don't want to be in a loser that's going to blow up."
+  },
+  {
+   "start": 789.6,
+   "end": 791.34,
+   "speaker": null,
+   "text": "And if you're a long-only money manager,"
+  },
+  {
+   "start": 791.72,
+   "end": 794.52,
+   "speaker": null,
+   "text": "it's very important for you as a money manager"
+  },
+  {
+   "start": 794.52,
+   "end": 798.22,
+   "speaker": null,
+   "text": "to not be invested in a stock where there is a likelihood"
+  },
+  {
+   "start": 798.22,
+   "end": 800.5,
+   "speaker": null,
+   "text": "it's going to blow up because of governance reasons"
+  },
+  {
+   "start": 800.5,
+   "end": 805.46,
+   "speaker": null,
+   "text": "or it's going to blow up because of improperly positioned business"
+  },
+  {
+   "start": 805.46,
+   "end": 808.34,
+   "speaker": null,
+   "text": "or you're going to miss out on the inflection point of the business."
+  },
+  {
+   "start": 808.8,
+   "end": 810.82,
+   "speaker": null,
+   "text": "So yes, you rode it while you rode it up,"
+  },
+  {
+   "start": 810.82,
+   "end": 814.7,
+   "speaker": null,
+   "text": "but certainly the business has reached an inflection point and now it's time to get out"
+  },
+  {
+   "start": 814.7,
+   "end": 819.3,
+   "speaker": null,
+   "text": "and you didn't get out in time because the market doesn't give you time to get out once the market"
+  },
+  {
+   "start": 819.3,
+   "end": 826.42,
+   "speaker": null,
+   "text": "knows what's happening so long only managers have a real interest in finding out about governance"
+  },
+  {
+   "start": 826.42,
+   "end": 832.84,
+   "speaker": null,
+   "text": "issues accounting issues business inflection points because they make money by staying invested"
+  },
+  {
+   "start": 832.84,
+   "end": 839.04,
+   "speaker": null,
+   "text": "yeah okay that that does make sense so it's more of like almost like a risk mitigation"
+  },
+  {
+   "start": 839.04,
+   "end": 845.9,
+   "speaker": null,
+   "text": "they know which stocks to avoid that's right so i like to call it avoiding the torpedoes"
+  },
+  {
+   "start": 845.9,
+   "end": 851.64,
+   "speaker": null,
+   "text": "stocks which will torpedo your portfolio performance right that's what i like to call"
+  },
+  {
+   "start": 851.64,
+   "end": 860.6,
+   "speaker": null,
+   "text": "so if we talk about one of these specific cases and i think this is uh up there with at least one"
+  },
+  {
+   "start": 860.6,
+   "end": 865.72,
+   "speaker": null,
+   "text": "of the top cases you're known for and this is how i first heard about you on uh the bad boy"
+  },
+  {
+   "start": 865.72,
+   "end": 871.06,
+   "speaker": null,
+   "text": "Billionaire's Netflix, which you appeared in. And here I'm talking about the Kingfisher case."
+  },
+  {
+   "start": 872.38,
+   "end": 882.86,
+   "speaker": null,
+   "text": "So for anyone outside of India, it's highly likely that they are unfamiliar with who VJ is."
+  },
+  {
+   "start": 882.94,
+   "end": 888.74,
+   "speaker": null,
+   "text": "Now, VJ is the man behind Kingfisher. Can you just set the scene here and just tell us a little bit"
+  },
+  {
+   "start": 888.74,
+   "end": 893.96,
+   "speaker": null,
+   "text": "about who this character was and why he had built a reputation"
+  },
+  {
+   "start": 893.96,
+   "end": 896.38,
+   "speaker": null,
+   "text": "for himself as the king of good times?"
+  },
+  {
+   "start": 898.16,
+   "end": 899.7,
+   "speaker": null,
+   "text": "It's a very interesting question."
+  },
+  {
+   "start": 900.48,
+   "end": 905.66,
+   "speaker": null,
+   "text": "And it is also interesting that you say that's my best-known piece of work"
+  },
+  {
+   "start": 905.66,
+   "end": 906.82,
+   "speaker": null,
+   "text": "and I'm best known for that."
+  },
+  {
+   "start": 907.46,
+   "end": 912.28,
+   "speaker": null,
+   "text": "All I would say is that that is one of the many pieces of work I've done"
+  },
+  {
+   "start": 912.28,
+   "end": 915.76,
+   "speaker": null,
+   "text": "and it is one of the least important, but that's one that got the most notoriety"
+  },
+  {
+   "start": 915.76,
+   "end": 918.94,
+   "speaker": null,
+   "text": "because Netflix ended up making a documentary on it"
+  },
+  {
+   "start": 918.94,
+   "end": 921.98,
+   "speaker": null,
+   "text": "and that documentary was inspired by my research report"
+  },
+  {
+   "start": 921.98,
+   "end": 925.66,
+   "speaker": null,
+   "text": "and that's what the producer of the film told us"
+  },
+  {
+   "start": 925.66,
+   "end": 926.88,
+   "speaker": null,
+   "text": "or told me."
+  },
+  {
+   "start": 928.54,
+   "end": 931.42,
+   "speaker": null,
+   "text": "Now, as far as Mr. Malia is concerned,"
+  },
+  {
+   "start": 931.6,
+   "end": 934.44,
+   "speaker": null,
+   "text": "he used to be a very successful businessman in India"
+  },
+  {
+   "start": 934.44,
+   "end": 938.96,
+   "speaker": null,
+   "text": "who had inherited a business of liquor from his dad"
+  },
+  {
+   "start": 938.96,
+   "end": 941.44,
+   "speaker": null,
+   "text": "and ultimately he had a grand lifestyle"
+  },
+  {
+   "start": 941.44,
+   "end": 943.2,
+   "speaker": null,
+   "text": "so he thought it would be best for him"
+  },
+  {
+   "start": 943.2,
+   "end": 949.14,
+   "speaker": null,
+   "text": "given his persona and given India's buying economy in mid-2000s,"
+  },
+  {
+   "start": 949.2,
+   "end": 952.6,
+   "speaker": null,
+   "text": "between 2005, 2006, 2007 onwards, that he wanted to launch an airline."
+  },
+  {
+   "start": 953.7,
+   "end": 961.52,
+   "speaker": null,
+   "text": "Now, clearly, having lived a life with a silver spoon,"
+  },
+  {
+   "start": 961.52,
+   "end": 964.78,
+   "speaker": null,
+   "text": "Mr. Malia didn't realize that he was getting into a very capital-intensive"
+  },
+  {
+   "start": 964.78,
+   "end": 968.4,
+   "speaker": null,
+   "text": "zero-free cash flow business and that it was going to be cyclical."
+  },
+  {
+   "start": 968.62,
+   "end": 972.52,
+   "speaker": null,
+   "text": "And while it sounds fun and dandy, it can blow up pretty quickly"
+  },
+  {
+   "start": 972.52,
+   "end": 975.32,
+   "speaker": null,
+   "text": "which he did not realize and it did"
+  },
+  {
+   "start": 975.32,
+   "end": 976.84,
+   "speaker": null,
+   "text": "blow up. My"
+  },
+  {
+   "start": 976.84,
+   "end": 978.86,
+   "speaker": null,
+   "text": "entanglement or my story with"
+  },
+  {
+   "start": 978.86,
+   "end": 981.24,
+   "speaker": null,
+   "text": "King Fisher was that"
+  },
+  {
+   "start": 981.24,
+   "end": 982.54,
+   "speaker": null,
+   "text": "I was on a trip to India"
+  },
+  {
+   "start": 982.54,
+   "end": 985.16,
+   "speaker": null,
+   "text": "and I bought a flight"
+  },
+  {
+   "start": 985.16,
+   "end": 986.92,
+   "speaker": null,
+   "text": "ticket to fly from New Delhi"
+  },
+  {
+   "start": 986.92,
+   "end": 988.98,
+   "speaker": null,
+   "text": "sorry, Bombay to New Delhi"
+  },
+  {
+   "start": 988.98,
+   "end": 990.64,
+   "speaker": null,
+   "text": "in one of their"
+  },
+  {
+   "start": 990.64,
+   "end": 993.22,
+   "speaker": null,
+   "text": "aircrafts. I don't even remember the class"
+  },
+  {
+   "start": 993.22,
+   "end": 995.22,
+   "speaker": null,
+   "text": "and I thought the ticket wasn't that expensive"
+  },
+  {
+   "start": 995.22,
+   "end": 997.1,
+   "speaker": null,
+   "text": "but the level of service"
+  },
+  {
+   "start": 997.1,
+   "end": 999.1,
+   "speaker": null,
+   "text": "was exceptional. And I thought"
+  },
+  {
+   "start": 999.1,
+   "end": 1000.54,
+   "speaker": null,
+   "text": "wow, they're trying to run an airline"
+  },
+  {
+   "start": 1000.54,
+   "end": 1007.4,
+   "speaker": null,
+   "text": "and this must cost them a lot of money and the plane wasn't even full so I thought I will take"
+  },
+  {
+   "start": 1007.4,
+   "end": 1013.64,
+   "speaker": null,
+   "text": "a look at the financial statements and so when I came back to Canada from India after my trip"
+  },
+  {
+   "start": 1013.64,
+   "end": 1018.2,
+   "speaker": null,
+   "text": "I looked at those financial statements and I said this company is basically a flying coffin"
+  },
+  {
+   "start": 1018.2,
+   "end": 1025.16,
+   "speaker": null,
+   "text": "so I published a report titled a pie in the sky because that's basically what it was and I"
+  },
+  {
+   "start": 1025.16,
+   "end": 1028.8,
+   "speaker": null,
+   "text": "said the company was going to go under and there is no way this can survive"
+  },
+  {
+   "start": 1028.8,
+   "end": 1032.78,
+   "speaker": null,
+   "text": "and it is surviving at the largesse of Indian financial institutions"
+  },
+  {
+   "start": 1032.78,
+   "end": 1036.84,
+   "speaker": null,
+   "text": "who seem to be turning a blind eye both to governance and to disclosures"
+  },
+  {
+   "start": 1036.84,
+   "end": 1039.94,
+   "speaker": null,
+   "text": "and perhaps the bankers do not understand what they are reading"
+  },
+  {
+   "start": 1039.94,
+   "end": 1042.94,
+   "speaker": null,
+   "text": "or they are choosing completely to ignore what they are reading."
+  },
+  {
+   "start": 1044.16,
+   "end": 1047.4,
+   "speaker": null,
+   "text": "And I published my report in September of 2011."
+  },
+  {
+   "start": 1048.46,
+   "end": 1051.78,
+   "speaker": null,
+   "text": "Within a few weeks, all hell broke loose in India"
+  },
+  {
+   "start": 1051.78,
+   "end": 1053.46,
+   "speaker": null,
+   "text": "once the report got widely distributed."
+  },
+  {
+   "start": 1054.32,
+   "end": 1057.18,
+   "speaker": null,
+   "text": "And then within six months, the airline went belly up"
+  },
+  {
+   "start": 1057.18,
+   "end": 1067.12,
+   "speaker": null,
+   "text": "And Mr. Malia, who used to be a member of the upper house of India, Indian parliament, he just called the Rajya Sabha."
+  },
+  {
+   "start": 1067.28,
+   "end": 1070.96,
+   "speaker": null,
+   "text": "He left India and the Indian government tried to escalate him."
+  },
+  {
+   "start": 1071.08,
+   "end": 1075.3,
+   "speaker": null,
+   "text": "Now he's in London and there are all kinds of allegations going left, right and center."
+  },
+  {
+   "start": 1076.52,
+   "end": 1085.9,
+   "speaker": null,
+   "text": "But the fact of the matter is, without getting into the seriousness of allegations, all I will say is that in terms of the airline, he made a bad business decision."
+  },
+  {
+   "start": 1085.9,
+   "end": 1091.7,
+   "speaker": null,
+   "text": "he did not know where to cut his losses beyond that i don't know what's behind the scenes"
+  },
+  {
+   "start": 1091.7,
+   "end": 1099.1,
+   "speaker": null,
+   "text": "what did you uncover like you gave the example there that you took a flight"
+  },
+  {
+   "start": 1099.1,
+   "end": 1103.5,
+   "speaker": null,
+   "text": "the service was exceptional you thought this must be really expensive to run you took a list"
+  },
+  {
+   "start": 1103.5,
+   "end": 1107.44,
+   "speaker": null,
+   "text": "a look at the financials what were some of the things which really stood out to you when you"
+  },
+  {
+   "start": 1107.44,
+   "end": 1113.2,
+   "speaker": null,
+   "text": "took a closer look at this business well that's a good question it's almost coming on to 10 years"
+  },
+  {
+   "start": 1113.2,
+   "end": 1114.34,
+   "speaker": null,
+   "text": "since I published a report."
+  },
+  {
+   "start": 1114.76,
+   "end": 1118.2,
+   "speaker": null,
+   "text": "But what I can say is that there was too much debt."
+  },
+  {
+   "start": 1118.64,
+   "end": 1119.92,
+   "speaker": null,
+   "text": "There was no free cash flow."
+  },
+  {
+   "start": 1120.52,
+   "end": 1122.7,
+   "speaker": null,
+   "text": "The company was deducting, for instance,"
+  },
+  {
+   "start": 1122.94,
+   "end": 1125.66,
+   "speaker": null,
+   "text": "taxes at source from employees, which is called TDS,"
+  },
+  {
+   "start": 1125.84,
+   "end": 1127.4,
+   "speaker": null,
+   "text": "tax deducted at source from employees,"
+  },
+  {
+   "start": 1127.52,
+   "end": 1129.04,
+   "speaker": null,
+   "text": "was not remitting it to the exchequer."
+  },
+  {
+   "start": 1129.5,
+   "end": 1131.08,
+   "speaker": null,
+   "text": "The company was behind on its payment"
+  },
+  {
+   "start": 1131.08,
+   "end": 1133.54,
+   "speaker": null,
+   "text": "for landing fees to the airport operators,"
+  },
+  {
+   "start": 1134.18,
+   "end": 1136.62,
+   "speaker": null,
+   "text": "perhaps to the extent it was collecting funds"
+  },
+  {
+   "start": 1136.62,
+   "end": 1139.0,
+   "speaker": null,
+   "text": "in the form of excise duty or service tax"
+  },
+  {
+   "start": 1139.0,
+   "end": 1140.8,
+   "speaker": null,
+   "text": "from ticket sales."
+  },
+  {
+   "start": 1140.8,
+   "end": 1143.2,
+   "speaker": null,
+   "text": "That was behind Remittance to Exchequer."
+  },
+  {
+   "start": 1144.22,
+   "end": 1146.6,
+   "speaker": null,
+   "text": "The way I looked at the financial statements,"
+  },
+  {
+   "start": 1147.18,
+   "end": 1151.78,
+   "speaker": null,
+   "text": "they had a significant deferred tax asset on their books,"
+  },
+  {
+   "start": 1151.9,
+   "end": 1156.1,
+   "speaker": null,
+   "text": "which gave them the semblance of having actual book equity."
+  },
+  {
+   "start": 1156.28,
+   "end": 1159.78,
+   "speaker": null,
+   "text": "Now, this is a little technical, but to the extent those net operating losses,"
+  },
+  {
+   "start": 1159.78,
+   "end": 1163.86,
+   "speaker": null,
+   "text": "which gave rise to that deferred tax asset, were never going to actually fructify."
+  },
+  {
+   "start": 1164.34,
+   "end": 1166.64,
+   "speaker": null,
+   "text": "The entire company was effectively insolvent anyway."
+  },
+  {
+   "start": 1167.22,
+   "end": 1169.78,
+   "speaker": null,
+   "text": "They had a qualified audit opinion from their auditors."
+  },
+  {
+   "start": 1169.78,
+   "end": 1178.14,
+   "speaker": null,
+   "text": "and there were other issues in terms of how they were accounting for aircraft leases how they were"
+  },
+  {
+   "start": 1178.14,
+   "end": 1182.98,
+   "speaker": null,
+   "text": "accounting for maintenance of those aircraft leases where i thought they should be expensing"
+  },
+  {
+   "start": 1182.98,
+   "end": 1187.72,
+   "speaker": null,
+   "text": "all the maintenance expense on the aircraft lease they were capitalizing it to say towards"
+  },
+  {
+   "start": 1187.72,
+   "end": 1194.42,
+   "speaker": null,
+   "text": "the over the life of the lease so there were a lot of technical interesting lacuna again like i said"
+  },
+  {
+   "start": 1194.42,
+   "end": 1197.74,
+   "speaker": null,
+   "text": "you know accountants they look at something and say well from an accounting standpoint it's okay"
+  },
+  {
+   "start": 1197.74,
+   "end": 1199.82,
+   "speaker": null,
+   "text": "somebody else who understands accounting"
+  },
+  {
+   "start": 1199.82,
+   "end": 1201.82,
+   "speaker": null,
+   "text": "and understands business and looks at it and says"
+  },
+  {
+   "start": 1201.82,
+   "end": 1203.08,
+   "speaker": null,
+   "text": "well this doesn't make any sense"
+  },
+  {
+   "start": 1203.08,
+   "end": 1205.32,
+   "speaker": null,
+   "text": "so all of those things came together"
+  },
+  {
+   "start": 1205.32,
+   "end": 1207.78,
+   "speaker": null,
+   "text": "for me to write a report which was very critical"
+  },
+  {
+   "start": 1207.78,
+   "end": 1209.64,
+   "speaker": null,
+   "text": "of Kingfisher"
+  },
+  {
+   "start": 1209.64,
+   "end": 1211.66,
+   "speaker": null,
+   "text": "it was also very critical of the"
+  },
+  {
+   "start": 1211.66,
+   "end": 1213.52,
+   "speaker": null,
+   "text": "Indian banking system"
+  },
+  {
+   "start": 1213.52,
+   "end": 1215.92,
+   "speaker": null,
+   "text": "because essentially what the lenders were doing"
+  },
+  {
+   "start": 1215.92,
+   "end": 1216.74,
+   "speaker": null,
+   "text": "they were"
+  },
+  {
+   "start": 1216.74,
+   "end": 1219.7,
+   "speaker": null,
+   "text": "re-characterizing"
+  },
+  {
+   "start": 1219.7,
+   "end": 1221.86,
+   "speaker": null,
+   "text": "unpaid debts as"
+  },
+  {
+   "start": 1221.86,
+   "end": 1223.64,
+   "speaker": null,
+   "text": "perpetual preferred shares"
+  },
+  {
+   "start": 1223.64,
+   "end": 1226.24,
+   "speaker": null,
+   "text": "they were re-characterizing defaulted"
+  },
+  {
+   "start": 1226.24,
+   "end": 1233.58,
+   "speaker": null,
+   "text": "preferred shares into other cumulative convertible preferred shares. So it was just"
+  },
+  {
+   "start": 1233.58,
+   "end": 1241.18,
+   "speaker": null,
+   "text": "pushing paper around and changing normal culture without actually anything of substance changing"
+  },
+  {
+   "start": 1241.18,
+   "end": 1247.58,
+   "speaker": null,
+   "text": "at an operational level to make the airline viable. Can you just dumb down that last bit"
+  },
+  {
+   "start": 1247.58,
+   "end": 1251.7,
+   "speaker": null,
+   "text": "a little bit? You said you were critical of the banking system and some of the things which they"
+  },
+  {
+   "start": 1251.7,
+   "end": 1259.16,
+   "speaker": null,
+   "text": "were doing can you just explain that in i guess slightly simpler terms i can so just to give you"
+  },
+  {
+   "start": 1259.16,
+   "end": 1266.92,
+   "speaker": null,
+   "text": "an idea so when i published my report in september of 2011 and i highlighted some of the problems"
+  },
+  {
+   "start": 1266.92,
+   "end": 1272.62,
+   "speaker": null,
+   "text": "that with the banking system three weeks later moody's downgraded the standalone credit rating"
+  },
+  {
+   "start": 1272.62,
+   "end": 1276.86,
+   "speaker": null,
+   "text": "of india and the state bank of india which is india's largest financial institution"
+  },
+  {
+   "start": 1276.86,
+   "end": 1284.44,
+   "speaker": null,
+   "text": "and so for instance the bank has given a loan to the airline the loan has gone into default"
+  },
+  {
+   "start": 1284.44,
+   "end": 1291.38,
+   "speaker": null,
+   "text": "so instead of taking the loan as a default on its book and disclosing it's a non-performing asset"
+  },
+  {
+   "start": 1291.38,
+   "end": 1298.6,
+   "speaker": null,
+   "text": "the bank converted the loan into a preferred share and converted it from a loan into an investment"
+  },
+  {
+   "start": 1298.6,
+   "end": 1303.96,
+   "speaker": null,
+   "text": "and then that preferred share is a cumulative convertible preferred share so to the extent"
+  },
+  {
+   "start": 1303.96,
+   "end": 1309.54,
+   "speaker": null,
+   "text": "the company does not have the cash to actually pay any preferred dividends which it cannot because"
+  },
+  {
+   "start": 1309.54,
+   "end": 1315.56,
+   "speaker": null,
+   "text": "it is a loss making organization and doesn't have the cash flow then the preferred share will"
+  },
+  {
+   "start": 1315.56,
+   "end": 1323.08,
+   "speaker": null,
+   "text": "accumulate the dividend for the number of years it is not paid so this is all just putting lipstick"
+  },
+  {
+   "start": 1323.08,
+   "end": 1331.44,
+   "speaker": null,
+   "text": "on a pig you know is that i mean it does sound kind of dodgy uh to me just listening to you talk"
+  },
+  {
+   "start": 1331.44,
+   "end": 1338.28,
+   "speaker": null,
+   "text": "about that but i don't i don't know is that like common practice or was this a big red flag"
+  },
+  {
+   "start": 1338.28,
+   "end": 1347.32,
+   "speaker": null,
+   "text": "indian banking anything can be common practice and that's why right now if you look at the entire"
+  },
+  {
+   "start": 1347.32,
+   "end": 1355.46,
+   "speaker": null,
+   "text": "indian banking system it has been under intense pressure it is under intense scrutiny and the"
+  },
+  {
+   "start": 1355.46,
+   "end": 1360.98,
+   "speaker": null,
+   "text": "banks especially the public sector banks which are these banks owned primarily by the government"
+  },
+  {
+   "start": 1360.98,
+   "end": 1366.44,
+   "speaker": null,
+   "text": "of India majority. They have done very poorly in the last five years. And they've taken a lot of"
+  },
+  {
+   "start": 1366.44,
+   "end": 1372.68,
+   "speaker": null,
+   "text": "flack. And the Indian economy has suffered because credit growth is down. So to the extent Kingfisher"
+  },
+  {
+   "start": 1372.68,
+   "end": 1378.7,
+   "speaker": null,
+   "text": "is just an indication of all the other shenanigans that banks have been undertaking in India,"
+  },
+  {
+   "start": 1379.14,
+   "end": 1384.68,
+   "speaker": null,
+   "text": "it's evident for everyone to see. Even the last governor of the Reserve Bank of India, Dr."
+  },
+  {
+   "start": 1384.68,
+   "end": 1391.18,
+   "speaker": null,
+   "text": "Raghuram Rajan, who is at the Chicago Booth School of Business, he was critical of the"
+  },
+  {
+   "start": 1391.18,
+   "end": 1394.24,
+   "speaker": null,
+   "text": "Indian state banks and he has been critical of Indian banking."
+  },
+  {
+   "start": 1395.0,
+   "end": 1401.0,
+   "speaker": null,
+   "text": "And recently him and Viral Acharya, who is the other well-known banker from India, from"
+  },
+  {
+   "start": 1401.0,
+   "end": 1405.52,
+   "speaker": null,
+   "text": "central banking, they have both been critical recently of the government actually now saying"
+  },
+  {
+   "start": 1405.52,
+   "end": 1410.42,
+   "speaker": null,
+   "text": "that perhaps they haven't made a final decision that they would allow Indian corporate sector"
+  },
+  {
+   "start": 1410.42,
+   "end": 1411.4,
+   "speaker": null,
+   "text": "to own banks."
+  },
+  {
+   "start": 1411.4,
+   "end": 1422.56,
+   "speaker": null,
+   "text": "So now that is, I think, a significant problem because these corporate sector corporations in India have really poor governance structures."
+  },
+  {
+   "start": 1423.04,
+   "end": 1430.6,
+   "speaker": null,
+   "text": "They are the ones who have actually caused significant bankruptcy-like conditions in the Indian public sector banking space."
+  },
+  {
+   "start": 1431.12,
+   "end": 1436.86,
+   "speaker": null,
+   "text": "Now, if these same management teams are allowed to own their own bank, so I'm not sure what's in store."
+  },
+  {
+   "start": 1436.86,
+   "end": 1445.3,
+   "speaker": null,
+   "text": "okay before you gave a whole stack of issues of things which you uncovered once you took a closer"
+  },
+  {
+   "start": 1445.3,
+   "end": 1453.74,
+   "speaker": null,
+   "text": "look at uh kingfisher how long did it take you between you know when you begun researching this"
+  },
+  {
+   "start": 1453.74,
+   "end": 1458.96,
+   "speaker": null,
+   "text": "company until you actually released the your your findings you know was that in the space of a few"
+  },
+  {
+   "start": 1458.96,
+   "end": 1464.48,
+   "speaker": null,
+   "text": "months or did it go on a little bit longer like how hard was it to to track down these issues or"
+  },
+  {
+   "start": 1464.48,
+   "end": 1470.56,
+   "speaker": null,
+   "text": "did they come to the surface pretty quickly you know i worked hard for 20 years and i became"
+  },
+  {
+   "start": 1470.56,
+   "end": 1480.8,
+   "speaker": null,
+   "text": "successful overnight so i think it's not a fair question in the sense that to the to the extent"
+  },
+  {
+   "start": 1480.8,
+   "end": 1485.48,
+   "speaker": null,
+   "text": "you're trying to assess how long these things take it depends how much work experience you have"
+  },
+  {
+   "start": 1485.48,
+   "end": 1490.94,
+   "speaker": null,
+   "text": "how many similar other projects you have done in the past and how long you have been in business"
+  },
+  {
+   "start": 1490.94,
+   "end": 1496.48,
+   "speaker": null,
+   "text": "specifically if you ask me the moment i read that annual report after two hours i knew this"
+  },
+  {
+   "start": 1496.48,
+   "end": 1504.12,
+   "speaker": null,
+   "text": "was belly up but knowing something and proving something with consistent and comparable data"
+  },
+  {
+   "start": 1504.12,
+   "end": 1510.22,
+   "speaker": null,
+   "text": "over time getting the deductions right and the inference is correct the source is properly aligned"
+  },
+  {
+   "start": 1510.22,
+   "end": 1516.34,
+   "speaker": null,
+   "text": "putting it all in a piece of paper publishing it as a report all of that process can take between"
+  },
+  {
+   "start": 1516.34,
+   "end": 1523.36,
+   "speaker": null,
+   "text": "68 weeks okay okay well that's that's less than i had kind of imagined but yeah good point you made"
+  },
+  {
+   "start": 1523.36,
+   "end": 1532.2,
+   "speaker": null,
+   "text": "earlier um i wanted to ask you what was it like actually releasing this research because vj was"
+  },
+  {
+   "start": 1532.2,
+   "end": 1538.14,
+   "speaker": null,
+   "text": "a very high profile personality i get the impression that he was quite liked uh in india"
+  },
+  {
+   "start": 1538.14,
+   "end": 1545.9,
+   "speaker": null,
+   "text": "he was very much a public figure you were coming out with this very bearish uh research and it was"
+  },
+  {
+   "start": 1545.9,
+   "end": 1553.9,
+   "speaker": null,
+   "text": "very contrarian to public opinion what was the initial response like so i think management like"
+  },
+  {
+   "start": 1553.9,
+   "end": 1559.82,
+   "speaker": null,
+   "text": "most managements when they get access or when they see a critical piece of research on their"
+  },
+  {
+   "start": 1559.82,
+   "end": 1565.76,
+   "speaker": null,
+   "text": "company become defensive and they try to play down the veracity of a document that has been"
+  },
+  {
+   "start": 1565.76,
+   "end": 1570.98,
+   "speaker": null,
+   "text": "produced or published in the marketplace and i believe that's exactly what king fisher tried to"
+  },
+  {
+   "start": 1570.98,
+   "end": 1577.5,
+   "speaker": null,
+   "text": "do. The CFO and Mr. Marley himself, they tried to disparage our work by saying that they didn't"
+  },
+  {
+   "start": 1577.5,
+   "end": 1582.26,
+   "speaker": null,
+   "text": "know who we were and why would we drive something like that. And they said that there were factual"
+  },
+  {
+   "start": 1582.26,
+   "end": 1590.28,
+   "speaker": null,
+   "text": "inaccuracies. But to their defense, amongst so many other people we have dealt with over a number"
+  },
+  {
+   "start": 1590.28,
+   "end": 1596.88,
+   "speaker": null,
+   "text": "of years in my career, Kingfisher Airlines actually published a three-page or four-page,"
+  },
+  {
+   "start": 1596.88,
+   "end": 1600.18,
+   "speaker": null,
+   "text": "I don't recall now, a white paper saying some of the things"
+  },
+  {
+   "start": 1600.18,
+   "end": 1603.16,
+   "speaker": null,
+   "text": "that disagreed with us on our research."
+  },
+  {
+   "start": 1603.74,
+   "end": 1607.14,
+   "speaker": null,
+   "text": "So they didn't just say something, they tried to say something"
+  },
+  {
+   "start": 1607.14,
+   "end": 1611.42,
+   "speaker": null,
+   "text": "in writing so that people can get their point of view"
+  },
+  {
+   "start": 1611.42,
+   "end": 1613.88,
+   "speaker": null,
+   "text": "because other people, they just sent threatening letters"
+  },
+  {
+   "start": 1613.88,
+   "end": 1616.68,
+   "speaker": null,
+   "text": "or civil lawsuits and all that kind of stuff."
+  },
+  {
+   "start": 1617.58,
+   "end": 1621.06,
+   "speaker": null,
+   "text": "So yes, Mr. Malia and his team were critical or disparaging"
+  },
+  {
+   "start": 1621.06,
+   "end": 1624.74,
+   "speaker": null,
+   "text": "of our work, but they tried to at least provide"
+  },
+  {
+   "start": 1624.74,
+   "end": 1626.46,
+   "speaker": null,
+   "text": "their perspective to the world."
+  },
+  {
+   "start": 1626.88,
+   "end": 1636.52,
+   "speaker": null,
+   "text": "okay so there was never any lawsuits against you not from kingfisher yeah okay how did you feel"
+  },
+  {
+   "start": 1636.52,
+   "end": 1643.46,
+   "speaker": null,
+   "text": "that no one else had picked up on what you had uncovered here like you you mentioned a little"
+  },
+  {
+   "start": 1643.46,
+   "end": 1649.04,
+   "speaker": null,
+   "text": "bit earlier that it almost seemed like a lot of people were probably aware of this but were"
+  },
+  {
+   "start": 1649.04,
+   "end": 1654.6,
+   "speaker": null,
+   "text": "turning a blind eye to it everyone is very difficult for me to answer that question"
+  },
+  {
+   "start": 1654.6,
+   "end": 1656.88,
+   "speaker": null,
+   "text": "I uncover"
+  },
+  {
+   "start": 1656.88,
+   "end": 1659.44,
+   "speaker": null,
+   "text": "in my long career of 20 years"
+  },
+  {
+   "start": 1659.44,
+   "end": 1660.68,
+   "speaker": null,
+   "text": "in equity markets"
+  },
+  {
+   "start": 1660.68,
+   "end": 1663.2,
+   "speaker": null,
+   "text": "I have seen so many"
+  },
+  {
+   "start": 1663.2,
+   "end": 1665.42,
+   "speaker": null,
+   "text": "things and written on so many"
+  },
+  {
+   "start": 1665.42,
+   "end": 1667.3,
+   "speaker": null,
+   "text": "aspects of a company's governance"
+  },
+  {
+   "start": 1667.3,
+   "end": 1669.48,
+   "speaker": null,
+   "text": "disclosure, accounting, etc"
+  },
+  {
+   "start": 1669.48,
+   "end": 1670.72,
+   "speaker": null,
+   "text": "that"
+  },
+  {
+   "start": 1670.72,
+   "end": 1673.4,
+   "speaker": null,
+   "text": "it always seems that someone else should"
+  },
+  {
+   "start": 1673.4,
+   "end": 1674.64,
+   "speaker": null,
+   "text": "have seen that too but"
+  },
+  {
+   "start": 1674.64,
+   "end": 1676.1,
+   "speaker": null,
+   "text": "perhaps not"
+  },
+  {
+   "start": 1676.1,
+   "end": 1679.34,
+   "speaker": null,
+   "text": "and in a retail, from an investing"
+  },
+  {
+   "start": 1679.34,
+   "end": 1679.94,
+   "speaker": null,
+   "text": "standpoint"
+  },
+  {
+   "start": 1679.94,
+   "end": 1683.22,
+   "speaker": null,
+   "text": "now in your market is a bit more"
+  },
+  {
+   "start": 1683.22,
+   "end": 1689.88,
+   "speaker": null,
+   "text": "institutional but generally in a retail driven market retail investor driven market rhetoric is"
+  },
+  {
+   "start": 1689.88,
+   "end": 1695.46,
+   "speaker": null,
+   "text": "a lot more valuable than facts because it takes time to dig up facts and it takes lots of work to"
+  },
+  {
+   "start": 1695.46,
+   "end": 1703.36,
+   "speaker": null,
+   "text": "prove the facts that you dug up what's the outcome of the kingfisher vj case i know he"
+  },
+  {
+   "start": 1703.36,
+   "end": 1711.34,
+   "speaker": null,
+   "text": "he fled to uh uk and india was trying to have him extraded back what's the how did this whole case"
+  },
+  {
+   "start": 1711.34,
+   "end": 1717.6,
+   "speaker": null,
+   "text": "come to an end? Well, I don't know. Indian government and the UK government are talking"
+  },
+  {
+   "start": 1717.6,
+   "end": 1723.0,
+   "speaker": null,
+   "text": "to each other. And this has been going on for a number of years now. And then we have"
+  },
+  {
+   "start": 1723.0,
+   "end": 1730.7,
+   "speaker": null,
+   "text": "the COVID crisis. I think Mr. Malia has lost his extradition appeal. I'm not even sure"
+  },
+  {
+   "start": 1730.7,
+   "end": 1734.96,
+   "speaker": null,
+   "text": "what Indian government is trying to prove against Mr. Malia because it's his company"
+  },
+  {
+   "start": 1734.96,
+   "end": 1740.04,
+   "speaker": null,
+   "text": "that went belly up. If newspaper reports are correct, to the extent he has given some"
+  },
+  {
+   "start": 1740.04,
+   "end": 1744.92,
+   "speaker": null,
+   "text": "personal guarantees he's willing to pay them up what else is going on behind the scenes i have no"
+  },
+  {
+   "start": 1744.92,
+   "end": 1754.68,
+   "speaker": null,
+   "text": "idea okay so it's still essentially ongoing right okay this episode is brought to you by google"
+  },
+  {
+   "start": 1754.68,
+   "end": 1759.14,
+   "speaker": null,
+   "text": "chrome you think you know a browser but gemini and chrome that's new it can help you with"
+  },
+  {
+   "start": 1759.14,
+   "end": 1763.6,
+   "speaker": null,
+   "text": "practically anything on the web like restoring a vintage motorcycle from a 50-page restoration"
+  },
+  {
+   "start": 1763.6,
+   "end": 1768.42,
+   "speaker": null,
+   "text": "block or finally break down that long article you've had open for weeks gemini and chrome is"
+  },
+  {
+   "start": 1768.42,
+   "end": 1770.46,
+   "speaker": null,
+   "text": "here for it. Ready to make anything online"
+  },
+  {
+   "start": 1770.46,
+   "end": 1772.42,
+   "speaker": null,
+   "text": "make sense? There's no place like"
+  },
+  {
+   "start": 1772.42,
+   "end": 1774.2,
+   "speaker": null,
+   "text": "Chrome. Check responses set up required."
+  },
+  {
+   "start": 1774.34,
+   "end": 1776.3,
+   "speaker": null,
+   "text": "Compatibility and availability varies 18+."
+  },
+  {
+   "start": 1776.3,
+   "end": 1779.85,
+   "speaker": null,
+   "text": "This episode is brought to you by"
+  },
+  {
+   "start": 1779.85,
+   "end": 1781.89,
+   "speaker": null,
+   "text": "Indeed. You're ready to level up"
+  },
+  {
+   "start": 1781.89,
+   "end": 1783.79,
+   "speaker": null,
+   "text": "your business, but the pressure to find the"
+  },
+  {
+   "start": 1783.79,
+   "end": 1785.61,
+   "speaker": null,
+   "text": "right person to make that happen is"
+  },
+  {
+   "start": 1785.61,
+   "end": 1787.91,
+   "speaker": null,
+   "text": "intense. Indeed Sponsored Jobs"
+  },
+  {
+   "start": 1787.91,
+   "end": 1789.71,
+   "speaker": null,
+   "text": "can help carry the load. It"
+  },
+  {
+   "start": 1789.71,
+   "end": 1791.79,
+   "speaker": null,
+   "text": "boosts your job post to help it reach quality"
+  },
+  {
+   "start": 1791.79,
+   "end": 1794.07,
+   "speaker": null,
+   "text": "talent fast. Cut through the chaos"
+  },
+  {
+   "start": 1794.07,
+   "end": 1795.43,
+   "speaker": null,
+   "text": "with Indeed Sponsored Jobs."
+  },
+  {
+   "start": 1795.79,
+   "end": 1797.77,
+   "speaker": null,
+   "text": "Get a $75 sponsored job credit"
+  },
+  {
+   "start": 1797.77,
+   "end": 1799.71,
+   "speaker": null,
+   "text": "at Indeed.com slash podcast."
+  },
+  {
+   "start": 1799.77,
+   "end": 1808.4,
+   "speaker": null,
+   "text": "terms and conditions apply hiring now then this is a job for indeed sponsor jobs so if we just"
+  },
+  {
+   "start": 1808.4,
+   "end": 1814.64,
+   "speaker": null,
+   "text": "move on here we won't go into quite as much depth on uh some but some of the other cases that you"
+  },
+  {
+   "start": 1814.64,
+   "end": 1821.62,
+   "speaker": null,
+   "text": "have been involved with i think uh rcom or reliance communications uh was probably a big one for you"
+  },
+  {
+   "start": 1821.62,
+   "end": 1829.1,
+   "speaker": null,
+   "text": "i just you know i had a quick look at that stock um it's bankrupt okay does it's still trading"
+  },
+  {
+   "start": 1829.1,
+   "end": 1834.22,
+   "speaker": null,
+   "text": "though right well reliance communications is bankrupt well but in india anything can trade"
+  },
+  {
+   "start": 1834.22,
+   "end": 1843.8,
+   "speaker": null,
+   "text": "so i have no idea oh okay so so a bankrupt company uh still trading because i looked at the just uh"
+  },
+  {
+   "start": 1843.8,
+   "end": 1849.86,
+   "speaker": null,
+   "text": "had a quick look at it and it seems like it once traded at around 90 rupee uh and it now trades"
+  },
+  {
+   "start": 1849.86,
+   "end": 1856.22,
+   "speaker": null,
+   "text": "around one i mean what was the story there can you just uh give us a quick uh rundown on that case"
+  },
+  {
+   "start": 1856.68,
+   "end": 1864.46,
+   "speaker": null,
+   "text": "Well, when we published on Reliance Communications, it was basically what we said was we don't believe anything the company says."
+  },
+  {
+   "start": 1865.46,
+   "end": 1874.52,
+   "speaker": null,
+   "text": "Not a single word of any of their annual reports, any of their key performance indicators in their balance sheet, what they're doing, what they're not doing, what they're saying."
+  },
+  {
+   "start": 1875.02,
+   "end": 1876.14,
+   "speaker": null,
+   "text": "Everything is just made up."
+  },
+  {
+   "start": 1878.25,
+   "end": 1879.27,
+   "speaker": null,
+   "text": "Basically, that's what we said."
+  },
+  {
+   "start": 1880.07,
+   "end": 1881.45,
+   "speaker": null,
+   "text": "And what gave you that impression?"
+  },
+  {
+   "start": 1881.45,
+   "end": 1888.33,
+   "speaker": null,
+   "text": "again a lot of it is technical to understand but so what they were doing is they would sell"
+  },
+  {
+   "start": 1888.33,
+   "end": 1893.39,
+   "speaker": null,
+   "text": "they would sell one subsidiary to another subsidiary and fair value the subsidiary and book"
+  },
+  {
+   "start": 1893.39,
+   "end": 1898.51,
+   "speaker": null,
+   "text": "the gains in their equity and say okay our companies are worth so much that's like i sell"
+  },
+  {
+   "start": 1898.51,
+   "end": 1905.37,
+   "speaker": null,
+   "text": "my house to myself every month and say the price is going up okay so that is one of the things they"
+  },
+  {
+   "start": 1905.37,
+   "end": 1910.69,
+   "speaker": null,
+   "text": "were trying to create book equity and their accounting was also very aggressive they were"
+  },
+  {
+   "start": 1910.69,
+   "end": 1913.83,
+   "speaker": null,
+   "text": "choosing not to include some costs."
+  },
+  {
+   "start": 1914.41,
+   "end": 1916.63,
+   "speaker": null,
+   "text": "They were choosing to include other costs."
+  },
+  {
+   "start": 1918.05,
+   "end": 1921.37,
+   "speaker": null,
+   "text": "While they would be choosing to exclude costs,"
+  },
+  {
+   "start": 1921.47,
+   "end": 1923.89,
+   "speaker": null,
+   "text": "they might be choosing to include gains"
+  },
+  {
+   "start": 1923.89,
+   "end": 1925.39,
+   "speaker": null,
+   "text": "that are not coming from businesses."
+  },
+  {
+   "start": 1926.71,
+   "end": 1929.01,
+   "speaker": null,
+   "text": "Then there are some interesting lacuna,"
+  },
+  {
+   "start": 1929.91,
+   "end": 1931.51,
+   "speaker": null,
+   "text": "again, from an accounting standpoint."
+  },
+  {
+   "start": 1931.51,
+   "end": 1935.79,
+   "speaker": null,
+   "text": "So if your assets, because you're in a telecom business,"
+  },
+  {
+   "start": 1935.91,
+   "end": 1937.85,
+   "speaker": null,
+   "text": "so you're buying these, say, base stations"
+  },
+  {
+   "start": 1937.85,
+   "end": 1941.95,
+   "speaker": null,
+   "text": "from the international market paid for in U.S. dollars"
+  },
+  {
+   "start": 1941.95,
+   "end": 1944.85,
+   "speaker": null,
+   "text": "and you have put them on your towers"
+  },
+  {
+   "start": 1944.85,
+   "end": 1946.53,
+   "speaker": null,
+   "text": "over a period of three years,"
+  },
+  {
+   "start": 1946.61,
+   "end": 1948.75,
+   "speaker": null,
+   "text": "let's assume the base stations will all depreciate"
+  },
+  {
+   "start": 1948.75,
+   "end": 1949.99,
+   "speaker": null,
+   "text": "and in four years or five years,"
+  },
+  {
+   "start": 1950.03,
+   "end": 1951.71,
+   "speaker": null,
+   "text": "you'll have to replace them with new base stations."
+  },
+  {
+   "start": 1952.93,
+   "end": 1954.95,
+   "speaker": null,
+   "text": "But because you are buying in dollars"
+  },
+  {
+   "start": 1954.95,
+   "end": 1956.93,
+   "speaker": null,
+   "text": "and the Indian currency is depreciating,"
+  },
+  {
+   "start": 1957.49,
+   "end": 1958.77,
+   "speaker": null,
+   "text": "your assets instead of declining"
+  },
+  {
+   "start": 1958.77,
+   "end": 1960.87,
+   "speaker": null,
+   "text": "could be flatlining or going up"
+  },
+  {
+   "start": 1960.87,
+   "end": 1962.65,
+   "speaker": null,
+   "text": "without new additions taking place."
+  },
+  {
+   "start": 1963.17,
+   "end": 1963.89,
+   "speaker": null,
+   "text": "You see what I'm saying, Aaron?"
+  },
+  {
+   "start": 1963.89,
+   "end": 1973.83,
+   "speaker": null,
+   "text": "so and there were other lots of interesting issues and these are very detailed 70 80 page"
+  },
+  {
+   "start": 1973.83,
+   "end": 1981.97,
+   "speaker": null,
+   "text": "reports that we published and they moved the stocks a lot again the management tried to say"
+  },
+  {
+   "start": 1981.97,
+   "end": 1988.51,
+   "speaker": null,
+   "text": "that we didn't know what we were talking about but ultimately it seems to me that we knew what"
+  },
+  {
+   "start": 1988.51,
+   "end": 1994.55,
+   "speaker": null,
+   "text": "we were talking about and they went belly up how does a company and in this case reliance"
+  },
+  {
+   "start": 1994.55,
+   "end": 2000.73,
+   "speaker": null,
+   "text": "communications how do they how do they just choose to exclude costs from their financial"
+  },
+  {
+   "start": 2000.73,
+   "end": 2007.37,
+   "speaker": null,
+   "text": "statements and for someone like you who's on the outside looking in i mean how do you how do you"
+  },
+  {
+   "start": 2007.37,
+   "end": 2012.35,
+   "speaker": null,
+   "text": "pick up on that like how do you actually if if these things aren't listed on their financial"
+  },
+  {
+   "start": 2012.35,
+   "end": 2020.23,
+   "speaker": null,
+   "text": "statements how do you know that they've excluded something so so erin it's very interesting you"
+  },
+  {
+   "start": 2020.23,
+   "end": 2030.65,
+   "speaker": null,
+   "text": "know in india the corporate law and companies act has very strict rules and regulations and"
+  },
+  {
+   "start": 2030.65,
+   "end": 2039.61,
+   "speaker": null,
+   "text": "statutes related to disclosing information but the fact is they do not have a standard procedure"
+  },
+  {
+   "start": 2039.61,
+   "end": 2041.05,
+   "speaker": null,
+   "text": "for disclosing information."
+  },
+  {
+   "start": 2041.77,
+   "end": 2043.29,
+   "speaker": null,
+   "text": "So everything that we found,"
+  },
+  {
+   "start": 2043.41,
+   "end": 2045.45,
+   "speaker": null,
+   "text": "if somebody else had looked long enough"
+  },
+  {
+   "start": 2045.45,
+   "end": 2046.35,
+   "speaker": null,
+   "text": "and hard enough"
+  },
+  {
+   "start": 2046.35,
+   "end": 2049.17,
+   "speaker": null,
+   "text": "in those same publicly issued"
+  },
+  {
+   "start": 2049.17,
+   "end": 2051.41,
+   "speaker": null,
+   "text": "and presented financial statements"
+  },
+  {
+   "start": 2051.41,
+   "end": 2052.43,
+   "speaker": null,
+   "text": "and annual reports,"
+  },
+  {
+   "start": 2053.01,
+   "end": 2054.77,
+   "speaker": null,
+   "text": "they would have found it as well,"
+  },
+  {
+   "start": 2055.41,
+   "end": 2055.97,
+   "speaker": null,
+   "text": "most likely."
+  },
+  {
+   "start": 2057.97,
+   "end": 2059.23,
+   "speaker": null,
+   "text": "Of course, you need experience"
+  },
+  {
+   "start": 2059.23,
+   "end": 2060.29,
+   "speaker": null,
+   "text": "and of course, you need intelligence"
+  },
+  {
+   "start": 2060.29,
+   "end": 2061.45,
+   "speaker": null,
+   "text": "and of course, you just need"
+  },
+  {
+   "start": 2061.45,
+   "end": 2062.57,
+   "speaker": null,
+   "text": "hours and hours of work"
+  },
+  {
+   "start": 2062.57,
+   "end": 2064.41,
+   "speaker": null,
+   "text": "because some of these Indian annual reports"
+  },
+  {
+   "start": 2064.41,
+   "end": 2066.17,
+   "speaker": null,
+   "text": "are like 400, 500 pages"
+  },
+  {
+   "start": 2066.17,
+   "end": 2067.23,
+   "speaker": null,
+   "text": "with a six-point font."
+  },
+  {
+   "start": 2067.93,
+   "end": 2069.21,
+   "speaker": null,
+   "text": "And I think they do that purposely."
+  },
+  {
+   "start": 2069.35,
+   "end": 2070.21,
+   "speaker": null,
+   "text": "So you just give up."
+  },
+  {
+   "start": 2070.95,
+   "end": 2076.91,
+   "speaker": null,
+   "text": "so it does sound very tedious right and then you have to go through five years of those things"
+  },
+  {
+   "start": 2076.91,
+   "end": 2082.93,
+   "speaker": null,
+   "text": "because it's not that you read the 2017 annual report and oh you have the view because you don't"
+  },
+  {
+   "start": 2082.93,
+   "end": 2090.73,
+   "speaker": null,
+   "text": "know what they did in 2016 and what they did in 2018 so when you read 2016 17 and 18 then you"
+  },
+  {
+   "start": 2090.73,
+   "end": 2096.81,
+   "speaker": null,
+   "text": "know over a period of three years what happened basically in 2017 in a way so you in order for"
+  },
+  {
+   "start": 2096.81,
+   "end": 2100.11,
+   "speaker": null,
+   "text": "anyone to form a real opinion on any business,"
+  },
+  {
+   "start": 2101.05,
+   "end": 2104.71,
+   "speaker": null,
+   "text": "consistency and comparability of disclosure over time"
+  },
+  {
+   "start": 2104.71,
+   "end": 2108.33,
+   "speaker": null,
+   "text": "is the first criteria. So five years of annual reports,"
+  },
+  {
+   "start": 2109.13,
+   "end": 2113.35,
+   "speaker": null,
+   "text": "that's the first thing you need on your desk if you're going to look at a stock, whether you want to buy it or sell it."
+  },
+  {
+   "start": 2114.87,
+   "end": 2117.57,
+   "speaker": null,
+   "text": "And then you read through the MD&A, so Indian"
+  },
+  {
+   "start": 2117.57,
+   "end": 2122.47,
+   "speaker": null,
+   "text": "management disclosures and analysis is not very good."
+  },
+  {
+   "start": 2122.47,
+   "end": 2125.77,
+   "speaker": null,
+   "text": "It has been getting better recently in some companies,"
+  },
+  {
+   "start": 2125.77,
+   "end": 2131.95,
+   "speaker": null,
+   "text": "but it's generally very poor so all the information you have to collect is basically from the"
+  },
+  {
+   "start": 2131.95,
+   "end": 2138.23,
+   "speaker": null,
+   "text": "financials and audited footnotes etc yourself and then do the analysis yourself to find out what's"
+  },
+  {
+   "start": 2138.23,
+   "end": 2147.13,
+   "speaker": null,
+   "text": "happening what trends are emerging okay so these couple examples have been on indian companies but"
+  },
+  {
+   "start": 2147.13,
+   "end": 2153.15,
+   "speaker": null,
+   "text": "you actually do a lot more work on uh us companies i understand that's right because those indian"
+  },
+  {
+   "start": 2153.15,
+   "end": 2157.79,
+   "speaker": null,
+   "text": "companies i've only done work on three or four indian companies my primary area of work is north"
+  },
+  {
+   "start": 2157.79,
+   "end": 2162.47,
+   "speaker": null,
+   "text": "america and that's where i do most of my work and some of the world's best work or my own best work"
+  },
+  {
+   "start": 2162.47,
+   "end": 2167.83,
+   "speaker": null,
+   "text": "has been done in north america it's just the the indian cases have had the the most spotlight i"
+  },
+  {
+   "start": 2167.83,
+   "end": 2175.87,
+   "speaker": null,
+   "text": "guess just because of netflix damn netflix um i was going to ask you about blackberry because"
+  },
+  {
+   "start": 2175.87,
+   "end": 2183.35,
+   "speaker": null,
+   "text": "that's a an american company which uh you wrote about or you did research on and i believe you're"
+  },
+  {
+   "start": 2183.35,
+   "end": 2190.43,
+   "speaker": null,
+   "text": "one of the few if not the only analysts to mark this stock as a sell while all other analysts had"
+  },
+  {
+   "start": 2190.43,
+   "end": 2196.51,
+   "speaker": null,
+   "text": "buy ratings on this stock how come what were you seeing differently so blackberry is a canadian"
+  },
+  {
+   "start": 2196.51,
+   "end": 2204.17,
+   "speaker": null,
+   "text": "company it was founded by michael lazarus a long time ago and of course everybody remembers"
+  },
+  {
+   "start": 2204.17,
+   "end": 2208.03,
+   "speaker": null,
+   "text": "BlackBerry, they had the world's best keyboard on a smartphone before"
+  },
+  {
+   "start": 2208.03,
+   "end": 2210.81,
+   "speaker": null,
+   "text": "we all got hooked onto Apple and Android."
+  },
+  {
+   "start": 2212.89,
+   "end": 2216.29,
+   "speaker": null,
+   "text": "And so when I started covering the stock, I think"
+  },
+  {
+   "start": 2216.29,
+   "end": 2220.19,
+   "speaker": null,
+   "text": "there were 53 analysts on the street who covered the stock. Now, what year"
+  },
+  {
+   "start": 2220.19,
+   "end": 2223.11,
+   "speaker": null,
+   "text": "that would be? I won't even remember now, but maybe 2008, 2009."
+  },
+  {
+   "start": 2224.65,
+   "end": 2228.17,
+   "speaker": null,
+   "text": "And I was the only one with a self-recommendation. And"
+  },
+  {
+   "start": 2228.17,
+   "end": 2232.23,
+   "speaker": null,
+   "text": "when I started writing and doing work on BlackBerry"
+  },
+  {
+   "start": 2232.23,
+   "end": 2234.43,
+   "speaker": null,
+   "text": "initially, one of the biggest"
+  },
+  {
+   "start": 2234.43,
+   "end": 2238.21,
+   "speaker": null,
+   "text": "things that people"
+  },
+  {
+   "start": 2238.21,
+   "end": 2240.39,
+   "speaker": null,
+   "text": "missed was the rise"
+  },
+  {
+   "start": 2240.39,
+   "end": 2242.33,
+   "speaker": null,
+   "text": "of iOS and Apple,"
+  },
+  {
+   "start": 2243.37,
+   "end": 2244.17,
+   "speaker": null,
+   "text": "the rise of"
+  },
+  {
+   "start": 2244.17,
+   "end": 2245.67,
+   "speaker": null,
+   "text": "Android and iOS"
+  },
+  {
+   "start": 2245.67,
+   "end": 2246.69,
+   "speaker": null,
+   "text": "and Android."
+  },
+  {
+   "start": 2248.17,
+   "end": 2249.01,
+   "speaker": null,
+   "text": "And"
+  },
+  {
+   "start": 2249.01,
+   "end": 2251.17,
+   "speaker": null,
+   "text": "even"
+  },
+  {
+   "start": 2251.17,
+   "end": 2254.19,
+   "speaker": null,
+   "text": "the management of BlackBerry"
+  },
+  {
+   "start": 2254.19,
+   "end": 2255.99,
+   "speaker": null,
+   "text": "at the time, because they had been"
+  },
+  {
+   "start": 2255.99,
+   "end": 2257.13,
+   "speaker": null,
+   "text": "so successful,"
+  },
+  {
+   "start": 2258.07,
+   "end": 2260.25,
+   "speaker": null,
+   "text": "they missed the"
+  },
+  {
+   "start": 2260.25,
+   "end": 2265.13,
+   "speaker": null,
+   "text": "both in terms of not understanding that Apple was really serious."
+  },
+  {
+   "start": 2265.99,
+   "end": 2273.65,
+   "speaker": null,
+   "text": "And because Apple only had an arrangement for the first five years with AT&T in the U.S.,"
+  },
+  {
+   "start": 2273.65,
+   "end": 2278.33,
+   "speaker": null,
+   "text": "and Verizon was not, and the Apple phone was not on Verizon,"
+  },
+  {
+   "start": 2278.83,
+   "end": 2283.03,
+   "speaker": null,
+   "text": "it gave BlackBerry room to keep on going in the U.S. selling its devices as smartphones"
+  },
+  {
+   "start": 2283.03,
+   "end": 2286.67,
+   "speaker": null,
+   "text": "because a lot of customers didn't leave Verizon to go to AT&T."
+  },
+  {
+   "start": 2287.19,
+   "end": 2290.31,
+   "speaker": null,
+   "text": "But while I was writing, I was saying this is not a forever issue."
+  },
+  {
+   "start": 2290.43,
+   "end": 2291.39,
+   "speaker": null,
+   "text": "This is not going to last."
+  },
+  {
+   "start": 2291.97,
+   "end": 2295.63,
+   "speaker": null,
+   "text": "And if you look at the technology and the scale that Apple has"
+  },
+  {
+   "start": 2295.63,
+   "end": 2299.87,
+   "speaker": null,
+   "text": "and the fact that there is fungibility in terms of the operating system"
+  },
+  {
+   "start": 2299.87,
+   "end": 2303.65,
+   "speaker": null,
+   "text": "between the Apple Mac and the Apple laptop,"
+  },
+  {
+   "start": 2304.07,
+   "end": 2306.95,
+   "speaker": null,
+   "text": "the iMac, the laptop, and the phone, and with iTunes,"
+  },
+  {
+   "start": 2307.81,
+   "end": 2309.51,
+   "speaker": null,
+   "text": "strategically everything is going to change."
+  },
+  {
+   "start": 2309.51,
+   "end": 2315.39,
+   "speaker": null,
+   "text": "and so while BlackBerry was very successful"
+  },
+  {
+   "start": 2315.39,
+   "end": 2317.59,
+   "speaker": null,
+   "text": "and they were basking in their glory"
+  },
+  {
+   "start": 2317.59,
+   "end": 2321.71,
+   "speaker": null,
+   "text": "and they were basically I would say"
+  },
+  {
+   "start": 2321.71,
+   "end": 2323.87,
+   "speaker": null,
+   "text": "on a pedestal in Canada"
+  },
+  {
+   "start": 2323.87,
+   "end": 2330.17,
+   "speaker": null,
+   "text": "nobody realized that their rug was being pulled off"
+  },
+  {
+   "start": 2330.17,
+   "end": 2331.27,
+   "speaker": null,
+   "text": "from under their feet"
+  },
+  {
+   "start": 2331.27,
+   "end": 2336.89,
+   "speaker": null,
+   "text": "and I remember having this discussion in a conference"
+  },
+  {
+   "start": 2336.89,
+   "end": 2338.33,
+   "speaker": null,
+   "text": "where there were so many other analysts"
+  },
+  {
+   "start": 2338.33,
+   "end": 2365.33,
+   "speaker": null,
+   "text": "And I was there and everybody, everybody basically said that I did not know what I was talking about, and which is okay. But over time, we know what happened. We know Apple took over the world. We know BlackBerry, which is one of the world's best technology in terms of security. They lost. But it was never an accounting or governance issue. It was more not being able to pick out the inflection point of the business."
+  },
+  {
+   "start": 2365.33,
+   "end": 2368.91,
+   "speaker": null,
+   "text": "I think the management missed out on the inflection point."
+  },
+  {
+   "start": 2370.15,
+   "end": 2380.63,
+   "speaker": null,
+   "text": "And I was in one of the other things that was very disturbing to me and everybody else thought it was okay was BlackBerry was generating so much free cash flow."
+  },
+  {
+   "start": 2380.93,
+   "end": 2389.03,
+   "speaker": null,
+   "text": "Instead of reinvesting it in R&D or keeping it on their balance sheet for a rainy day, they decided to buy back their stock."
+  },
+  {
+   "start": 2389.03,
+   "end": 2391.83,
+   "speaker": null,
+   "text": "and I had a big problem with that"
+  },
+  {
+   "start": 2391.83,
+   "end": 2393.95,
+   "speaker": null,
+   "text": "and I said to them, so we are in a neighborhood"
+  },
+  {
+   "start": 2393.95,
+   "end": 2395.55,
+   "speaker": null,
+   "text": "where Apple has $100 billion"
+  },
+  {
+   "start": 2395.55,
+   "end": 2397.89,
+   "speaker": null,
+   "text": "of cash on its books, maybe at that time"
+  },
+  {
+   "start": 2397.89,
+   "end": 2399.81,
+   "speaker": null,
+   "text": "it had $50 billion and Google"
+  },
+  {
+   "start": 2399.81,
+   "end": 2401.45,
+   "speaker": null,
+   "text": "has so much of cash on its books"
+  },
+  {
+   "start": 2401.45,
+   "end": 2403.95,
+   "speaker": null,
+   "text": "and here you are, you're using all your surplus"
+  },
+  {
+   "start": 2403.95,
+   "end": 2405.77,
+   "speaker": null,
+   "text": "cash to buy back stock, how can you"
+  },
+  {
+   "start": 2405.77,
+   "end": 2406.79,
+   "speaker": null,
+   "text": "be in the same neighborhood?"
+  },
+  {
+   "start": 2407.65,
+   "end": 2409.11,
+   "speaker": null,
+   "text": "And this was in Orlando at a meeting"
+  },
+  {
+   "start": 2409.11,
+   "end": 2412.21,
+   "speaker": null,
+   "text": "where I was talking to Jim Walsley who was the co-CEO"
+  },
+  {
+   "start": 2412.21,
+   "end": 2414.15,
+   "speaker": null,
+   "text": "and he basically"
+  },
+  {
+   "start": 2414.15,
+   "end": 2416.19,
+   "speaker": null,
+   "text": "he said to me, because I can"
+  },
+  {
+   "start": 2416.19,
+   "end": 2417.47,
+   "speaker": null,
+   "text": "I said, but"
+  },
+  {
+   "start": 2417.47,
+   "end": 2424.13,
+   "speaker": null,
+   "text": "the other guys are not doing it they can too and so ultimately blackberry ran out of the funds to"
+  },
+  {
+   "start": 2424.13,
+   "end": 2430.47,
+   "speaker": null,
+   "text": "keep on competing yeah that's really interesting that it you know you had raised this concern"
+  },
+  {
+   "start": 2430.47,
+   "end": 2436.33,
+   "speaker": null,
+   "text": "and a lot of analysts couldn't see your point of view well if that was not the only time it"
+  },
+  {
+   "start": 2436.33,
+   "end": 2441.99,
+   "speaker": null,
+   "text": "has happened it has happened at many many other times on many many other stocks but i think what"
+  },
+  {
+   "start": 2441.99,
+   "end": 2452.29,
+   "speaker": null,
+   "text": "happens is people just get taken in by the flow or their own biases because perhaps they they have"
+  },
+  {
+   "start": 2452.29,
+   "end": 2456.61,
+   "speaker": null,
+   "text": "been right on the stock in the past so they think they will continue to be right on the stock in"
+  },
+  {
+   "start": 2456.61,
+   "end": 2464.01,
+   "speaker": null,
+   "text": "the future as well yeah i mean it just it seems i'm looking at this from 2020 so i've probably"
+  },
+  {
+   "start": 2464.01,
+   "end": 2469.47,
+   "speaker": null,
+   "text": "got some sort of sort of this is probably a little bit hindsight but it seems like"
+  },
+  {
+   "start": 2469.47,
+   "end": 2477.07,
+   "speaker": null,
+   "text": "you shouldn't have been so easily to disregard that Apple could have risen and taken over the"
+  },
+  {
+   "start": 2477.07,
+   "end": 2484.81,
+   "speaker": null,
+   "text": "way it did. One of the other cases which I think you wrote about, and I think you might have had"
+  },
+  {
+   "start": 2484.81,
+   "end": 2491.67,
+   "speaker": null,
+   "text": "been somewhat of contrarian on this as well amongst your peers, was Tesla. And now this was"
+  },
+  {
+   "start": 2491.67,
+   "end": 2497.55,
+   "speaker": null,
+   "text": "obviously you were leaning towards a buyer here, and this was many years back. I'm not sure exactly"
+  },
+  {
+   "start": 2497.55,
+   "end": 2504.59,
+   "speaker": null,
+   "text": "when uh but can you just share a little bit of uh your thoughts on tesla and you know why you"
+  },
+  {
+   "start": 2504.59,
+   "end": 2513.73,
+   "speaker": null,
+   "text": "were convinced this was a buy at the time so tesla is an interesting story i started looking at tesla"
+  },
+  {
+   "start": 2513.73,
+   "end": 2521.83,
+   "speaker": null,
+   "text": "in 2000 late 16 maybe 17 and the whole world was so negative on tesla and tesla had one of the"
+  },
+  {
+   "start": 2521.83,
+   "end": 2529.87,
+   "speaker": null,
+   "text": "biggest short positions in S&P 500 and NASDAQ, David Einhorn, who's well known for his value"
+  },
+  {
+   "start": 2529.87,
+   "end": 2535.51,
+   "speaker": null,
+   "text": "investing ways, Jim Chanos, they were all saying short Tesla, and they had big short positions."
+  },
+  {
+   "start": 2536.45,
+   "end": 2543.97,
+   "speaker": null,
+   "text": "And I looked at Tesla, and I saw a company that was on the cusp of changing the world."
+  },
+  {
+   "start": 2544.93,
+   "end": 2550.05,
+   "speaker": null,
+   "text": "Because when I looked at their cars, I said, these cars are clean, people are paying money"
+  },
+  {
+   "start": 2550.05,
+   "end": 2557.57,
+   "speaker": null,
+   "text": "to buy these cars and i have not seen a single unhappy tesla customer and then when i look at"
+  },
+  {
+   "start": 2557.57,
+   "end": 2563.01,
+   "speaker": null,
+   "text": "it and i when i done more i looked at the kind of software they had their ability to go into full"
+  },
+  {
+   "start": 2563.01,
+   "end": 2569.73,
+   "speaker": null,
+   "text": "self-driving mode the ability of their supercharger network globally i believe in australia you can go"
+  },
+  {
+   "start": 2569.73,
+   "end": 2574.37,
+   "speaker": null,
+   "text": "coast to coast on a tesla because you have the supercharger network surrounds the entire country"
+  },
+  {
+   "start": 2574.37,
+   "end": 2581.97,
+   "speaker": null,
+   "text": "along the coast and i looked at the technology edge that they had the fact that they have no"
+  },
+  {
+   "start": 2581.97,
+   "end": 2589.25,
+   "speaker": null,
+   "text": "incumbency the fact that their workforce is makeup is different compared to the workforce of the other"
+  },
+  {
+   "start": 2589.25,
+   "end": 2595.49,
+   "speaker": null,
+   "text": "automakers the fact that it was going to be the only company in the world to have 100 ownership"
+  },
+  {
+   "start": 2595.49,
+   "end": 2599.89,
+   "speaker": null,
+   "text": "of manufacturing capacity in china which is the world's largest auto market and is going to be"
+  },
+  {
+   "start": 2599.89,
+   "end": 2602.21,
+   "speaker": null,
+   "text": "to the world's largest electric vehicle market."
+  },
+  {
+   "start": 2602.87,
+   "end": 2608.41,
+   "speaker": null,
+   "text": "The fact that Elon Musk had 22 million followers on Twitter,"
+  },
+  {
+   "start": 2609.03,
+   "end": 2612.29,
+   "speaker": null,
+   "text": "and if you follow his feed and you look at all these people are saying,"
+  },
+  {
+   "start": 2612.75,
+   "end": 2618.21,
+   "speaker": null,
+   "text": "they're all believers in his vision of driving the fact that"
+  },
+  {
+   "start": 2618.21,
+   "end": 2620.51,
+   "speaker": null,
+   "text": "they're trying to build solar roofs,"
+  },
+  {
+   "start": 2620.51,
+   "end": 2624.27,
+   "speaker": null,
+   "text": "and it's going to be a massive market."
+  },
+  {
+   "start": 2624.75,
+   "end": 2628.77,
+   "speaker": null,
+   "text": "The fact that while everybody else is saying Tesla is going to go bankrupt,"
+  },
+  {
+   "start": 2628.77,
+   "end": 2637.17,
+   "speaker": null,
+   "text": "You look at the market cap of the company's $50 billion and people are making noise about the fact that $2 billion of debt is coming due and they keep on saying it's going to go bankrupt."
+  },
+  {
+   "start": 2637.39,
+   "end": 2644.71,
+   "speaker": null,
+   "text": "And I'm thinking at that time, well, the $50 billion market cap, all the company needs to do is maybe sell 5 million shares that it can pay off the entire debt."
+  },
+  {
+   "start": 2644.77,
+   "end": 2645.67,
+   "speaker": null,
+   "text": "So why would it go bankrupt?"
+  },
+  {
+   "start": 2646.61,
+   "end": 2652.53,
+   "speaker": null,
+   "text": "So I build these arguments over and over again over a period of two and a half, three years."
+  },
+  {
+   "start": 2652.53,
+   "end": 2655.79,
+   "speaker": null,
+   "text": "and I bought the stock for my clients and myself."
+  },
+  {
+   "start": 2656.61,
+   "end": 2662.89,
+   "speaker": null,
+   "text": "And over a period of, I would say, from 2017 to 2020, June or July,"
+  },
+  {
+   "start": 2664.23,
+   "end": 2667.11,
+   "speaker": null,
+   "text": "we made six to seven times our money on the stock."
+  },
+  {
+   "start": 2667.81,
+   "end": 2672.79,
+   "speaker": null,
+   "text": "And we sold out after it was up six and a half times,"
+  },
+  {
+   "start": 2673.15,
+   "end": 2674.73,
+   "speaker": null,
+   "text": "before it was added to the S&P."
+  },
+  {
+   "start": 2675.29,
+   "end": 2678.23,
+   "speaker": null,
+   "text": "Since it has been added to the S&P, it's up another 20%."
+  },
+  {
+   "start": 2678.23,
+   "end": 2681.05,
+   "speaker": null,
+   "text": "So we missed out on that 20%, but that's besides the point."
+  },
+  {
+   "start": 2681.73,
+   "end": 2687.21,
+   "speaker": null,
+   "text": "But I think the real win is being able to see the asymmetrical investment opportunity in Tesla,"
+  },
+  {
+   "start": 2687.77,
+   "end": 2694.49,
+   "speaker": null,
+   "text": "which was going to be a unique global growth large cap stock that most of the people"
+  },
+  {
+   "start": 2694.49,
+   "end": 2698.85,
+   "speaker": null,
+   "text": "and most of the sell side was negative on."
+  },
+  {
+   "start": 2699.23,
+   "end": 2701.19,
+   "speaker": null,
+   "text": "It's not to say that everybody was negative on,"
+  },
+  {
+   "start": 2701.19,
+   "end": 2704.17,
+   "speaker": null,
+   "text": "but the entire sell side on Wall Street was basically negative on."
+  },
+  {
+   "start": 2704.55,
+   "end": 2708.97,
+   "speaker": null,
+   "text": "Morgan Stanley now upgraded the stock to a Y once it has been added to the S&P 500."
+  },
+  {
+   "start": 2709.11,
+   "end": 2710.81,
+   "speaker": null,
+   "text": "It's a $500 billion market cap."
+  },
+  {
+   "start": 2711.05,
+   "end": 2716.11,
+   "speaker": null,
+   "text": "And the whole world says the Morgan Stanley analyst is the top-ranked analyst in Tesla or automotive space."
+  },
+  {
+   "start": 2716.45,
+   "end": 2719.21,
+   "speaker": null,
+   "text": "And the guy was negative all the way from when the stock was $50."
+  },
+  {
+   "start": 2719.83,
+   "end": 2723.49,
+   "speaker": null,
+   "text": "So, on $50, the stock's $2,600 now because it's been split as well."
+  },
+  {
+   "start": 2723.79,
+   "end": 2727.11,
+   "speaker": null,
+   "text": "So, from $50 to $2,600, he had to sell."
+  },
+  {
+   "start": 2727.27,
+   "end": 2728.25,
+   "speaker": null,
+   "text": "And now he has a buy."
+  },
+  {
+   "start": 2728.47,
+   "end": 2730.43,
+   "speaker": null,
+   "text": "So, that's funny too."
+  },
+  {
+   "start": 2731.43,
+   "end": 2735.51,
+   "speaker": null,
+   "text": "But they still call him the top-ranked analyst in Tesla because he works for Morgan Stanley."
+  },
+  {
+   "start": 2736.13,
+   "end": 2739.65,
+   "speaker": null,
+   "text": "But you see, Tesla is now a $600 billion market cap company."
+  },
+  {
+   "start": 2740.35,
+   "end": 2741.47,
+   "speaker": null,
+   "text": "Can it double from here?"
+  },
+  {
+   "start": 2741.87,
+   "end": 2742.21,
+   "speaker": null,
+   "text": "Maybe."
+  },
+  {
+   "start": 2742.59,
+   "end": 2744.31,
+   "speaker": null,
+   "text": "But so many other stocks can double from here too."
+  },
+  {
+   "start": 2745.07,
+   "end": 2747.45,
+   "speaker": null,
+   "text": "So now is it the kind of investment opportunity"
+  },
+  {
+   "start": 2747.45,
+   "end": 2749.23,
+   "speaker": null,
+   "text": "where I would stake my neck out?"
+  },
+  {
+   "start": 2749.63,
+   "end": 2750.17,
+   "speaker": null,
+   "text": "Not really."
+  },
+  {
+   "start": 2750.79,
+   "end": 2753.59,
+   "speaker": null,
+   "text": "If in five years Tesla can double from 600 billion"
+  },
+  {
+   "start": 2753.59,
+   "end": 2754.59,
+   "speaker": null,
+   "text": "to 1.2 trillion,"
+  },
+  {
+   "start": 2755.55,
+   "end": 2757.03,
+   "speaker": null,
+   "text": "there are so many other stocks in the world"
+  },
+  {
+   "start": 2757.03,
+   "end": 2757.71,
+   "speaker": null,
+   "text": "who can do that too."
+  },
+  {
+   "start": 2759.39,
+   "end": 2761.83,
+   "speaker": null,
+   "text": "Because now it's a 10, 12, 14% a year return."
+  },
+  {
+   "start": 2761.83,
+   "end": 2764.91,
+   "speaker": null,
+   "text": "It is no longer the 25,000% return you were going to make."
+  },
+  {
+   "start": 2766.11,
+   "end": 2769.15,
+   "speaker": null,
+   "text": "So as you exited your position on Tesla,"
+  },
+  {
+   "start": 2769.65,
+   "end": 2771.09,
+   "speaker": null,
+   "text": "What was the rationale behind that?"
+  },
+  {
+   "start": 2771.15,
+   "end": 2774.65,
+   "speaker": null,
+   "text": "Was it purely because you thought it had reached a,"
+  },
+  {
+   "start": 2775.45,
+   "end": 2776.97,
+   "speaker": null,
+   "text": "was it a market cap thing or?"
+  },
+  {
+   "start": 2777.81,
+   "end": 2779.81,
+   "speaker": null,
+   "text": "Yes, no, it's a good question, Aaron."
+  },
+  {
+   "start": 2780.81,
+   "end": 2782.23,
+   "speaker": null,
+   "text": "So while I was looking at Tesla,"
+  },
+  {
+   "start": 2782.39,
+   "end": 2785.27,
+   "speaker": null,
+   "text": "there's a Chinese electric vehicle manufacturer called NIO."
+  },
+  {
+   "start": 2786.27,
+   "end": 2789.17,
+   "speaker": null,
+   "text": "And they listed in the US in the last couple of years."
+  },
+  {
+   "start": 2789.71,
+   "end": 2791.59,
+   "speaker": null,
+   "text": "And when they listed those people,"
+  },
+  {
+   "start": 2791.73,
+   "end": 2796.29,
+   "speaker": null,
+   "text": "basically what that organization had was a plan document"
+  },
+  {
+   "start": 2796.29,
+   "end": 2799.65,
+   "speaker": null,
+   "text": "that we are going to do A, B, C, D, E, F"
+  },
+  {
+   "start": 2799.65,
+   "end": 2800.65,
+   "speaker": null,
+   "text": "in the next five years."
+  },
+  {
+   "start": 2801.05,
+   "end": 2802.87,
+   "speaker": null,
+   "text": "And the market was valuing that company"
+  },
+  {
+   "start": 2802.87,
+   "end": 2805.05,
+   "speaker": null,
+   "text": "at $10 or $20 billion, right?"
+  },
+  {
+   "start": 2805.63,
+   "end": 2808.99,
+   "speaker": null,
+   "text": "Uber said, no, SoftBank and GM,"
+  },
+  {
+   "start": 2809.55,
+   "end": 2813.43,
+   "speaker": null,
+   "text": "they decided to enter into an automotive driving,"
+  },
+  {
+   "start": 2814.23,
+   "end": 2817.11,
+   "speaker": null,
+   "text": "automotive self-driving partnership."
+  },
+  {
+   "start": 2817.41,
+   "end": 2819.25,
+   "speaker": null,
+   "text": "You don't know the driver, they call it the cruise."
+  },
+  {
+   "start": 2819.95,
+   "end": 2823.05,
+   "speaker": null,
+   "text": "And SoftBank and GM valued that piece of spreadsheet"
+  },
+  {
+   "start": 2823.05,
+   "end": 2825.79,
+   "speaker": null,
+   "text": "or that piece of presentation at $7 billion."
+  },
+  {
+   "start": 2826.29,
+   "end": 2828.85,
+   "speaker": null,
+   "text": "and so on and so forth."
+  },
+  {
+   "start": 2828.89,
+   "end": 2830.97,
+   "speaker": null,
+   "text": "There are so many things going on in the market."
+  },
+  {
+   "start": 2831.45,
+   "end": 2832.75,
+   "speaker": null,
+   "text": "So then I looked at it and I said,"
+  },
+  {
+   "start": 2832.91,
+   "end": 2836.49,
+   "speaker": null,
+   "text": "okay, Tesla is going to be the first full self-driving car"
+  },
+  {
+   "start": 2836.49,
+   "end": 2838.95,
+   "speaker": null,
+   "text": "in the world with its own data"
+  },
+  {
+   "start": 2838.95,
+   "end": 2842.53,
+   "speaker": null,
+   "text": "over-the-ear software update capability,"
+  },
+  {
+   "start": 2843.01,
+   "end": 2844.57,
+   "speaker": null,
+   "text": "and nobody's going to catch up to Tesla,"
+  },
+  {
+   "start": 2844.77,
+   "end": 2846.15,
+   "speaker": null,
+   "text": "and that's going to be worth $100 billion."
+  },
+  {
+   "start": 2847.73,
+   "end": 2850.91,
+   "speaker": null,
+   "text": "Uber and Lyft are in the business"
+  },
+  {
+   "start": 2850.91,
+   "end": 2853.79,
+   "speaker": null,
+   "text": "of taking customers from point A to point B"
+  },
+  {
+   "start": 2853.79,
+   "end": 2854.73,
+   "speaker": null,
+   "text": "through an app."
+  },
+  {
+   "start": 2855.27,
+   "end": 2856.91,
+   "speaker": null,
+   "text": "Tesla is going to be in that business"
+  },
+  {
+   "start": 2856.91,
+   "end": 2859.09,
+   "speaker": null,
+   "text": "and that business is going to be worth $100 billion."
+  },
+  {
+   "start": 2859.87,
+   "end": 2862.49,
+   "speaker": null,
+   "text": "And then I said, okay, Tesla is in the car business"
+  },
+  {
+   "start": 2862.49,
+   "end": 2863.83,
+   "speaker": null,
+   "text": "and ultimately the car business"
+  },
+  {
+   "start": 2863.83,
+   "end": 2864.99,
+   "speaker": null,
+   "text": "is going to be worth $100 billion."
+  },
+  {
+   "start": 2865.87,
+   "end": 2868.15,
+   "speaker": null,
+   "text": "China ultimately will be worth $100 billion."
+  },
+  {
+   "start": 2869.07,
+   "end": 2870.95,
+   "speaker": null,
+   "text": "And then the solar roof and all this and that"
+  },
+  {
+   "start": 2870.95,
+   "end": 2871.99,
+   "speaker": null,
+   "text": "is going to be worth $100 billion."
+  },
+  {
+   "start": 2872.45,
+   "end": 2874.71,
+   "speaker": null,
+   "text": "So I think in my view at the time, two years ago,"
+  },
+  {
+   "start": 2874.71,
+   "end": 2876.87,
+   "speaker": null,
+   "text": "I thought Tesla was going to be a $500 billion company"
+  },
+  {
+   "start": 2876.87,
+   "end": 2877.57,
+   "speaker": null,
+   "text": "sooner or later."
+  },
+  {
+   "start": 2878.35,
+   "end": 2880.79,
+   "speaker": null,
+   "text": "But it became sooner rather than later."
+  },
+  {
+   "start": 2881.49,
+   "end": 2883.71,
+   "speaker": null,
+   "text": "It's already a $500 billion market cap right now."
+  },
+  {
+   "start": 2884.23,
+   "end": 2886.85,
+   "speaker": null,
+   "text": "So I said, I am out, let the other people have fun."
+  },
+  {
+   "start": 2889.58,
+   "end": 2890.76,
+   "speaker": null,
+   "text": "Fair call, fair call."
+  },
+  {
+   "start": 2891.6,
+   "end": 2896.08,
+   "speaker": null,
+   "text": "I just had a couple of questions around research, just generally speaking."
+  },
+  {
+   "start": 2896.94,
+   "end": 2899.96,
+   "speaker": null,
+   "text": "How come you focus mostly on large caps?"
+  },
+  {
+   "start": 2899.96,
+   "end": 2903.24,
+   "speaker": null,
+   "text": "A lot of these companies you talk about are very big companies."
+  },
+  {
+   "start": 2903.88,
+   "end": 2908.56,
+   "speaker": null,
+   "text": "And when we see, you know, particularly some of the short research that we see,"
+  },
+  {
+   "start": 2908.56,
+   "end": 2916.14,
+   "speaker": null,
+   "text": "A lot of that is probably more medium to smaller cap companies seem to get targeted the most."
+  },
+  {
+   "start": 2916.72,
+   "end": 2922.04,
+   "speaker": null,
+   "text": "And I know you don't just purely focus on the short side, your long and short research,"
+  },
+  {
+   "start": 2922.54,
+   "end": 2926.72,
+   "speaker": null,
+   "text": "but how come your space is predominantly around large caps?"
+  },
+  {
+   "start": 2927.84,
+   "end": 2936.74,
+   "speaker": null,
+   "text": "So small caps, they don't have enough information and disclosure around them to really assess what's going on."
+  },
+  {
+   "start": 2936.74,
+   "end": 2940.88,
+   "speaker": null,
+   "text": "and small caps are already very volatile"
+  },
+  {
+   "start": 2940.88,
+   "end": 2944.72,
+   "speaker": null,
+   "text": "and especially if you are in the independent"
+  },
+  {
+   "start": 2944.72,
+   "end": 2948.84,
+   "speaker": null,
+   "text": "investment research business and your clients are going to be large"
+  },
+  {
+   "start": 2948.84,
+   "end": 2952.84,
+   "speaker": null,
+   "text": "institutions, they are not going to pay you for small cap"
+  },
+  {
+   "start": 2952.84,
+   "end": 2956.82,
+   "speaker": null,
+   "text": "research because they cannot take positions. They might"
+  },
+  {
+   "start": 2956.82,
+   "end": 2960.62,
+   "speaker": null,
+   "text": "say, oh, it's good. I can buy the stock, go long."
+  },
+  {
+   "start": 2960.62,
+   "end": 2964.48,
+   "speaker": null,
+   "text": "Okay. The stock's worth $500 million. Sorry, I don't have a $10 billion"
+  },
+  {
+   "start": 2964.48,
+   "end": 2969.2,
+   "speaker": null,
+   "text": "dollar fund in order to have a two percent position in my fund you know i need to have 25 to 30 million"
+  },
+  {
+   "start": 2969.2,
+   "end": 2974.46,
+   "speaker": null,
+   "text": "dollars of stock at least just to make it worth my while and if the stock's only 500 million dollar"
+  },
+  {
+   "start": 2974.46,
+   "end": 2983.9,
+   "speaker": null,
+   "text": "market cap i can't even get in you know and then personally small caps mid caps they don't excite"
+  },
+  {
+   "start": 2983.9,
+   "end": 2989.3,
+   "speaker": null,
+   "text": "me because if you're going to go hunting you go line hunting or if you go fishing you go"
+  },
+  {
+   "start": 2989.3,
+   "end": 2993.94,
+   "speaker": null,
+   "text": "catch whales in a trawler that's what i that's my philosophy"
+  },
+  {
+   "start": 2993.94,
+   "end": 3002.82,
+   "speaker": null,
+   "text": "when i had spoken to you prior to this when we were arranging this podcast you'd mentioned that"
+  },
+  {
+   "start": 3002.82,
+   "end": 3008.96,
+   "speaker": null,
+   "text": "you see some short research being published which isn't of a high standard now you didn't label any"
+  },
+  {
+   "start": 3008.96,
+   "end": 3014.66,
+   "speaker": null,
+   "text": "names or you were just saying in general terms how do you determine what's a quality piece and"
+  },
+  {
+   "start": 3014.66,
+   "end": 3018.88,
+   "speaker": null,
+   "text": "what's of lesser quality and i think this is interesting because a lot of my audience are"
+  },
+  {
+   "start": 3018.88,
+   "end": 3026.1,
+   "speaker": null,
+   "text": "traders who might try to trade and participate on the back of the release of some of these short"
+  },
+  {
+   "start": 3026.1,
+   "end": 3031.96,
+   "speaker": null,
+   "text": "reports. I guess the question becomes, do you just trade this or do you actually try and hold"
+  },
+  {
+   "start": 3031.96,
+   "end": 3037.06,
+   "speaker": null,
+   "text": "on for a bigger move? So I was just interested in your take about how you determine whether"
+  },
+  {
+   "start": 3037.06,
+   "end": 3045.68,
+   "speaker": null,
+   "text": "a piece of research is of a high standard or not. It's a good question, Aaron. So in terms of"
+  },
+  {
+   "start": 3045.68,
+   "end": 3047.94,
+   "speaker": null,
+   "text": "if you have a sell on the stock"
+  },
+  {
+   "start": 3047.94,
+   "end": 3053.08,
+   "speaker": null,
+   "text": "and your sell is a fundamental sell."
+  },
+  {
+   "start": 3053.9,
+   "end": 3056.76,
+   "speaker": null,
+   "text": "It's not going to move the stock in a day or two"
+  },
+  {
+   "start": 3056.76,
+   "end": 3060.06,
+   "speaker": null,
+   "text": "and you might have to continue to follow up"
+  },
+  {
+   "start": 3060.06,
+   "end": 3063.46,
+   "speaker": null,
+   "text": "with your conviction over a period of six months,"
+  },
+  {
+   "start": 3063.58,
+   "end": 3065.54,
+   "speaker": null,
+   "text": "nine months, 12 months, 18 months"
+  },
+  {
+   "start": 3065.54,
+   "end": 3068.16,
+   "speaker": null,
+   "text": "while the stocks may be going up or may be going down"
+  },
+  {
+   "start": 3068.16,
+   "end": 3069.62,
+   "speaker": null,
+   "text": "and you still keep on following"
+  },
+  {
+   "start": 3069.62,
+   "end": 3072.58,
+   "speaker": null,
+   "text": "until you think the fundamental number is attained."
+  },
+  {
+   "start": 3072.58,
+   "end": 3096.3,
+   "speaker": null,
+   "text": "A lot of short research that I've seen and which you perhaps are referring to, I think it's personality driven where people try to smear the management team or are trying to highlight something which is so atrocious that everybody suddenly sits up and takes notice and the stock moves 10% or 15% in one day and they are gone."
+  },
+  {
+   "start": 3096.3,
+   "end": 3101.0,
+   "speaker": null,
+   "text": "people free and to the extent they have already taken a short position perhaps they cover the"
+  },
+  {
+   "start": 3101.0,
+   "end": 3109.1,
+   "speaker": null,
+   "text": "short position and leave for the next one right but if you are a research guy and you are an investor"
+  },
+  {
+   "start": 3109.1,
+   "end": 3116.48,
+   "speaker": null,
+   "text": "some of your sell ideas are maybe they are short ideas because over a period of time you could see"
+  },
+  {
+   "start": 3116.48,
+   "end": 3122.9,
+   "speaker": null,
+   "text": "the stock going from a 10 billion market cap to a billion market cap or even to zero i've seen that"
+  },
+  {
+   "start": 3122.9,
+   "end": 3129.46,
+   "speaker": null,
+   "text": "myself i used to cover a company again yellow media income fund it used to be called in canada"
+  },
+  {
+   "start": 3129.46,
+   "end": 3136.26,
+   "speaker": null,
+   "text": "it was a 14 billion dollar market cap the entire street loved it this is now 2007 that was the"
+  },
+  {
+   "start": 3136.26,
+   "end": 3144.26,
+   "speaker": null,
+   "text": "early days of google search beginning to displace the directories business and the stock was loved"
+  },
+  {
+   "start": 3144.26,
+   "end": 3149.46,
+   "speaker": null,
+   "text": "as a there was something called an income trust in canada which was a kind of corporate structure"
+  },
+  {
+   "start": 3149.46,
+   "end": 3153.26,
+   "speaker": null,
+   "text": "where you pay out a large majority of your cash flow to your investors"
+  },
+  {
+   "start": 3153.26,
+   "end": 3155.26,
+   "speaker": null,
+   "text": "in the form of a distribution or a dividend."
+  },
+  {
+   "start": 3155.8,
+   "end": 3157.08,
+   "speaker": null,
+   "text": "And so it becomes a yield pay."
+  },
+  {
+   "start": 3157.28,
+   "end": 3160.58,
+   "speaker": null,
+   "text": "And since directories was a mature business, it was considered a yield pay."
+  },
+  {
+   "start": 3161.5,
+   "end": 3167.12,
+   "speaker": null,
+   "text": "And what I said was, while the entire street was gungo and positive on stock,"
+  },
+  {
+   "start": 3167.68,
+   "end": 3172.98,
+   "speaker": null,
+   "text": "I said the stock was a sell and that the business will shrink"
+  },
+  {
+   "start": 3172.98,
+   "end": 3175.14,
+   "speaker": null,
+   "text": "and go down to nothing over a period of time."
+  },
+  {
+   "start": 3175.28,
+   "end": 3179.16,
+   "speaker": null,
+   "text": "I don't know exactly when, but the stock will go down to nothing much before."
+  },
+  {
+   "start": 3179.46,
+   "end": 3181.0,
+   "speaker": null,
+   "text": "The business goes down to zero."
+  },
+  {
+   "start": 3181.82,
+   "end": 3184.12,
+   "speaker": null,
+   "text": "And that created a furore in the marketplace."
+  },
+  {
+   "start": 3184.48,
+   "end": 3187.44,
+   "speaker": null,
+   "text": "I published a report called The Count of Yellow Pages."
+  },
+  {
+   "start": 3188.58,
+   "end": 3196.46,
+   "speaker": null,
+   "text": "And the way we went about doing that research was we looked at the directories that were published in the top 13 cities of Canada,"
+  },
+  {
+   "start": 3196.68,
+   "end": 3203.98,
+   "speaker": null,
+   "text": "which basically covered the, I think, one third of Canadian population and around 60% of Canada's economic activity."
+  },
+  {
+   "start": 3204.62,
+   "end": 3217.16,
+   "speaker": null,
+   "text": "And what we found was an unmitigated decline in the number of pages, number of advertisements, size shrinking from large to small, people moving from color to black and white."
+  },
+  {
+   "start": 3217.16,
+   "end": 3222.26,
+   "speaker": null,
+   "text": "And each and every one of the things suggested the revenues per directory in every city was declining."
+  },
+  {
+   "start": 3222.96,
+   "end": 3232.04,
+   "speaker": null,
+   "text": "And why it was not showing up in the top line was because they were raising prices every year, 3% to 5%, and they were buying other smaller directory businesses and integrating them."
+  },
+  {
+   "start": 3232.98,
+   "end": 3235.92,
+   "speaker": null,
+   "text": "And so when he published that report called The Count of Yellow Pages,"
+  },
+  {
+   "start": 3236.34,
+   "end": 3237.76,
+   "speaker": null,
+   "text": "it shook the entire street."
+  },
+  {
+   "start": 3238.58,
+   "end": 3241.68,
+   "speaker": null,
+   "text": "And I think there are 14 analysts, because this is a Canadian story,"
+  },
+  {
+   "start": 3241.78,
+   "end": 3244.7,
+   "speaker": null,
+   "text": "there were 14 analysts on the street who published a report"
+  },
+  {
+   "start": 3244.7,
+   "end": 3246.42,
+   "speaker": null,
+   "text": "the day after my report was published,"
+  },
+  {
+   "start": 3247.04,
+   "end": 3249.92,
+   "speaker": null,
+   "text": "with one of them actually publishing a report"
+  },
+  {
+   "start": 3249.92,
+   "end": 3252.0,
+   "speaker": null,
+   "text": "with the top two paragraphs read backwards,"
+  },
+  {
+   "start": 3253.02,
+   "end": 3255.74,
+   "speaker": null,
+   "text": "basically implying that I did not know what I was talking about"
+  },
+  {
+   "start": 3255.74,
+   "end": 3258.1,
+   "speaker": null,
+   "text": "and I had no understanding of the directories' business."
+  },
+  {
+   "start": 3258.1,
+   "end": 3265.36,
+   "speaker": null,
+   "text": "but the stock kept on falling from 14 to 13 to 12 and then i was everybody had published the"
+  },
+  {
+   "start": 3265.36,
+   "end": 3271.06,
+   "speaker": null,
+   "text": "rebuttal of my first coverage piece i published a report titled the face-off you might find the"
+  },
+  {
+   "start": 3271.06,
+   "end": 3277.26,
+   "speaker": null,
+   "text": "titles of my reports are pretty colorful too so i published a report titled the face-off actually"
+  },
+  {
+   "start": 3277.26,
+   "end": 3282.04,
+   "speaker": null,
+   "text": "highlighting for them why the statistical data set that we had accumulated was significant"
+  },
+  {
+   "start": 3282.04,
+   "end": 3289.68,
+   "speaker": null,
+   "text": "and ultimately within two years that business went belly up and and you and i both know"
+  },
+  {
+   "start": 3289.68,
+   "end": 3293.54,
+   "speaker": null,
+   "text": "directors as a business does not exist anywhere in the world everybody has a smartphone in the"
+  },
+  {
+   "start": 3293.54,
+   "end": 3299.8,
+   "speaker": null,
+   "text": "browser and so i didn't have to say anything about the management team or anyone in there"
+  },
+  {
+   "start": 3299.8,
+   "end": 3307.16,
+   "speaker": null,
+   "text": "because it was very clear to me very clear where the business was headed okay i see what you're"
+  },
+  {
+   "start": 3307.16,
+   "end": 3319.35,
+   "speaker": null,
+   "text": "saying yeah when you're doing publishing your research a lot of it's very driven by fundamentals"
+  },
+  {
+   "start": 3319.35,
+   "end": 3327.73,
+   "speaker": null,
+   "text": "i think that's probably fair to say as we know price of a stock can can very much become"
+  },
+  {
+   "start": 3327.73,
+   "end": 3336.27,
+   "speaker": null,
+   "text": "disconnected from the fundamentals and reality i guess but given that price is ultimately what"
+  },
+  {
+   "start": 3336.27,
+   "end": 3342.19,
+   "speaker": null,
+   "text": "pays how do you factor this into your research well that's another very good question aaron"
+  },
+  {
+   "start": 3342.19,
+   "end": 3346.59,
+   "speaker": null,
+   "text": "because right now if you look at i can talk about the north american markets i'm not sure what's"
+  },
+  {
+   "start": 3346.59,
+   "end": 3351.23,
+   "speaker": null,
+   "text": "happening in australia or rest of the world there's so many stocks that are so disconnected"
+  },
+  {
+   "start": 3351.23,
+   "end": 3357.55,
+   "speaker": null,
+   "text": "from the underlying value of the business and but they keep on running up they keep on running up"
+  },
+  {
+   "start": 3357.55,
+   "end": 3364.51,
+   "speaker": null,
+   "text": "and there's no let up and i think what's happening is that there's lots of retail investors"
+  },
+  {
+   "start": 3364.51,
+   "end": 3366.77,
+   "speaker": null,
+   "text": "lots of bloggers"
+  },
+  {
+   "start": 3366.77,
+   "end": 3368.13,
+   "speaker": null,
+   "text": "lots of people"
+  },
+  {
+   "start": 3368.13,
+   "end": 3370.37,
+   "speaker": null,
+   "text": "who seem to be"
+  },
+  {
+   "start": 3370.37,
+   "end": 3372.47,
+   "speaker": null,
+   "text": "plugging some stock that they"
+  },
+  {
+   "start": 3372.47,
+   "end": 3374.37,
+   "speaker": null,
+   "text": "love and I guess"
+  },
+  {
+   "start": 3374.37,
+   "end": 3375.79,
+   "speaker": null,
+   "text": "people are following them"
+  },
+  {
+   "start": 3375.79,
+   "end": 3378.17,
+   "speaker": null,
+   "text": "but these corrections do take place"
+  },
+  {
+   "start": 3378.17,
+   "end": 3379.31,
+   "speaker": null,
+   "text": "and"
+  },
+  {
+   "start": 3379.31,
+   "end": 3382.23,
+   "speaker": null,
+   "text": "but mostly what happens again"
+  },
+  {
+   "start": 3382.23,
+   "end": 3384.53,
+   "speaker": null,
+   "text": "then going into these large cap stocks that you referenced"
+  },
+  {
+   "start": 3384.53,
+   "end": 3386.55,
+   "speaker": null,
+   "text": "earlier, it's not that easy to move"
+  },
+  {
+   "start": 3386.55,
+   "end": 3388.35,
+   "speaker": null,
+   "text": "a large cap stock to a retail audience"
+  },
+  {
+   "start": 3388.35,
+   "end": 3389.31,
+   "speaker": null,
+   "text": "so"
+  },
+  {
+   "start": 3389.31,
+   "end": 3392.51,
+   "speaker": null,
+   "text": "price can correct quickly"
+  },
+  {
+   "start": 3392.51,
+   "end": 3394.35,
+   "speaker": null,
+   "text": "in a large cap stock to"
+  },
+  {
+   "start": 3394.35,
+   "end": 3396.11,
+   "speaker": null,
+   "text": "fundamentals because if an institution"
+  },
+  {
+   "start": 3396.11,
+   "end": 3398.15,
+   "speaker": null,
+   "text": "investor suddenly sees that well there's no value"
+  },
+  {
+   "start": 3398.15,
+   "end": 3400.19,
+   "speaker": null,
+   "text": "in what I'm holding, they'll get out in two days"
+  },
+  {
+   "start": 3400.19,
+   "end": 3402.05,
+   "speaker": null,
+   "text": "and then whoever is coming"
+  },
+  {
+   "start": 3402.05,
+   "end": 3403.59,
+   "speaker": null,
+   "text": "behind them is left holding the bag"
+  },
+  {
+   "start": 3403.59,
+   "end": 3405.99,
+   "speaker": null,
+   "text": "but"
+  },
+  {
+   "start": 3405.99,
+   "end": 3408.37,
+   "speaker": null,
+   "text": "ultimately"
+  },
+  {
+   "start": 3408.37,
+   "end": 3410.29,
+   "speaker": null,
+   "text": "the"
+  },
+  {
+   "start": 3410.29,
+   "end": 3411.79,
+   "speaker": null,
+   "text": "fundamental value shows through"
+  },
+  {
+   "start": 3411.79,
+   "end": 3413.55,
+   "speaker": null,
+   "text": "but"
+  },
+  {
+   "start": 3413.55,
+   "end": 3416.05,
+   "speaker": null,
+   "text": "people who are in the market know"
+  },
+  {
+   "start": 3416.05,
+   "end": 3418.37,
+   "speaker": null,
+   "text": "especially short investors"
+  },
+  {
+   "start": 3418.37,
+   "end": 3420.09,
+   "speaker": null,
+   "text": "that markets can be"
+  },
+  {
+   "start": 3420.09,
+   "end": 3422.29,
+   "speaker": null,
+   "text": "irrational for much longer than you can be"
+  },
+  {
+   "start": 3422.29,
+   "end": 3424.25,
+   "speaker": null,
+   "text": "solvent and it's a well-known"
+  },
+  {
+   "start": 3424.25,
+   "end": 3430.85,
+   "speaker": null,
+   "text": "saying for everybody who's in the business so you have to be very careful you can overconfidence"
+  },
+  {
+   "start": 3430.85,
+   "end": 3438.59,
+   "speaker": null,
+   "text": "is going to kill you for sure yeah raj i think we might leave it at that uh if someone wants to"
+  },
+  {
+   "start": 3438.59,
+   "end": 3445.57,
+   "speaker": null,
+   "text": "find out more about yourself and follow along online uh i i think you're on twitter uh would"
+  },
+  {
+   "start": 3445.57,
+   "end": 3451.33,
+   "speaker": null,
+   "text": "you like to share your twitter handle and maybe give out uh your website as well well my website"
+  },
+  {
+   "start": 3451.33,
+   "end": 3465.73,
+   "speaker": null,
+   "text": "is antya investments.com a-n-t-y-a investments.com and my twitter handle is neeraj at antya"
+  },
+  {
+   "start": 3465.73,
+   "end": 3473.01,
+   "speaker": null,
+   "text": "it's not that i use that much i am on linkedin too so okay well i'll dig up those few links"
+  },
+  {
+   "start": 3473.01,
+   "end": 3478.69,
+   "speaker": null,
+   "text": "i'll pop them in the show notes as per usual uh but yeah this has been a really interesting"
+  },
+  {
+   "start": 3478.69,
+   "end": 3484.93,
+   "speaker": null,
+   "text": "conversation and i appreciate you taking the time to come on and uh chat with me so um yeah i'll"
+  },
+  {
+   "start": 3484.93,
+   "end": 3491.33,
+   "speaker": null,
+   "text": "also just mention once again anyone who's listened to this and finds this uh this subject particularly"
+  },
+  {
+   "start": 3491.33,
+   "end": 3497.87,
+   "speaker": null,
+   "text": "interesting uh bad boy billionaires that's that's the one isn't it yeah bad boy billionaires on"
+  },
+  {
+   "start": 3497.87,
+   "end": 3506.15,
+   "speaker": null,
+   "text": "netflix uh check out episode one okay thank you aaron yeah okay we'll chat soon thanks a lot"
+  },
+  {
+   "start": 3506.15,
+   "end": 3514.08,
+   "speaker": null,
+   "text": "you've reached the end of this episode of chat with traders but rest assured there are more"
+  },
+  {
+   "start": 3514.08,
+   "end": 3521.24,
+   "speaker": null,
+   "text": "episodes loaded with real market insight and zero hype on the way soon so to stay updated with each"
+  },
+  {
+   "start": 3521.24,
+   "end": 3526.38,
+   "speaker": null,
+   "text": "great new release subscribe to the podcast and itunes and we'd love it if you'd leave a rating"
+  },
+  {
+   "start": 3526.38,
+   "end": 3572.67,
+   "speaker": null,
+   "text": "and review we'll catch you next time on chat with traders charge and here to tell you toy story 5"
+  },
+  {
+   "start": 3572.67,
+   "end": 3574.17,
+   "speaker": null,
+   "text": "is now on Disney+."
+  },
+  {
+   "start": 3574.17,
+   "end": 3575.01,
+   "speaker": null,
+   "text": "Woody!"
+  },
+  {
+   "start": 3575.01,
+   "end": 3576.51,
+   "speaker": null,
+   "text": "It's been too long, cowboy."
+  },
+  {
+   "start": 3576.51,
+   "end": 3579.81,
+   "speaker": null,
+   "text": "Woody, Buzz, and Jessie are back for a brand new adventure"
+  },
+  {
+   "start": 3579.81,
+   "end": 3582.01,
+   "speaker": null,
+   "text": "with some seriously cool new tech."
+  },
+  {
+   "start": 3582.01,
+   "end": 3582.51,
+   "speaker": null,
+   "text": "What?"
+  },
+  {
+   "start": 3582.51,
+   "end": 3583.89,
+   "speaker": null,
+   "text": "Holy butterscotch!"
+  },
+  {
+   "start": 3583.89,
+   "end": 3585.19,
+   "speaker": null,
+   "text": "You said it, Jessie."
+  },
+  {
+   "start": 3585.19,
+   "end": 3588.15,
+   "speaker": null,
+   "text": "So save your batteries and watch the global phenomenon"
+  },
+  {
+   "start": 3588.15,
+   "end": 3588.85,
+   "speaker": null,
+   "text": "at home."
+  },
+  {
+   "start": 3588.85,
+   "end": 3589.89,
+   "speaker": null,
+   "text": "And the best part?"
+  },
+  {
+   "start": 3589.89,
+   "end": 3591.85,
+   "speaker": null,
+   "text": "It's perfect for the whole family."
+  },
+  {
+   "start": 3591.85,
+   "end": 3594.55,
+   "speaker": null,
+   "text": "Power up your movie night and watch Disney and Pixar's"
+  },
+  {
+   "start": 3594.55,
+   "end": 3597.99,
+   "speaker": null,
+   "text": "Toy Story 5, now streaming on Disney+, rated PG."
+  }
+ ]
+}

@@ -1,0 +1,6462 @@
+{
+ "filename": "8a4d1be465a9a7ea",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: SI392: The Hidden Cracks in Systematic Strategies No One Talks About ft. Nick Baltas"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: Markets have shifted quickly in 2026, forcing systematic investors to reassess what is signal and what is noise. In this episode, Niels and Nick explore recent drawdowns, volatility in commodities, and how geopolitical shocks ripple through quantitative strategies."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "They unpack the role of QIS, the evolving structure of energy markets, and why some trends are holding while others fade. The conversation also challenges common assumptions about diversification, model design, and the growing influence of options markets."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Rather than reacting to headlines, this episode focuses on how systematic investors interpret changing conditions and adapt without abandoning discipline. ----- JOIN THE TREND FOLLOWING MANIFESTO BOOK LAUNCH LIST TO GET SPECIAL LOW PRICE ON OUR UPCOMING BOOK DURING THE FIRST WEEK!"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "- CLICK HERE ----- Follow Niels on Twitter , LinkedIn , YouTube or via the TTU website . IT’s TRUE ? – most CIO’s read 50+ books each year – get your FREE copy of the Ultimate Guide to the Best Investment Books ever written here ."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "And you can get a free copy of my latest book “ Ten Reasons to Add Trend Following to Your Portfolio ” here . Learn more about the Trend Barometer here ."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Send your questions to info@toptradersunplugged.com And please share this episode with a like-minded friend and leave an honest Rating & Review on iTunes or Spotify so more people can discover the podcast. Follow Nick on Twitter ."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Episode TimeStamps: 00:01 - Introduction to systematic investing and current market backdrop 01:03 - 2026 sentiment shifts from optimism to uncertainty 03:04 - Commodity curve trades and recent QIS drawdowns 08:34 - Why gas and oil behave very differently in markets 11:17 - Media narratives vs"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "actual CTA performance 14:03 - Rising stagflation concerns and interest rate volatility 18:08 - Trend following performance and positioning update 27:06 - Do options markets impact trend following models 38:28 - Core vs broad market universes in trend strategies 48:46 - Can AI reshape systematic"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "research workflows 55:23 - Quant equity resurgence and lessons from past drawdowns 01:02:19 - Macro uncertainty and what drives trends going forward Copyright © 2026 – CMC AG – All Rights Reserved ---- PLUS: Whenever you're ready... here are 3 ways I can help you in your investment Journey: 1."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "eBooks that cover key topics that you need to know about In my eBooks, I put together some key discoveries and things I have learnt during the more than 3 decades I have worked in the Trend Following industry, which I hope you will find useful. Click Here 2."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Daily Trend Barometer and Market Score One of the things I’m really proud of, is the fact that I have managed to published the Trend Barometer and Market Score each day for more than a decade...as these tools are really good at describing the environment for trend following managers as well as"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "giving insights into the general positioning of a trend following strategy! Click Here 3. Other Resources that can help you And if you are hungry for more useful resources from the trend following world...check out some precious resources that I have found over the years to be really valuable."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Click Here Privacy Policy Disclaimer"
+  },
+  {
+   "start": 0.69,
+   "end": 7.23,
+   "speaker": null,
+   "text": "You're about to join Niels Kastrup-Larsen on a raw and honest journey into the world of systematic investing"
+  },
+  {
+   "start": 7.23,
+   "end": 12.49,
+   "speaker": null,
+   "text": "and learn about the most dependable and consistent, yet often overlooked, investment strategy."
+  },
+  {
+   "start": 13.23,
+   "end": 15.99,
+   "speaker": null,
+   "text": "Welcome to the Systematic Investor Series."
+  },
+  {
+   "start": 16.77,
+   "end": 27.15,
+   "speaker": null,
+   "text": "Welcome or welcome back to another edition of the Systematic Investor Series"
+  },
+  {
+   "start": 27.15,
+   "end": 29.33,
+   "speaker": null,
+   "text": "with Nick Bolters and I, Niels Kastrup-Larsen,"
+  },
+  {
+   "start": 29.39,
+   "end": 33.45,
+   "speaker": null,
+   "text": "where each week we take the pulse of the global market through the lens of a rules-based investor."
+  },
+  {
+   "start": 33.45,
+   "end": 37.99,
+   "speaker": null,
+   "text": "And let me just say a very warm welcome if today's the first time you're joining us."
+  },
+  {
+   "start": 38.43,
+   "end": 42.91,
+   "speaker": null,
+   "text": "And if someone who cares about you and your portfolio recommended that you tune into the podcast,"
+  },
+  {
+   "start": 43.39,
+   "end": 50.73,
+   "speaker": null,
+   "text": "I would like to also say thank you to the person for sharing the episode with your friends and colleagues."
+  },
+  {
+   "start": 50.85,
+   "end": 53.11,
+   "speaker": null,
+   "text": "It really does mean a lot to us."
+  },
+  {
+   "start": 53.73,
+   "end": 56.11,
+   "speaker": null,
+   "text": "Nick, it's wonderful to be back with you."
+  },
+  {
+   "start": 56.49,
+   "end": 58.91,
+   "speaker": null,
+   "text": "This week has been a little while. That's how it feels."
+  },
+  {
+   "start": 59.03,
+   "end": 62.39,
+   "speaker": null,
+   "text": "But how have you been? How's 2026 treating you so far?"
+  },
+  {
+   "start": 63.23,
+   "end": 64.35,
+   "speaker": null,
+   "text": "Yeah, it's been some time."
+  },
+  {
+   "start": 64.61,
+   "end": 65.71,
+   "speaker": null,
+   "text": "Good to see you, Nils."
+  },
+  {
+   "start": 66.97,
+   "end": 69.63,
+   "speaker": null,
+   "text": "2026 has been quite a year so far, right?"
+  },
+  {
+   "start": 69.67,
+   "end": 73.33,
+   "speaker": null,
+   "text": "I think, you know, we all started with this kind of booming expectation"
+  },
+  {
+   "start": 73.33,
+   "end": 78.41,
+   "speaker": null,
+   "text": "and here we stand debating how much of a contagion effect we have ahead or maybe not."
+  },
+  {
+   "start": 79.21,
+   "end": 83.05,
+   "speaker": null,
+   "text": "But other than that, you know, it's been quite busy at work, you know, busy at home,"
+  },
+  {
+   "start": 83.19,
+   "end": 84.69,
+   "speaker": null,
+   "text": "you know, some travels here and there."
+  },
+  {
+   "start": 85.89,
+   "end": 89.17,
+   "speaker": null,
+   "text": "They're so good, you know, so good so far, I would say."
+  },
+  {
+   "start": 89.33,
+   "end": 89.75,
+   "speaker": null,
+   "text": "How about you?"
+  },
+  {
+   "start": 90.43,
+   "end": 91.51,
+   "speaker": null,
+   "text": "Yeah, no, no, absolutely."
+  },
+  {
+   "start": 91.61,
+   "end": 92.31,
+   "speaker": null,
+   "text": "I can't complain."
+  },
+  {
+   "start": 92.97,
+   "end": 94.25,
+   "speaker": null,
+   "text": "It's been busy."
+  },
+  {
+   "start": 94.73,
+   "end": 98.29,
+   "speaker": null,
+   "text": "I feel that the conversations are highly interesting."
+  },
+  {
+   "start": 98.93,
+   "end": 105.05,
+   "speaker": null,
+   "text": "I feel investors are leaning a little bit more into our space."
+  },
+  {
+   "start": 105.87,
+   "end": 108.23,
+   "speaker": null,
+   "text": "So, so far, as you say, so far, so good."
+  },
+  {
+   "start": 110.07,
+   "end": 110.99,
+   "speaker": null,
+   "text": "But you know what?"
+  },
+  {
+   "start": 111.11,
+   "end": 114.15,
+   "speaker": null,
+   "text": "By the way, before we even dive into some of the things we're going to talk about,"
+  },
+  {
+   "start": 114.71,
+   "end": 116.07,
+   "speaker": null,
+   "text": "I couldn't help noticing,"
+  },
+  {
+   "start": 116.85,
+   "end": 120.65,
+   "speaker": null,
+   "text": "maybe I should have put it on my radar in the next section,"
+  },
+  {
+   "start": 120.65,
+   "end": 123.55,
+   "speaker": null,
+   "text": "but I couldn't help noticing that there was an article out"
+  },
+  {
+   "start": 123.55,
+   "end": 124.89,
+   "speaker": null,
+   "text": "only a couple of days ago."
+  },
+  {
+   "start": 125.51,
+   "end": 128.17,
+   "speaker": null,
+   "text": "I think it was a Bloomberg article"
+  },
+  {
+   "start": 128.17,
+   "end": 131.43,
+   "speaker": null,
+   "text": "where they were already saying, you know,"
+  },
+  {
+   "start": 131.81,
+   "end": 135.99,
+   "speaker": null,
+   "text": "CTAs have their worst drawdown since Liberation Day."
+  },
+  {
+   "start": 136.85,
+   "end": 141.09,
+   "speaker": null,
+   "text": "And they were quoting like the trend index being down 4%."
+  },
+  {
+   "start": 141.09,
+   "end": 143.31,
+   "speaker": null,
+   "text": "And at the time when I looked, it said,"
+  },
+  {
+   "start": 143.47,
+   "end": 144.93,
+   "speaker": null,
+   "text": "first of all, the number was wrong."
+  },
+  {
+   "start": 145.13,
+   "end": 147.73,
+   "speaker": null,
+   "text": "The index was down like 2% for March at the time."
+  },
+  {
+   "start": 147.73,
+   "end": 153.77,
+   "speaker": null,
+   "text": "And I was just wondering, oh, wow, is that, you know, is that all it takes?"
+  },
+  {
+   "start": 153.95,
+   "end": 158.29,
+   "speaker": null,
+   "text": "You know, a couple of weeks of correction after eight months of positive returns."
+  },
+  {
+   "start": 158.29,
+   "end": 161.87,
+   "speaker": null,
+   "text": "That's all it takes for these headlines to come out."
+  },
+  {
+   "start": 162.47,
+   "end": 168.61,
+   "speaker": null,
+   "text": "Maybe not surprised, but maybe I am actually that that's really what they find interesting."
+  },
+  {
+   "start": 169.17,
+   "end": 172.75,
+   "speaker": null,
+   "text": "But you and I are going to talk about things that we do find interesting at the moment."
+  },
+  {
+   "start": 173.41,
+   "end": 178.31,
+   "speaker": null,
+   "text": "And let's jump into kind of what's been on our radar recently."
+  },
+  {
+   "start": 178.77,
+   "end": 183.01,
+   "speaker": null,
+   "text": "I know you have an interesting observation about the QIS space, I think."
+  },
+  {
+   "start": 184.41,
+   "end": 185.77,
+   "speaker": null,
+   "text": "Yes, what's been on my radar."
+  },
+  {
+   "start": 186.05,
+   "end": 190.33,
+   "speaker": null,
+   "text": "So I would say I can start professionally, right?"
+  },
+  {
+   "start": 190.33,
+   "end": 196.67,
+   "speaker": null,
+   "text": "I can speak about the days in the office and obviously discussing QIS and systematic strategies."
+  },
+  {
+   "start": 197.21,
+   "end": 200.11,
+   "speaker": null,
+   "text": "And obviously I can easily give a personal perspective as well."
+  },
+  {
+   "start": 200.11,
+   "end": 217.59,
+   "speaker": null,
+   "text": "But I would say, obviously, something that is top of mind is what is happening in the Middle East and how that is impacting performance and how that is impacting specific discussions we have with clients and how we respond to the current environment in terms of commentary, in terms of performance analysis, so on and so forth."
+  },
+  {
+   "start": 217.59,
+   "end": 224.25,
+   "speaker": null,
+   "text": "and you know one of the most popular trades across the QIS space and maybe it's probably the most"
+  },
+  {
+   "start": 224.25,
+   "end": 231.35,
+   "speaker": null,
+   "text": "long-standing QIS strategy across the industry is the you know the classic short commodity spread"
+  },
+  {
+   "start": 231.35,
+   "end": 238.63,
+   "speaker": null,
+   "text": "the curve carry so a few days ago I think it was last week so Bloomberg came out with an article"
+  },
+  {
+   "start": 238.63,
+   "end": 245.63,
+   "speaker": null,
+   "text": "specifically quoting the backwardation dynamics in the oil market obviously as a consequence of"
+  },
+  {
+   "start": 245.63,
+   "end": 251.35,
+   "speaker": null,
+   "text": "the supply concerns with the current geopolitical tensions, and how that has impacted quite"
+  },
+  {
+   "start": 251.35,
+   "end": 256.91,
+   "speaker": null,
+   "text": "aggressively and maybe kind of wrote off a few years of performance in a commodity curve"
+  },
+  {
+   "start": 256.91,
+   "end": 257.45,
+   "speaker": null,
+   "text": "trade."
+  },
+  {
+   "start": 257.81,
+   "end": 261.21,
+   "speaker": null,
+   "text": "Obviously, implementation matters, and we can have this conversation at any level of"
+  },
+  {
+   "start": 261.21,
+   "end": 261.47,
+   "speaker": null,
+   "text": "depth."
+  },
+  {
+   "start": 261.47,
+   "end": 267.91,
+   "speaker": null,
+   "text": "But this came pretty much weeks after another drawdown in that particular strategy was caused"
+  },
+  {
+   "start": 267.91,
+   "end": 272.11,
+   "speaker": null,
+   "text": "by a completely different event, and that was obviously the cold weather in the States"
+  },
+  {
+   "start": 272.11,
+   "end": 277.55,
+   "speaker": null,
+   "text": "and in North Europe that led gas prices kind of skyrocket."
+  },
+  {
+   "start": 277.97,
+   "end": 282.13,
+   "speaker": null,
+   "text": "Temporarily still, but if you look into kind of a back-to-back events"
+  },
+  {
+   "start": 282.13,
+   "end": 285.39,
+   "speaker": null,
+   "text": "of substantial backwardation in the gas market"
+  },
+  {
+   "start": 285.39,
+   "end": 289.89,
+   "speaker": null,
+   "text": "and eventually in the oil complex for a strategy"
+  },
+  {
+   "start": 289.89,
+   "end": 292.43,
+   "speaker": null,
+   "text": "that is effectively going along the back end of the curve"
+  },
+  {
+   "start": 292.43,
+   "end": 293.67,
+   "speaker": null,
+   "text": "and short the front end of the curve"
+  },
+  {
+   "start": 293.67,
+   "end": 295.95,
+   "speaker": null,
+   "text": "that historically has been well rewarded"
+  },
+  {
+   "start": 295.95,
+   "end": 299.89,
+   "speaker": null,
+   "text": "because that is the risk premium that is shared between consumers and producers,"
+  },
+  {
+   "start": 299.89,
+   "end": 305.41,
+   "speaker": null,
+   "text": "it leads to some challenging performance that, you know, we spend time kind of understanding,"
+  },
+  {
+   "start": 305.55,
+   "end": 310.37,
+   "speaker": null,
+   "text": "right? And, you know, we spend time discussing with clients positioning, we spend time discussing"
+  },
+  {
+   "start": 310.37,
+   "end": 315.93,
+   "speaker": null,
+   "text": "the recovery dynamics. By all means, it's a trade that historically had very strong"
+  },
+  {
+   "start": 315.93,
+   "end": 320.63,
+   "speaker": null,
+   "text": "mean reverting properties because backordation, unless the supply shock is permanent,"
+  },
+  {
+   "start": 321.55,
+   "end": 325.83,
+   "speaker": null,
+   "text": "mean reverts very quickly. So normalization of the curves would bring back, if you like,"
+  },
+  {
+   "start": 325.83,
+   "end": 327.53,
+   "speaker": null,
+   "text": "on a market-to-market basis that lost return."
+  },
+  {
+   "start": 328.33,
+   "end": 329.99,
+   "speaker": null,
+   "text": "So yeah, that is a topic that, you know,"
+  },
+  {
+   "start": 330.01,
+   "end": 331.07,
+   "speaker": null,
+   "text": "we spend a lot of time, you know,"
+  },
+  {
+   "start": 331.11,
+   "end": 332.23,
+   "speaker": null,
+   "text": "that is a topic that, you know,"
+  },
+  {
+   "start": 332.41,
+   "end": 334.15,
+   "speaker": null,
+   "text": "it's on our radar for sure."
+  },
+  {
+   "start": 334.89,
+   "end": 337.27,
+   "speaker": null,
+   "text": "And it's a consequence of the macro dynamics"
+  },
+  {
+   "start": 337.27,
+   "end": 339.99,
+   "speaker": null,
+   "text": "that literally came on the back end"
+  },
+  {
+   "start": 339.99,
+   "end": 342.07,
+   "speaker": null,
+   "text": "of us kind of defending, you know,"
+  },
+  {
+   "start": 342.09,
+   "end": 342.93,
+   "speaker": null,
+   "text": "the NADCAS exposure"
+  },
+  {
+   "start": 342.93,
+   "end": 344.51,
+   "speaker": null,
+   "text": "and how that would kind of turn around"
+  },
+  {
+   "start": 344.51,
+   "end": 346.65,
+   "speaker": null,
+   "text": "should things normalize on the,"
+  },
+  {
+   "start": 346.69,
+   "end": 347.63,
+   "speaker": null,
+   "text": "I guess, on the weather side."
+  },
+  {
+   "start": 347.81,
+   "end": 350.81,
+   "speaker": null,
+   "text": "So yeah, there was this coverage on Bloomberg,"
+  },
+  {
+   "start": 351.03,
+   "end": 352.25,
+   "speaker": null,
+   "text": "you know, obviously it was circulated"
+  },
+  {
+   "start": 352.25,
+   "end": 352.97,
+   "speaker": null,
+   "text": "between the team."
+  },
+  {
+   "start": 352.97,
+   "end": 354.89,
+   "speaker": null,
+   "text": "Obviously it has been discussed with clients."
+  },
+  {
+   "start": 355.43,
+   "end": 357.69,
+   "speaker": null,
+   "text": "And I think it's a topic that you and I discussed"
+  },
+  {
+   "start": 357.69,
+   "end": 360.43,
+   "speaker": null,
+   "text": "as an interesting one to kind of bring about."
+  },
+  {
+   "start": 361.29,
+   "end": 363.43,
+   "speaker": null,
+   "text": "The article itself, you know, obviously quotes"
+  },
+  {
+   "start": 363.43,
+   "end": 366.85,
+   "speaker": null,
+   "text": "a number of players in the space"
+  },
+  {
+   "start": 366.85,
+   "end": 368.97,
+   "speaker": null,
+   "text": "from the kind of a buy side, the sell side."
+  },
+  {
+   "start": 369.47,
+   "end": 372.43,
+   "speaker": null,
+   "text": "You know, it quotes obviously how big the UI space has become,"
+  },
+  {
+   "start": 372.53,
+   "end": 373.83,
+   "speaker": null,
+   "text": "which is something that we have discussed."
+  },
+  {
+   "start": 373.93,
+   "end": 374.91,
+   "speaker": null,
+   "text": "I think I discussed a bit more."
+  },
+  {
+   "start": 375.01,
+   "end": 375.69,
+   "speaker": null,
+   "text": "It's back in November."
+  },
+  {
+   "start": 376.53,
+   "end": 379.61,
+   "speaker": null,
+   "text": "It is probably now on the 600 to 700 billion mark."
+  },
+  {
+   "start": 380.29,
+   "end": 381.59,
+   "speaker": null,
+   "text": "Again, the conventions of..."
+  },
+  {
+   "start": 381.59,
+   "end": 383.11,
+   "speaker": null,
+   "text": "So twice the CTA size."
+  },
+  {
+   "start": 383.11,
+   "end": 383.71,
+   "speaker": null,
+   "text": "Yeah, yeah."
+  },
+  {
+   "start": 383.75,
+   "end": 384.55,
+   "speaker": null,
+   "text": "It's quite substantial."
+  },
+  {
+   "start": 384.55,
+   "end": 389.51,
+   "speaker": null,
+   "text": "it's quite substantial but you know this is now a multi-asset space delta one vol retail"
+  },
+  {
+   "start": 389.51,
+   "end": 395.81,
+   "speaker": null,
+   "text": "institutional so it kind of spans across um i know a number of return profiles um and yeah commodity"
+  },
+  {
+   "start": 395.81,
+   "end": 401.41,
+   "speaker": null,
+   "text": "curve i mean i mentioned that this is probably one of the oldest because it is perhaps one of"
+  },
+  {
+   "start": 401.41,
+   "end": 408.37,
+   "speaker": null,
+   "text": "the reasons why qis products were built 15 years ago or 20 years ago you just want to have commodity"
+  },
+  {
+   "start": 408.37,
+   "end": 412.15,
+   "speaker": null,
+   "text": "exposure you don't want to hold physical commodities you're going to go to the futures"
+  },
+  {
+   "start": 412.15,
+   "end": 415.97,
+   "speaker": null,
+   "text": "market you're going to roll systematically that's a systematic strategy then you realize that doing"
+  },
+  {
+   "start": 415.97,
+   "end": 419.81,
+   "speaker": null,
+   "text": "it on the front has negative roll yield you do it on the back end of the curve you realize you"
+  },
+  {
+   "start": 419.81,
+   "end": 425.17,
+   "speaker": null,
+   "text": "have some alpha you short the front here's your curve talk to me about one thing i'm definitely"
+  },
+  {
+   "start": 425.17,
+   "end": 433.43,
+   "speaker": null,
+   "text": "not an expert in commodity spreads and certainly not in in the details of some of these energy"
+  },
+  {
+   "start": 433.43,
+   "end": 441.87,
+   "speaker": null,
+   "text": "markets that are being affected. But I did hear a conversation very, very recently that"
+  },
+  {
+   "start": 441.87,
+   "end": 447.29,
+   "speaker": null,
+   "text": "talked about something that I had never really thought about too much. And that is, except"
+  },
+  {
+   "start": 447.29,
+   "end": 453.35,
+   "speaker": null,
+   "text": "I've noticed obviously the price differences and the volatility differences between the"
+  },
+  {
+   "start": 453.35,
+   "end": 460.03,
+   "speaker": null,
+   "text": "gases and the oils. And what's quite fascinating about this conversation was really that the"
+  },
+  {
+   "start": 460.03,
+   "end": 467.13,
+   "speaker": null,
+   "text": "person explained, it's very different dynamics that drives those two because whilst the oil"
+  },
+  {
+   "start": 467.13,
+   "end": 473.51,
+   "speaker": null,
+   "text": "transportation cost is really not a big part of the setting of the price, but in the gases"
+  },
+  {
+   "start": 473.51,
+   "end": 481.07,
+   "speaker": null,
+   "text": "it plays a huge role, is my understanding, in terms of the pricing of gas. And with this"
+  },
+  {
+   "start": 481.07,
+   "end": 489.41,
+   "speaker": null,
+   "text": "week's, I think, bombing of perhaps the largest gas facility in the world, in Qatar, I think"
+  },
+  {
+   "start": 489.41,
+   "end": 496.17,
+   "speaker": null,
+   "text": "it was um and and i think that's that's why it prompted this guest to be invited on a podcast"
+  },
+  {
+   "start": 496.17,
+   "end": 500.45,
+   "speaker": null,
+   "text": "to talk about it um but it's quite interesting something i've never really thought about that"
+  },
+  {
+   "start": 500.45,
+   "end": 506.27,
+   "speaker": null,
+   "text": "what makes up the price is is quite different between those two quote-unquote energies that"
+  },
+  {
+   "start": 506.27,
+   "end": 510.93,
+   "speaker": null,
+   "text": "we just take for granted that you know they're either in the pump or they're you know being"
+  },
+  {
+   "start": 510.93,
+   "end": 516.03,
+   "speaker": null,
+   "text": "used for heating or whatever we use it for yeah it's quite interesting and also from a portfolio"
+  },
+  {
+   "start": 516.03,
+   "end": 519.87,
+   "speaker": null,
+   "text": "construction risk management perspective you know you think of them as like no energy markets but"
+  },
+  {
+   "start": 519.87,
+   "end": 524.83,
+   "speaker": null,
+   "text": "in reality you start looking into even statistical correlations you know there's pretty much zero"
+  },
+  {
+   "start": 525.47,
+   "end": 528.99,
+   "speaker": null,
+   "text": "like there's very little correlation between the gases and the oil complex you know the oil complex"
+  },
+  {
+   "start": 528.99,
+   "end": 533.07,
+   "speaker": null,
+   "text": "in itself is much more homogeneous um that obviously has significant implications when"
+  },
+  {
+   "start": 533.07,
+   "end": 537.71,
+   "speaker": null,
+   "text": "you build a portfolio so then you have to start thinking obviously nat gas is the most volatile"
+  },
+  {
+   "start": 537.71,
+   "end": 542.99,
+   "speaker": null,
+   "text": "probably of them all um specifically on the i guess on the on the right tail so it spikes quite"
+  },
+  {
+   "start": 542.99,
+   "end": 547.87,
+   "speaker": null,
+   "text": "aggressively um you know for oil we can have a conversation on both sides of it because you know"
+  },
+  {
+   "start": 547.87,
+   "end": 552.35,
+   "speaker": null,
+   "text": "you can argue that you know there is a supply shock as it currently is the case but also there"
+  },
+  {
+   "start": 552.35,
+   "end": 556.19,
+   "speaker": null,
+   "text": "is a micro shock that can drive the oil price you know further down because of reduced productivity"
+  },
+  {
+   "start": 556.19,
+   "end": 560.91,
+   "speaker": null,
+   "text": "right so it you know it can be more kind of bi-directional with fat tails i think that gas"
+  },
+  {
+   "start": 560.91,
+   "end": 565.23,
+   "speaker": null,
+   "text": "and maybe i'm just kind of front running myself here without having looked at the data recently"
+  },
+  {
+   "start": 565.23,
+   "end": 570.27,
+   "speaker": null,
+   "text": "but i think it's more of a right skewed um but that level of volatility specifically because it's"
+  },
+  {
+   "start": 570.27,
+   "end": 578.19,
+   "speaker": null,
+   "text": "very um very obviously tough to to foresee um and it's also driven by you know by by obviously the"
+  },
+  {
+   "start": 578.19,
+   "end": 585.07,
+   "speaker": null,
+   "text": "you know the uh the winter um more than anything um you know it has implications of portfolio"
+  },
+  {
+   "start": 585.07,
+   "end": 588.51,
+   "speaker": null,
+   "text": "design right so you build a trend following strategy how do you think of those markets"
+  },
+  {
+   "start": 588.51,
+   "end": 592.19,
+   "speaker": null,
+   "text": "how do you think of clustering them how do you think of volatility scaling them you know you"
+  },
+  {
+   "start": 592.19,
+   "end": 599.95,
+   "speaker": null,
+   "text": "look into the become complex that has specific weights that are driven primarily by by um if you"
+  },
+  {
+   "start": 599.95,
+   "end": 603.61,
+   "speaker": null,
+   "text": "you like production and liquidity it doesn't account for volatility so then you end up being"
+  },
+  {
+   "start": 603.61,
+   "end": 609.73,
+   "speaker": null,
+   "text": "exposed in risk terms more than what your national exposure suggests so all these are important"
+  },
+  {
+   "start": 609.73,
+   "end": 612.65,
+   "speaker": null,
+   "text": "questions and all these are important considerations when we build a portfolio"
+  },
+  {
+   "start": 612.65,
+   "end": 618.57,
+   "speaker": null,
+   "text": "and and and i should say that the oil complex and moves that have happened recently maybe"
+  },
+  {
+   "start": 618.57,
+   "end": 623.17,
+   "speaker": null,
+   "text": "bringing that kind of closer to home for us they were very well captured by trend following"
+  },
+  {
+   "start": 623.17,
+   "end": 629.75,
+   "speaker": null,
+   "text": "within itself given the rise in the volatility it is reducing risk exposure precisely because"
+  },
+  {
+   "start": 629.75,
+   "end": 633.27,
+   "speaker": null,
+   "text": "yes it might be spiking but it's spiking so aggressively so that the volatility itself"
+  },
+  {
+   "start": 633.27,
+   "end": 638.55,
+   "speaker": null,
+   "text": "suggests look there is a trend but maybe you should be a bit more you know conscious of the"
+  },
+  {
+   "start": 638.55,
+   "end": 644.77,
+   "speaker": null,
+   "text": "amount of risk you deploy so i guess in the broader context um you know the benefits of"
+  },
+  {
+   "start": 644.77,
+   "end": 648.69,
+   "speaker": null,
+   "text": "diversification and multi-strat portfolio when it comes to commodity systematic strategies it"
+  },
+  {
+   "start": 648.69,
+   "end": 653.49,
+   "speaker": null,
+   "text": "keeps on playing out quite well like now the skewer value dynamics now we have discussed here"
+  },
+  {
+   "start": 653.49,
+   "end": 657.75,
+   "speaker": null,
+   "text": "um you know have been benefiting recently because they are benefiting from the petroleum sector"
+  },
+  {
+   "start": 657.75,
+   "end": 664.67,
+   "speaker": null,
+   "text": "So in a way, strategy level details and nuances are always upon question."
+  },
+  {
+   "start": 665.07,
+   "end": 672.91,
+   "speaker": null,
+   "text": "The benefits of the diversification, they have played out quite nicely year to date, at least from a QIS or systematic standpoint."
+  },
+  {
+   "start": 673.47,
+   "end": 675.65,
+   "speaker": null,
+   "text": "But you're very right on the volatile dynamics."
+  },
+  {
+   "start": 675.85,
+   "end": 676.77,
+   "speaker": null,
+   "text": "You're very right on this one."
+  },
+  {
+   "start": 677.15,
+   "end": 677.27,
+   "speaker": null,
+   "text": "True."
+  },
+  {
+   "start": 678.17,
+   "end": 679.03,
+   "speaker": null,
+   "text": "Yeah, no, super interesting."
+  },
+  {
+   "start": 679.21,
+   "end": 685.75,
+   "speaker": null,
+   "text": "I mean, I think Bloomberg will be mentioned quite a few times because on my radar was not something I spent a lot of time looking at."
+  },
+  {
+   "start": 685.75,
+   "end": 687.77,
+   "speaker": null,
+   "text": "there was just an interesting headline,"
+  },
+  {
+   "start": 688.03,
+   "end": 692.57,
+   "speaker": null,
+   "text": "and that was that they had an article out today or yesterday about,"
+  },
+  {
+   "start": 693.01,
+   "end": 697.07,
+   "speaker": null,
+   "text": "I mean, we talk a lot, or at least we refer a lot to these pot shops"
+  },
+  {
+   "start": 697.07,
+   "end": 699.69,
+   "speaker": null,
+   "text": "and the success they've had and all the assets they've gathered,"
+  },
+  {
+   "start": 700.23,
+   "end": 703.91,
+   "speaker": null,
+   "text": "but they actually had an article out talking about how traders"
+  },
+  {
+   "start": 703.91,
+   "end": 709.23,
+   "speaker": null,
+   "text": "are now ditching these pot shops and much prefer to set up their own,"
+  },
+  {
+   "start": 709.77,
+   "end": 711.83,
+   "speaker": null,
+   "text": "go their own way instead."
+  },
+  {
+   "start": 711.83,
+   "end": 717.43,
+   "speaker": null,
+   "text": "and they have numbers for 23, 24 and 25"
+  },
+  {
+   "start": 717.43,
+   "end": 721.21,
+   "speaker": null,
+   "text": "and in 23 according to their numbers"
+  },
+  {
+   "start": 721.21,
+   "end": 724.15,
+   "speaker": null,
+   "text": "or the numbers quoted in the article"
+  },
+  {
+   "start": 724.15,
+   "end": 728.51,
+   "speaker": null,
+   "text": "9% of people would set up their own"
+  },
+  {
+   "start": 728.51,
+   "end": 729.77,
+   "speaker": null,
+   "text": "would leave and set up their own"
+  },
+  {
+   "start": 729.77,
+   "end": 731.57,
+   "speaker": null,
+   "text": "in 24 it's 12%"
+  },
+  {
+   "start": 731.57,
+   "end": 733.93,
+   "speaker": null,
+   "text": "and in 25 it was 17%"
+  },
+  {
+   "start": 733.93,
+   "end": 738.37,
+   "speaker": null,
+   "text": "so kind of an interesting little take on that"
+  },
+  {
+   "start": 738.37,
+   "end": 741.33,
+   "speaker": null,
+   "text": "and also I think they have some numbers"
+  },
+  {
+   "start": 741.33,
+   "end": 742.67,
+   "speaker": null,
+   "text": "actually from Goldman Sachs."
+  },
+  {
+   "start": 742.75,
+   "end": 744.27,
+   "speaker": null,
+   "text": "I can see the source here is Goldman Sachs."
+  },
+  {
+   "start": 744.35,
+   "end": 746.75,
+   "speaker": null,
+   "text": "It must be really, really good, reliable data."
+  },
+  {
+   "start": 747.21,
+   "end": 748.47,
+   "speaker": null,
+   "text": "Nick, I'm sure you would agree"
+  },
+  {
+   "start": 748.47,
+   "end": 755.37,
+   "speaker": null,
+   "text": "that fewer investors are actually looking to invest"
+  },
+  {
+   "start": 755.37,
+   "end": 757.89,
+   "speaker": null,
+   "text": "in the space compared to before,"
+  },
+  {
+   "start": 758.09,
+   "end": 761.79,
+   "speaker": null,
+   "text": "and a few more expecting to actually decrease the allocation"
+  },
+  {
+   "start": 761.79,
+   "end": 764.37,
+   "speaker": null,
+   "text": "to some of these type of strategies."
+  },
+  {
+   "start": 764.79,
+   "end": 767.23,
+   "speaker": null,
+   "text": "So just a little fun observation."
+  },
+  {
+   "start": 767.23,
+   "end": 776.59,
+   "speaker": null,
+   "text": "The other thing that hit my sort of inbox was just obviously the latest FOMC meeting and the comments."
+  },
+  {
+   "start": 777.59,
+   "end": 786.79,
+   "speaker": null,
+   "text": "It was interesting that Fed Chair Powell kind of does not really think we're in a snagflationary environment just yet."
+  },
+  {
+   "start": 787.43,
+   "end": 795.29,
+   "speaker": null,
+   "text": "I think he made the distinction that when the term was invented or coined back in the 1970s,"
+  },
+  {
+   "start": 795.29,
+   "end": 796.51,
+   "speaker": null,
+   "text": "the difference was really that"
+  },
+  {
+   "start": 796.51,
+   "end": 798.63,
+   "speaker": null,
+   "text": "we also had very high unemployment."
+  },
+  {
+   "start": 799.65,
+   "end": 801.19,
+   "speaker": null,
+   "text": "And I think for him,"
+  },
+  {
+   "start": 801.25,
+   "end": 802.25,
+   "speaker": null,
+   "text": "maybe that plays a role"
+  },
+  {
+   "start": 802.25,
+   "end": 804.89,
+   "speaker": null,
+   "text": "that we're not quite in the same scenario."
+  },
+  {
+   "start": 805.71,
+   "end": 809.17,
+   "speaker": null,
+   "text": "But at least they're talking about"
+  },
+  {
+   "start": 809.17,
+   "end": 810.33,
+   "speaker": null,
+   "text": "the word stagflation,"
+  },
+  {
+   "start": 810.45,
+   "end": 812.61,
+   "speaker": null,
+   "text": "even from central bank's point of view."
+  },
+  {
+   "start": 813.87,
+   "end": 815.91,
+   "speaker": null,
+   "text": "So, and you know, on that note,"
+  },
+  {
+   "start": 816.03,
+   "end": 818.35,
+   "speaker": null,
+   "text": "I mean, interest rates have been moving higher"
+  },
+  {
+   "start": 818.35,
+   "end": 820.31,
+   "speaker": null,
+   "text": "in the last few days,"
+  },
+  {
+   "start": 820.35,
+   "end": 821.15,
+   "speaker": null,
+   "text": "in the last few weeks."
+  },
+  {
+   "start": 822.17,
+   "end": 824.63,
+   "speaker": null,
+   "text": "And maybe some of the things"
+  },
+  {
+   "start": 824.63,
+   "end": 825.89,
+   "speaker": null,
+   "text": "we've talked about on the podcast,"
+  },
+  {
+   "start": 826.01,
+   "end": 830.29,
+   "speaker": null,
+   "text": "not least people like Jim and others"
+  },
+  {
+   "start": 830.29,
+   "end": 834.53,
+   "speaker": null,
+   "text": "in terms of perhaps the wishes of the White House"
+  },
+  {
+   "start": 834.53,
+   "end": 835.69,
+   "speaker": null,
+   "text": "in terms of low interest rate"
+  },
+  {
+   "start": 835.69,
+   "end": 836.63,
+   "speaker": null,
+   "text": "is not what we're going to see."
+  },
+  {
+   "start": 836.71,
+   "end": 838.15,
+   "speaker": null,
+   "text": "We're going to end up seeing the opposite"
+  },
+  {
+   "start": 838.15,
+   "end": 842.37,
+   "speaker": null,
+   "text": "that may well play out that way."
+  },
+  {
+   "start": 843.11,
+   "end": 844.03,
+   "speaker": null,
+   "text": "I mean, I would not disagree."
+  },
+  {
+   "start": 844.71,
+   "end": 846.61,
+   "speaker": null,
+   "text": "Some of the discussions we're having at the moment"
+  },
+  {
+   "start": 846.61,
+   "end": 848.29,
+   "speaker": null,
+   "text": "and I personally have to have"
+  },
+  {
+   "start": 848.29,
+   "end": 852.15,
+   "speaker": null,
+   "text": "with our colleagues in the research"
+  },
+  {
+   "start": 852.15,
+   "end": 854.87,
+   "speaker": null,
+   "text": "as well as with investors."
+  },
+  {
+   "start": 856.17,
+   "end": 859.47,
+   "speaker": null,
+   "text": "The year, as we said 10 minutes ago when we started,"
+  },
+  {
+   "start": 860.07,
+   "end": 865.31,
+   "speaker": null,
+   "text": "was very, I guess, bullish in the sentiment."
+  },
+  {
+   "start": 866.11,
+   "end": 868.15,
+   "speaker": null,
+   "text": "And it's now kind of turning around."
+  },
+  {
+   "start": 869.05,
+   "end": 872.79,
+   "speaker": null,
+   "text": "I don't think it's yet in a place whereby we feel"
+  },
+  {
+   "start": 872.79,
+   "end": 876.85,
+   "speaker": null,
+   "text": "that kind of a down market or an aggressive down market is coming."
+  },
+  {
+   "start": 876.85,
+   "end": 881.63,
+   "speaker": null,
+   "text": "But to your point, I think memories of 2022 are coming back."
+  },
+  {
+   "start": 882.15,
+   "end": 885.35,
+   "speaker": null,
+   "text": "I think the discussion around trend following is here."
+  },
+  {
+   "start": 885.59,
+   "end": 890.29,
+   "speaker": null,
+   "text": "The discussion, you just said it, about volatility in the interest rate market,"
+  },
+  {
+   "start": 890.45,
+   "end": 891.81,
+   "speaker": null,
+   "text": "inflation volatility is back."
+  },
+  {
+   "start": 892.59,
+   "end": 897.41,
+   "speaker": null,
+   "text": "The question as to how central banks will act or react to the current situation is here."
+  },
+  {
+   "start": 897.83,
+   "end": 902.23,
+   "speaker": null,
+   "text": "Obviously, some of that is quite mechanical with the oil moves that feed into, I guess,"
+  },
+  {
+   "start": 902.33,
+   "end": 903.43,
+   "speaker": null,
+   "text": "now costs of inflation."
+  },
+  {
+   "start": 904.57,
+   "end": 910.95,
+   "speaker": null,
+   "text": "I guess the bigger question, certainly I don't have an answer for, is how much of an escalation we see"
+  },
+  {
+   "start": 910.95,
+   "end": 915.95,
+   "speaker": null,
+   "text": "and how much of that oil shock is permanent or about to be subdued."
+  },
+  {
+   "start": 916.95,
+   "end": 920.95,
+   "speaker": null,
+   "text": "Historically, those events took some time before they die out."
+  },
+  {
+   "start": 920.95,
+   "end": 921.95,
+   "speaker": null,
+   "text": "Eventually they do."
+  },
+  {
+   "start": 921.95,
+   "end": 924.95,
+   "speaker": null,
+   "text": "But I think that's the biggest kind of question mark at the moment."
+  },
+  {
+   "start": 924.95,
+   "end": 927.95,
+   "speaker": null,
+   "text": "But to conclude, I think the stagflation,"
+  },
+  {
+   "start": 927.95,
+   "end": 933.95,
+   "speaker": null,
+   "text": "maybe the stagflation risk is probably elevated vis-à-vis two months ago."
+  },
+  {
+   "start": 933.95,
+   "end": 938.95,
+   "speaker": null,
+   "text": "You know what, there was also, and obviously I'm not trying to make any forecast"
+  },
+  {
+   "start": 938.95,
+   "end": 940.97,
+   "speaker": null,
+   "text": "forecast or political statement or any"
+  },
+  {
+   "start": 940.97,
+   "end": 942.45,
+   "speaker": null,
+   "text": "other kind of statement, but just an"
+  },
+  {
+   "start": 942.45,
+   "end": 942.71,
+   "speaker": null,
+   "text": "observation."
+  },
+  {
+   "start": 944.23,
+   "end": 946.33,
+   "speaker": null,
+   "text": "Both becoming very neutral here."
+  },
+  {
+   "start": 946.83,
+   "end": 948.83,
+   "speaker": null,
+   "text": "But at least as a Swiss person, I am"
+  },
+  {
+   "start": 948.83,
+   "end": 950.83,
+   "speaker": null,
+   "text": "generally quite neutral, as people would"
+  },
+  {
+   "start": 950.83,
+   "end": 953.13,
+   "speaker": null,
+   "text": "know. But anyways, joking aside,"
+  },
+  {
+   "start": 953.75,
+   "end": 954.83,
+   "speaker": null,
+   "text": "you know, there's one thing I thought"
+  },
+  {
+   "start": 954.83,
+   "end": 956.79,
+   "speaker": null,
+   "text": "about. We talk about, oh yeah, but they can"
+  },
+  {
+   "start": 956.79,
+   "end": 958.73,
+   "speaker": null,
+   "text": "just, you know, the war can"
+  },
+  {
+   "start": 958.73,
+   "end": 960.51,
+   "speaker": null,
+   "text": "stop any moment"
+  },
+  {
+   "start": 960.51,
+   "end": 962.75,
+   "speaker": null,
+   "text": "and things will go back"
+  },
+  {
+   "start": 962.75,
+   "end": 964.83,
+   "speaker": null,
+   "text": "to normal. But I was thinking"
+  },
+  {
+   "start": 964.83,
+   "end": 965.49,
+   "speaker": null,
+   "text": "about this."
+  },
+  {
+   "start": 966.61,
+   "end": 968.71,
+   "speaker": null,
+   "text": "People who, if you think"
+  },
+  {
+   "start": 968.71,
+   "end": 974.27,
+   "speaker": null,
+   "text": "about the Gulf states. Yes, a lot of them is, you know, oil is so important. But in the last"
+  },
+  {
+   "start": 974.27,
+   "end": 978.17,
+   "speaker": null,
+   "text": "two or three decades, what has also become super important to them is tourism."
+  },
+  {
+   "start": 979.37,
+   "end": 987.81,
+   "speaker": null,
+   "text": "And I just wonder, I mean, are you likely to say, to suggest another holiday in some of those"
+  },
+  {
+   "start": 987.81,
+   "end": 995.57,
+   "speaker": null,
+   "text": "countries, even if the war stops? I don't know. So I just think that these after effects in terms"
+  },
+  {
+   "start": 995.57,
+   "end": 999.71,
+   "speaker": null,
+   "text": "of, you know, activity, growth, whatever,"
+  },
+  {
+   "start": 1000.17,
+   "end": 1002.45,
+   "speaker": null,
+   "text": "could be much more impactful."
+  },
+  {
+   "start": 1003.39,
+   "end": 1006.35,
+   "speaker": null,
+   "text": "And that these, because we know memories are long, right?"
+  },
+  {
+   "start": 1006.39,
+   "end": 1008.73,
+   "speaker": null,
+   "text": "If you just, if you've just been, you know,"
+  },
+  {
+   "start": 1008.75,
+   "end": 1010.89,
+   "speaker": null,
+   "text": "in an area where there's actually real conflict"
+  },
+  {
+   "start": 1010.89,
+   "end": 1012.45,
+   "speaker": null,
+   "text": "and bombs are falling and whatever,"
+  },
+  {
+   "start": 1013.37,
+   "end": 1015.03,
+   "speaker": null,
+   "text": "you're not likely to suggest that"
+  },
+  {
+   "start": 1015.03,
+   "end": 1017.35,
+   "speaker": null,
+   "text": "as your next destination for your family holiday,"
+  },
+  {
+   "start": 1017.45,
+   "end": 1018.01,
+   "speaker": null,
+   "text": "I would have thought."
+  },
+  {
+   "start": 1018.17,
+   "end": 1020.43,
+   "speaker": null,
+   "text": "So it'll be very interesting to see"
+  },
+  {
+   "start": 1020.43,
+   "end": 1023.01,
+   "speaker": null,
+   "text": "what the real fallout is, in my opinion,"
+  },
+  {
+   "start": 1023.01,
+   "end": 1025.31,
+   "speaker": null,
+   "text": "other than just higher oil prices at the moment."
+  },
+  {
+   "start": 1025.57,
+   "end": 1033.38,
+   "speaker": null,
+   "text": "Anyways, let's jump over to the trend-following update that we always do."
+  },
+  {
+   "start": 1034.06,
+   "end": 1039.18,
+   "speaker": null,
+   "text": "So, I mean, so far March, not surprising, has been a month of some corrections."
+  },
+  {
+   "start": 1039.4,
+   "end": 1043.68,
+   "speaker": null,
+   "text": "Nothing too dramatic, I think, but obviously things like equities"
+  },
+  {
+   "start": 1043.68,
+   "end": 1045.86,
+   "speaker": null,
+   "text": "where markets have been selling off bonds,"
+  },
+  {
+   "start": 1046.34,
+   "end": 1049.56,
+   "speaker": null,
+   "text": "markets have been selling off precious metals quite severely, actually,"
+  },
+  {
+   "start": 1050.02,
+   "end": 1055.26,
+   "speaker": null,
+   "text": "in some of the markets where maybe it's an easy way for people to raise cash"
+  },
+  {
+   "start": 1055.26,
+   "end": 1057.88,
+   "speaker": null,
+   "text": "and therefore they're selling those markets in particular."
+  },
+  {
+   "start": 1058.0,
+   "end": 1058.46,
+   "speaker": null,
+   "text": "I don't know."
+  },
+  {
+   "start": 1059.8,
+   "end": 1061.16,
+   "speaker": null,
+   "text": "But yeah, so we have some corrections."
+  },
+  {
+   "start": 1061.88,
+   "end": 1063.4,
+   "speaker": null,
+   "text": "This is, of course, completely normal,"
+  },
+  {
+   "start": 1063.68,
+   "end": 1066.84,
+   "speaker": null,
+   "text": "especially after a long run of eight consecutive months"
+  },
+  {
+   "start": 1066.84,
+   "end": 1070.1,
+   "speaker": null,
+   "text": "for the industry to deliver positive returns."
+  },
+  {
+   "start": 1070.38,
+   "end": 1073.38,
+   "speaker": null,
+   "text": "So this may come to an end this month, but it may not."
+  },
+  {
+   "start": 1073.52,
+   "end": 1074.04,
+   "speaker": null,
+   "text": "I mean, who knows?"
+  },
+  {
+   "start": 1074.1,
+   "end": 1075.2,
+   "speaker": null,
+   "text": "The month is still pretty long."
+  },
+  {
+   "start": 1075.58,
+   "end": 1077.84,
+   "speaker": null,
+   "text": "But is there anything that has stood out to you"
+  },
+  {
+   "start": 1077.84,
+   "end": 1082.42,
+   "speaker": null,
+   "text": "in the first few months from changes in positioning"
+  },
+  {
+   "start": 1082.42,
+   "end": 1087.58,
+   "speaker": null,
+   "text": "or performance-wise that sort of stands out to you?"
+  },
+  {
+   "start": 1088.82,
+   "end": 1093.82,
+   "speaker": null,
+   "text": "So I think what is very interesting from my perspective is,"
+  },
+  {
+   "start": 1094.6,
+   "end": 1097.62,
+   "speaker": null,
+   "text": "and that was more of a March effect rather than necessarily a year-to-date,"
+  },
+  {
+   "start": 1097.74,
+   "end": 1100.94,
+   "speaker": null,
+   "text": "but I guess you make the extrapolation, it can be like a year-to-date realization."
+  },
+  {
+   "start": 1101.82,
+   "end": 1103.56,
+   "speaker": null,
+   "text": "You know, what we're discussing back in December,"
+  },
+  {
+   "start": 1103.56,
+   "end": 1106.7,
+   "speaker": null,
+   "text": "pretty much I would say over the last couple of years,"
+  },
+  {
+   "start": 1106.7,
+   "end": 1111.94,
+   "speaker": null,
+   "text": "that kind of slower speeds would typically allow"
+  },
+  {
+   "start": 1111.94,
+   "end": 1113.66,
+   "speaker": null,
+   "text": "to navigate through V-shapes."
+  },
+  {
+   "start": 1114.02,
+   "end": 1116.58,
+   "speaker": null,
+   "text": "What we're seeing at the moment is almost like the flip side."
+  },
+  {
+   "start": 1117.12,
+   "end": 1119.36,
+   "speaker": null,
+   "text": "And perhaps because we're in the middle of the situation,"
+  },
+  {
+   "start": 1120.02,
+   "end": 1122.34,
+   "speaker": null,
+   "text": "but faster speeds at the moment"
+  },
+  {
+   "start": 1122.34,
+   "end": 1126.1,
+   "speaker": null,
+   "text": "are substantially outperforming slower speeds."
+  },
+  {
+   "start": 1126.98,
+   "end": 1131.78,
+   "speaker": null,
+   "text": "Like, for instance, if I look into some of our performance in March,"
+  },
+  {
+   "start": 1131.78,
+   "end": 1133.74,
+   "speaker": null,
+   "text": "it's close to being flat, frankly."
+  },
+  {
+   "start": 1133.74,
+   "end": 1137.04,
+   "speaker": null,
+   "text": "so it's not that it's been a negative performance"
+  },
+  {
+   "start": 1137.04,
+   "end": 1140.46,
+   "speaker": null,
+   "text": "and obviously commodities have been the big driver"
+  },
+  {
+   "start": 1140.46,
+   "end": 1141.52,
+   "speaker": null,
+   "text": "of performance here"
+  },
+  {
+   "start": 1141.52,
+   "end": 1146.9,
+   "speaker": null,
+   "text": "and to your point it's the oil complex"
+  },
+  {
+   "start": 1146.9,
+   "end": 1149.9,
+   "speaker": null,
+   "text": "so literally from heating oil, gas, oil brand"
+  },
+  {
+   "start": 1149.9,
+   "end": 1152.26,
+   "speaker": null,
+   "text": "this is really the spectrum of performance"
+  },
+  {
+   "start": 1152.26,
+   "end": 1154.38,
+   "speaker": null,
+   "text": "but you also get some"
+  },
+  {
+   "start": 1154.38,
+   "end": 1158.86,
+   "speaker": null,
+   "text": "positive return from some of the"
+  },
+  {
+   "start": 1158.86,
+   "end": 1161.98,
+   "speaker": null,
+   "text": "complex, specifically some sort of short positions"
+  },
+  {
+   "start": 1161.98,
+   "end": 1165.0,
+   "speaker": null,
+   "text": "that have delivered good performance month-to-date."
+  },
+  {
+   "start": 1165.1,
+   "end": 1167.44,
+   "speaker": null,
+   "text": "Obviously, equities have been the ones that have been hit."
+  },
+  {
+   "start": 1168.36,
+   "end": 1173.02,
+   "speaker": null,
+   "text": "But net-net, so far, the month is not just within statistical ranges."
+  },
+  {
+   "start": 1173.18,
+   "end": 1176.0,
+   "speaker": null,
+   "text": "It's almost like, I guess, a non-event, frankly,"
+  },
+  {
+   "start": 1176.18,
+   "end": 1177.68,
+   "speaker": null,
+   "text": "from a trend-following standpoint, right?"
+  },
+  {
+   "start": 1178.62,
+   "end": 1181.84,
+   "speaker": null,
+   "text": "So, I mean, to your earlier point, the 4%, fine."
+  },
+  {
+   "start": 1182.04,
+   "end": 1184.7,
+   "speaker": null,
+   "text": "I mean, we've seen 4% up and 4% down."
+  },
+  {
+   "start": 1184.7,
+   "end": 1187.88,
+   "speaker": null,
+   "text": "I mean, I would not get any concerns in this regard."
+  },
+  {
+   "start": 1188.62,
+   "end": 1191.58,
+   "speaker": null,
+   "text": "So that is maybe the one point I would kind of flag here,"
+  },
+  {
+   "start": 1191.58,
+   "end": 1195.66,
+   "speaker": null,
+   "text": "that I've seen a dispersion in the speed complex"
+  },
+  {
+   "start": 1195.66,
+   "end": 1197.7,
+   "speaker": null,
+   "text": "that is almost metering,"
+  },
+  {
+   "start": 1198.32,
+   "end": 1200.08,
+   "speaker": null,
+   "text": "but antithetically what we saw last year."
+  },
+  {
+   "start": 1200.08,
+   "end": 1201.98,
+   "speaker": null,
+   "text": "So let me ask you just to put some context on that"
+  },
+  {
+   "start": 1201.98,
+   "end": 1204.42,
+   "speaker": null,
+   "text": "when you say it's been the commodities."
+  },
+  {
+   "start": 1204.68,
+   "end": 1207.18,
+   "speaker": null,
+   "text": "In a typical QIS portfolio,"
+  },
+  {
+   "start": 1207.8,
+   "end": 1209.92,
+   "speaker": null,
+   "text": "what would you say the split is"
+  },
+  {
+   "start": 1209.92,
+   "end": 1212.26,
+   "speaker": null,
+   "text": "between commodities and financial markets?"
+  },
+  {
+   "start": 1212.58,
+   "end": 1215.38,
+   "speaker": null,
+   "text": "What would typically be what you would expect?"
+  },
+  {
+   "start": 1215.86,
+   "end": 1217.14,
+   "speaker": null,
+   "text": "Because obviously if you have,"
+  },
+  {
+   "start": 1217.66,
+   "end": 1218.66,
+   "speaker": null,
+   "text": "like we do at Don,"
+  },
+  {
+   "start": 1218.66,
+   "end": 1220.46,
+   "speaker": null,
+   "text": "we have a higher weight to commodities,"
+  },
+  {
+   "start": 1220.46,
+   "end": 1226.14,
+   "speaker": null,
+   "text": "which we like, but not everybody likes to have that, of course."
+  },
+  {
+   "start": 1226.14,
+   "end": 1229.28,
+   "speaker": null,
+   "text": "So what would you say is your sweet spot"
+  },
+  {
+   "start": 1229.28,
+   "end": 1233.62,
+   "speaker": null,
+   "text": "in terms of allocation between those two types of markets?"
+  },
+  {
+   "start": 1234.26,
+   "end": 1237.34,
+   "speaker": null,
+   "text": "If I ask one clarification, you say you have a higher allocation."
+  },
+  {
+   "start": 1237.6,
+   "end": 1238.1,
+   "speaker": null,
+   "text": "Is that a risk allocation?"
+  },
+  {
+   "start": 1238.1,
+   "end": 1240.44,
+   "speaker": null,
+   "text": "No, I mean just a number of markets in the portfolio"
+  },
+  {
+   "start": 1240.44,
+   "end": 1242.76,
+   "speaker": null,
+   "text": "because the risk allocation is obviously dynamic, right?"
+  },
+  {
+   "start": 1242.8,
+   "end": 1245.52,
+   "speaker": null,
+   "text": "So we obviously don't know what that's going to be."
+  },
+  {
+   "start": 1245.62,
+   "end": 1247.86,
+   "speaker": null,
+   "text": "I'm just thinking if you put together a portfolio"
+  },
+  {
+   "start": 1247.86,
+   "end": 1250.6,
+   "speaker": null,
+   "text": "of say 60 markets"
+  },
+  {
+   "start": 1250.6,
+   "end": 1251.28,
+   "speaker": null,
+   "text": "or however"
+  },
+  {
+   "start": 1251.28,
+   "end": 1252.38,
+   "speaker": null,
+   "text": "I don't even know"
+  },
+  {
+   "start": 1252.38,
+   "end": 1253.12,
+   "speaker": null,
+   "text": "how many markets"
+  },
+  {
+   "start": 1253.12,
+   "end": 1254.14,
+   "speaker": null,
+   "text": "would be typical"
+  },
+  {
+   "start": 1254.14,
+   "end": 1254.84,
+   "speaker": null,
+   "text": "in a QIS"
+  },
+  {
+   "start": 1254.84,
+   "end": 1256.3,
+   "speaker": null,
+   "text": "how many of those markets"
+  },
+  {
+   "start": 1256.3,
+   "end": 1257.06,
+   "speaker": null,
+   "text": "would be commodities"
+  },
+  {
+   "start": 1257.06,
+   "end": 1258.48,
+   "speaker": null,
+   "text": "as a percentage"
+  },
+  {
+   "start": 1258.48,
+   "end": 1260.58,
+   "speaker": null,
+   "text": "I would say"
+  },
+  {
+   "start": 1260.58,
+   "end": 1261.04,
+   "speaker": null,
+   "text": "from the"
+  },
+  {
+   "start": 1261.04,
+   "end": 1262.76,
+   "speaker": null,
+   "text": "from implementations"
+  },
+  {
+   "start": 1262.76,
+   "end": 1263.82,
+   "speaker": null,
+   "text": "with a core universe"
+  },
+  {
+   "start": 1263.82,
+   "end": 1264.6,
+   "speaker": null,
+   "text": "that can have"
+  },
+  {
+   "start": 1264.6,
+   "end": 1265.58,
+   "speaker": null,
+   "text": "maybe 10 commodities"
+  },
+  {
+   "start": 1265.58,
+   "end": 1266.7,
+   "speaker": null,
+   "text": "out of a universe"
+  },
+  {
+   "start": 1266.7,
+   "end": 1267.34,
+   "speaker": null,
+   "text": "of like 2025"
+  },
+  {
+   "start": 1267.34,
+   "end": 1269.1,
+   "speaker": null,
+   "text": "to a much broader"
+  },
+  {
+   "start": 1269.1,
+   "end": 1270.9,
+   "speaker": null,
+   "text": "you can have up to"
+  },
+  {
+   "start": 1270.9,
+   "end": 1271.96,
+   "speaker": null,
+   "text": "maybe even 40 markets"
+  },
+  {
+   "start": 1271.96,
+   "end": 1272.6,
+   "speaker": null,
+   "text": "and commodities"
+  },
+  {
+   "start": 1272.6,
+   "end": 1273.84,
+   "speaker": null,
+   "text": "but"
+  },
+  {
+   "start": 1273.84,
+   "end": 1274.98,
+   "speaker": null,
+   "text": "I mean"
+  },
+  {
+   "start": 1274.98,
+   "end": 1275.98,
+   "speaker": null,
+   "text": "if I were to make a guess"
+  },
+  {
+   "start": 1275.98,
+   "end": 1276.94,
+   "speaker": null,
+   "text": "and that's just a guess"
+  },
+  {
+   "start": 1276.94,
+   "end": 1277.6,
+   "speaker": null,
+   "text": "about the industry"
+  },
+  {
+   "start": 1277.6,
+   "end": 1281.84,
+   "speaker": null,
+   "text": "i would imagine something like a become universe maybe tilted more towards the liquid market so"
+  },
+  {
+   "start": 1281.84,
+   "end": 1290.24,
+   "speaker": null,
+   "text": "close 15 to 20 is a reasonable number but risk wise my uh and again that's more my hunch would"
+  },
+  {
+   "start": 1290.24,
+   "end": 1295.92,
+   "speaker": null,
+   "text": "be that uh people allocate a quarter of the risk you know vis-a-vis equities and rates and and"
+  },
+  {
+   "start": 1295.92,
+   "end": 1301.76,
+   "speaker": null,
+   "text": "currencies um there is an argument to be had that commodities are much more diversifying as an"
+  },
+  {
+   "start": 1301.76,
+   "end": 1307.36,
+   "speaker": null,
+   "text": "ecosystem specifically if you have like a broader universe and therefore there is a reason to have"
+  },
+  {
+   "start": 1307.36,
+   "end": 1314.88,
+   "speaker": null,
+   "text": "maybe even a higher risk budget to reflect that the tagging of that universe being commodities"
+  },
+  {
+   "start": 1314.88,
+   "end": 1319.84,
+   "speaker": null,
+   "text": "is not as similar as the tagging of equities being equities, because in equities, the commonality"
+  },
+  {
+   "start": 1319.84,
+   "end": 1325.64,
+   "speaker": null,
+   "text": "and the homogeneity is significantly higher. So the clustering we do in commodities is more of"
+  },
+  {
+   "start": 1325.64,
+   "end": 1331.58,
+   "speaker": null,
+   "text": "a tagging exercise. And I know that some of the CPAs would think of commodities as kind of energy"
+  },
+  {
+   "start": 1331.58,
+   "end": 1338.06,
+   "speaker": null,
+   "text": "and metals and ags with each one of them being in an asset class in isolation so in other words"
+  },
+  {
+   "start": 1338.06,
+   "end": 1343.1,
+   "speaker": null,
+   "text": "instead of having four asset classes you have seven but three of them span the universe of"
+  },
+  {
+   "start": 1343.1,
+   "end": 1349.18,
+   "speaker": null,
+   "text": "commodities whereas the correlation between those classes remains as low as it is between let's say"
+  },
+  {
+   "start": 1349.18,
+   "end": 1356.22,
+   "speaker": null,
+   "text": "equities and currencies or you know bonds and ags and so on and so forth so i think it's a significant"
+  },
+  {
+   "start": 1356.22,
+   "end": 1358.68,
+   "speaker": null,
+   "text": "philosophical divergence"
+  },
+  {
+   "start": 1358.68,
+   "end": 1360.86,
+   "speaker": null,
+   "text": "between models that is not"
+  },
+  {
+   "start": 1360.86,
+   "end": 1362.18,
+   "speaker": null,
+   "text": "heavily typically discussed."
+  },
+  {
+   "start": 1362.7,
+   "end": 1364.42,
+   "speaker": null,
+   "text": "I think we speak about the speed"
+  },
+  {
+   "start": 1364.42,
+   "end": 1366.16,
+   "speaker": null,
+   "text": "and risk management and"
+  },
+  {
+   "start": 1366.16,
+   "end": 1368.58,
+   "speaker": null,
+   "text": "correlation structure. I don't think we"
+  },
+  {
+   "start": 1368.58,
+   "end": 1370.26,
+   "speaker": null,
+   "text": "speak too often as to how"
+  },
+  {
+   "start": 1370.26,
+   "end": 1372.88,
+   "speaker": null,
+   "text": "many or in what context"
+  },
+  {
+   "start": 1372.88,
+   "end": 1374.62,
+   "speaker": null,
+   "text": "commodities are part of a trend"
+  },
+  {
+   "start": 1374.62,
+   "end": 1376.4,
+   "speaker": null,
+   "text": "following portfolio and it can have a significant"
+  },
+  {
+   "start": 1376.4,
+   "end": 1378.66,
+   "speaker": null,
+   "text": "effect and specifically over the last"
+  },
+  {
+   "start": 1378.66,
+   "end": 1380.14,
+   "speaker": null,
+   "text": "eight months to your point it was"
+  },
+  {
+   "start": 1380.14,
+   "end": 1382.66,
+   "speaker": null,
+   "text": "a very strong precious"
+  },
+  {
+   "start": 1382.66,
+   "end": 1384.26,
+   "speaker": null,
+   "text": "metals rally and now oil rally."
+  },
+  {
+   "start": 1384.62,
+   "end": 1386.94,
+   "speaker": null,
+   "text": "So it's been a big driver."
+  },
+  {
+   "start": 1386.94,
+   "end": 1390.5,
+   "speaker": null,
+   "text": "And actually, I would say probably ever since 2023,"
+  },
+  {
+   "start": 1390.82,
+   "end": 1394.56,
+   "speaker": null,
+   "text": "when Coco started sort of making noises in the portfolio"
+  },
+  {
+   "start": 1394.56,
+   "end": 1397.74,
+   "speaker": null,
+   "text": "and then came coffee and live cattle and all that stuff."
+  },
+  {
+   "start": 1397.88,
+   "end": 1400.7,
+   "speaker": null,
+   "text": "So it's been an interesting period for sure."
+  },
+  {
+   "start": 1401.46,
+   "end": 1405.1,
+   "speaker": null,
+   "text": "We may touch on this a little bit because we will review a paper"
+  },
+  {
+   "start": 1405.1,
+   "end": 1408.46,
+   "speaker": null,
+   "text": "that talks about sort of the importance of market universe for sure."
+  },
+  {
+   "start": 1408.62,
+   "end": 1410.48,
+   "speaker": null,
+   "text": "So we'll probably touch on that."
+  },
+  {
+   "start": 1410.48,
+   "end": 1426.68,
+   "speaker": null,
+   "text": "So from my perspective, my trend barometer finished at 45 last night, so that's kind of neutral. So obviously not really showing any signs of stress, even though performance is probably down a little bit so far this month."
+  },
+  {
+   "start": 1427.68,
+   "end": 1433.98,
+   "speaker": null,
+   "text": "Nothing major in terms of changes, as I can tell, exposure-wise just yet."
+  },
+  {
+   "start": 1434.8,
+   "end": 1442.76,
+   "speaker": null,
+   "text": "So no real changes of sector exposure, perhaps maybe fixed income being one where we may see some changes soon"
+  },
+  {
+   "start": 1442.76,
+   "end": 1449.32,
+   "speaker": null,
+   "text": "or have seen some markets going from long to short or some more markets for sure."
+  },
+  {
+   "start": 1449.8,
+   "end": 1456.14,
+   "speaker": null,
+   "text": "But anyways, performance-wise, as of Tuesday this week, yesterday I should say was probably a negative day for sure"
+  },
+  {
+   "start": 1456.14,
+   "end": 1457.76,
+   "speaker": null,
+   "text": "for the industry, I'm pretty sure of that."
+  },
+  {
+   "start": 1458.12,
+   "end": 1460.0,
+   "speaker": null,
+   "text": "But before that, on Tuesday,"
+  },
+  {
+   "start": 1460.56,
+   "end": 1461.74,
+   "speaker": null,
+   "text": "the BTOP50 index,"
+  },
+  {
+   "start": 1462.94,
+   "end": 1467.26,
+   "speaker": null,
+   "text": "sorry, the SGCTA index was down 1.38% for the month,"
+  },
+  {
+   "start": 1467.64,
+   "end": 1470.6,
+   "speaker": null,
+   "text": "up 6.82% so far this year."
+  },
+  {
+   "start": 1471.4,
+   "end": 1473.86,
+   "speaker": null,
+   "text": "Stock chain trend down 1.77% for the month,"
+  },
+  {
+   "start": 1473.96,
+   "end": 1475.86,
+   "speaker": null,
+   "text": "up 6.87% for the year."
+  },
+  {
+   "start": 1476.34,
+   "end": 1478.84,
+   "speaker": null,
+   "text": "And the short-term traders index, as you suggested,"
+  },
+  {
+   "start": 1479.38,
+   "end": 1482.5,
+   "speaker": null,
+   "text": "down just a little bit, quarter of a percent,"
+  },
+  {
+   "start": 1483.7,
+   "end": 1485.68,
+   "speaker": null,
+   "text": "not quite keeping up for the year,"
+  },
+  {
+   "start": 1485.68,
+   "end": 1488.92,
+   "speaker": null,
+   "text": "up 3.55%, but still doing better in March."
+  },
+  {
+   "start": 1489.56,
+   "end": 1492.34,
+   "speaker": null,
+   "text": "MSCI World, on the other hand, having a tougher time,"
+  },
+  {
+   "start": 1492.64,
+   "end": 1499.0,
+   "speaker": null,
+   "text": "down 4.64% so far this month, down now for the year, 1.34%."
+  },
+  {
+   "start": 1499.0,
+   "end": 1504.22,
+   "speaker": null,
+   "text": "The US Aggregate Bond Index, also no diversification benefit there,"
+  },
+  {
+   "start": 1504.22,
+   "end": 1509.0,
+   "speaker": null,
+   "text": "down 1.5% in March, up 17 basis points, though, for the year."
+  },
+  {
+   "start": 1509.4,
+   "end": 1514.08,
+   "speaker": null,
+   "text": "And the S&P 500 total return down 3.61% as of last night,"
+  },
+  {
+   "start": 1514.08,
+   "end": 1528.08,
+   "speaker": null,
+   "text": "up almost 3%, sorry, down almost 3%, I should say, so far this year. Before we jump into the"
+  },
+  {
+   "start": 1528.08,
+   "end": 1534.18,
+   "speaker": null,
+   "text": "topics, we have a couple of questions from Tim that we're going to deal with. But before I"
+  },
+  {
+   "start": 1534.18,
+   "end": 1539.14,
+   "speaker": null,
+   "text": "do that, I just want to mention to everyone that if they haven't been on the website recently,"
+  },
+  {
+   "start": 1539.68,
+   "end": 1543.42,
+   "speaker": null,
+   "text": "there is a new version of what we call the Top Traders Ultimate Guide."
+  },
+  {
+   "start": 1543.42,
+   "end": 1547.46,
+   "speaker": null,
+   "text": "and that's essentially a guide to about 600 books now"
+  },
+  {
+   "start": 1547.46,
+   "end": 1550.1,
+   "speaker": null,
+   "text": "and hopefully there will be some of those"
+  },
+  {
+   "start": 1550.1,
+   "end": 1552.04,
+   "speaker": null,
+   "text": "that will be inspirational"
+  },
+  {
+   "start": 1552.04,
+   "end": 1555.7,
+   "speaker": null,
+   "text": "and we put it all together in one resource."
+  },
+  {
+   "start": 1555.9,
+   "end": 1559.56,
+   "speaker": null,
+   "text": "So you can go to toptradersonplot.com forward slash ultimate"
+  },
+  {
+   "start": 1559.56,
+   "end": 1562.72,
+   "speaker": null,
+   "text": "and then you can get the guide for free."
+  },
+  {
+   "start": 1563.3,
+   "end": 1568.02,
+   "speaker": null,
+   "text": "Anyways, Tim who has been following the podcast for a long time"
+  },
+  {
+   "start": 1568.02,
+   "end": 1573.18,
+   "speaker": null,
+   "text": "and is very kind to share and like our content"
+  },
+  {
+   "start": 1573.18,
+   "end": 1576.86,
+   "speaker": null,
+   "text": "on social media, sent a couple of questions in."
+  },
+  {
+   "start": 1577.62,
+   "end": 1579.8,
+   "speaker": null,
+   "text": "And I think it's quite an interesting question."
+  },
+  {
+   "start": 1580.22,
+   "end": 1580.84,
+   "speaker": null,
+   "text": "So he writes,"
+  },
+  {
+   "start": 1580.92,
+   "end": 1583.12,
+   "speaker": null,
+   "text": "the options markets have experienced incredible growth"
+  },
+  {
+   "start": 1583.12,
+   "end": 1585.14,
+   "speaker": null,
+   "text": "in recent years, especially post-COVID"
+  },
+  {
+   "start": 1585.14,
+   "end": 1589.28,
+   "speaker": null,
+   "text": "and the widespread of use of zero-day options."
+  },
+  {
+   "start": 1590.48,
+   "end": 1594.2,
+   "speaker": null,
+   "text": "Trend followers mostly only use futures price data"
+  },
+  {
+   "start": 1594.2,
+   "end": 1596.66,
+   "speaker": null,
+   "text": "as their inputs to their models."
+  },
+  {
+   "start": 1597.28,
+   "end": 1599.86,
+   "speaker": null,
+   "text": "Have we reached a point or will we reach a point"
+  },
+  {
+   "start": 1599.86,
+   "end": 1601.66,
+   "speaker": null,
+   "text": "in the near future where trend followers"
+  },
+  {
+   "start": 1601.66,
+   "end": 1604.68,
+   "speaker": null,
+   "text": "should be looking more closely at the option markets"
+  },
+  {
+   "start": 1604.68,
+   "end": 1607.12,
+   "speaker": null,
+   "text": "and the information within those."
+  },
+  {
+   "start": 1607.7,
+   "end": 1609.62,
+   "speaker": null,
+   "text": "And then he says, as a follow-up question,"
+  },
+  {
+   "start": 1609.72,
+   "end": 1612.06,
+   "speaker": null,
+   "text": "do you think that by ignoring option data,"
+  },
+  {
+   "start": 1612.18,
+   "end": 1614.14,
+   "speaker": null,
+   "text": "the performance of existing trend-following models"
+  },
+  {
+   "start": 1614.14,
+   "end": 1615.18,
+   "speaker": null,
+   "text": "could deteriorate,"
+  },
+  {
+   "start": 1615.64,
+   "end": 1618.1,
+   "speaker": null,
+   "text": "or that incorporating options information"
+  },
+  {
+   "start": 1618.1,
+   "end": 1622.14,
+   "speaker": null,
+   "text": "would produce improvements on existing models?"
+  },
+  {
+   "start": 1622.76,
+   "end": 1625.52,
+   "speaker": null,
+   "text": "So who better to ask than you, Nick?"
+  },
+  {
+   "start": 1627.32,
+   "end": 1627.8,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 1628.24,
+   "end": 1629.26,
+   "speaker": null,
+   "text": "I would need a gem on this one,"
+  },
+  {
+   "start": 1629.44,
+   "end": 1630.78,
+   "speaker": null,
+   "text": "but I'll give it a go."
+  },
+  {
+   "start": 1630.78,
+   "end": 1631.76,
+   "speaker": null,
+   "text": "I'll give it a go. I'll give it a go."
+  },
+  {
+   "start": 1631.76,
+   "end": 1642.34,
+   "speaker": null,
+   "text": "I mean, the observation that options markets have become, to a good extent, dominated by the zero DTs is not just something that we read in the news."
+  },
+  {
+   "start": 1642.5,
+   "end": 1646.96,
+   "speaker": null,
+   "text": "You look into the hard data in anticipation, obviously, of the discussion."
+  },
+  {
+   "start": 1647.1,
+   "end": 1648.44,
+   "speaker": null,
+   "text": "I kind of pulled up some numbers."
+  },
+  {
+   "start": 1648.44,
+   "end": 1661.5,
+   "speaker": null,
+   "text": "So currently the volume in S&P options, 60% of it is zero DTs and 40 is anything from daily up to, you know, longer term tenors."
+  },
+  {
+   "start": 1662.04,
+   "end": 1666.1,
+   "speaker": null,
+   "text": "And in that zero DT complex, more than half is digital participation."
+  },
+  {
+   "start": 1667.0,
+   "end": 1674.94,
+   "speaker": null,
+   "text": "So we can make the argument that it's a place that, you know, almost like, you know, democratized access to kind of intraday leverage."
+  },
+  {
+   "start": 1674.94,
+   "end": 1680.44,
+   "speaker": null,
+   "text": "and equally access to those, I guess, cheap bets"
+  },
+  {
+   "start": 1680.44,
+   "end": 1683.82,
+   "speaker": null,
+   "text": "that you can put on the day out of the money put"
+  },
+  {
+   "start": 1683.82,
+   "end": 1685.9,
+   "speaker": null,
+   "text": "or out of the money call, depending on the view,"
+  },
+  {
+   "start": 1686.42,
+   "end": 1689.48,
+   "speaker": null,
+   "text": "for a significant premium to be had"
+  },
+  {
+   "start": 1689.48,
+   "end": 1693.88,
+   "speaker": null,
+   "text": "or significant payout to be had at a very small premium."
+  },
+  {
+   "start": 1694.82,
+   "end": 1698.96,
+   "speaker": null,
+   "text": "I guess the question on how this, I guess,"
+  },
+  {
+   "start": 1698.96,
+   "end": 1700.94,
+   "speaker": null,
+   "text": "market evolution in the option space can,"
+  },
+  {
+   "start": 1701.16,
+   "end": 1702.76,
+   "speaker": null,
+   "text": "to a certain extent, impact on followers,"
+  },
+  {
+   "start": 1703.16,
+   "end": 1704.74,
+   "speaker": null,
+   "text": "I would look at it in two ways."
+  },
+  {
+   "start": 1705.6,
+   "end": 1714.2,
+   "speaker": null,
+   "text": "The first one is how we calculate signals, how we think about establishing market trends that we kind of capture them and then we end up deciding to go long or short."
+  },
+  {
+   "start": 1715.08,
+   "end": 1723.72,
+   "speaker": null,
+   "text": "But secondly, I would also look at it into the use that those options and derivatives can have in risk managing trend following portfolios."
+  },
+  {
+   "start": 1723.72,
+   "end": 1729.52,
+   "speaker": null,
+   "text": "so if i go to the first one right if i go to the first one it's it's it's all about"
+  },
+  {
+   "start": 1729.52,
+   "end": 1739.4,
+   "speaker": null,
+   "text": "the marginal or not impact that dealers would have when hedging their gamma which is a consequence"
+  },
+  {
+   "start": 1739.4,
+   "end": 1745.16,
+   "speaker": null,
+   "text": "of investors selling or buying options so if an option you know if if investors are selling out"
+  },
+  {
+   "start": 1745.16,
+   "end": 1750.04,
+   "speaker": null,
+   "text": "of the money options you know to generate some carry for instance then dealers would typically"
+  },
+  {
+   "start": 1750.04,
+   "end": 1751.4,
+   "speaker": null,
+   "text": "maybe like a long gamma, for example."
+  },
+  {
+   "start": 1752.08,
+   "end": 1754.22,
+   "speaker": null,
+   "text": "And therefore, in this activity,"
+  },
+  {
+   "start": 1754.38,
+   "end": 1756.32,
+   "speaker": null,
+   "text": "they would be buying when the market drops"
+  },
+  {
+   "start": 1756.32,
+   "end": 1758.34,
+   "speaker": null,
+   "text": "and they would be selling when the market goes up."
+  },
+  {
+   "start": 1758.6,
+   "end": 1761.9,
+   "speaker": null,
+   "text": "So they have a tendency to min-revert,"
+  },
+  {
+   "start": 1762.26,
+   "end": 1764.0,
+   "speaker": null,
+   "text": "to force a min-reversion behavior."
+  },
+  {
+   "start": 1764.66,
+   "end": 1766.88,
+   "speaker": null,
+   "text": "Conversely, if you have the opposite activity,"
+  },
+  {
+   "start": 1767.3,
+   "end": 1769.0,
+   "speaker": null,
+   "text": "you can be in a negative gamma situation"
+  },
+  {
+   "start": 1769.0,
+   "end": 1772.54,
+   "speaker": null,
+   "text": "and levered ETFs is perhaps one reason"
+  },
+  {
+   "start": 1772.54,
+   "end": 1774.52,
+   "speaker": null,
+   "text": "why this dynamic can play out"
+  },
+  {
+   "start": 1774.52,
+   "end": 1777.42,
+   "speaker": null,
+   "text": "that you end up buying as the price goes up"
+  },
+  {
+   "start": 1777.42,
+   "end": 1778.98,
+   "speaker": null,
+   "text": "and sell as the price falls."
+  },
+  {
+   "start": 1778.98,
+   "end": 1785.22,
+   "speaker": null,
+   "text": "and that is exacerbating trends so you being a trend follower you might be in a situation whereby"
+  },
+  {
+   "start": 1785.22,
+   "end": 1794.24,
+   "speaker": null,
+   "text": "either volatility suppressed and min reversion is i guess a the artifact of of this auxiliary"
+  },
+  {
+   "start": 1794.24,
+   "end": 1801.8,
+   "speaker": null,
+   "text": "activity or that prices accelerate at a higher volatility dynamic so then the question becomes"
+  },
+  {
+   "start": 1801.8,
+   "end": 1808.96,
+   "speaker": null,
+   "text": "in the absence of those dynamics how would trend in itself perform and you know would"
+  },
+  {
+   "start": 1808.96,
+   "end": 1813.56,
+   "speaker": null,
+   "text": "be established for us to be able to capture it and I think there is a question here to be had"
+  },
+  {
+   "start": 1813.56,
+   "end": 1818.36,
+   "speaker": null,
+   "text": "should we somehow take that into account not too clear to me how but there is certainly a good"
+  },
+  {
+   "start": 1818.36,
+   "end": 1822.46,
+   "speaker": null,
+   "text": "question to be had specifically for shorter term managers I think the longer term managers you know"
+  },
+  {
+   "start": 1822.46,
+   "end": 1827.84,
+   "speaker": null,
+   "text": "if your signal is very close to zero anyway your risk exposure would be small to be honest with"
+  },
+  {
+   "start": 1827.84,
+   "end": 1838.2,
+   "speaker": null,
+   "text": "you so does it change the if you like the measuring of the signal probably not the other point which"
+  },
+  {
+   "start": 1838.2,
+   "end": 1843.18,
+   "speaker": null,
+   "text": "perhaps is equally interesting is that, you know, on specific days that those options"
+  },
+  {
+   "start": 1843.18,
+   "end": 1848.42,
+   "speaker": null,
+   "text": "specifically, now not just the zero digits, but more broadly, you know, have an expiration,"
+  },
+  {
+   "start": 1848.66,
+   "end": 1853.0,
+   "speaker": null,
+   "text": "you have this kind of so-called pin risk. So there's a bit of gravitational power towards"
+  },
+  {
+   "start": 1853.0,
+   "end": 1859.56,
+   "speaker": null,
+   "text": "the, you know, the strike price that the open interest is large. Again, it can have an impact"
+  },
+  {
+   "start": 1859.56,
+   "end": 1865.8,
+   "speaker": null,
+   "text": "as to how the signals themselves are documented for a trend follower. For a medium-term trend"
+  },
+  {
+   "start": 1865.8,
+   "end": 1871.94,
+   "speaker": null,
+   "text": "follower is that impactful not very clear to me just to be just to be open um with that you know"
+  },
+  {
+   "start": 1871.94,
+   "end": 1877.18,
+   "speaker": null,
+   "text": "at the same time should we ignore it certainly not but frankly i think more value at least in"
+  },
+  {
+   "start": 1877.18,
+   "end": 1883.78,
+   "speaker": null,
+   "text": "the present market environment of utilizing those tools to maybe take intraday exposures"
+  },
+  {
+   "start": 1883.78,
+   "end": 1889.94,
+   "speaker": null,
+   "text": "when the market goes against you right so suppose you're holding equities and your equity starts"
+  },
+  {
+   "start": 1889.94,
+   "end": 1895.22,
+   "speaker": null,
+   "text": "selling off uh so your long position in your long-term model would either take some time to"
+  },
+  {
+   "start": 1895.22,
+   "end": 1899.5,
+   "speaker": null,
+   "text": "revert or during the day it's going to suffer, maybe there is a premium to be spent"
+  },
+  {
+   "start": 1899.5,
+   "end": 1903.26,
+   "speaker": null,
+   "text": "on a zero-duty option to just cover that exposure. And that"
+  },
+  {
+   "start": 1903.26,
+   "end": 1907.16,
+   "speaker": null,
+   "text": "is more how we can use those more shorter term to risk"
+  },
+  {
+   "start": 1907.16,
+   "end": 1910.96,
+   "speaker": null,
+   "text": "manage a portfolio without cutting the exposure, but rather adding to it"
+  },
+  {
+   "start": 1910.96,
+   "end": 1914.2,
+   "speaker": null,
+   "text": "at a cost, a kind of short-term protection."
+  },
+  {
+   "start": 1915.68,
+   "end": 1918.94,
+   "speaker": null,
+   "text": "So I think it remains to be seen what the outcome can be,"
+  },
+  {
+   "start": 1919.18,
+   "end": 1922.5,
+   "speaker": null,
+   "text": "but these are some of the quick thoughts. Maybe the last one I would have,"
+  },
+  {
+   "start": 1922.5,
+   "end": 1927.3,
+   "speaker": null,
+   "text": "i think there was a paper recently but you know i hope i don't represent it now it just came up to"
+  },
+  {
+   "start": 1927.3,
+   "end": 1933.16,
+   "speaker": null,
+   "text": "my mind actually um i think it's by greg vilkoff and some colleagues um i think it's a project"
+  },
+  {
+   "start": 1933.16,
+   "end": 1939.92,
+   "speaker": null,
+   "text": "perhaps sponsored by the cme if i'm not mistaken or cboe um doesn't really matter the point i think"
+  },
+  {
+   "start": 1939.92,
+   "end": 1948.14,
+   "speaker": null,
+   "text": "they're making they're looking into zero dt volumes um and they find that dealers are typically more"
+  },
+  {
+   "start": 1948.14,
+   "end": 1953.3,
+   "speaker": null,
+   "text": "long gamma than short gamma and therefore there is an argument to be made that short-term reversions"
+  },
+  {
+   "start": 1953.3,
+   "end": 1962.24,
+   "speaker": null,
+   "text": "have become more prevalent than intraday trends which again in itself can have an impact as to"
+  },
+  {
+   "start": 1962.24,
+   "end": 1966.8,
+   "speaker": null,
+   "text": "how markets trade intra-daily. I think we've seen a good amount of reversals recently and over the"
+  },
+  {
+   "start": 1966.8,
+   "end": 1974.14,
+   "speaker": null,
+   "text": "last few years intra-daily is that caused by zero it is very certainly a force into it. So that's"
+  },
+  {
+   "start": 1974.14,
+   "end": 1979.9,
+   "speaker": null,
+   "text": "how i look at it point number one how the models can become aware if that is required number two"
+  },
+  {
+   "start": 1979.9,
+   "end": 1983.18,
+   "speaker": null,
+   "text": "can we actually make use of them for risk management i think the latter is more of a"
+  },
+  {
+   "start": 1983.18,
+   "end": 1990.56,
+   "speaker": null,
+   "text": "direct use case the former okay maybe okay maybe so so i would say i tend to agree with you on this"
+  },
+  {
+   "start": 1990.56,
+   "end": 1998.34,
+   "speaker": null,
+   "text": "one um and but i think about things in in much simpler uh non-quanty terms um so in in one in"
+  },
+  {
+   "start": 1998.34,
+   "end": 2004.12,
+   "speaker": null,
+   "text": "one way i would i just make it sort of a simple observation saying yeah the last period of time"
+  },
+  {
+   "start": 2004.12,
+   "end": 2009.72,
+   "speaker": null,
+   "text": "it's been definitely more challenging for say short-term strategies and maybe that is exactly"
+  },
+  {
+   "start": 2009.72,
+   "end": 2016.36,
+   "speaker": null,
+   "text": "because there is a force out there that is much more convergent and has this sort of mean reverting"
+  },
+  {
+   "start": 2017.72,
+   "end": 2023.32,
+   "speaker": null,
+   "text": "interest and that could well be from uh all the people around you know surrounding the the zero"
+  },
+  {
+   "start": 2023.32,
+   "end": 2029.32,
+   "speaker": null,
+   "text": "dta options markets and and how they manage risk and so on and so forth that'd be one observation"
+  },
+  {
+   "start": 2029.32,
+   "end": 2034.28,
+   "speaker": null,
+   "text": "It could also be the pod shops, but they're probably also part of maybe the zero DTE options market."
+  },
+  {
+   "start": 2034.36,
+   "end": 2035.0,
+   "speaker": null,
+   "text": "I have no idea."
+  },
+  {
+   "start": 2035.48,
+   "end": 2041.26,
+   "speaker": null,
+   "text": "But the other thing, Spotted specifically to Tim's question about, you know, should we use that data?"
+  },
+  {
+   "start": 2041.64,
+   "end": 2044.76,
+   "speaker": null,
+   "text": "And I'm thinking, what would we use it for?"
+  },
+  {
+   "start": 2044.76,
+   "end": 2049.44,
+   "speaker": null,
+   "text": "We're trying to find trends that last for three to six to 12 to 24 months."
+  },
+  {
+   "start": 2050.24,
+   "end": 2055.8,
+   "speaker": null,
+   "text": "And a zero DTE option volume, and again, I'm not a quant here."
+  },
+  {
+   "start": 2055.8,
+   "end": 2062.08,
+   "speaker": null,
+   "text": "But I'm thinking, okay, that gives you a sense of people making a bet for a single day."
+  },
+  {
+   "start": 2062.88,
+   "end": 2069.08,
+   "speaker": null,
+   "text": "That's not really going to inform me what the price is going to do over the next 3, 6, 9, 12, 24 months."
+  },
+  {
+   "start": 2069.76,
+   "end": 2076.84,
+   "speaker": null,
+   "text": "But even for risk management purposes, why would we start trading options when we have plenty of liquidity in the futures markets?"
+  },
+  {
+   "start": 2076.84,
+   "end": 2083.56,
+   "speaker": null,
+   "text": "And I think one of the trend followings, I mean, one should never say never, but one of the trend following mantras has always been, you know,"
+  },
+  {
+   "start": 2083.56,
+   "end": 2086.8,
+   "speaker": null,
+   "text": "So you test what you trade and you trade what you test, right?"
+  },
+  {
+   "start": 2086.92,
+   "end": 2091.0,
+   "speaker": null,
+   "text": "And we are using futures data to build all our models."
+  },
+  {
+   "start": 2091.56,
+   "end": 2092.84,
+   "speaker": null,
+   "text": "And so we should trade futures."
+  },
+  {
+   "start": 2093.48,
+   "end": 2096.52,
+   "speaker": null,
+   "text": "And by the way, we adjust positions on a daily basis."
+  },
+  {
+   "start": 2096.52,
+   "end": 2100.28,
+   "speaker": null,
+   "text": "It's not like we're making massive bets any one day"
+  },
+  {
+   "start": 2100.28,
+   "end": 2103.06,
+   "speaker": null,
+   "text": "unless something really crazy is taking place."
+  },
+  {
+   "start": 2103.06,
+   "end": 2107.9,
+   "speaker": null,
+   "text": "So I'm less certain about the use case of option data"
+  },
+  {
+   "start": 2107.9,
+   "end": 2111.16,
+   "speaker": null,
+   "text": "for classical trend-following models."
+  },
+  {
+   "start": 2111.56,
+   "end": 2113.32,
+   "speaker": null,
+   "text": "But as I said, I'm not a quant."
+  },
+  {
+   "start": 2113.32,
+   "end": 2120.68,
+   "speaker": null,
+   "text": "so i could be completely wrong here i mean i can see the hypothesis that uh periods of mean"
+  },
+  {
+   "start": 2120.68,
+   "end": 2126.22,
+   "speaker": null,
+   "text": "reverting behavior can create excess turnover without necessarily being any particular reason"
+  },
+  {
+   "start": 2126.22,
+   "end": 2134.86,
+   "speaker": null,
+   "text": "for it i think most of our models do some sort of short-term smoothing anyway so you know maybe we"
+  },
+  {
+   "start": 2134.86,
+   "end": 2140.14,
+   "speaker": null,
+   "text": "can look at the symptoms of the whip sewing dynamics ultimately if averaging helps a bit"
+  },
+  {
+   "start": 2140.14,
+   "end": 2145.26,
+   "speaker": null,
+   "text": "and moderate that as it has historically done with let's say asynchronicity possibly it's"
+  },
+  {
+   "start": 2145.26,
+   "end": 2150.54,
+   "speaker": null,
+   "text": "captured indirectly but i can see the hypothesis there i can see the hypothesis of maybe some sort"
+  },
+  {
+   "start": 2150.54,
+   "end": 2155.98,
+   "speaker": null,
+   "text": "of option implied information like no skew providing some sort of sentiment indicator"
+  },
+  {
+   "start": 2155.98,
+   "end": 2163.34,
+   "speaker": null,
+   "text": "that i don't know that in itself might be like a penalty to a specific direction of the market or"
+  },
+  {
+   "start": 2163.34,
+   "end": 2164.44,
+   "speaker": null,
+   "text": "maybe a multiple."
+  },
+  {
+   "start": 2165.6,
+   "end": 2167.3,
+   "speaker": null,
+   "text": "So there could be nuances."
+  },
+  {
+   "start": 2168.4,
+   "end": 2168.52,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 2168.7,
+   "end": 2170.52,
+   "speaker": null,
+   "text": "Anyway, full stop."
+  },
+  {
+   "start": 2171.12,
+   "end": 2172.2,
+   "speaker": null,
+   "text": "There's no comment in my sentence."
+  },
+  {
+   "start": 2172.46,
+   "end": 2174.7,
+   "speaker": null,
+   "text": "I think these are some of the hypotheses"
+  },
+  {
+   "start": 2174.7,
+   "end": 2175.72,
+   "speaker": null,
+   "text": "that were kind of put forward"
+  },
+  {
+   "start": 2175.72,
+   "end": 2177.4,
+   "speaker": null,
+   "text": "as a consequence of Tim's questions."
+  },
+  {
+   "start": 2177.56,
+   "end": 2178.4,
+   "speaker": null,
+   "text": "But as always,"
+  },
+  {
+   "start": 2178.5,
+   "end": 2180.06,
+   "speaker": null,
+   "text": "we have to get those questions."
+  },
+  {
+   "start": 2180.28,
+   "end": 2182.0,
+   "speaker": null,
+   "text": "And it allows us to think about stuff"
+  },
+  {
+   "start": 2182.0,
+   "end": 2183.72,
+   "speaker": null,
+   "text": "that we may not think about"
+  },
+  {
+   "start": 2183.72,
+   "end": 2185.24,
+   "speaker": null,
+   "text": "on a day-by-day basis."
+  },
+  {
+   "start": 2185.36,
+   "end": 2186.28,
+   "speaker": null,
+   "text": "Always do, always do."
+  },
+  {
+   "start": 2186.64,
+   "end": 2188.48,
+   "speaker": null,
+   "text": "All right, well, let's jump to the papers."
+  },
+  {
+   "start": 2188.62,
+   "end": 2190.6,
+   "speaker": null,
+   "text": "Now, we had kind of several choices."
+  },
+  {
+   "start": 2190.74,
+   "end": 2191.86,
+   "speaker": null,
+   "text": "I think we've narrowed it down"
+  },
+  {
+   "start": 2191.86,
+   "end": 2194.38,
+   "speaker": null,
+   "text": "to two or three that we liked in particular."
+  },
+  {
+   "start": 2194.58,
+   "end": 2195.84,
+   "speaker": null,
+   "text": "Now, the first one,"
+  },
+  {
+   "start": 2195.9,
+   "end": 2197.88,
+   "speaker": null,
+   "text": "and by the way, courtesy mostly"
+  },
+  {
+   "start": 2197.88,
+   "end": 2200.06,
+   "speaker": null,
+   "text": "by our friends over at Man Group"
+  },
+  {
+   "start": 2200.06,
+   "end": 2203.92,
+   "speaker": null,
+   "text": "because they have been very busy recently"
+  },
+  {
+   "start": 2203.92,
+   "end": 2206.44,
+   "speaker": null,
+   "text": "and they have put out some really interesting ones,"
+  },
+  {
+   "start": 2206.44,
+   "end": 2210.8,
+   "speaker": null,
+   "text": "although the first one is probably a few weeks old"
+  },
+  {
+   "start": 2210.8,
+   "end": 2214.66,
+   "speaker": null,
+   "text": "and I think Alan and I quickly touched on it."
+  },
+  {
+   "start": 2214.86,
+   "end": 2217.54,
+   "speaker": null,
+   "text": "That's why I was delighted when I saw you"
+  },
+  {
+   "start": 2217.54,
+   "end": 2219.84,
+   "speaker": null,
+   "text": "wanted to say a few words about it"
+  },
+  {
+   "start": 2219.84,
+   "end": 2228.76,
+   "speaker": null,
+   "text": "And even more delighted to say that I think I might get one of the authors of the paper on the podcast along with Katie in a couple of weeks."
+  },
+  {
+   "start": 2228.94,
+   "end": 2233.56,
+   "speaker": null,
+   "text": "So we could also maybe leave some questions for him."
+  },
+  {
+   "start": 2234.06,
+   "end": 2235.16,
+   "speaker": null,
+   "text": "You never know."
+  },
+  {
+   "start": 2235.54,
+   "end": 2239.64,
+   "speaker": null,
+   "text": "So as I said, I may have touched on it already a little bit."
+  },
+  {
+   "start": 2239.7,
+   "end": 2244.88,
+   "speaker": null,
+   "text": "It's a paper called A Trend Following Deep Dive, The Optimal Market Mix for a Trend Follower."
+  },
+  {
+   "start": 2244.88,
+   "end": 2253.16,
+   "speaker": null,
+   "text": "Now, of course, the topic itself is relevant because we talk a lot about it over the years."
+  },
+  {
+   "start": 2253.66,
+   "end": 2255.9,
+   "speaker": null,
+   "text": "What is, which market should we trade?"
+  },
+  {
+   "start": 2256.46,
+   "end": 2260.26,
+   "speaker": null,
+   "text": "Do we trade too many, too few and all of that?"
+  },
+  {
+   "start": 2260.3,
+   "end": 2266.12,
+   "speaker": null,
+   "text": "And we all have our different views and we favor different solutions."
+  },
+  {
+   "start": 2266.9,
+   "end": 2273.38,
+   "speaker": null,
+   "text": "But it's not always we've been very good at, eloquently describe the benefits of doing, you know,"
+  },
+  {
+   "start": 2273.38,
+   "end": 2275.26,
+   "speaker": null,
+   "text": "one choice versus another choice."
+  },
+  {
+   "start": 2275.76,
+   "end": 2277.72,
+   "speaker": null,
+   "text": "And this is what I love about the paper."
+  },
+  {
+   "start": 2277.96,
+   "end": 2280.78,
+   "speaker": null,
+   "text": "It's a very visual, easy walkthrough"
+  },
+  {
+   "start": 2280.78,
+   "end": 2285.44,
+   "speaker": null,
+   "text": "in terms of what people should be likely to expect"
+  },
+  {
+   "start": 2285.44,
+   "end": 2288.9,
+   "speaker": null,
+   "text": "from choosing managers trading different market universes."
+  },
+  {
+   "start": 2289.04,
+   "end": 2291.9,
+   "speaker": null,
+   "text": "I think they made that in a very eloquent way."
+  },
+  {
+   "start": 2292.66,
+   "end": 2294.36,
+   "speaker": null,
+   "text": "Of course, if you want to read the paper,"
+  },
+  {
+   "start": 2294.48,
+   "end": 2297.6,
+   "speaker": null,
+   "text": "you should go to the man.com and the insights."
+  },
+  {
+   "start": 2297.6,
+   "end": 2299.32,
+   "speaker": null,
+   "text": "That's where you will find the paper."
+  },
+  {
+   "start": 2299.32,
+   "end": 2301.78,
+   "speaker": null,
+   "text": "so anyways"
+  },
+  {
+   "start": 2301.78,
+   "end": 2303.84,
+   "speaker": null,
+   "text": "I very much look forward to hearing"
+  },
+  {
+   "start": 2303.84,
+   "end": 2305.44,
+   "speaker": null,
+   "text": "your thoughts about it"
+  },
+  {
+   "start": 2305.44,
+   "end": 2308.2,
+   "speaker": null,
+   "text": "Nick and then we'll take it from there"
+  },
+  {
+   "start": 2308.2,
+   "end": 2310.54,
+   "speaker": null,
+   "text": "It was a very good read"
+  },
+  {
+   "start": 2310.54,
+   "end": 2311.54,
+   "speaker": null,
+   "text": "right and I think"
+  },
+  {
+   "start": 2311.54,
+   "end": 2313.88,
+   "speaker": null,
+   "text": "so why did that resonate quite well with me"
+  },
+  {
+   "start": 2313.88,
+   "end": 2314.44,
+   "speaker": null,
+   "text": "because"
+  },
+  {
+   "start": 2314.44,
+   "end": 2316.96,
+   "speaker": null,
+   "text": "we always discuss"
+  },
+  {
+   "start": 2316.96,
+   "end": 2319.62,
+   "speaker": null,
+   "text": "how defensive your trend follower is"
+  },
+  {
+   "start": 2319.62,
+   "end": 2321.08,
+   "speaker": null,
+   "text": "what's a universe"
+  },
+  {
+   "start": 2321.08,
+   "end": 2323.3,
+   "speaker": null,
+   "text": "core market"
+  },
+  {
+   "start": 2323.3,
+   "end": 2325.46,
+   "speaker": null,
+   "text": "broad market, alternative market"
+  },
+  {
+   "start": 2325.46,
+   "end": 2326.4,
+   "speaker": null,
+   "text": "whatever market"
+  },
+  {
+   "start": 2327.32,
+   "end": 2329.36,
+   "speaker": null,
+   "text": "I think the reason why I like this particular one"
+  },
+  {
+   "start": 2329.36,
+   "end": 2333.22,
+   "speaker": null,
+   "text": "is because it connects a use case"
+  },
+  {
+   "start": 2333.22,
+   "end": 2334.94,
+   "speaker": null,
+   "text": "to the universe that you use."
+  },
+  {
+   "start": 2335.52,
+   "end": 2338.5,
+   "speaker": null,
+   "text": "So we typically say you want to be defensive, be faster,"
+  },
+  {
+   "start": 2339.12,
+   "end": 2341.32,
+   "speaker": null,
+   "text": "you want to be longer-term performing, be slower,"
+  },
+  {
+   "start": 2342.08,
+   "end": 2344.12,
+   "speaker": null,
+   "text": "but bear in mind you're going to get a lot of beta risk"
+  },
+  {
+   "start": 2344.12,
+   "end": 2344.84,
+   "speaker": null,
+   "text": "in your portfolio."
+  },
+  {
+   "start": 2345.26,
+   "end": 2346.72,
+   "speaker": null,
+   "text": "We always have this conversation."
+  },
+  {
+   "start": 2347.34,
+   "end": 2349.76,
+   "speaker": null,
+   "text": "But I don't think we have ever touched upon the point"
+  },
+  {
+   "start": 2349.76,
+   "end": 2352.18,
+   "speaker": null,
+   "text": "of you want to be defensive, this is the universe to do it with."
+  },
+  {
+   "start": 2353.44,
+   "end": 2355.34,
+   "speaker": null,
+   "text": "And I think that's why the paper is interesting"
+  },
+  {
+   "start": 2355.34,
+   "end": 2362.6,
+   "speaker": null,
+   "text": "because it says or maybe taking a step back when we speak about managed futures there is this kind"
+  },
+  {
+   "start": 2362.6,
+   "end": 2366.8,
+   "speaker": null,
+   "text": "of duality of objectives i think cliff asnes wrote about it you know a couple of years back"
+  },
+  {
+   "start": 2366.8,
+   "end": 2372.14,
+   "speaker": null,
+   "text": "and i keep on using now this kind of duality term it's one of the very few systematic strategies"
+  },
+  {
+   "start": 2372.14,
+   "end": 2378.02,
+   "speaker": null,
+   "text": "that deliver long-term positive returns and kind of downside protection some sort of a crisis alpha"
+  },
+  {
+   "start": 2378.02,
+   "end": 2382.6,
+   "speaker": null,
+   "text": "to use katie's term some sort of a reactivity when the markets are falling but not obviously"
+  },
+  {
+   "start": 2382.6,
+   "end": 2387.7,
+   "speaker": null,
+   "text": "sharply but you know in a kind of a medium term so these duality of objectives frankly i don't"
+  },
+  {
+   "start": 2387.7,
+   "end": 2394.38,
+   "speaker": null,
+   "text": "think anything but trend following a commodity curve to basically say the the one that we"
+  },
+  {
+   "start": 2394.38,
+   "end": 2397.64,
+   "speaker": null,
+   "text": "started from so it's typically defensive as well because you're kind of shorting in front of"
+  },
+  {
+   "start": 2397.64,
+   "end": 2403.52,
+   "speaker": null,
+   "text": "commodities um so in a non-inflationary recession it actually performs well uh and then i guess"
+  },
+  {
+   "start": 2403.52,
+   "end": 2409.44,
+   "speaker": null,
+   "text": "interest rate volatility there's nothing else at least in my mind that doesn't showcase a trade-off"
+  },
+  {
+   "start": 2409.44,
+   "end": 2411.8,
+   "speaker": null,
+   "text": "between kind of reactivity or defensiveness"
+  },
+  {
+   "start": 2411.8,
+   "end": 2414.0,
+   "speaker": null,
+   "text": "and some sort of a kind of cost associated with it."
+  },
+  {
+   "start": 2414.38,
+   "end": 2416.3,
+   "speaker": null,
+   "text": "So if we look into this duality,"
+  },
+  {
+   "start": 2416.42,
+   "end": 2418.48,
+   "speaker": null,
+   "text": "which is performance and defensiveness,"
+  },
+  {
+   "start": 2419.48,
+   "end": 2421.1,
+   "speaker": null,
+   "text": "we can stretch it out and say,"
+  },
+  {
+   "start": 2421.22,
+   "end": 2422.8,
+   "speaker": null,
+   "text": "well, how can I maximize my defensiveness"
+  },
+  {
+   "start": 2422.8,
+   "end": 2426.06,
+   "speaker": null,
+   "text": "and how can I maximize my kind of long-term sharp ratio?"
+  },
+  {
+   "start": 2426.46,
+   "end": 2428.74,
+   "speaker": null,
+   "text": "And surely there's going to be like a trade-off now"
+  },
+  {
+   "start": 2428.74,
+   "end": 2431.3,
+   "speaker": null,
+   "text": "between the, I guess, the choice I have available"
+  },
+  {
+   "start": 2431.3,
+   "end": 2433.38,
+   "speaker": null,
+   "text": "while still obviously maintaining the duality."
+  },
+  {
+   "start": 2433.5,
+   "end": 2435.28,
+   "speaker": null,
+   "text": "So it's not about making, I don't know,"
+  },
+  {
+   "start": 2435.32,
+   "end": 2436.38,
+   "speaker": null,
+   "text": "negative long-term return"
+  },
+  {
+   "start": 2436.38,
+   "end": 2438.96,
+   "speaker": null,
+   "text": "or making non-reactive kind of a profile."
+  },
+  {
+   "start": 2438.96,
+   "end": 2447.28,
+   "speaker": null,
+   "text": "So I think there is a commonality here in the solution, that being that the duality is preserved, but it's more about kind of the major and the minor in the objective."
+  },
+  {
+   "start": 2447.84,
+   "end": 2466.54,
+   "speaker": null,
+   "text": "And they make the point that, look, if you really want to be defensive and defensive is more about generating positive return when the market goes through a stress situation, then you should have a market universe that is more kind of core and more kind of standard and more mainstream and perhaps more liquid."
+  },
+  {
+   "start": 2466.54,
+   "end": 2472.96,
+   "speaker": null,
+   "text": "because no surprise when you have a massive correction it is not that assets fall it is"
+  },
+  {
+   "start": 2472.96,
+   "end": 2481.54,
+   "speaker": null,
+   "text": "principal components that are falling so equities as a risk materializes perhaps i don't know in the"
+  },
+  {
+   "start": 2481.54,
+   "end": 2487.08,
+   "speaker": null,
+   "text": "duration space you have central bank intervention and and you just want to be long bonds or maybe"
+  },
+  {
+   "start": 2487.08,
+   "end": 2491.74,
+   "speaker": null,
+   "text": "some of the cyclical commodities except maybe precious metals are suffering from a drop so"
+  },
+  {
+   "start": 2491.74,
+   "end": 2500.54,
+   "speaker": null,
+   "text": "ultimately in a period whereby asset prices get squeezed and maybe correlations are shifting to"
+  },
+  {
+   "start": 2500.54,
+   "end": 2506.26,
+   "speaker": null,
+   "text": "the extremes you just want to trade the principal component so if you stick to a core market universe"
+  },
+  {
+   "start": 2506.26,
+   "end": 2511.38,
+   "speaker": null,
+   "text": "even for the same specification of speed and correlation so on and so forth you'll end up"
+  },
+  {
+   "start": 2511.38,
+   "end": 2517.62,
+   "speaker": null,
+   "text": "maximizing your kind of crisis alpha or defensiveness and i think andrew would actually"
+  },
+  {
+   "start": 2517.62,
+   "end": 2522.6,
+   "speaker": null,
+   "text": "be quite a quite opinionated on this one because i think that's part of his of his speech right"
+  },
+  {
+   "start": 2522.6,
+   "end": 2526.56,
+   "speaker": null,
+   "text": "that you know the universe is actually quite quite quite short but very much representative"
+  },
+  {
+   "start": 2526.56,
+   "end": 2533.46,
+   "speaker": null,
+   "text": "of the macro moves conversely all the alternative markets you know maybe the alternative commodities"
+  },
+  {
+   "start": 2533.46,
+   "end": 2540.26,
+   "speaker": null,
+   "text": "or you know we can go into kind of em equities or even equity factors that they also utilize in the"
+  },
+  {
+   "start": 2540.26,
+   "end": 2546.56,
+   "speaker": null,
+   "text": "paper you know this expansion of the universe by design brings idiosyncratic risk that with the"
+  },
+  {
+   "start": 2546.56,
+   "end": 2552.16,
+   "speaker": null,
+   "text": "assumption of trendiness would provide longer term diversification and therefore return and"
+  },
+  {
+   "start": 2552.16,
+   "end": 2556.18,
+   "speaker": null,
+   "text": "therefore maximum long term sharp ratio is achieved with a broader universe with more"
+  },
+  {
+   "start": 2556.18,
+   "end": 2562.74,
+   "speaker": null,
+   "text": "independent bets. Now this is not as defensive as the tight universe would be. It is still defensive"
+  },
+  {
+   "start": 2562.74,
+   "end": 2567.92,
+   "speaker": null,
+   "text": "to my earlier point but longer term has a better sharp. So now this poses the question you know"
+  },
+  {
+   "start": 2567.92,
+   "end": 2572.4,
+   "speaker": null,
+   "text": "you being an asset allocator what do you want to solve for? If you want to solve for defensiveness"
+  },
+  {
+   "start": 2572.94,
+   "end": 2574.02,
+   "speaker": null,
+   "text": "how should you look into it?"
+  },
+  {
+   "start": 2574.12,
+   "end": 2575.46,
+   "speaker": null,
+   "text": "Is it like a speed discussion?"
+  },
+  {
+   "start": 2575.78,
+   "end": 2577.66,
+   "speaker": null,
+   "text": "Is it a universe discussion?"
+  },
+  {
+   "start": 2577.9,
+   "end": 2579.04,
+   "speaker": null,
+   "text": "Is it a risk management discussion?"
+  },
+  {
+   "start": 2579.86,
+   "end": 2581.66,
+   "speaker": null,
+   "text": "But there has to be a discussion."
+  },
+  {
+   "start": 2582.38,
+   "end": 2583.78,
+   "speaker": null,
+   "text": "If instead you're looking into it"
+  },
+  {
+   "start": 2583.78,
+   "end": 2585.02,
+   "speaker": null,
+   "text": "more as an alpha-seeking overlay,"
+  },
+  {
+   "start": 2585.8,
+   "end": 2586.98,
+   "speaker": null,
+   "text": "then maybe a broader universe"
+  },
+  {
+   "start": 2586.98,
+   "end": 2589.52,
+   "speaker": null,
+   "text": "can be more associated with your objective"
+  },
+  {
+   "start": 2589.52,
+   "end": 2592.94,
+   "speaker": null,
+   "text": "and you can meet that objective more successfully."
+  },
+  {
+   "start": 2592.94,
+   "end": 2594.26,
+   "speaker": null,
+   "text": "So with the recognition"
+  },
+  {
+   "start": 2594.26,
+   "end": 2596.22,
+   "speaker": null,
+   "text": "that you might not have the best defensiveness"
+  },
+  {
+   "start": 2596.22,
+   "end": 2597.82,
+   "speaker": null,
+   "text": "in Dalmat."
+  },
+  {
+   "start": 2597.92,
+   "end": 2600.68,
+   "speaker": null,
+   "text": "So I think I'm pausing here for you to reflect,"
+  },
+  {
+   "start": 2600.84,
+   "end": 2601.72,
+   "speaker": null,
+   "text": "but this is how I think about it."
+  },
+  {
+   "start": 2601.72,
+   "end": 2605.14,
+   "speaker": null,
+   "text": "Well, I mean, I just wanted to ask your opinion as well."
+  },
+  {
+   "start": 2605.74,
+   "end": 2607.96,
+   "speaker": null,
+   "text": "And that is, would you agree,"
+  },
+  {
+   "start": 2608.2,
+   "end": 2609.56,
+   "speaker": null,
+   "text": "it's a leading question you can hear,"
+  },
+  {
+   "start": 2609.56,
+   "end": 2613.86,
+   "speaker": null,
+   "text": "would you agree that actually that's exactly what"
+  },
+  {
+   "start": 2613.86,
+   "end": 2615.8,
+   "speaker": null,
+   "text": "I think this discussion brings?"
+  },
+  {
+   "start": 2615.96,
+   "end": 2618.36,
+   "speaker": null,
+   "text": "Because previously I've always felt that"
+  },
+  {
+   "start": 2618.36,
+   "end": 2622.82,
+   "speaker": null,
+   "text": "the crisis element, protection element,"
+  },
+  {
+   "start": 2623.0,
+   "end": 2625.94,
+   "speaker": null,
+   "text": "was really always a discussion that related back to speed."
+  },
+  {
+   "start": 2627.14,
+   "end": 2627.22,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 2627.34,
+   "end": 2627.82,
+   "speaker": null,
+   "text": "A hundred percent."
+  },
+  {
+   "start": 2628.3,
+   "end": 2629.12,
+   "speaker": null,
+   "text": "And I plead guilty."
+  },
+  {
+   "start": 2629.12,
+   "end": 2631.36,
+   "speaker": null,
+   "text": "that I was always going back"
+  },
+  {
+   "start": 2631.36,
+   "end": 2631.98,
+   "speaker": null,
+   "text": "to the speed discussion,"
+  },
+  {
+   "start": 2632.06,
+   "end": 2633.96,
+   "speaker": null,
+   "text": "or maybe the amount of controlling"
+  },
+  {
+   "start": 2633.96,
+   "end": 2634.92,
+   "speaker": null,
+   "text": "of your equity risk,"
+  },
+  {
+   "start": 2635.06,
+   "end": 2636.18,
+   "speaker": null,
+   "text": "and you can do it with data"
+  },
+  {
+   "start": 2636.18,
+   "end": 2638.04,
+   "speaker": null,
+   "text": "or maybe some force constraint exposures,"
+  },
+  {
+   "start": 2638.36,
+   "end": 2638.88,
+   "speaker": null,
+   "text": "all that."
+  },
+  {
+   "start": 2640.46,
+   "end": 2642.96,
+   "speaker": null,
+   "text": "Somehow, I don't think it was very natural"
+  },
+  {
+   "start": 2642.96,
+   "end": 2645.02,
+   "speaker": null,
+   "text": "to think of the markets"
+  },
+  {
+   "start": 2645.02,
+   "end": 2648.02,
+   "speaker": null,
+   "text": "as directly as this one says."
+  },
+  {
+   "start": 2648.12,
+   "end": 2649.64,
+   "speaker": null,
+   "text": "I mean, yeah, we could control equity risk."
+  },
+  {
+   "start": 2649.74,
+   "end": 2650.92,
+   "speaker": null,
+   "text": "Maybe we kind of thought about it,"
+  },
+  {
+   "start": 2650.98,
+   "end": 2652.12,
+   "speaker": null,
+   "text": "but not to that extent."
+  },
+  {
+   "start": 2652.78,
+   "end": 2653.8,
+   "speaker": null,
+   "text": "So I think it's interesting."
+  },
+  {
+   "start": 2654.18,
+   "end": 2654.7,
+   "speaker": null,
+   "text": "To your point,"
+  },
+  {
+   "start": 2654.72,
+   "end": 2656.14,
+   "speaker": null,
+   "text": "I think it kind of shifts a bit the discussion."
+  },
+  {
+   "start": 2656.62,
+   "end": 2656.74,
+   "speaker": null,
+   "text": "Complete."
+  },
+  {
+   "start": 2657.08,
+   "end": 2658.06,
+   "speaker": null,
+   "text": "Keep going."
+  },
+  {
+   "start": 2658.06,
+   "end": 2664.06,
+   "speaker": null,
+   "text": "um look no i mean that that's pretty much it i think they have another um you know another"
+  },
+  {
+   "start": 2664.06,
+   "end": 2671.1,
+   "speaker": null,
+   "text": "interesting kind of uh uh i guess path that they follow which is um you know in addition to the"
+  },
+  {
+   "start": 2671.1,
+   "end": 2677.02,
+   "speaker": null,
+   "text": "maximum sharp ratio and the maximum crisis alpha portfolio um looking into also cash efficiency"
+  },
+  {
+   "start": 2677.02,
+   "end": 2681.5,
+   "speaker": null,
+   "text": "and obviously the fact that we trade futures you know futures are you know instruments that trade"
+  },
+  {
+   "start": 2681.5,
+   "end": 2685.02,
+   "speaker": null,
+   "text": "on margin so you don't have to spend you know a hundred dollars for a hundred dollar nostril"
+  },
+  {
+   "start": 2685.02,
+   "end": 2689.38,
+   "speaker": null,
+   "text": "exposure you just pay a fraction of it which is determined by the exchange so the question then"
+  },
+  {
+   "start": 2689.38,
+   "end": 2694.26,
+   "speaker": null,
+   "text": "becomes obviously how is that margin determined and you know that margin should be financed from"
+  },
+  {
+   "start": 2694.26,
+   "end": 2698.88,
+   "speaker": null,
+   "text": "actual dollars so the lower that margin is the more capital efficient the portfolio can be"
+  },
+  {
+   "start": 2698.88,
+   "end": 2705.14,
+   "speaker": null,
+   "text": "so they make you know a a supposition here that a portfolio that is more cash efficient and"
+  },
+  {
+   "start": 2705.14,
+   "end": 2710.98,
+   "speaker": null,
+   "text": "therefore you can get higher level of volatility for the same dollar value of notional uh sorry"
+  },
+  {
+   "start": 2710.98,
+   "end": 2719.52,
+   "speaker": null,
+   "text": "of margin is a portfolio that most likely would have liquid markets because that's a"
+  },
+  {
+   "start": 2719.52,
+   "end": 2729.18,
+   "speaker": null,
+   "text": "component of the margin determination. Now, that in itself brings you to a universe that is more of"
+  },
+  {
+   "start": 2729.18,
+   "end": 2735.6,
+   "speaker": null,
+   "text": "a core universe. So it's not a surprise that the cash efficient portfolio from that perspective"
+  },
+  {
+   "start": 2735.6,
+   "end": 2740.8,
+   "speaker": null,
+   "text": "resembles the Maximum Crisis Alpha portfolio."
+  },
+  {
+   "start": 2741.52,
+   "end": 2745.08,
+   "speaker": null,
+   "text": "Why? Because them too, for different reasons,"
+  },
+  {
+   "start": 2745.26,
+   "end": 2746.78,
+   "speaker": null,
+   "text": "one to capture the macro moves,"
+  },
+  {
+   "start": 2746.88,
+   "end": 2748.38,
+   "speaker": null,
+   "text": "one to capture the more liquid assets,"
+  },
+  {
+   "start": 2749.28,
+   "end": 2754.94,
+   "speaker": null,
+   "text": "ends up allocating to the same ecosystem of assets."
+  },
+  {
+   "start": 2755.24,
+   "end": 2758.84,
+   "speaker": null,
+   "text": "Anyway, for me, that's more of a byproduct of the discussion."
+  },
+  {
+   "start": 2759.08,
+   "end": 2760.36,
+   "speaker": null,
+   "text": "Very nice to see it."
+  },
+  {
+   "start": 2761.02,
+   "end": 2763.4,
+   "speaker": null,
+   "text": "It almost says, if I were to kind of reverse the argument,"
+  },
+  {
+   "start": 2763.4,
+   "end": 2765.7,
+   "speaker": null,
+   "text": "if you were to have the maximum crisis"
+  },
+  {
+   "start": 2765.7,
+   "end": 2767.44,
+   "speaker": null,
+   "text": "or portfolio it is more likely"
+  },
+  {
+   "start": 2767.44,
+   "end": 2769.38,
+   "speaker": null,
+   "text": "that your margin requirement would be lower"
+  },
+  {
+   "start": 2769.38,
+   "end": 2771.56,
+   "speaker": null,
+   "text": "but yeah to me the biggest"
+  },
+  {
+   "start": 2771.56,
+   "end": 2772.98,
+   "speaker": null,
+   "text": "point is"
+  },
+  {
+   "start": 2772.98,
+   "end": 2775.26,
+   "speaker": null,
+   "text": "really the association"
+  },
+  {
+   "start": 2775.26,
+   "end": 2777.38,
+   "speaker": null,
+   "text": "of the objective to the universe"
+  },
+  {
+   "start": 2777.38,
+   "end": 2778.96,
+   "speaker": null,
+   "text": "that's really important"
+  },
+  {
+   "start": 2778.96,
+   "end": 2781.34,
+   "speaker": null,
+   "text": "another stat from the paper that I thought was kind of"
+  },
+  {
+   "start": 2781.34,
+   "end": 2783.4,
+   "speaker": null,
+   "text": "interesting was they managed"
+  },
+  {
+   "start": 2783.4,
+   "end": 2785.22,
+   "speaker": null,
+   "text": "to say that there are"
+  },
+  {
+   "start": 2785.22,
+   "end": 2787.34,
+   "speaker": null,
+   "text": "approximately 900 different markets"
+  },
+  {
+   "start": 2787.34,
+   "end": 2789.36,
+   "speaker": null,
+   "text": "we could trade, that surprised"
+  },
+  {
+   "start": 2789.36,
+   "end": 2791.16,
+   "speaker": null,
+   "text": "me that they could find so many"
+  },
+  {
+   "start": 2791.16,
+   "end": 2797.88,
+   "speaker": null,
+   "text": "um this is very true i mean the one i would the one thing i would point out you remind me i had"
+  },
+  {
+   "start": 2797.88,
+   "end": 2802.96,
+   "speaker": null,
+   "text": "forgotten about this one if you look into equity styles so they use equity factors and and they"
+  },
+  {
+   "start": 2802.96,
+   "end": 2808.34,
+   "speaker": null,
+   "text": "have 60 markets 60 markets or 60 factors i mean something i'm sure they would they would attest"
+  },
+  {
+   "start": 2808.34,
+   "end": 2814.22,
+   "speaker": null,
+   "text": "to it and i guess you can ask one of the co-authors when when he's here there are no 60 factors"
+  },
+  {
+   "start": 2814.22,
+   "end": 2820.8,
+   "speaker": null,
+   "text": "that can be seen as to a good extent diversifying in the equity space i mean we can talk about"
+  },
+  {
+   "start": 2820.8,
+   "end": 2825.48,
+   "speaker": null,
+   "text": "earnings to price and book to price as valuation ratios we can think of those as two factors"
+  },
+  {
+   "start": 2825.48,
+   "end": 2831.36,
+   "speaker": null,
+   "text": "but technically the amount of cross-sectional correlation is very high and they are value"
+  },
+  {
+   "start": 2831.36,
+   "end": 2836.64,
+   "speaker": null,
+   "text": "descriptors so in a way 60 it's almost like at least that's my understanding maybe i'm wrong"
+  },
+  {
+   "start": 2836.64,
+   "end": 2845.48,
+   "speaker": null,
+   "text": "but 60 here is almost like a signal by signal characterization of how many degrees we have"
+  },
+  {
+   "start": 2845.48,
+   "end": 2847.06,
+   "speaker": null,
+   "text": "to rank single stocks by"
+  },
+  {
+   "start": 2847.06,
+   "end": 2848.98,
+   "speaker": null,
+   "text": "and build single stock equity factors."
+  },
+  {
+   "start": 2850.04,
+   "end": 2851.2,
+   "speaker": null,
+   "text": "But that is slightly,"
+  },
+  {
+   "start": 2851.38,
+   "end": 2852.36,
+   "speaker": null,
+   "text": "at least in my mind,"
+  },
+  {
+   "start": 2852.5,
+   "end": 2853.44,
+   "speaker": null,
+   "text": "dissimilar to saying"
+  },
+  {
+   "start": 2853.44,
+   "end": 2855.28,
+   "speaker": null,
+   "text": "I'm going to have 60 commodities."
+  },
+  {
+   "start": 2856.54,
+   "end": 2858.2,
+   "speaker": null,
+   "text": "Because I think in the equities world,"
+  },
+  {
+   "start": 2858.92,
+   "end": 2861.16,
+   "speaker": null,
+   "text": "maybe five, maybe six factors"
+  },
+  {
+   "start": 2861.16,
+   "end": 2863.18,
+   "speaker": null,
+   "text": "probably explain the cross-section of returns."
+  },
+  {
+   "start": 2863.66,
+   "end": 2864.74,
+   "speaker": null,
+   "text": "So I think 60 commodities"
+  },
+  {
+   "start": 2864.74,
+   "end": 2867.64,
+   "speaker": null,
+   "text": "versus 60 descriptors of equity returns"
+  },
+  {
+   "start": 2867.64,
+   "end": 2869.1,
+   "speaker": null,
+   "text": "would give you much less"
+  },
+  {
+   "start": 2869.1,
+   "end": 2870.06,
+   "speaker": null,
+   "text": "of a diversified universe"
+  },
+  {
+   "start": 2870.06,
+   "end": 2870.8,
+   "speaker": null,
+   "text": "in the equity space"
+  },
+  {
+   "start": 2870.8,
+   "end": 2872.84,
+   "speaker": null,
+   "text": "rather than in the commodity space."
+  },
+  {
+   "start": 2872.84,
+   "end": 2877.54,
+   "speaker": null,
+   "text": "But setting that aside, 900 is 900."
+  },
+  {
+   "start": 2877.86,
+   "end": 2883.66,
+   "speaker": null,
+   "text": "So outside of that, I cannot really pose significant questioning on accounts."
+  },
+  {
+   "start": 2883.68,
+   "end": 2884.02,
+   "speaker": null,
+   "text": "That's fine."
+  },
+  {
+   "start": 2884.2,
+   "end": 2889.5,
+   "speaker": null,
+   "text": "We'll look forward to having one of the authors on the show in a couple of weeks"
+  },
+  {
+   "start": 2889.5,
+   "end": 2892.94,
+   "speaker": null,
+   "text": "and we'll probably touch on this again, no doubt."
+  },
+  {
+   "start": 2894.36,
+   "end": 2896.22,
+   "speaker": null,
+   "text": "But we're going to stay with Man Group."
+  },
+  {
+   "start": 2896.46,
+   "end": 2898.06,
+   "speaker": null,
+   "text": "As I said, they've been really busy writing"
+  },
+  {
+   "start": 2898.06,
+   "end": 2902.68,
+   "speaker": null,
+   "text": "and you identified another paper which is a little bit different."
+  },
+  {
+   "start": 2902.84,
+   "end": 2904.84,
+   "speaker": null,
+   "text": "I think in terms of the topic,"
+  },
+  {
+   "start": 2904.98,
+   "end": 2909.98,
+   "speaker": null,
+   "text": "it's called Alpha Trend and Agentic Research Workflow."
+  },
+  {
+   "start": 2910.12,
+   "end": 2913.88,
+   "speaker": null,
+   "text": "So not necessarily specifically about building models,"
+  },
+  {
+   "start": 2913.88,
+   "end": 2919.58,
+   "speaker": null,
+   "text": "but maybe processes that can help do it easier"
+  },
+  {
+   "start": 2919.58,
+   "end": 2923.14,
+   "speaker": null,
+   "text": "or perceived to help to do it easier."
+  },
+  {
+   "start": 2923.82,
+   "end": 2928.36,
+   "speaker": null,
+   "text": "What were your takeaways from the questions they raised?"
+  },
+  {
+   "start": 2929.26,
+   "end": 2930.6,
+   "speaker": null,
+   "text": "So I picked this up to discuss,"
+  },
+  {
+   "start": 2930.6,
+   "end": 2933.88,
+   "speaker": null,
+   "text": "not so much because it talks about trend following"
+  },
+  {
+   "start": 2933.88,
+   "end": 2934.3,
+   "speaker": null,
+   "text": "obviously"
+  },
+  {
+   "start": 2934.3,
+   "end": 2937.02,
+   "speaker": null,
+   "text": "it came to my"
+  },
+  {
+   "start": 2937.02,
+   "end": 2938.1,
+   "speaker": null,
+   "text": "inbox"
+  },
+  {
+   "start": 2938.1,
+   "end": 2941.54,
+   "speaker": null,
+   "text": "as the output"
+  },
+  {
+   "start": 2941.54,
+   "end": 2943.64,
+   "speaker": null,
+   "text": "of the research at MAN"
+  },
+  {
+   "start": 2943.64,
+   "end": 2945.6,
+   "speaker": null,
+   "text": "I think to me this poses"
+  },
+  {
+   "start": 2945.6,
+   "end": 2947.68,
+   "speaker": null,
+   "text": "a bigger question as to how we see those new"
+  },
+  {
+   "start": 2947.68,
+   "end": 2949.98,
+   "speaker": null,
+   "text": "technologies and AI and Gen AI and LLMs"
+  },
+  {
+   "start": 2949.98,
+   "end": 2952.04,
+   "speaker": null,
+   "text": "becoming not just"
+  },
+  {
+   "start": 2952.04,
+   "end": 2953.9,
+   "speaker": null,
+   "text": "tools that we use"
+  },
+  {
+   "start": 2953.9,
+   "end": 2955.96,
+   "speaker": null,
+   "text": "but eventually become"
+  },
+  {
+   "start": 2955.96,
+   "end": 2957.88,
+   "speaker": null,
+   "text": "core components of the research"
+  },
+  {
+   "start": 2957.88,
+   "end": 2958.38,
+   "speaker": null,
+   "text": "process"
+  },
+  {
+   "start": 2958.38,
+   "end": 2962.32,
+   "speaker": null,
+   "text": "and for the sake of"
+  },
+  {
+   "start": 2962.32,
+   "end": 2964.18,
+   "speaker": null,
+   "text": "I guess of those that are listening"
+  },
+  {
+   "start": 2964.18,
+   "end": 2967.24,
+   "speaker": null,
+   "text": "the paper talks about kind of designing an agent"
+  },
+  {
+   "start": 2967.24,
+   "end": 2968.8,
+   "speaker": null,
+   "text": "that can build a trend system"
+  },
+  {
+   "start": 2968.8,
+   "end": 2971.34,
+   "speaker": null,
+   "text": "so to a certain extent"
+  },
+  {
+   "start": 2971.34,
+   "end": 2974.72,
+   "speaker": null,
+   "text": "running a trend following strategy"
+  },
+  {
+   "start": 2974.72,
+   "end": 2975.84,
+   "speaker": null,
+   "text": "or any systematic strategy"
+  },
+  {
+   "start": 2975.84,
+   "end": 2978.0,
+   "speaker": null,
+   "text": "is a very deterministic process"
+  },
+  {
+   "start": 2978.0,
+   "end": 2980.88,
+   "speaker": null,
+   "text": "you have your data, you clean your data"
+  },
+  {
+   "start": 2980.88,
+   "end": 2983.52,
+   "speaker": null,
+   "text": "you build a signal, you estimate risk"
+  },
+  {
+   "start": 2983.52,
+   "end": 2985.06,
+   "speaker": null,
+   "text": "you throw that into an optimizer"
+  },
+  {
+   "start": 2985.06,
+   "end": 2986.78,
+   "speaker": null,
+   "text": "maybe a ranking methodology"
+  },
+  {
+   "start": 2986.78,
+   "end": 2990.62,
+   "speaker": null,
+   "text": "whatever that is, you get target weights, you have some liquidity control, you have some volatility"
+  },
+  {
+   "start": 2990.62,
+   "end": 2994.06,
+   "speaker": null,
+   "text": "target, and here you are the quantity to trade on a daily basis or whatever basis."
+  },
+  {
+   "start": 2994.68,
+   "end": 2998.12,
+   "speaker": null,
+   "text": "So that process is very deterministic, and certainly you can"
+  },
+  {
+   "start": 2998.12,
+   "end": 3002.6,
+   "speaker": null,
+   "text": "think of a world whereby single agents do"
+  },
+  {
+   "start": 3002.6,
+   "end": 3006.88,
+   "speaker": null,
+   "text": "that job for you, and there's a kind of a supervisor that allows you to command"
+  },
+  {
+   "start": 3006.88,
+   "end": 3010.7,
+   "speaker": null,
+   "text": "this whole ecosystem, and"
+  },
+  {
+   "start": 3010.7,
+   "end": 3012.68,
+   "speaker": null,
+   "text": "they make the point that the current"
+  },
+  {
+   "start": 3012.68,
+   "end": 3017.1,
+   "speaker": null,
+   "text": "kind of chatbots that we have are probably"
+  },
+  {
+   "start": 3017.1,
+   "end": 3020.58,
+   "speaker": null,
+   "text": "kind of more shallow in the amount of depth"
+  },
+  {
+   "start": 3020.58,
+   "end": 3024.16,
+   "speaker": null,
+   "text": "but very broad in the topics we can discuss"
+  },
+  {
+   "start": 3024.16,
+   "end": 3029.12,
+   "speaker": null,
+   "text": "you know this model of conducting research is much more"
+  },
+  {
+   "start": 3029.12,
+   "end": 3033.16,
+   "speaker": null,
+   "text": "targeted so very narrow in terms"
+  },
+  {
+   "start": 3033.16,
+   "end": 3035.86,
+   "speaker": null,
+   "text": "of scope but very deep in terms of"
+  },
+  {
+   "start": 3035.86,
+   "end": 3041.1,
+   "speaker": null,
+   "text": "in terms of analysis so in that"
+  },
+  {
+   "start": 3041.1,
+   "end": 3046.92,
+   "speaker": null,
+   "text": "context you know again to to to to their paper you know they kind of give it out they give it"
+  },
+  {
+   "start": 3046.92,
+   "end": 3053.42,
+   "speaker": null,
+   "text": "like a breakout signal um and they deliberately remove some good feature out of it and then they"
+  },
+  {
+   "start": 3053.42,
+   "end": 3060.12,
+   "speaker": null,
+   "text": "obviously ask the model to find what this feature could be uh by describing it quite um uh i guess"
+  },
+  {
+   "start": 3060.12,
+   "end": 3064.98,
+   "speaker": null,
+   "text": "describing it with words and yes the model does pick it up and does outperform but you know then"
+  },
+  {
+   "start": 3064.98,
+   "end": 3069.24,
+   "speaker": null,
+   "text": "And there is another feature that, you know, should not be value accreditive."
+  },
+  {
+   "start": 3069.24,
+   "end": 3074.12,
+   "speaker": null,
+   "text": "And then the model indeed finds that it's not as useful as you'd expect it to be."
+  },
+  {
+   "start": 3074.9,
+   "end": 3081.24,
+   "speaker": null,
+   "text": "And broadly speaking, they make the point that the model can actually go and operate as a human being good."
+  },
+  {
+   "start": 3081.6,
+   "end": 3086.66,
+   "speaker": null,
+   "text": "But equally, I think that's even more important that, you know, human judgment remains extremely, extremely important."
+  },
+  {
+   "start": 3087.26,
+   "end": 3091.88,
+   "speaker": null,
+   "text": "Not just from how you frame the questions and how you guide the process and how you interpret the results,"
+  },
+  {
+   "start": 3091.88,
+   "end": 3096.36,
+   "speaker": null,
+   "text": "but also kind of guarding, safeguarding against multiple testing,"
+  },
+  {
+   "start": 3096.54,
+   "end": 3098.84,
+   "speaker": null,
+   "text": "overfitting, like things that we have been discussing for years"
+  },
+  {
+   "start": 3098.84,
+   "end": 3101.24,
+   "speaker": null,
+   "text": "and how the culture of a research team is more important"
+  },
+  {
+   "start": 3101.24,
+   "end": 3102.48,
+   "speaker": null,
+   "text": "than the research team itself."
+  },
+  {
+   "start": 3103.12,
+   "end": 3105.48,
+   "speaker": null,
+   "text": "I think they make the same point, but now the research team"
+  },
+  {
+   "start": 3105.48,
+   "end": 3107.86,
+   "speaker": null,
+   "text": "happens to be like a kind of an agentic model"
+  },
+  {
+   "start": 3107.86,
+   "end": 3109.6,
+   "speaker": null,
+   "text": "rather than an individual or like a team."
+  },
+  {
+   "start": 3110.4,
+   "end": 3112.02,
+   "speaker": null,
+   "text": "So I'm kind of bringing that up."
+  },
+  {
+   "start": 3112.08,
+   "end": 3117.58,
+   "speaker": null,
+   "text": "Maybe the last point, they kind of use different models,"
+  },
+  {
+   "start": 3117.7,
+   "end": 3119.62,
+   "speaker": null,
+   "text": "like, you know, Claude and GPT and so on and so forth"
+  },
+  {
+   "start": 3119.62,
+   "end": 3126.76,
+   "speaker": null,
+   "text": "with the same prompts and they found that the outcome was actually quite different but not"
+  },
+  {
+   "start": 3126.76,
+   "end": 3133.22,
+   "speaker": null,
+   "text": "necessarily worse or better. So one for example was more of a kind of a single direction minded"
+  },
+  {
+   "start": 3133.22,
+   "end": 3138.36,
+   "speaker": null,
+   "text": "with very correlated outcomes. The other one was a bit more dispersed in the way that it kind of"
+  },
+  {
+   "start": 3138.36,
+   "end": 3144.56,
+   "speaker": null,
+   "text": "treated the data but broadly speaking the one thing that at least remains at least my personal"
+  },
+  {
+   "start": 3144.56,
+   "end": 3151.8,
+   "speaker": null,
+   "text": "view is that we still require this kind of critical thinking. I think the synthesis that"
+  },
+  {
+   "start": 3151.8,
+   "end": 3158.04,
+   "speaker": null,
+   "text": "those models can do is insane. Like I'm personally surprised every single day, you know, by using"
+  },
+  {
+   "start": 3158.04,
+   "end": 3164.08,
+   "speaker": null,
+   "text": "the tools. But I think having some sort of a disciplined evaluation of the outcome and having"
+  },
+  {
+   "start": 3164.08,
+   "end": 3168.38,
+   "speaker": null,
+   "text": "critical thinking of the outcome is extremely, extremely important. I'll give you this example"
+  },
+  {
+   "start": 3168.38,
+   "end": 3172.2,
+   "speaker": null,
+   "text": "unrelated to the paper, I went to one of those engines"
+  },
+  {
+   "start": 3172.2,
+   "end": 3176.54,
+   "speaker": null,
+   "text": "recently and on purpose I asked"
+  },
+  {
+   "start": 3176.54,
+   "end": 3180.34,
+   "speaker": null,
+   "text": "the following question, how has the first two months of the year been for trend following"
+  },
+  {
+   "start": 3180.34,
+   "end": 3184.46,
+   "speaker": null,
+   "text": "of all things? Because I know the answer. And I know that January and"
+  },
+  {
+   "start": 3184.46,
+   "end": 3188.38,
+   "speaker": null,
+   "text": "February were probably one of the best"
+  },
+  {
+   "start": 3188.38,
+   "end": 3191.3,
+   "speaker": null,
+   "text": "two month periods to start a year for trend followers, right?"
+  },
+  {
+   "start": 3191.74,
+   "end": 3196.56,
+   "speaker": null,
+   "text": "The first sentence that comes out, and I don't even care about what followed"
+  },
+  {
+   "start": 3196.56,
+   "end": 3198.98,
+   "speaker": null,
+   "text": "was like, the start of the year has been mixed."
+  },
+  {
+   "start": 3199.06,
+   "end": 3200.64,
+   "speaker": null,
+   "text": "And I'm like, you're so wrong."
+  },
+  {
+   "start": 3202.36,
+   "end": 3206.1,
+   "speaker": null,
+   "text": "So to that point, I think some level of supervision"
+  },
+  {
+   "start": 3206.1,
+   "end": 3208.14,
+   "speaker": null,
+   "text": "is more than important here."
+  },
+  {
+   "start": 3208.26,
+   "end": 3209.14,
+   "speaker": null,
+   "text": "It's actually essential,"
+  },
+  {
+   "start": 3209.38,
+   "end": 3211.42,
+   "speaker": null,
+   "text": "specifically when you end up kind of managing money"
+  },
+  {
+   "start": 3211.42,
+   "end": 3215.48,
+   "speaker": null,
+   "text": "on behalf of policyholders and pensioners and insurers."
+  },
+  {
+   "start": 3215.9,
+   "end": 3218.34,
+   "speaker": null,
+   "text": "And on top of that, actually, I think a lot of what..."
+  },
+  {
+   "start": 3218.34,
+   "end": 3218.62,
+   "speaker": null,
+   "text": "Companies."
+  },
+  {
+   "start": 3219.32,
+   "end": 3224.22,
+   "speaker": null,
+   "text": "I think that the value of what our esteemed researchers do nowadays"
+  },
+  {
+   "start": 3224.22,
+   "end": 3229.16,
+   "speaker": null,
+   "text": "is actually trying to keep things simpler,"
+  },
+  {
+   "start": 3230.0,
+   "end": 3233.26,
+   "speaker": null,
+   "text": "meaning I have a feeling without being an AI expert"
+  },
+  {
+   "start": 3233.26,
+   "end": 3235.26,
+   "speaker": null,
+   "text": "that they love to expand on things."
+  },
+  {
+   "start": 3235.34,
+   "end": 3236.16,
+   "speaker": null,
+   "text": "That's kind of what they do."
+  },
+  {
+   "start": 3236.24,
+   "end": 3238.72,
+   "speaker": null,
+   "text": "They find sentences and words and all of that stuff."
+  },
+  {
+   "start": 3238.82,
+   "end": 3241.84,
+   "speaker": null,
+   "text": "But actually, when you build a trend-following system,"
+  },
+  {
+   "start": 3241.84,
+   "end": 3243.78,
+   "speaker": null,
+   "text": "yeah, you have a lot of options,"
+  },
+  {
+   "start": 3244.3,
+   "end": 3248.2,
+   "speaker": null,
+   "text": "but actually the skill and the experience"
+  },
+  {
+   "start": 3248.2,
+   "end": 3251.36,
+   "speaker": null,
+   "text": "goes towards actually stripping things down"
+  },
+  {
+   "start": 3251.36,
+   "end": 3259.76,
+   "speaker": null,
+   "text": "so you get the the cleanest uh signal less noise um and uh and i'm not so sure that ai is really"
+  },
+  {
+   "start": 3261.12,
+   "end": 3267.12,
+   "speaker": null,
+   "text": "fun you know the dna of ai may not actually be very compatible with that we shall see i think the"
+  },
+  {
+   "start": 3268.56,
+   "end": 3275.04,
+   "speaker": null,
+   "text": "the amount of um evolution we've seen in the last few months is extraordinary if i were to speak"
+  },
+  {
+   "start": 3275.04,
+   "end": 3280.96,
+   "speaker": null,
+   "text": "about like my personal experience and how i use it it's just um for the same task uh i i used to"
+  },
+  {
+   "start": 3280.96,
+   "end": 3287.84,
+   "speaker": null,
+   "text": "get rubbish i'm getting high quality outcome now um so it's it's it's quite impressive we shall see"
+  },
+  {
+   "start": 3287.84,
+   "end": 3292.48,
+   "speaker": null,
+   "text": "where time where time goes but um i found very interesting that you know they actually ended up"
+  },
+  {
+   "start": 3292.48,
+   "end": 3298.48,
+   "speaker": null,
+   "text": "kind of writing actually the second report on how they use ai for research purposes and obviously"
+  },
+  {
+   "start": 3298.48,
+   "end": 3304.54,
+   "speaker": null,
+   "text": "So kudos to them, I guess, opening up and making that a topic of discussion"
+  },
+  {
+   "start": 3304.54,
+   "end": 3307.72,
+   "speaker": null,
+   "text": "rather than saying, oh, we use this model, here's the line, go trade with it."
+  },
+  {
+   "start": 3308.3,
+   "end": 3314.84,
+   "speaker": null,
+   "text": "Let's make it three for three, Nick, because you identified a third-man paper."
+  },
+  {
+   "start": 3316.3,
+   "end": 3317.96,
+   "speaker": null,
+   "text": "The Quant Renaissance."
+  },
+  {
+   "start": 3318.74,
+   "end": 3320.16,
+   "speaker": null,
+   "text": "Yeah, exactly, three for three."
+  },
+  {
+   "start": 3320.54,
+   "end": 3325.38,
+   "speaker": null,
+   "text": "Talk to us about this paper and why it caught your attention."
+  },
+  {
+   "start": 3326.12,
+   "end": 3328.34,
+   "speaker": null,
+   "text": "No, this is now shifting gears away from trend following."
+  },
+  {
+   "start": 3328.48,
+   "end": 3330.0,
+   "speaker": null,
+   "text": "So this is about quant equity."
+  },
+  {
+   "start": 3330.36,
+   "end": 3332.7,
+   "speaker": null,
+   "text": "So that's from the numeric crowd at Mann."
+  },
+  {
+   "start": 3333.32,
+   "end": 3336.6,
+   "speaker": null,
+   "text": "So I'm spending a good amount of my time with our equities,"
+  },
+  {
+   "start": 3338.1,
+   "end": 3340.22,
+   "speaker": null,
+   "text": "kind of single equities strategies."
+  },
+  {
+   "start": 3340.86,
+   "end": 3345.06,
+   "speaker": null,
+   "text": "It's a very interesting space because it's maybe one of the places"
+  },
+  {
+   "start": 3345.06,
+   "end": 3347.14,
+   "speaker": null,
+   "text": "that Systematic Invested started from."
+  },
+  {
+   "start": 3347.6,
+   "end": 3350.68,
+   "speaker": null,
+   "text": "Obviously, trend following is probably the longest living from the 70s."
+  },
+  {
+   "start": 3350.68,
+   "end": 3353.08,
+   "speaker": null,
+   "text": "But if I were to pick what the second one is,"
+  },
+  {
+   "start": 3353.24,
+   "end": 3355.62,
+   "speaker": null,
+   "text": "probably equity factors is the second one to come."
+  },
+  {
+   "start": 3355.62,
+   "end": 3364.32,
+   "speaker": null,
+   "text": "And it could have equally been an 80s or a 90s gig, you know, when Fama and friends came about, kind of the whole factor."
+  },
+  {
+   "start": 3364.98,
+   "end": 3368.14,
+   "speaker": null,
+   "text": "And then obviously, who was it, Steve Ross with APT."
+  },
+  {
+   "start": 3368.26,
+   "end": 3380.8,
+   "speaker": null,
+   "text": "So this space of equity factors driving returns and therefore being rewarded for a specific risk exposure could have been an investment mantra back in the 90s."
+  },
+  {
+   "start": 3380.8,
+   "end": 3389.98,
+   "speaker": null,
+   "text": "But it only became much more popularized when, you know, when we had, you know, high performance computers to turn all this data and the cross-section of stocks and, you know, trade corporate actions and so on and so forth."
+  },
+  {
+   "start": 3391.1,
+   "end": 3394.1,
+   "speaker": null,
+   "text": "So that space obviously became very, very popular."
+  },
+  {
+   "start": 3394.76,
+   "end": 3406.7,
+   "speaker": null,
+   "text": "And then coming 2018 to 2020, it suffered from this kind of quant winter that had significant consequences also for the buy side managing those strategies."
+  },
+  {
+   "start": 3406.7,
+   "end": 3413.54,
+   "speaker": null,
+   "text": "You know, lo and behold, post-COVID, significant resurrection, so the multi-strat, the quant"
+  },
+  {
+   "start": 3413.54,
+   "end": 3422.08,
+   "speaker": null,
+   "text": "equity, the long short space has had very strong performance, and what this report tries"
+  },
+  {
+   "start": 3422.08,
+   "end": 3431.3,
+   "speaker": null,
+   "text": "to bring into the discussion is how much of a risk we have of a repeat, of a winter, but"
+  },
+  {
+   "start": 3431.3,
+   "end": 3438.94,
+   "speaker": null,
+   "text": "also maybe how more resilient the space from a research product and investment management"
+  },
+  {
+   "start": 3438.94,
+   "end": 3440.52,
+   "speaker": null,
+   "text": "has evolved over the years."
+  },
+  {
+   "start": 3441.16,
+   "end": 3443.66,
+   "speaker": null,
+   "text": "So why did we have the winter back in the days?"
+  },
+  {
+   "start": 3444.22,
+   "end": 3447.0,
+   "speaker": null,
+   "text": "Frankly, there are two reasons they bring about."
+  },
+  {
+   "start": 3447.18,
+   "end": 3449.78,
+   "speaker": null,
+   "text": "I would possibly just agree without having seen them."
+  },
+  {
+   "start": 3450.08,
+   "end": 3453.7,
+   "speaker": null,
+   "text": "One was that the macro regime was not very accommodating for some of the factors, obviously,"
+  },
+  {
+   "start": 3453.7,
+   "end": 3459.62,
+   "speaker": null,
+   "text": "with interest rate markets operating as they did back in the late part of 2010s."
+  },
+  {
+   "start": 3459.62,
+   "end": 3463.16,
+   "speaker": null,
+   "text": "You know, value was certainly impacted quite significantly."
+  },
+  {
+   "start": 3464.04,
+   "end": 3466.76,
+   "speaker": null,
+   "text": "Then you had some reversions and the momentum did not play out well."
+  },
+  {
+   "start": 3467.06,
+   "end": 3471.16,
+   "speaker": null,
+   "text": "And the overall complex, you know, was just not accommodative of the macro environment."
+  },
+  {
+   "start": 3471.28,
+   "end": 3473.56,
+   "speaker": null,
+   "text": "The second one is probably some factor crowding."
+  },
+  {
+   "start": 3473.56,
+   "end": 3481.72,
+   "speaker": null,
+   "text": "So the theme became too quickly, too popular to having not just perhaps alpha decay consequences,"
+  },
+  {
+   "start": 3481.72,
+   "end": 3484.32,
+   "speaker": null,
+   "text": "but also having forced"
+  },
+  {
+   "start": 3484.32,
+   "end": 3486.48,
+   "speaker": null,
+   "text": "unwinding events"
+  },
+  {
+   "start": 3486.48,
+   "end": 3488.4,
+   "speaker": null,
+   "text": "when some sort of a macro shock"
+  },
+  {
+   "start": 3488.4,
+   "end": 3489.22,
+   "speaker": null,
+   "text": "or funding liquidity"
+  },
+  {
+   "start": 3489.22,
+   "end": 3492.76,
+   "speaker": null,
+   "text": "driving some of the performance"
+  },
+  {
+   "start": 3492.76,
+   "end": 3494.34,
+   "speaker": null,
+   "text": "and then you have"
+  },
+  {
+   "start": 3494.34,
+   "end": 3496.06,
+   "speaker": null,
+   "text": "vicious circles of unwinding"
+  },
+  {
+   "start": 3496.06,
+   "end": 3497.58,
+   "speaker": null,
+   "text": "and obviously one is causing the other"
+  },
+  {
+   "start": 3497.58,
+   "end": 3498.24,
+   "speaker": null,
+   "text": "and so forth"
+  },
+  {
+   "start": 3498.24,
+   "end": 3501.94,
+   "speaker": null,
+   "text": "and if I were to quote"
+  },
+  {
+   "start": 3501.94,
+   "end": 3504.44,
+   "speaker": null,
+   "text": "some of the stats"
+  },
+  {
+   "start": 3504.44,
+   "end": 3504.96,
+   "speaker": null,
+   "text": "in the paper"
+  },
+  {
+   "start": 3504.96,
+   "end": 3507.22,
+   "speaker": null,
+   "text": "they say that during stress periods"
+  },
+  {
+   "start": 3507.22,
+   "end": 3509.44,
+   "speaker": null,
+   "text": "classical macro factors can explain"
+  },
+  {
+   "start": 3509.44,
+   "end": 3511.54,
+   "speaker": null,
+   "text": "more than 50% of factor return variation"
+  },
+  {
+   "start": 3511.54,
+   "end": 3516.86,
+   "speaker": null,
+   "text": "which is quite substantial if you were to think that in a normal times it's more like not 20%."
+  },
+  {
+   "start": 3516.86,
+   "end": 3521.98,
+   "speaker": null,
+   "text": "So that was what happened back then and now the question is obviously if we bring this world to"
+  },
+  {
+   "start": 3521.98,
+   "end": 3529.06,
+   "speaker": null,
+   "text": "today how things have changed they use an internal model they have for regime identification so no"
+  },
+  {
+   "start": 3529.06,
+   "end": 3535.06,
+   "speaker": null,
+   "text": "surprise you typically have kind of recession early expansion late expansion and overheating"
+  },
+  {
+   "start": 3535.06,
+   "end": 3539.5,
+   "speaker": null,
+   "text": "so the four typical regimes that the equity market or broadly the macro market goes through"
+  },
+  {
+   "start": 3539.5,
+   "end": 3547.12,
+   "speaker": null,
+   "text": "They utilize that to understand better the quant winter and associating, if you like, different premiums, different environments."
+  },
+  {
+   "start": 3547.84,
+   "end": 3554.9,
+   "speaker": null,
+   "text": "But then they make the argument that with us understanding better how the macro cycle works, at least through the lens of factor investing,"
+  },
+  {
+   "start": 3556.24,
+   "end": 3568.3,
+   "speaker": null,
+   "text": "their argument is that now we, as investment practitioners, as managers, are utilizing more dynamic allocation in the factor space and less static."
+  },
+  {
+   "start": 3568.3,
+   "end": 3571.02,
+   "speaker": null,
+   "text": "and I think that's something we also see"
+  },
+  {
+   "start": 3571.02,
+   "end": 3574.24,
+   "speaker": null,
+   "text": "and we have seen the QIS space doing"
+  },
+  {
+   "start": 3574.24,
+   "end": 3578.1,
+   "speaker": null,
+   "text": "and I think it is now much more of an expectation"
+  },
+  {
+   "start": 3578.1,
+   "end": 3580.42,
+   "speaker": null,
+   "text": "that you have a dynamic allocation mindset"
+  },
+  {
+   "start": 3580.42,
+   "end": 3581.36,
+   "speaker": null,
+   "text": "rather than a static one."
+  },
+  {
+   "start": 3582.42,
+   "end": 3585.98,
+   "speaker": null,
+   "text": "So there is some value that dynamic allocation can bring"
+  },
+  {
+   "start": 3585.98,
+   "end": 3588.9,
+   "speaker": null,
+   "text": "with, I guess, the caveats of concentration."
+  },
+  {
+   "start": 3590.08,
+   "end": 3591.34,
+   "speaker": null,
+   "text": "There is obviously new data."
+  },
+  {
+   "start": 3592.02,
+   "end": 3595.2,
+   "speaker": null,
+   "text": "So what historically used to be your quality score"
+  },
+  {
+   "start": 3595.2,
+   "end": 3597.14,
+   "speaker": null,
+   "text": "and your momentum score and your value score"
+  },
+  {
+   "start": 3597.14,
+   "end": 3600.36,
+   "speaker": null,
+   "text": "can now be either enhanced or expanded in the factor space"
+  },
+  {
+   "start": 3600.36,
+   "end": 3604.62,
+   "speaker": null,
+   "text": "by geolocation data and credit card data"
+  },
+  {
+   "start": 3604.62,
+   "end": 3607.7,
+   "speaker": null,
+   "text": "and, you know, you name it, and patents and kind of sentiment"
+  },
+  {
+   "start": 3607.7,
+   "end": 3610.56,
+   "speaker": null,
+   "text": "from the buy side, from the sell side, you know, using ML models."
+  },
+  {
+   "start": 3611.06,
+   "end": 3612.92,
+   "speaker": null,
+   "text": "So there are new data to be utilized,"
+  },
+  {
+   "start": 3613.26,
+   "end": 3615.56,
+   "speaker": null,
+   "text": "which inherently provides some diversification."
+  },
+  {
+   "start": 3615.9,
+   "end": 3618.2,
+   "speaker": null,
+   "text": "So they put some quotes that, for example, you know,"
+  },
+  {
+   "start": 3618.22,
+   "end": 3620.64,
+   "speaker": null,
+   "text": "alpha models back in the days, you know,"
+  },
+  {
+   "start": 3620.64,
+   "end": 3624.88,
+   "speaker": null,
+   "text": "would have correlations of like, you know, 70 to 80%."
+  },
+  {
+   "start": 3624.88,
+   "end": 3626.98,
+   "speaker": null,
+   "text": "These days, more like, you know, 40 to 50."
+  },
+  {
+   "start": 3627.14,
+   "end": 3629.9,
+   "speaker": null,
+   "text": "So there is some diversification at the signal level."
+  },
+  {
+   "start": 3630.68,
+   "end": 3647.18,
+   "speaker": null,
+   "text": "And lastly, they make the argument that going through the more dynamic allocation, going through new data, going through more modern techniques, designing portfolios or crafting alpha scores, eventually provide some sort of a macro regime resilience."
+  },
+  {
+   "start": 3647.18,
+   "end": 3659.02,
+   "speaker": null,
+   "text": "So what was back in the day a macro-regime dependence can become a macro-regime resilience with the use of all those technologies and data sources in the quantum equity space."
+  },
+  {
+   "start": 3659.18,
+   "end": 3670.3,
+   "speaker": null,
+   "text": "So I think equities, because of their dimensionality, they have been the most researched and they will continue being a space that the return can be harvested."
+  },
+  {
+   "start": 3671.36,
+   "end": 3674.74,
+   "speaker": null,
+   "text": "So I found this one quite an interesting one."
+  },
+  {
+   "start": 3674.74,
+   "end": 3677.96,
+   "speaker": null,
+   "text": "both for myself as well as, I guess,"
+  },
+  {
+   "start": 3678.06,
+   "end": 3680.6,
+   "speaker": null,
+   "text": "for this discussion to be brought forward."
+  },
+  {
+   "start": 3681.02,
+   "end": 3682.66,
+   "speaker": null,
+   "text": "So that's the whole story, right?"
+  },
+  {
+   "start": 3682.74,
+   "end": 3684.72,
+   "speaker": null,
+   "text": "Is the quant winter something we can see again?"
+  },
+  {
+   "start": 3684.8,
+   "end": 3685.9,
+   "speaker": null,
+   "text": "And if that is the case, you know,"
+  },
+  {
+   "start": 3685.94,
+   "end": 3686.94,
+   "speaker": null,
+   "text": "what drove it back then?"
+  },
+  {
+   "start": 3687.14,
+   "end": 3690.5,
+   "speaker": null,
+   "text": "How the changes that we've seen in the space"
+  },
+  {
+   "start": 3690.5,
+   "end": 3692.16,
+   "speaker": null,
+   "text": "have maybe reduced its probability"
+  },
+  {
+   "start": 3692.16,
+   "end": 3695.46,
+   "speaker": null,
+   "text": "if the macro regime is not very accommodative."
+  },
+  {
+   "start": 3695.6,
+   "end": 3696.48,
+   "speaker": null,
+   "text": "So that's the whole story."
+  },
+  {
+   "start": 3696.48,
+   "end": 3699.12,
+   "speaker": null,
+   "text": "In a sense, we could link that to trend following, right?"
+  },
+  {
+   "start": 3699.22,
+   "end": 3701.16,
+   "speaker": null,
+   "text": "People talk about a trend following winter"
+  },
+  {
+   "start": 3701.16,
+   "end": 3703.0,
+   "speaker": null,
+   "text": "a few years ago as well, right?"
+  },
+  {
+   "start": 3703.0,
+   "end": 3706.38,
+   "speaker": null,
+   "text": "I thought you said it in early March."
+  },
+  {
+   "start": 3707.22,
+   "end": 3711.06,
+   "speaker": null,
+   "text": "No, I was thinking about the 2010s where people were complaining."
+  },
+  {
+   "start": 3711.06,
+   "end": 3711.74,
+   "speaker": null,
+   "text": "I know, I know."
+  },
+  {
+   "start": 3712.12,
+   "end": 3715.66,
+   "speaker": null,
+   "text": "And where people were sort of disappointed with returns."
+  },
+  {
+   "start": 3715.78,
+   "end": 3723.92,
+   "speaker": null,
+   "text": "But when you think about the macroeconomic environment, low inflation, stable inflation, very little movement on GDP and so on and so forth."
+  },
+  {
+   "start": 3724.28,
+   "end": 3727.18,
+   "speaker": null,
+   "text": "Of course, that's not necessarily the best environment."
+  },
+  {
+   "start": 3727.18,
+   "end": 3733.54,
+   "speaker": null,
+   "text": "The question is, of course, with all the research we do, should that happen again, would we cope much better with it?"
+  },
+  {
+   "start": 3733.62,
+   "end": 3739.72,
+   "speaker": null,
+   "text": "That's kind of the same argument or question that only time will tell, I guess."
+  },
+  {
+   "start": 3741.46,
+   "end": 3743.18,
+   "speaker": null,
+   "text": "I mean, I think we've discussed that."
+  },
+  {
+   "start": 3743.22,
+   "end": 3748.22,
+   "speaker": null,
+   "text": "Maybe that was the reason why we first met in the very, very first place, right?"
+  },
+  {
+   "start": 3748.26,
+   "end": 3754.98,
+   "speaker": null,
+   "text": "You know, this whole discussion, I remember back in the days having about fundamental certainty and uncertainty and how the Fed put brings a lot of fundamental certainty."
+  },
+  {
+   "start": 3754.98,
+   "end": 3756.0,
+   "speaker": null,
+   "text": "I would not claim"
+  },
+  {
+   "start": 3756.0,
+   "end": 3756.4,
+   "speaker": null,
+   "text": "that currently"
+  },
+  {
+   "start": 3756.4,
+   "end": 3756.94,
+   "speaker": null,
+   "text": "we're sitting"
+  },
+  {
+   "start": 3756.94,
+   "end": 3757.54,
+   "speaker": null,
+   "text": "in a fundamental"
+  },
+  {
+   "start": 3757.54,
+   "end": 3758.44,
+   "speaker": null,
+   "text": "certain kind of environment"
+  },
+  {
+   "start": 3758.44,
+   "end": 3759.24,
+   "speaker": null,
+   "text": "doesn't look like it"
+  },
+  {
+   "start": 3759.24,
+   "end": 3759.56,
+   "speaker": null,
+   "text": "so"
+  },
+  {
+   "start": 3759.56,
+   "end": 3761.92,
+   "speaker": null,
+   "text": "certainty brings reversions"
+  },
+  {
+   "start": 3761.92,
+   "end": 3762.62,
+   "speaker": null,
+   "text": "uncertainty"
+  },
+  {
+   "start": 3762.62,
+   "end": 3763.62,
+   "speaker": null,
+   "text": "allows"
+  },
+  {
+   "start": 3763.62,
+   "end": 3764.58,
+   "speaker": null,
+   "text": "price trends"
+  },
+  {
+   "start": 3764.58,
+   "end": 3765.02,
+   "speaker": null,
+   "text": "to continue"
+  },
+  {
+   "start": 3765.02,
+   "end": 3766.14,
+   "speaker": null,
+   "text": "because a price trend"
+  },
+  {
+   "start": 3766.14,
+   "end": 3767.06,
+   "speaker": null,
+   "text": "in a certain environment"
+  },
+  {
+   "start": 3767.06,
+   "end": 3768.08,
+   "speaker": null,
+   "text": "provides information"
+  },
+  {
+   "start": 3768.08,
+   "end": 3768.76,
+   "speaker": null,
+   "text": "about where"
+  },
+  {
+   "start": 3768.76,
+   "end": 3769.68,
+   "speaker": null,
+   "text": "the fundamental value"
+  },
+  {
+   "start": 3769.68,
+   "end": 3770.18,
+   "speaker": null,
+   "text": "should sit"
+  },
+  {
+   "start": 3770.18,
+   "end": 3771.76,
+   "speaker": null,
+   "text": "whereas certainty"
+  },
+  {
+   "start": 3771.76,
+   "end": 3772.9,
+   "speaker": null,
+   "text": "brings you back"
+  },
+  {
+   "start": 3772.9,
+   "end": 3774.32,
+   "speaker": null,
+   "text": "to your prior"
+  },
+  {
+   "start": 3774.32,
+   "end": 3775.54,
+   "speaker": null,
+   "text": "which is very informative"
+  },
+  {
+   "start": 3775.54,
+   "end": 3776.28,
+   "speaker": null,
+   "text": "of valuation"
+  },
+  {
+   "start": 3776.28,
+   "end": 3776.72,
+   "speaker": null,
+   "text": "so that"
+  },
+  {
+   "start": 3776.72,
+   "end": 3777.68,
+   "speaker": null,
+   "text": "I think this is the dynamic"
+  },
+  {
+   "start": 3777.68,
+   "end": 3779.02,
+   "speaker": null,
+   "text": "at least in my mind"
+  },
+  {
+   "start": 3779.02,
+   "end": 3779.68,
+   "speaker": null,
+   "text": "that the Fed would"
+  },
+  {
+   "start": 3779.68,
+   "end": 3780.08,
+   "speaker": null,
+   "text": "was"
+  },
+  {
+   "start": 3780.08,
+   "end": 3782.5,
+   "speaker": null,
+   "text": "bringing to the trend space"
+  },
+  {
+   "start": 3782.5,
+   "end": 3783.06,
+   "speaker": null,
+   "text": "and therefore"
+  },
+  {
+   "start": 3783.06,
+   "end": 3783.6,
+   "speaker": null,
+   "text": "the challenges"
+  },
+  {
+   "start": 3783.6,
+   "end": 3784.28,
+   "speaker": null,
+   "text": "that came about"
+  },
+  {
+   "start": 3784.28,
+   "end": 3784.78,
+   "speaker": null,
+   "text": "Oh, absolutely."
+  },
+  {
+   "start": 3785.14,
+   "end": 3786.4,
+   "speaker": null,
+   "text": "This was great, Nick."
+  },
+  {
+   "start": 3786.44,
+   "end": 3789.4,
+   "speaker": null,
+   "text": "Thank you so much for spending time preparing for all of this,"
+  },
+  {
+   "start": 3789.5,
+   "end": 3792.52,
+   "speaker": null,
+   "text": "finding these papers and discussing them, of course."
+  },
+  {
+   "start": 3792.52,
+   "end": 3798.3,
+   "speaker": null,
+   "text": "And for all of those of you listening, feel free and please do."
+  },
+  {
+   "start": 3798.74,
+   "end": 3802.4,
+   "speaker": null,
+   "text": "Head over to your favorite podcast platform or YouTube"
+  },
+  {
+   "start": 3802.4,
+   "end": 3806.56,
+   "speaker": null,
+   "text": "and leave a rating and review to support the channel,"
+  },
+  {
+   "start": 3806.68,
+   "end": 3809.48,
+   "speaker": null,
+   "text": "but also as a thank you to Nick and all the other co-hosts"
+  },
+  {
+   "start": 3809.48,
+   "end": 3813.78,
+   "speaker": null,
+   "text": "who do a tremendous job every week in preparing for these conversations."
+  },
+  {
+   "start": 3814.28,
+   "end": 3830.9,
+   "speaker": null,
+   "text": "And before I wrap up, let me just say that if you have questions for next week, which is where I will be joined by Yoav, then send them to info at toptradersonplot.com, just like Tim did this week, and I'll do my best to bring it up in our conversation."
+  },
+  {
+   "start": 3831.9,
+   "end": 3835.32,
+   "speaker": null,
+   "text": "With that said, from Nick and me, thank you ever so much for listening."
+  },
+  {
+   "start": 3835.42,
+   "end": 3837.24,
+   "speaker": null,
+   "text": "We look forward to being back with you next week."
+  },
+  {
+   "start": 3837.34,
+   "end": 3841.74,
+   "speaker": null,
+   "text": "And until next time, as usual, take care of yourself and take care of each other."
+  },
+  {
+   "start": 3842.7,
+   "end": 3845.92,
+   "speaker": null,
+   "text": "Thanks for listening to the Systematic Investor podcast series."
+  },
+  {
+   "start": 3846.14,
+   "end": 3850.0,
+   "speaker": null,
+   "text": "If you enjoy this series, go on over to iTunes and leave an honest rating and review,"
+  },
+  {
+   "start": 3850.2,
+   "end": 3853.54,
+   "speaker": null,
+   "text": "and be sure to listen to all the other episodes from Top Traders Unplugged."
+  },
+  {
+   "start": 3853.68,
+   "end": 3856.0,
+   "speaker": null,
+   "text": "If you have questions about systematic investing,"
+  },
+  {
+   "start": 3856.36,
+   "end": 3861.52,
+   "speaker": null,
+   "text": "send us an email with the word question in the subject line to info at toptradersunplugged.com,"
+  },
+  {
+   "start": 3861.62,
+   "end": 3862.98,
+   "speaker": null,
+   "text": "and we'll try to get it on the show."
+  },
+  {
+   "start": 3863.48,
+   "end": 3867.62,
+   "speaker": null,
+   "text": "And remember, all the discussion that we have about investment performance is about the past,"
+  },
+  {
+   "start": 3867.62,
+   "end": 3869.78,
+   "speaker": null,
+   "text": "and past performance does not guarantee"
+  },
+  {
+   "start": 3869.78,
+   "end": 3872.36,
+   "speaker": null,
+   "text": "or even infer anything about future performance."
+  },
+  {
+   "start": 3872.56,
+   "end": 3874.56,
+   "speaker": null,
+   "text": "Also understand that there's a significant risk"
+  },
+  {
+   "start": 3874.56,
+   "end": 3876.78,
+   "speaker": null,
+   "text": "of financial loss with all investment strategies"
+  },
+  {
+   "start": 3876.78,
+   "end": 3879.84,
+   "speaker": null,
+   "text": "and you need to request and understand the specific risks"
+  },
+  {
+   "start": 3879.84,
+   "end": 3881.98,
+   "speaker": null,
+   "text": "from the investment manager about their products"
+  },
+  {
+   "start": 3881.98,
+   "end": 3883.58,
+   "speaker": null,
+   "text": "before you make investment decisions."
+  },
+  {
+   "start": 3883.92,
+   "end": 3885.9,
+   "speaker": null,
+   "text": "Thanks for spending some of your valuable time with us"
+  },
+  {
+   "start": 3885.9,
+   "end": 3887.48,
+   "speaker": null,
+   "text": "and we'll see you on the next episode"
+  },
+  {
+   "start": 3887.48,
+   "end": 3889.16,
+   "speaker": null,
+   "text": "of The Systematic Investor."
+  }
+ ]
+}

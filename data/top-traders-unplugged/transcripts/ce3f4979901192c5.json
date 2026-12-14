@@ -1,0 +1,4734 @@
+{
+ "filename": "ce3f4979901192c5",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: UGO05: Volatility’s Blueprint: How Markets Really Move ft. Mandy Xu & Ed Tom"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: From the first futures in 1848 to today’s zero-day options, Cem Karsan, Mandy Xu, and Ed Tom chart how derivatives have moved from the market’s periphery to its center of gravity."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "At the core is Cboe’s new VIX decomposition tool, which disentangles moves driven by downside hedging, upside speculation, and shifts in the volatility surface."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Through episodes like the yuan shock, Volmageddon, and 2024’s “Liberation Day,” they show how positioning can amplify or mute risk, and why vol sometimes rises into rallies."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "This is a guided tour of volatility’s inner workings, and how reading its structure can reveal the market’s next move before price does. ----- JOIN THE TREND FOLLOWING MANIFESTO BOOK LAUNCH LIST TO GET SPECIAL LOW PRICE ON OUR UPCOMING BOOK DURING THE FIRST WEEK!"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "- CLICK HERE ----- Follow Niels on Twitter , LinkedIn , YouTube or via the TTU website . IT’s TRUE ? – most CIO’s read 50+ books each year – get your FREE copy of the Ultimate Guide to the Best Investment Books ever written here ."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "And you can get a free copy of my latest book “ Ten Reasons to Add Trend Following to Your Portfolio ” here . Learn more about the Trend Barometer here ."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Send your questions to info@toptradersunplugged.com And please share this episode with a like-minded friend and leave an honest Rating & Review on iTunes or Spotify so more people can discover the podcast. Follow Cem on Twitter ."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Episode TimeStamps: 59:42 - Introduction to the series 02:21 - Where did options come from and where are we going?"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "10:20 - The purpose and mechanisms of the VIX decomposition tool 18:55 - The history of the VIX index 23:20 - The beginning of a volmageddon 26:24 - A comparison between 2 recent volatility events (August 2024 and April 2025) 35:03 - Key indicators for understanding risk in markets 42:23 - The"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "current state of 0DTE options 50:29 - The optimal way of using VIX and hedge options Copyright © 2026 – CMC AG – All Rights Reserved ---- PLUS: Whenever you're ready... here are 3 ways I can help you in your investment Journey: 1."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "eBooks that cover key topics that you need to know about In my eBooks, I put together some key discoveries and things I have learnt during the more than 3 decades I have worked in the Trend Following industry, which I hope you will find useful. Click Here 2."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Daily Trend Barometer and Market Score One of the things I’m really proud of, is the fact that I have managed to published the Trend Barometer and Market Score each day for more than a decade...as these tools are really good at describing the environment for trend following managers as well as"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "giving insights into the general positioning of a trend following strategy! Click Here 3. Other Resources that can help you And if you are hungry for more useful resources from the trend following world...check out some precious resources that I have found over the years to be really valuable."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Click Here Privacy Policy Disclaimer"
+  },
+  {
+   "start": 3.34,
+   "end": 17.38,
+   "speaker": null,
+   "text": "Welcome to You Got Options, an exciting series right here on Top Traders Unplugged,"
+  },
+  {
+   "start": 17.7,
+   "end": 23.34,
+   "speaker": null,
+   "text": "hosted by none other than Jem Carson, one of the sharpest minds when it comes to understanding"
+  },
+  {
+   "start": 23.34,
+   "end": 28.88,
+   "speaker": null,
+   "text": "what's really driving market moves beneath the surface. In this series, Jem brings his deep"
+  },
+  {
+   "start": 28.88,
+   "end": 34.44,
+   "speaker": null,
+   "text": "expertise and unique perspective honed from years of experience on the trading floor to candid"
+  },
+  {
+   "start": 34.44,
+   "end": 39.86,
+   "speaker": null,
+   "text": "conversations with some of the brightest minds in the industry. Together, they unpack the shifting"
+  },
+  {
+   "start": 39.86,
+   "end": 45.94,
+   "speaker": null,
+   "text": "tides and underlying forces that move markets and the opportunities they create. A quick reminder"
+  },
+  {
+   "start": 45.94,
+   "end": 50.56,
+   "speaker": null,
+   "text": "before we dive in, You Got Options is for informational and educational purposes only."
+  },
+  {
+   "start": 50.86,
+   "end": 54.88,
+   "speaker": null,
+   "text": "None of the discussions you're about to hear should be considered investment advice. As always,"
+  },
+  {
+   "start": 54.88,
+   "end": 58.78,
+   "speaker": null,
+   "text": "please do your own research and consult with a professional advisor before making any"
+  },
+  {
+   "start": 58.78,
+   "end": 63.24,
+   "speaker": null,
+   "text": "investment decisions. Now, what makes this series truly special is that it's recorded"
+  },
+  {
+   "start": 63.24,
+   "end": 68.28,
+   "speaker": null,
+   "text": "right from the heart of the action on the trading floor of the SIBO. That means you might catch a"
+  },
+  {
+   "start": 68.28,
+   "end": 73.74,
+   "speaker": null,
+   "text": "little background buzz, phones ringing, traders shouting, as Jem and his guests unpack real-world"
+  },
+  {
+   "start": 73.74,
+   "end": 78.84,
+   "speaker": null,
+   "text": "insights in real time. We wouldn't have it any other way, because this is as authentic as it"
+  },
+  {
+   "start": 78.84,
+   "end": 83.86,
+   "speaker": null,
+   "text": "gets. And with that, it's time to hear from those who live and breathe this complex corner of the"
+  },
+  {
+   "start": 83.86,
+   "end": 89.98,
+   "speaker": null,
+   "text": "markets. Here is your host, Jem Carson. Welcome back to another episode of You Got Options from"
+  },
+  {
+   "start": 89.98,
+   "end": 95.08,
+   "speaker": null,
+   "text": "the SIBO floor, brought to you by Top Traders Unplugged and Kai Media. Today, we get to talk"
+  },
+  {
+   "start": 95.08,
+   "end": 100.8,
+   "speaker": null,
+   "text": "to Mandy Zhu and Ed Tom of the SIBO Market Intelligence team. They get into their new"
+  },
+  {
+   "start": 100.8,
+   "end": 106.46,
+   "speaker": null,
+   "text": "decomposition tool for the VIX, which breaks down some of the inner workings of the VIX and how you"
+  },
+  {
+   "start": 106.46,
+   "end": 112.34,
+   "speaker": null,
+   "text": "use options in the best possible way. They dive into positioning and all of the cool different"
+  },
+  {
+   "start": 112.34,
+   "end": 118.26,
+   "speaker": null,
+   "text": "parts of the market lastly we talk about history where did it all start and where is it going"
+  },
+  {
+   "start": 118.26,
+   "end": 124.74,
+   "speaker": null,
+   "text": "enjoy this is a great one yo live it up don't settle for less you got options put your skills"
+  },
+  {
+   "start": 124.74,
+   "end": 131.3,
+   "speaker": null,
+   "text": "to the test it's your call time to strike make your move grab the mic mic mic you got you got"
+  },
+  {
+   "start": 131.3,
+   "end": 136.18,
+   "speaker": null,
+   "text": "You got options. Execute your trade. You bet, you bet, you bet, you bet your money just got made."
+  },
+  {
+   "start": 137.12,
+   "end": 140.36,
+   "speaker": null,
+   "text": "Convex. Time to stray the fade. It's the nexus of the game."
+  },
+  {
+   "start": 142.6,
+   "end": 148.64,
+   "speaker": null,
+   "text": "Hello. Welcome back to another You Got Options. Today we get Ed Tom and Mandy Zhu from the"
+  },
+  {
+   "start": 148.64,
+   "end": 152.8,
+   "speaker": null,
+   "text": "CBO's Market Intelligence Team. This is going to be a cool one. They have some really cool"
+  },
+  {
+   "start": 152.8,
+   "end": 156.1,
+   "speaker": null,
+   "text": "stuff coming out. Really looking forward to chatting about that a little bit later."
+  },
+  {
+   "start": 156.56,
+   "end": 160.62,
+   "speaker": null,
+   "text": "But I want to start at the very beginning. Here we are at the Board of Trade and we haven't had"
+  },
+  {
+   "start": 160.62,
+   "end": 166.68,
+   "speaker": null,
+   "text": "of chance, right, to really talk about how it all started. Where did options come from? Where"
+  },
+  {
+   "start": 166.68,
+   "end": 173.18,
+   "speaker": null,
+   "text": "we're going, right? And I just want to kind of lead off with, you know, 1848, we got our first"
+  },
+  {
+   "start": 173.18,
+   "end": 177.08,
+   "speaker": null,
+   "text": "trading here at the Board of Trade. That's when the Board of Trade was created. And so we go back"
+  },
+  {
+   "start": 177.08,
+   "end": 185.08,
+   "speaker": null,
+   "text": "almost 200 years, 175 years. And it started really because the railways were here right in the"
+  },
+  {
+   "start": 185.08,
+   "end": 191.52,
+   "speaker": null,
+   "text": "midwest by chicago uh right by the great lakes and access to the mississippi um and all of the"
+  },
+  {
+   "start": 191.52,
+   "end": 196.04,
+   "speaker": null,
+   "text": "trade happened here much like at the roman times with the agora people though this is the marketplace"
+  },
+  {
+   "start": 196.04,
+   "end": 199.98,
+   "speaker": null,
+   "text": "this is where people exchange goods and sure enough people would exchange goods but at some"
+  },
+  {
+   "start": 199.98,
+   "end": 205.54,
+   "speaker": null,
+   "text": "point the orange growers right needed to come in with the orange frozen concentrated orange juice"
+  },
+  {
+   "start": 205.54,
+   "end": 210.08,
+   "speaker": null,
+   "text": "and they had to come to terms about next year so they could prepare themselves that's what futures"
+  },
+  {
+   "start": 210.08,
+   "end": 215.18,
+   "speaker": null,
+   "text": "were. Trading a future contract. Eventually, people wanted the upside, but they didn't want"
+  },
+  {
+   "start": 215.18,
+   "end": 219.14,
+   "speaker": null,
+   "text": "the downside. And that's where insurance and options came in. So it really started here,"
+  },
+  {
+   "start": 219.46,
+   "end": 222.26,
+   "speaker": null,
+   "text": "right here in this building at the Board of Trade. This is where the options kind of began."
+  },
+  {
+   "start": 222.26,
+   "end": 223.64,
+   "speaker": null,
+   "text": "This is the OG trading floor."
+  },
+  {
+   "start": 223.7,
+   "end": 227.8,
+   "speaker": null,
+   "text": "The OG, exactly. And then the SIBO came in. And maybe I'll let you kind of take it from there."
+  },
+  {
+   "start": 227.86,
+   "end": 229.1,
+   "speaker": null,
+   "text": "How did the SIBO get started?"
+  },
+  {
+   "start": 229.16,
+   "end": 233.6,
+   "speaker": null,
+   "text": "Yeah, sure. I mean, we started in the smoking room of the Board of Trade and then came here."
+  },
+  {
+   "start": 233.72,
+   "end": 236.26,
+   "speaker": null,
+   "text": "You're looking at the original trading floor in 1973."
+  },
+  {
+   "start": 236.26,
+   "end": 242.0,
+   "speaker": null,
+   "text": "73 wow i think the evolution in terms of the industry and option trading just incredible"
+  },
+  {
+   "start": 242.0,
+   "end": 247.52,
+   "speaker": null,
+   "text": "because when we first uh started here i think in the first day a handful of stocks where you know"
+  },
+  {
+   "start": 247.52,
+   "end": 253.36,
+   "speaker": null,
+   "text": "we had options only listed call options only list quarterly explorations if you can believe it"
+  },
+  {
+   "start": 253.36,
+   "end": 259.04,
+   "speaker": null,
+   "text": "and i believe on the first day i thought something like 900 contracts in total 900 here on this floor"
+  },
+  {
+   "start": 259.04,
+   "end": 265.96,
+   "speaker": null,
+   "text": "and now they do we have 18 options exchanges 40 to 50 million contracts trading on a daily basis so"
+  },
+  {
+   "start": 265.96,
+   "end": 271.02,
+   "speaker": null,
+   "text": "that's amazing that's a that's a long way and put options didn't even start in 73 way exactly"
+  },
+  {
+   "start": 271.02,
+   "end": 275.16,
+   "speaker": null,
+   "text": "with a couple years later um and then and the index options also came a couple years later so"
+  },
+  {
+   "start": 275.16,
+   "end": 281.44,
+   "speaker": null,
+   "text": "started single stock options call options quarterly options and now we have everything up to spx zero"
+  },
+  {
+   "start": 281.44,
+   "end": 288.88,
+   "speaker": null,
+   "text": "to x3 options so hard to imagine when i started in 1998 on on this floor um i remember again like"
+  },
+  {
+   "start": 288.88,
+   "end": 294.54,
+   "speaker": null,
+   "text": "you said only quarterly options every 25 strikes uh when the index trading about 400"
+  },
+  {
+   "start": 294.54,
+   "end": 299.3,
+   "speaker": null,
+   "text": "You know, completely different world. Paper tickets, it's come such a long way."
+  },
+  {
+   "start": 299.72,
+   "end": 300.42,
+   "speaker": null,
+   "text": "Court reporters."
+  },
+  {
+   "start": 300.64,
+   "end": 304.4,
+   "speaker": null,
+   "text": "Court reporters. Oh, my gosh. We used to throw the tickets to the clerks, right?"
+  },
+  {
+   "start": 304.52,
+   "end": 309.5,
+   "speaker": null,
+   "text": "And then we had paper sheets. That's how we made markets. Pretty wild difference."
+  },
+  {
+   "start": 310.46,
+   "end": 313.82,
+   "speaker": null,
+   "text": "You know, I was thinking also about some of the evolution that's happened."
+  },
+  {
+   "start": 313.96,
+   "end": 320.84,
+   "speaker": null,
+   "text": "I mean, another thing that people don't realize is really until about 1980 or so, options premiums,"
+  },
+  {
+   "start": 320.84,
+   "end": 323.42,
+   "speaker": null,
+   "text": "if you went and sold put options or call options,"
+  },
+  {
+   "start": 323.5,
+   "end": 326.28,
+   "speaker": null,
+   "text": "that premium could be used to purchase stocks."
+  },
+  {
+   "start": 326.58,
+   "end": 328.76,
+   "speaker": null,
+   "text": "So this idea of margining was completely different."
+  },
+  {
+   "start": 328.84,
+   "end": 329.88,
+   "speaker": null,
+   "text": "There were all kinds of loopholes."
+  },
+  {
+   "start": 330.3,
+   "end": 332.82,
+   "speaker": null,
+   "text": "They didn't really close that till the 1980s."
+  },
+  {
+   "start": 333.18,
+   "end": 336.1,
+   "speaker": null,
+   "text": "My first boss in the business,"
+  },
+  {
+   "start": 336.24,
+   "end": 337.02,
+   "speaker": null,
+   "text": "this guy John Mulhern,"
+  },
+  {
+   "start": 337.14,
+   "end": 339.34,
+   "speaker": null,
+   "text": "who's kind of a famous kind of Wall Street legend,"
+  },
+  {
+   "start": 340.0,
+   "end": 342.5,
+   "speaker": null,
+   "text": "got the biggest bonus in Merrill Lynch history"
+  },
+  {
+   "start": 342.5,
+   "end": 345.58,
+   "speaker": null,
+   "text": "in the early 80s because he was doing exactly that."
+  },
+  {
+   "start": 345.88,
+   "end": 348.22,
+   "speaker": null,
+   "text": "He would go sell puts, collect a premium,"
+  },
+  {
+   "start": 348.68,
+   "end": 350.02,
+   "speaker": null,
+   "text": "and then go invest it in junk bonds."
+  },
+  {
+   "start": 350.2,
+   "end": 350.78,
+   "speaker": null,
+   "text": "I mean, amazing."
+  },
+  {
+   "start": 350.84,
+   "end": 356.94,
+   "speaker": null,
+   "text": "Right. Crazy to think in this day and age. But that speaks to the evolution of how far we've come, I think."
+  },
+  {
+   "start": 357.06,
+   "end": 361.78,
+   "speaker": null,
+   "text": "Right. You know, I really like to think about, you know, where are we now?"
+  },
+  {
+   "start": 361.86,
+   "end": 368.76,
+   "speaker": null,
+   "text": "I mean, options are essentially, in my opinion, eating the actual whole underlying asset business because, you know, options,"
+  },
+  {
+   "start": 369.02,
+   "end": 377.14,
+   "speaker": null,
+   "text": "what they've evolved to is every option, a call or a put is a moment on a three dimensional distribution for any asset."
+  },
+  {
+   "start": 377.14,
+   "end": 395.02,
+   "speaker": null,
+   "text": "And the asset itself is just the expected value of that distribution. And I think what we want to think about today and talk about is what is the movement in that distribution, that volatility surface, and how does that affect both the underlying as well as the VIX, right?"
+  },
+  {
+   "start": 395.02,
+   "end": 411.96,
+   "speaker": null,
+   "text": "Sure. The SIBO was so good at introducing the VIX and simplifying vol into a very simple term, which popularized and helped bring in more people in. But I think increasingly over time, it is a simplification, right? It is a summation in a sense of many things that are going on."
+  },
+  {
+   "start": 411.96,
+   "end": 419.24,
+   "speaker": null,
+   "text": "And I think really digging under the hood, kind of lifting the curtain and diving into what actually happens in that distribution."
+  },
+  {
+   "start": 419.8,
+   "end": 426.82,
+   "speaker": null,
+   "text": "How does that affect the VIX, which is really a measure of the width of that distribution, I think will be a really interesting conversation today."
+  },
+  {
+   "start": 427.38,
+   "end": 430.08,
+   "speaker": null,
+   "text": "I know you guys are coming out with a product that will help us do that."
+  },
+  {
+   "start": 430.2,
+   "end": 431.8,
+   "speaker": null,
+   "text": "You mind talking a little bit about what that is?"
+  },
+  {
+   "start": 431.8,
+   "end": 432.34,
+   "speaker": null,
+   "text": "Yes, we'll start."
+  },
+  {
+   "start": 432.42,
+   "end": 437.08,
+   "speaker": null,
+   "text": "I'll set the groundwork and I'll pass it off to Ed to talk more about the new analysis that will come out."
+  },
+  {
+   "start": 437.08,
+   "end": 443.8,
+   "speaker": null,
+   "text": "But for those who don't know, so the VIX index, which everyone follows, but I still get a lot of questions as well, what exactly it measures."
+  },
+  {
+   "start": 444.04,
+   "end": 447.18,
+   "speaker": null,
+   "text": "So it's a measure of expected volatility in the S&P."
+  },
+  {
+   "start": 447.76,
+   "end": 452.24,
+   "speaker": null,
+   "text": "In simple terms, how much of the S&P is expected to move in the next 30 days, right?"
+  },
+  {
+   "start": 452.78,
+   "end": 455.72,
+   "speaker": null,
+   "text": "But oftentimes it gets referred to as a fear gate."
+  },
+  {
+   "start": 455.8,
+   "end": 459.98,
+   "speaker": null,
+   "text": "I think that's where you run into trouble because what it's meant to measure is uncertainty."
+  },
+  {
+   "start": 460.5,
+   "end": 462.08,
+   "speaker": null,
+   "text": "And uncertainty cuts both ways."
+  },
+  {
+   "start": 462.22,
+   "end": 464.6,
+   "speaker": null,
+   "text": "It's both downside as well as the upside."
+  },
+  {
+   "start": 464.6,
+   "end": 468.4,
+   "speaker": null,
+   "text": "Whereas people oftentimes use it only as a measure of downside risk, right?"
+  },
+  {
+   "start": 468.42,
+   "end": 470.24,
+   "speaker": null,
+   "text": "So hence the name, the fear gate."
+  },
+  {
+   "start": 470.68,
+   "end": 472.22,
+   "speaker": null,
+   "text": "But oftentimes, you know, we'll see."
+  },
+  {
+   "start": 472.36,
+   "end": 475.14,
+   "speaker": null,
+   "text": "Just barfee can move a lot to the downside, can also different life."
+  },
+  {
+   "start": 475.62,
+   "end": 480.46,
+   "speaker": null,
+   "text": "And all of that information, I think, sometimes gets lost when you only use the VIX as a fear gate."
+  },
+  {
+   "start": 480.56,
+   "end": 486.04,
+   "speaker": null,
+   "text": "So what we've actually done is broken out kind of what are some of the main drivers underlying the VIX,"
+  },
+  {
+   "start": 486.28,
+   "end": 489.38,
+   "speaker": null,
+   "text": "trying to tease out some of those like directional component, right?"
+  },
+  {
+   "start": 489.58,
+   "end": 494.08,
+   "speaker": null,
+   "text": "How much of the VIX move is just purely a reflection of what the S&P itself is doing."
+  },
+  {
+   "start": 494.08,
+   "end": 501.46,
+   "speaker": null,
+   "text": "How much is actually additional risk being priced in due to demand for downside hedges, maybe demand for upside calls?"
+  },
+  {
+   "start": 501.76,
+   "end": 508.32,
+   "speaker": null,
+   "text": "All of that can actually really add a lot of complexity, but also a lot of informational value, even for people who don't trade us."
+  },
+  {
+   "start": 508.74,
+   "end": 522.44,
+   "speaker": null,
+   "text": "I completely agree. There's such a rich, you know, when you look at the distribution of vol and really start to understand what's happening underneath the hood of that asset value, you get a real understanding of the risks for that asset."
+  },
+  {
+   "start": 522.44,
+   "end": 551.0,
+   "speaker": null,
+   "text": "And I'll give a quick example. I mean, you could have two stocks from the same industry, same market cap, same exact, you know, if you had no idea, you would think they were the same stock if you just looked at the price. But the reality is, if you pull back the option chains, one might be left distributed with a fat left tail, with a fat right tail, I'm sorry. And one might be right distributed with a fat left tail, right? And the two could have the same expected value, essentially, same market cap. It represents completely different risks. That's just in the distribution."
+  },
+  {
+   "start": 551.0,
+   "end": 555.06,
+   "speaker": null,
+   "text": "out in time and the risks, you know, that could be different out in time."
+  },
+  {
+   "start": 555.52,
+   "end": 558.6,
+   "speaker": null,
+   "text": "And I think that's really what's so amazing about options and why they're so valuable."
+  },
+  {
+   "start": 558.74,
+   "end": 559.3,
+   "speaker": null,
+   "text": "They're flexible."
+  },
+  {
+   "start": 559.88,
+   "end": 564.78,
+   "speaker": null,
+   "text": "They are much more rich in terms of data and informational value as well."
+  },
+  {
+   "start": 565.06,
+   "end": 568.74,
+   "speaker": null,
+   "text": "Yeah, I think not only can you tease out that the implied distribution is mentioned, but"
+  },
+  {
+   "start": 568.74,
+   "end": 572.72,
+   "speaker": null,
+   "text": "you know what, I think what is Calga options trading, you can target specifically what"
+  },
+  {
+   "start": 572.72,
+   "end": 575.36,
+   "speaker": null,
+   "text": "part of the distribution you want exposure to, right?"
+  },
+  {
+   "start": 575.44,
+   "end": 575.78,
+   "speaker": null,
+   "text": "That's exactly."
+  },
+  {
+   "start": 575.78,
+   "end": 579.72,
+   "speaker": null,
+   "text": "When you buy a stock, you're up and down, you're kind of exposed all the way."
+  },
+  {
+   "start": 579.72,
+   "end": 582.48,
+   "speaker": null,
+   "text": "But when with an option, say you only want the upside,"
+  },
+  {
+   "start": 582.6,
+   "end": 584.38,
+   "speaker": null,
+   "text": "client call option, you only want that side,"
+  },
+  {
+   "start": 584.58,
+   "end": 585.94,
+   "speaker": null,
+   "text": "you only want near-term exposure,"
+  },
+  {
+   "start": 586.06,
+   "end": 587.46,
+   "speaker": null,
+   "text": "you only want longer-term exposure,"
+  },
+  {
+   "start": 587.78,
+   "end": 588.58,
+   "speaker": null,
+   "text": "you can mix and match."
+  },
+  {
+   "start": 588.6,
+   "end": 591.4,
+   "speaker": null,
+   "text": "Why take all the risk of the whole asset?"
+  },
+  {
+   "start": 592.22,
+   "end": 594.18,
+   "speaker": null,
+   "text": "You're basically taking on every single point"
+  },
+  {
+   "start": 594.18,
+   "end": 596.9,
+   "speaker": null,
+   "text": "on that distribution when maybe likely"
+  },
+  {
+   "start": 596.9,
+   "end": 599.02,
+   "speaker": null,
+   "text": "your informational value that you want to take advantage of"
+  },
+  {
+   "start": 599.02,
+   "end": 599.86,
+   "speaker": null,
+   "text": "is much more specific."
+  },
+  {
+   "start": 600.08,
+   "end": 601.56,
+   "speaker": null,
+   "text": "And I think that's the key."
+  },
+  {
+   "start": 601.96,
+   "end": 605.24,
+   "speaker": null,
+   "text": "They are so precise in terms of being able to position"
+  },
+  {
+   "start": 605.24,
+   "end": 607.12,
+   "speaker": null,
+   "text": "exactly for the value that you need"
+  },
+  {
+   "start": 607.12,
+   "end": 609.42,
+   "speaker": null,
+   "text": "with the risk that you need to take with that."
+  },
+  {
+   "start": 609.42,
+   "end": 615.64,
+   "speaker": null,
+   "text": "And that's why I think it is exactly eating the underlying asset markets, both equities, bonds across the board."
+  },
+  {
+   "start": 616.02,
+   "end": 619.58,
+   "speaker": null,
+   "text": "I think that's and why this will continue to be a secular story."
+  },
+  {
+   "start": 620.18,
+   "end": 621.6,
+   "speaker": null,
+   "text": "I think that's the case."
+  },
+  {
+   "start": 622.24,
+   "end": 624.8,
+   "speaker": null,
+   "text": "So let's dive into the decomposition tool a little bit."
+  },
+  {
+   "start": 625.44,
+   "end": 628.38,
+   "speaker": null,
+   "text": "You want to talk to me about how that works and how you're thinking about it."
+  },
+  {
+   "start": 628.44,
+   "end": 630.38,
+   "speaker": null,
+   "text": "Obviously, the first I'll lead it off this way."
+  },
+  {
+   "start": 630.38,
+   "end": 638.38,
+   "speaker": null,
+   "text": "But obviously, the first thing that you mentioned is, you know, when the market moves, we almost always see the VIX go higher naturally."
+  },
+  {
+   "start": 638.38,
+   "end": 644.84,
+   "speaker": null,
+   "text": "naturally. And what people don't fully appreciate is if that vol at the money vol type exposure"
+  },
+  {
+   "start": 644.84,
+   "end": 649.7,
+   "speaker": null,
+   "text": "is going up, it doesn't necessarily mean the demand for the volatility surface is going up."
+  },
+  {
+   "start": 650.52,
+   "end": 654.08,
+   "speaker": null,
+   "text": "There's this concept of fixed strike vol where the actual options themselves"
+  },
+  {
+   "start": 654.08,
+   "end": 658.84,
+   "speaker": null,
+   "text": "have an implied volatility. And there's a skewness, particularly in indexes,"
+  },
+  {
+   "start": 659.2,
+   "end": 663.58,
+   "speaker": null,
+   "text": "whereas you slide down, right? If you go down in the market that you slide up to a higher"
+  },
+  {
+   "start": 663.58,
+   "end": 668.06,
+   "speaker": null,
+   "text": "volatility naturally. And I think that's the first of many different parts. I'll let you go ahead"
+  },
+  {
+   "start": 668.06,
+   "end": 672.48,
+   "speaker": null,
+   "text": "jump in at it yeah i think that's really the perfect way to frame it so so basically like"
+  },
+  {
+   "start": 672.48,
+   "end": 677.58,
+   "speaker": null,
+   "text": "um the way that we decompose the the elements of the vix is into like five or six different factors"
+  },
+  {
+   "start": 677.58,
+   "end": 683.94,
+   "speaker": null,
+   "text": "but i would say that you can subdivide those uh five six different factors into two major subgroups"
+  },
+  {
+   "start": 683.94,
+   "end": 690.48,
+   "speaker": null,
+   "text": "uh the first subgroup is the amount that is already priced in by volatile traders so so"
+  },
+  {
+   "start": 690.48,
+   "end": 705.0,
+   "speaker": null,
+   "text": "So basically, a short way to kind of explain that is, given a certain move in the S&P, what have volatility traders already priced in as far as the VIX move per this pre-established SKU?"
+  },
+  {
+   "start": 705.9,
+   "end": 707.42,
+   "speaker": null,
+   "text": "And then there's everything else."
+  },
+  {
+   "start": 707.42,
+   "end": 712.42,
+   "speaker": null,
+   "text": "And the other component, really, is the bid for optionality."
+  },
+  {
+   "start": 713.36,
+   "end": 717.34,
+   "speaker": null,
+   "text": "And the bid for the optionality can take on many different forms."
+  },
+  {
+   "start": 717.34,
+   "end": 725.42,
+   "speaker": null,
+   "text": "So the first thing that we look at is the overall bid for optionality across all strikes."
+  },
+  {
+   "start": 725.96,
+   "end": 729.26,
+   "speaker": null,
+   "text": "And that usually occurs after a tail event."
+  },
+  {
+   "start": 729.46,
+   "end": 739.14,
+   "speaker": null,
+   "text": "So after a tail event, generally, traders don't really understand the implications of that tail event upon economic fundamentals."
+  },
+  {
+   "start": 739.9,
+   "end": 744.7,
+   "speaker": null,
+   "text": "And in turn, they don't want to sell options too cheaply."
+  },
+  {
+   "start": 745.12,
+   "end": 748.52,
+   "speaker": null,
+   "text": "So they raise the price of puts, they raise the price of calls."
+  },
+  {
+   "start": 748.9,
+   "end": 754.08,
+   "speaker": null,
+   "text": "And the way to do that is they raise the entire, they lift the entire volatility surface, right?"
+  },
+  {
+   "start": 754.22,
+   "end": 757.0,
+   "speaker": null,
+   "text": "And I want to dive in here just to kind of simplify it a little bit."
+  },
+  {
+   "start": 757.3,
+   "end": 765.38,
+   "speaker": null,
+   "text": "If you slide down to a higher implied volatility, like you're saying, Ed, you ultimately are at a higher vol, right?"
+  },
+  {
+   "start": 765.82,
+   "end": 770.58,
+   "speaker": null,
+   "text": "But maybe that higher vol is a scenario where the market hasn't really moved that much."
+  },
+  {
+   "start": 770.64,
+   "end": 772.86,
+   "speaker": null,
+   "text": "If you drop half a percent, is that more volatile?"
+  },
+  {
+   "start": 772.86,
+   "end": 778.08,
+   "speaker": null,
+   "text": "no but you've naturally slid to a higher implied vol so maybe then they will lower the surface"
+  },
+  {
+   "start": 778.08,
+   "end": 782.38,
+   "speaker": null,
+   "text": "back to kind of where it was but in the case you're talking about where you get a more volatile"
+  },
+  {
+   "start": 782.38,
+   "end": 787.5,
+   "speaker": null,
+   "text": "event or maybe there's more uncertainty as you slide down that as you slide down to that that"
+  },
+  {
+   "start": 787.5,
+   "end": 793.26,
+   "speaker": null,
+   "text": "up to that vol um that vol can then also expand and that's really more of a a tail event and so"
+  },
+  {
+   "start": 793.26,
+   "end": 799.76,
+   "speaker": null,
+   "text": "that difference between the expectant skew and the actual realized what happened is actually a"
+  },
+  {
+   "start": 799.76,
+   "end": 805.68,
+   "speaker": null,
+   "text": "critical first step right um and then to your point that's the the slide but then you have other"
+  },
+  {
+   "start": 805.68,
+   "end": 810.76,
+   "speaker": null,
+   "text": "elements so what are those what are the other right so so so in addition to that lift of what"
+  },
+  {
+   "start": 810.76,
+   "end": 817.82,
+   "speaker": null,
+   "text": "we call a parallel shift and then the increase in in uh optionality for every particular option"
+  },
+  {
+   "start": 817.82,
+   "end": 824.1,
+   "speaker": null,
+   "text": "did them the more subtle effects as well right so and uh the more subtle effects we kind of divide"
+  },
+  {
+   "start": 824.1,
+   "end": 830.54,
+   "speaker": null,
+   "text": "into again two major groups of bullish views bearish views right so so skew skew exactly right"
+  },
+  {
+   "start": 830.54,
+   "end": 837.7,
+   "speaker": null,
+   "text": "right so so uh and then the the thing is that the skew um it's divided into two parts uh the"
+  },
+  {
+   "start": 837.7,
+   "end": 844.18,
+   "speaker": null,
+   "text": "the active part that investors that focus on downside protection uh want to be exposed to"
+  },
+  {
+   "start": 844.18,
+   "end": 850.54,
+   "speaker": null,
+   "text": "which is puts right and then those that uh uh that want to be exposed to the upside which is called"
+  },
+  {
+   "start": 850.54,
+   "end": 858.1,
+   "speaker": null,
+   "text": "right but there are options that are more likely to occur those are the near the money options"
+  },
+  {
+   "start": 858.1,
+   "end": 862.86,
+   "speaker": null,
+   "text": "right and then those that are less likely to occur the deep out of the money options right"
+  },
+  {
+   "start": 862.86,
+   "end": 869.52,
+   "speaker": null,
+   "text": "so those deep out of the money options we call convexity and uh so basically we subdivide the"
+  },
+  {
+   "start": 869.52,
+   "end": 876.0,
+   "speaker": null,
+   "text": "skew component into those four different parts where uh we have basically have uh near the money"
+  },
+  {
+   "start": 876.0,
+   "end": 881.96,
+   "speaker": null,
+   "text": "puts in calls and out of the money puts in calls. Yep. So to summarize, you know, we essentially"
+  },
+  {
+   "start": 881.96,
+   "end": 886.6,
+   "speaker": null,
+   "text": "have a slide, which what, what do you guys call that in your decomposition? Well, the expected"
+  },
+  {
+   "start": 886.6,
+   "end": 891.28,
+   "speaker": null,
+   "text": "move. The expected move. And again, you have a volatility surface, there's skews. So you slide"
+  },
+  {
+   "start": 891.28,
+   "end": 896.94,
+   "speaker": null,
+   "text": "down. Let's give an example here. Let's say I'm going to make up these numbers, but let's say we"
+  },
+  {
+   "start": 896.94,
+   "end": 903.92,
+   "speaker": null,
+   "text": "2% out of the money at a 30 day period. Let's say the at the money is a 10 vol and down there,"
+  },
+  {
+   "start": 903.92,
+   "end": 909.92,
+   "speaker": null,
+   "text": "let's say it's 15. Okay. Let's say we slide to that 15 vol. Now the question is, is that at the"
+  },
+  {
+   "start": 909.92,
+   "end": 915.06,
+   "speaker": null,
+   "text": "money vol going to be sustained at that 15 or is it going to go up or down? And that's the second"
+  },
+  {
+   "start": 915.06,
+   "end": 920.16,
+   "speaker": null,
+   "text": "part, right? How much have we shifted off the expected, right? And then there is skew. How"
+  },
+  {
+   "start": 920.16,
+   "end": 926.88,
+   "speaker": null,
+   "text": "much are the out of the money puts, right? And out of the money calls moving, right? Relative to one"
+  },
+  {
+   "start": 926.88,
+   "end": 931.24,
+   "speaker": null,
+   "text": "another, probably at one standard deviation or so. What do you guys look at? Typically it's one"
+  },
+  {
+   "start": 931.24,
+   "end": 936.98,
+   "speaker": null,
+   "text": "standard deviation you're looking at uh how much higher is the downside option being priced versus"
+  },
+  {
+   "start": 936.98,
+   "end": 940.86,
+   "speaker": null,
+   "text": "the upside right and then do you call the last one kurtosis or what do you call it yeah so"
+  },
+  {
+   "start": 940.86,
+   "end": 944.72,
+   "speaker": null,
+   "text": "convexity or kurtosis convexity it's the same idea right it's a very standard there's a reason"
+  },
+  {
+   "start": 944.72,
+   "end": 948.34,
+   "speaker": null,
+   "text": "i know these terms yeah i've been training you know a lot of these models that market makers"
+  },
+  {
+   "start": 948.34,
+   "end": 952.88,
+   "speaker": null,
+   "text": "use are based on a similar structure and that's really measuring the tail the kind of curvature"
+  },
+  {
+   "start": 952.88,
+   "end": 959.52,
+   "speaker": null,
+   "text": "and how steep that skew convexity is and so if you break it down into these components you can"
+  },
+  {
+   "start": 959.52,
+   "end": 965.82,
+   "speaker": null,
+   "text": "really begin to see how much uh is constituting uh the vix creating the vix go higher or lower"
+  },
+  {
+   "start": 965.82,
+   "end": 971.0,
+   "speaker": null,
+   "text": "the reason i think we break it down is oftentimes or not oftentimes but sometimes the vix can be"
+  },
+  {
+   "start": 971.0,
+   "end": 976.26,
+   "speaker": null,
+   "text": "going up because of demand for the upside right all else equal someone comes in and buys a large"
+  },
+  {
+   "start": 976.26,
+   "end": 980.84,
+   "speaker": null,
+   "text": "amount of s&p upside hold that's going to drive the vix higher and that's the counterintuitive"
+  },
+  {
+   "start": 980.84,
+   "end": 986.26,
+   "speaker": null,
+   "text": "moves about 20 percent of the time the vix moves in opposite direction as the s&p and people often"
+  },
+  {
+   "start": 986.26,
+   "end": 991.16,
+   "speaker": null,
+   "text": "get confused as to why that is it's off and when we do the thickness composition you'll see you"
+  },
+  {
+   "start": 991.16,
+   "end": 995.64,
+   "speaker": null,
+   "text": "know it could be the surface actually going down it could be actually more purchase where less"
+  },
+  {
+   "start": 995.64,
+   "end": 1000.28,
+   "speaker": null,
+   "text": "purchase the upside closing so there's like a lot of factors disentangled but that's why you know"
+  },
+  {
+   "start": 1000.28,
+   "end": 1004.82,
+   "speaker": null,
+   "text": "just thinking of the vix as a fear date it's fear sometimes it's driven by fear of downside"
+  },
+  {
+   "start": 1004.82,
+   "end": 1009.92,
+   "speaker": null,
+   "text": "sometimes it's driven by fear of missing out on the upside that directional that like signal"
+  },
+  {
+   "start": 1009.92,
+   "end": 1015.9,
+   "speaker": null,
+   "text": "is really valuable i totally agree and actually uh to that upside note um i i would i'd be curious"
+  },
+  {
+   "start": 1015.9,
+   "end": 1020.8,
+   "speaker": null,
+   "text": "you know the numbers you probably don't exactly we can always follow up but how what percentage of"
+  },
+  {
+   "start": 1020.8,
+   "end": 1027.34,
+   "speaker": null,
+   "text": "those 20 that that go the opposite way happen to the upside i'm guessing it's actually more than"
+  },
+  {
+   "start": 1027.34,
+   "end": 1032.28,
+   "speaker": null,
+   "text": "half of them it's about half is it about half somewhere around there that makes sense because"
+  },
+  {
+   "start": 1032.28,
+   "end": 1036.72,
+   "speaker": null,
+   "text": "a lot of times you naturally not only do you slide to a higher vol on the downside you slide to a"
+  },
+  {
+   "start": 1036.72,
+   "end": 1042.14,
+   "speaker": null,
+   "text": "lower vol on the upside and often a rally can get going to a point where the implied volatility"
+  },
+  {
+   "start": 1042.14,
+   "end": 1048.44,
+   "speaker": null,
+   "text": "these really hit a floor. And that floor is, you know, as we slide to a lower vol, it gets too"
+  },
+  {
+   "start": 1048.44,
+   "end": 1053.62,
+   "speaker": null,
+   "text": "cheap, right? And then they end up raising the VIX into a rally. And often, that's actually a very"
+  },
+  {
+   "start": 1053.62,
+   "end": 1059.22,
+   "speaker": null,
+   "text": "good indicator for when a vol is becoming more unpinned and there's more risk of a downside"
+  },
+  {
+   "start": 1059.22,
+   "end": 1064.1,
+   "speaker": null,
+   "text": "kind of occurrence, actually. Really great indicator for those people who look at it."
+  },
+  {
+   "start": 1064.14,
+   "end": 1067.54,
+   "speaker": null,
+   "text": "So these things can be very valuable. There's a ton of informational value, as you mentioned."
+  },
+  {
+   "start": 1067.54,
+   "end": 1077.94,
+   "speaker": null,
+   "text": "And again, understanding the difference between the VIX and the actual demand for vol in general, I think, is really important."
+  },
+  {
+   "start": 1078.14,
+   "end": 1082.22,
+   "speaker": null,
+   "text": "That fear index idea can be not absolutely correct at all times."
+  },
+  {
+   "start": 1082.48,
+   "end": 1087.4,
+   "speaker": null,
+   "text": "And I think that can help disentangle sometimes why VIX moves a lot for a given S&P move."
+  },
+  {
+   "start": 1087.66,
+   "end": 1089.76,
+   "speaker": null,
+   "text": "Sometimes it doesn't move a lot at all or it doesn't move much."
+  },
+  {
+   "start": 1089.76,
+   "end": 1095.9,
+   "speaker": null,
+   "text": "So, for example, in 2022, we had a very protracted, long, deep 20% sell-off in the S&P."
+  },
+  {
+   "start": 1095.9,
+   "end": 1100.94,
+   "speaker": null,
+   "text": "the banks didn't really do much right versus over the past year we've had some no big big"
+  },
+  {
+   "start": 1100.94,
+   "end": 1105.98,
+   "speaker": null,
+   "text": "sap moves but even bigger of all moves right so what when you disentangle and you'll see you know"
+  },
+  {
+   "start": 1105.98,
+   "end": 1109.68,
+   "speaker": null,
+   "text": "like what is in the driver's point like that right and if you think about like what is fear right"
+  },
+  {
+   "start": 1109.68,
+   "end": 1115.72,
+   "speaker": null,
+   "text": "fear is when people have to go buy and raise the cost of insurance uh you know that's like as you"
+  },
+  {
+   "start": 1115.72,
+   "end": 1121.36,
+   "speaker": null,
+   "text": "were saying it's a tail event and that the insurance premiums go up um or down and a lack"
+  },
+  {
+   "start": 1121.36,
+   "end": 1125.92,
+   "speaker": null,
+   "text": "of fear, right? And I really think that that differentiation is about what's happening to"
+  },
+  {
+   "start": 1125.92,
+   "end": 1130.12,
+   "speaker": null,
+   "text": "that surface. Is it going down or going up? Well, it's your expectations. And so I think that's"
+  },
+  {
+   "start": 1130.12,
+   "end": 1139.15,
+   "speaker": null,
+   "text": "that's critical. So I'd love to kind of walk through now that we've kind of laid the groundwork"
+  },
+  {
+   "start": 1139.15,
+   "end": 1143.85,
+   "speaker": null,
+   "text": "of a VIX decomposition tool, a little bit of history and talk through some of these examples"
+  },
+  {
+   "start": 1143.85,
+   "end": 1149.99,
+   "speaker": null,
+   "text": "when maybe the surface moved in different ways and why that might happen and how describe also"
+  },
+  {
+   "start": 1149.99,
+   "end": 1155.03,
+   "speaker": null,
+   "text": "how this might be useful to traders out there other than just understanding better the products."
+  },
+  {
+   "start": 1155.03,
+   "end": 1163.41,
+   "speaker": null,
+   "text": "um uh we've done a study actually uh of the last 10 10 years of of vol moves uh of actual like"
+  },
+  {
+   "start": 1163.41,
+   "end": 1168.97,
+   "speaker": null,
+   "text": "when i say vol moves actual market bigger market news and how they played out and it's a really"
+  },
+  {
+   "start": 1168.97,
+   "end": 1172.23,
+   "speaker": null,
+   "text": "interesting phenomenon i actually referred to it a little bit with ben eifert when we were we were"
+  },
+  {
+   "start": 1172.23,
+   "end": 1179.29,
+   "speaker": null,
+   "text": "doing a episode here um which is really starting in august 15 right the first real um decline uh"
+  },
+  {
+   "start": 1179.29,
+   "end": 1183.87,
+   "speaker": null,
+   "text": "i would say since 09 we had a little 11 but for the most part it was the beginning of kind of the"
+  },
+  {
+   "start": 1183.87,
+   "end": 1190.05,
+   "speaker": null,
+   "text": "more modern era where volatility is um kind of more actively used um and we had a big yuan"
+  },
+  {
+   "start": 1190.05,
+   "end": 1195.63,
+   "speaker": null,
+   "text": "devaluation in august 2015 uh for those that remember um and it was a time when screens went"
+  },
+  {
+   "start": 1195.63,
+   "end": 1202.33,
+   "speaker": null,
+   "text": "dark like you could not access markets uh vol exploded implied vol that surface exploded higher"
+  },
+  {
+   "start": 1202.33,
+   "end": 1208.21,
+   "speaker": null,
+   "text": "and skew exploded higher right um and that was the first one we saw like that really since oh wait"
+  },
+  {
+   "start": 1208.21,
+   "end": 1212.63,
+   "speaker": null,
+   "text": "i mean it would have been a long long time but it was very options driven and part of it was because"
+  },
+  {
+   "start": 1212.63,
+   "end": 1219.29,
+   "speaker": null,
+   "text": "we had not had an event for so long that vol selling had been so profitable that the actual"
+  },
+  {
+   "start": 1219.29,
+   "end": 1224.63,
+   "speaker": null,
+   "text": "positioning in markets was very short skew and implied volatility. And it really drove a"
+  },
+  {
+   "start": 1224.63,
+   "end": 1231.37,
+   "speaker": null,
+   "text": "margin event, if you will, like a real skew, like people had to cover. But soon afterwards,"
+  },
+  {
+   "start": 1231.95,
+   "end": 1241.41,
+   "speaker": null,
+   "text": "February of 16, just six months after, we had a actual decline that was much, much more placid,"
+  },
+  {
+   "start": 1241.41,
+   "end": 1248.97,
+   "speaker": null,
+   "text": "but actually a deeper cut. That first decline was only 9% the August 15. Feb 16 was 12.5%."
+  },
+  {
+   "start": 1248.97,
+   "end": 1254.33,
+   "speaker": null,
+   "text": "First decline of more than 10% that we had seen since 2009. And that's very counterintuitive,"
+  },
+  {
+   "start": 1254.55,
+   "end": 1258.87,
+   "speaker": null,
+   "text": "right? Because you would think a bigger decline would be more stressful, right?"
+  },
+  {
+   "start": 1259.59,
+   "end": 1264.93,
+   "speaker": null,
+   "text": "But what actually happened there is SKU collapsed and implied volatility collapsed. And I'm sure"
+  },
+  {
+   "start": 1264.93,
+   "end": 1269.01,
+   "speaker": null,
+   "text": "if people go look at the VIX decomposition tool, they'll be able to look at these two"
+  },
+  {
+   "start": 1269.01,
+   "end": 1270.95,
+   "speaker": null,
+   "text": "and see two very different outcomes."
+  },
+  {
+   "start": 1271.37,
+   "end": 1272.75,
+   "speaker": null,
+   "text": "Yeah, so I would say in addition,"
+  },
+  {
+   "start": 1272.91,
+   "end": 1274.23,
+   "speaker": null,
+   "text": "so we have a publisher report"
+  },
+  {
+   "start": 1274.23,
+   "end": 1276.07,
+   "speaker": null,
+   "text": "on the VIX decomposition and the framework,"
+  },
+  {
+   "start": 1276.49,
+   "end": 1278.11,
+   "speaker": null,
+   "text": "but we also have on our website"
+  },
+  {
+   "start": 1278.11,
+   "end": 1279.97,
+   "speaker": null,
+   "text": "posted sample decompositions"
+  },
+  {
+   "start": 1279.97,
+   "end": 1281.45,
+   "speaker": null,
+   "text": "of some of the big VIX moves"
+  },
+  {
+   "start": 1281.45,
+   "end": 1283.49,
+   "speaker": null,
+   "text": "of the past, I think 20 plus years."
+  },
+  {
+   "start": 1283.65,
+   "end": 1286.59,
+   "speaker": null,
+   "text": "So definitely yours can go and take a look."
+  },
+  {
+   "start": 1286.73,
+   "end": 1288.49,
+   "speaker": null,
+   "text": "But I think you bring up a really good point"
+  },
+  {
+   "start": 1288.49,
+   "end": 1288.95,
+   "speaker": null,
+   "text": "is that, you know,"
+  },
+  {
+   "start": 1288.99,
+   "end": 1291.39,
+   "speaker": null,
+   "text": "why is it sometimes like VOL overreact"
+  },
+  {
+   "start": 1291.39,
+   "end": 1292.97,
+   "speaker": null,
+   "text": "and sometimes it underreact"
+  },
+  {
+   "start": 1292.97,
+   "end": 1295.85,
+   "speaker": null,
+   "text": "and positioning certainly can play a part in that."
+  },
+  {
+   "start": 1296.13,
+   "end": 1298.43,
+   "speaker": null,
+   "text": "I think also depends on the catalyst, right?"
+  },
+  {
+   "start": 1298.43,
+   "end": 1302.53,
+   "speaker": null,
+   "text": "Because what really drives volatility is for the unexpected happens."
+  },
+  {
+   "start": 1302.69,
+   "end": 1304.27,
+   "speaker": null,
+   "text": "The unknown, unknown hits the market."
+  },
+  {
+   "start": 1304.49,
+   "end": 1309.95,
+   "speaker": null,
+   "text": "That's when you get, you know, traders starting to panic, really lifting kind of that price of optionality across the board."
+  },
+  {
+   "start": 1310.21,
+   "end": 1313.67,
+   "speaker": null,
+   "text": "That's what happens August of 2015 with the China slowdown."
+  },
+  {
+   "start": 1313.75,
+   "end": 1319.41,
+   "speaker": null,
+   "text": "It was, you know, the first time that people really started considering like a hard landing in China, what that means for global growth."
+  },
+  {
+   "start": 1319.85,
+   "end": 1323.53,
+   "speaker": null,
+   "text": "By the time February came around, we've been talking about that risk for six months."
+  },
+  {
+   "start": 1323.91,
+   "end": 1326.35,
+   "speaker": null,
+   "text": "Yes, you get incrementally worse data out of China."
+  },
+  {
+   "start": 1326.35,
+   "end": 1328.47,
+   "speaker": null,
+   "text": "But at that point, it was a new newt, right?"
+  },
+  {
+   "start": 1328.63,
+   "end": 1332.65,
+   "speaker": null,
+   "text": "You had time to position your portfolio or maybe de-lever, right?"
+  },
+  {
+   "start": 1332.81,
+   "end": 1333.77,
+   "speaker": null,
+   "text": "Parts of your portfolio."
+  },
+  {
+   "start": 1334.15,
+   "end": 1336.95,
+   "speaker": null,
+   "text": "Therefore, you don't really have that same effect going into February."
+  },
+  {
+   "start": 1337.25,
+   "end": 1337.55,
+   "speaker": null,
+   "text": "Absolutely."
+  },
+  {
+   "start": 1337.67,
+   "end": 1341.13,
+   "speaker": null,
+   "text": "I think that I generally break it down into two mental structures."
+  },
+  {
+   "start": 1341.25,
+   "end": 1343.53,
+   "speaker": null,
+   "text": "One, everybody's fighting the last war."
+  },
+  {
+   "start": 1343.63,
+   "end": 1344.81,
+   "speaker": null,
+   "text": "That's kind of what you're talking about, right?"
+  },
+  {
+   "start": 1344.83,
+   "end": 1345.93,
+   "speaker": null,
+   "text": "People have just seen it happen."
+  },
+  {
+   "start": 1346.11,
+   "end": 1347.05,
+   "speaker": null,
+   "text": "They de-leveraged it."
+  },
+  {
+   "start": 1347.09,
+   "end": 1347.57,
+   "speaker": null,
+   "text": "They had time."
+  },
+  {
+   "start": 1347.65,
+   "end": 1348.29,
+   "speaker": null,
+   "text": "They weren't prepared."
+  },
+  {
+   "start": 1349.87,
+   "end": 1350.79,
+   "speaker": null,
+   "text": "That's definitely the case."
+  },
+  {
+   "start": 1350.85,
+   "end": 1353.21,
+   "speaker": null,
+   "text": "And by the way, I'll kind of walk through the history a little bit more."
+  },
+  {
+   "start": 1353.21,
+   "end": 1363.77,
+   "speaker": null,
+   "text": "But what you see is a sign curve of all performs, skew performs, and then the next time, you know, six months, a year, whenever it happens next, you have almost the exact opposite."
+  },
+  {
+   "start": 1364.45,
+   "end": 1367.01,
+   "speaker": null,
+   "text": "But importantly, people are fighting that last war."
+  },
+  {
+   "start": 1367.13,
+   "end": 1367.63,
+   "speaker": null,
+   "text": "That's part of it."
+  },
+  {
+   "start": 1367.65,
+   "end": 1375.23,
+   "speaker": null,
+   "text": "But actually, there's a structural supply and demand effect where if there's a margin call and if people get forced out of shorts, guess what?"
+  },
+  {
+   "start": 1375.37,
+   "end": 1382.23,
+   "speaker": null,
+   "text": "Funds that are selling vol and to that are get washed out to sea, they have to cover and they probably don't have capital coming forward."
+  },
+  {
+   "start": 1382.23,
+   "end": 1391.69,
+   "speaker": null,
+   "text": "Meanwhile, the winners, whoever just got paid out with convexity, and not to mention everybody who wasn't hedged next time is like, oh, I better be hedged, and they send them money."
+  },
+  {
+   "start": 1392.17,
+   "end": 1399.03,
+   "speaker": null,
+   "text": "So there's actually a supply and demand dynamic that is natural that you're going to get kind of based on positioning opposite performance."
+  },
+  {
+   "start": 1399.03,
+   "end": 1402.35,
+   "speaker": null,
+   "text": "I mean, hedging demand certainly comes in waves, definitely, yeah."
+  },
+  {
+   "start": 1402.43,
+   "end": 1404.95,
+   "speaker": null,
+   "text": "A hundred percent, and I'll just real quick kind of walk through that."
+  },
+  {
+   "start": 1405.35,
+   "end": 1409.41,
+   "speaker": null,
+   "text": "So after Feb 16 and poor performance evolved, people are like, why would I buy puts?"
+  },
+  {
+   "start": 1409.41,
+   "end": 1416.29,
+   "speaker": null,
+   "text": "yeah i've owned them uh for this exact moment we got the biggest decline since oh uh 09 and it"
+  },
+  {
+   "start": 1416.29,
+   "end": 1423.51,
+   "speaker": null,
+   "text": "doesn't even pay off right and that led to a ton of vol selling which there were new products that"
+  },
+  {
+   "start": 1423.51,
+   "end": 1430.37,
+   "speaker": null,
+   "text": "came out uh what iron condor was happening in these pits back then xiv right yeah all of that"
+  },
+  {
+   "start": 1430.37,
+   "end": 1437.11,
+   "speaker": null,
+   "text": "selling then begot vol compression it seemed like a crazy winning trade like how could this go wrong"
+  },
+  {
+   "start": 1437.11,
+   "end": 1439.29,
+   "speaker": null,
+   "text": "Even in the biggest decline, it wasn't that bad."
+  },
+  {
+   "start": 1439.37,
+   "end": 1445.03,
+   "speaker": null,
+   "text": "We could handle it, which led to the vault apocalypse or vault-mageddon, right?"
+  },
+  {
+   "start": 1445.51,
+   "end": 1447.29,
+   "speaker": null,
+   "text": "February 2018."
+  },
+  {
+   "start": 1447.55,
+   "end": 1448.85,
+   "speaker": null,
+   "text": "And that one went longer, right?"
+  },
+  {
+   "start": 1448.89,
+   "end": 1449.73,
+   "speaker": null,
+   "text": "It wasn't just six months."
+  },
+  {
+   "start": 1450.03,
+   "end": 1453.43,
+   "speaker": null,
+   "text": "And part of that was because of the level of vault compression that was happening."
+  },
+  {
+   "start": 1453.83,
+   "end": 1459.41,
+   "speaker": null,
+   "text": "By the way, I'll note, and we'll get back to this with reflexivity, but 2017 was the"
+  },
+  {
+   "start": 1459.41,
+   "end": 1465.03,
+   "speaker": null,
+   "text": "lowest realized and implied volatility in 125 years of history."
+  },
+  {
+   "start": 1465.03,
+   "end": 1471.49,
+   "speaker": null,
+   "text": "not just a record a complete outlier and we're going to get to that um in a little bit here but"
+  },
+  {
+   "start": 1471.49,
+   "end": 1476.35,
+   "speaker": null,
+   "text": "there's actually it's not just a these are not just measures mind you of what's happening in"
+  },
+  {
+   "start": 1476.35,
+   "end": 1483.85,
+   "speaker": null,
+   "text": "the underlying market there is a reflexive effect right um and and they're integrally tied but but"
+  },
+  {
+   "start": 1483.85,
+   "end": 1488.51,
+   "speaker": null,
+   "text": "fast forward ballpocalypse well after that again all the shorts got washed to see of all the longs"
+  },
+  {
+   "start": 1488.51,
+   "end": 1494.79,
+   "speaker": null,
+   "text": "made a tremendous amount of money that decline though was only nine percent again a short quick"
+  },
+  {
+   "start": 1494.79,
+   "end": 1501.37,
+   "speaker": null,
+   "text": "big move kind of like that 2015 move right um but it was very painful uh one of the most painful"
+  },
+  {
+   "start": 1501.37,
+   "end": 1511.35,
+   "speaker": null,
+   "text": "per move ever in history um which led to october november december 2018 which by the way was skew"
+  },
+  {
+   "start": 1511.35,
+   "end": 1517.91,
+   "speaker": null,
+   "text": "got pretty pretty hit during that time volved and underperformed but again notice it was a 19"
+  },
+  {
+   "start": 1517.91,
+   "end": 1523.09,
+   "speaker": null,
+   "text": "percent decline it was a much bigger decline and ironically when hedges aren't working for"
+  },
+  {
+   "start": 1523.09,
+   "end": 1529.81,
+   "speaker": null,
+   "text": "institution asks, it can lead to a deeper cut. But again, everybody who held those hedges was like,"
+  },
+  {
+   "start": 1530.25,
+   "end": 1536.73,
+   "speaker": null,
+   "text": "biggest decline since 09 again, didn't even help me. Why am I doing this, right? Selling vol,"
+  },
+  {
+   "start": 1536.85,
+   "end": 1544.05,
+   "speaker": null,
+   "text": "selling vol, selling vol, enter COVID. And COVID was a very, from FebOpex, literally the day after"
+  },
+  {
+   "start": 1544.05,
+   "end": 1549.55,
+   "speaker": null,
+   "text": "FebOpex to March Opex, massive one month's decline, very centered on March. I mean, obviously,"
+  },
+  {
+   "start": 1549.55,
+   "end": 1555.81,
+   "speaker": null,
+   "text": "it was a big macro event, but the supply of vol and the hedging issues definitely exacerbated"
+  },
+  {
+   "start": 1555.81,
+   "end": 1560.43,
+   "speaker": null,
+   "text": "some of that move and made it steeper and a big vol event, which I think was particularly"
+  },
+  {
+   "start": 1560.43,
+   "end": 1568.87,
+   "speaker": null,
+   "text": "interesting. And then 2022 is the next. One of the biggest 27% decline, but very slow"
+  },
+  {
+   "start": 1568.87,
+   "end": 1574.75,
+   "speaker": null,
+   "text": "market down, vol down, skewed down. And which brings us probably to the most recent thing"
+  },
+  {
+   "start": 1574.75,
+   "end": 1578.45,
+   "speaker": null,
+   "text": "that I'd love to talk about, which is the most recent two, which are kind of interesting"
+  },
+  {
+   "start": 1578.45,
+   "end": 1580.55,
+   "speaker": null,
+   "text": "because they've both been vol event, right?"
+  },
+  {
+   "start": 1580.59,
+   "end": 1584.51,
+   "speaker": null,
+   "text": "And they're separated by, this is August 24 and April 25."
+  },
+  {
+   "start": 1585.43,
+   "end": 1588.57,
+   "speaker": null,
+   "text": "But I think you highlighted something very, very interesting to me,"
+  },
+  {
+   "start": 1588.63,
+   "end": 1592.35,
+   "speaker": null,
+   "text": "which is how different those two vol events were."
+  },
+  {
+   "start": 1592.65,
+   "end": 1598.83,
+   "speaker": null,
+   "text": "Maybe you can dive into August 2024 and April 25 Liberation Day."
+  },
+  {
+   "start": 1598.93,
+   "end": 1600.65,
+   "speaker": null,
+   "text": "And I don't know if, Ed, you want to take this or Mandy?"
+  },
+  {
+   "start": 1601.27,
+   "end": 1602.51,
+   "speaker": null,
+   "text": "Sure, I'll take that."
+  },
+  {
+   "start": 1602.63,
+   "end": 1605.97,
+   "speaker": null,
+   "text": "Yeah, and basically, I think I want to start off with the similarities between the two."
+  },
+  {
+   "start": 1605.99,
+   "end": 1606.63,
+   "speaker": null,
+   "text": "Yeah, let's do that."
+  },
+  {
+   "start": 1606.63,
+   "end": 1616.17,
+   "speaker": null,
+   "text": "So in both cases, if you look at S&P spot, in both cases, basically due to the event, the S&P declined 3% to 5%."
+  },
+  {
+   "start": 1616.17,
+   "end": 1622.65,
+   "speaker": null,
+   "text": "And in both cases, prior to the catalyst, the VIX was trading in the low 20s."
+  },
+  {
+   "start": 1623.23,
+   "end": 1630.95,
+   "speaker": null,
+   "text": "And then in both cases, in response to the shock, the VIX doubled to the mid to the low 40s."
+  },
+  {
+   "start": 1630.95,
+   "end": 1637.23,
+   "speaker": null,
+   "text": "So from a statistical point of view, it looks like the two events are very similar."
+  },
+  {
+   "start": 1637.89,
+   "end": 1655.79,
+   "speaker": null,
+   "text": "But when we run the decomposition, what we found was that looking at the August 5th event, what drove the increase in VIX was primarily a bid for downside protection, which we kind of think of as the classical reaction to a tail event."
+  },
+  {
+   "start": 1655.93,
+   "end": 1656.85,
+   "speaker": null,
+   "text": "Like our sign curve, right?"
+  },
+  {
+   "start": 1656.89,
+   "end": 1659.33,
+   "speaker": null,
+   "text": "After 22, that's the type of decline you usually get."
+  },
+  {
+   "start": 1659.33,
+   "end": 1660.65,
+   "speaker": null,
+   "text": "And that makes a ton of sense."
+  },
+  {
+   "start": 1660.65,
+   "end": 1661.35,
+   "speaker": null,
+   "text": "Exactly, right."
+  },
+  {
+   "start": 1661.49,
+   "end": 1665.13,
+   "speaker": null,
+   "text": "So up to about 10 points of the VIX was due to a bid for downside."
+  },
+  {
+   "start": 1665.61,
+   "end": 1669.37,
+   "speaker": null,
+   "text": "And to fund that downside protection, people sold upside."
+  },
+  {
+   "start": 1669.83,
+   "end": 1670.15,
+   "speaker": null,
+   "text": "Thanks."
+  },
+  {
+   "start": 1670.89,
+   "end": 1676.43,
+   "speaker": null,
+   "text": "But if you look at Liberation Day, you saw basically like a very different reaction."
+  },
+  {
+   "start": 1676.43,
+   "end": 1683.81,
+   "speaker": null,
+   "text": "So what caused a large rise in the VIX was actually a bid for upside convexity."
+  },
+  {
+   "start": 1684.03,
+   "end": 1684.51,
+   "speaker": null,
+   "text": "That's fascinating."
+  },
+  {
+   "start": 1684.67,
+   "end": 1684.83,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 1684.83,
+   "end": 1692.31,
+   "speaker": null,
+   "text": "So basically, people were positioning for an upside rally in the S&P."
+  },
+  {
+   "start": 1692.51,
+   "end": 1701.93,
+   "speaker": null,
+   "text": "And if you recall, after that event, we actually did have about a 15% increase in the S&P over the following weeks."
+  },
+  {
+   "start": 1701.93,
+   "end": 1717.23,
+   "speaker": null,
+   "text": "Yeah. And I can't help but wonder, right, how much of that was, again, reflexive kind of part of that V bottom and that quick rally was because of the positioning, you know, market makers and dealers essentially being short those calls because institutions are buying so much."
+  },
+  {
+   "start": 1717.31,
+   "end": 1718.75,
+   "speaker": null,
+   "text": "That's why that."
+  },
+  {
+   "start": 1719.09,
+   "end": 1721.07,
+   "speaker": null,
+   "text": "Yeah, I think positioning certainly one part of it."
+  },
+  {
+   "start": 1721.07,
+   "end": 1727.15,
+   "speaker": null,
+   "text": "I also think in the April case, part of what was so unusual or interesting about it, I think, is the catalyst behind it, right?"
+  },
+  {
+   "start": 1727.19,
+   "end": 1730.33,
+   "speaker": null,
+   "text": "The Trump's trade war, and now everyone kind of knows the term taco."
+  },
+  {
+   "start": 1730.57,
+   "end": 1734.27,
+   "speaker": null,
+   "text": "But certainly, at least in the options market, you can kind of see that being priced in."
+  },
+  {
+   "start": 1734.55,
+   "end": 1742.93,
+   "speaker": null,
+   "text": "It's really unusual for the S&P to be down 6% in a day and there not to be any incremental pricing higher of those downside puts."
+  },
+  {
+   "start": 1743.29,
+   "end": 1748.75,
+   "speaker": null,
+   "text": "So people, even in the depth of the April sell-off this year, believed that there was a Trump put out in the market."
+  },
+  {
+   "start": 1748.75,
+   "end": 1753.97,
+   "speaker": null,
+   "text": "therefore you didn't need to buy additional right downside protection and in fact believe that he"
+  },
+  {
+   "start": 1753.97,
+   "end": 1758.01,
+   "speaker": null,
+   "text": "was going to reverse course and we're positioning for the upside and of course a couple days later"
+  },
+  {
+   "start": 1758.01,
+   "end": 1762.97,
+   "speaker": null,
+   "text": "that's exactly what happened yeah you know to at this point like the the biggest ball move in april"
+  },
+  {
+   "start": 1762.97,
+   "end": 1768.75,
+   "speaker": null,
+   "text": "was to the upside yeah like that that that can that was very interesting less yeah and and and i"
+  },
+  {
+   "start": 1768.75,
+   "end": 1772.39,
+   "speaker": null,
+   "text": "think this is i think we're implicitly saying this through this conversation but i want to be a little"
+  },
+  {
+   "start": 1772.39,
+   "end": 1777.03,
+   "speaker": null,
+   "text": "bit more explicit watching what's happening to the surface can tell you a lot about positioning"
+  },
+  {
+   "start": 1777.03,
+   "end": 1784.09,
+   "speaker": null,
+   "text": "itself right 100 and this world is becoming increasingly like directional trading uh even"
+  },
+  {
+   "start": 1784.09,
+   "end": 1789.59,
+   "speaker": null,
+   "text": "ball trading is increasingly about positioning who is positioned how and why obviously markets"
+  },
+  {
+   "start": 1789.59,
+   "end": 1793.73,
+   "speaker": null,
+   "text": "are supply and demand and if somebody's position if the market's position a very big way one way"
+  },
+  {
+   "start": 1793.73,
+   "end": 1799.59,
+   "speaker": null,
+   "text": "it can very well lead to you know that can be supply or demand and weight um so you know people"
+  },
+  {
+   "start": 1799.59,
+   "end": 1804.39,
+   "speaker": null,
+   "text": "often uh ask or how do you know what positioning is i mean yes you can look at trades and you can"
+  },
+  {
+   "start": 1804.39,
+   "end": 1808.21,
+   "speaker": null,
+   "text": "direct them but price doesn't lie either and if you can really understand the volatility surface"
+  },
+  {
+   "start": 1808.21,
+   "end": 1813.57,
+   "speaker": null,
+   "text": "that can really help you yeah no to that um to that point the example that i like to use is like"
+  },
+  {
+   "start": 1813.57,
+   "end": 1819.29,
+   "speaker": null,
+   "text": "2022 compared to say last august right so in 2022 when the market was selling off we had i think in"
+  },
+  {
+   "start": 1819.29,
+   "end": 1824.07,
+   "speaker": null,
+   "text": "the course of the year eight times that smt sold off more than three percent in a day so pretty"
+  },
+  {
+   "start": 1824.07,
+   "end": 1831.45,
+   "speaker": null,
+   "text": "big moves on average vix went up four points right last august smt sold off three percent vix up 15"
+  },
+  {
+   "start": 1831.45,
+   "end": 1836.35,
+   "speaker": null,
+   "text": "points. 15 points day over day, intraday was even higher, right? So that kind of tells you that in"
+  },
+  {
+   "start": 1836.35,
+   "end": 1842.15,
+   "speaker": null,
+   "text": "2022, people were already positioned for higher interest rates. They were already positioned for"
+  },
+  {
+   "start": 1842.15,
+   "end": 1846.69,
+   "speaker": null,
+   "text": "Fed tightening. People were deleveraging throughout the year, moving to cash. Once you move your"
+  },
+  {
+   "start": 1846.69,
+   "end": 1851.11,
+   "speaker": null,
+   "text": "portfolio to cash, you sell stocks, you don't need a hedge, right? There's no demand for optionality."
+  },
+  {
+   "start": 1851.43,
+   "end": 1855.79,
+   "speaker": null,
+   "text": "And that's why the VIX didn't really move. August, last August, what happened, you know,"
+  },
+  {
+   "start": 1855.83,
+   "end": 1860.87,
+   "speaker": null,
+   "text": "the yen carry trade blow up kind of came out of nowhere. Yes, there was already a lot of focus on"
+  },
+  {
+   "start": 1860.87,
+   "end": 1865.21,
+   "speaker": null,
+   "text": "you know what was happening in japan and again but on that particular day or that weekend right"
+  },
+  {
+   "start": 1865.21,
+   "end": 1870.03,
+   "speaker": null,
+   "text": "that came out of nowhere that was unexpected we did see panic in the market we did see people"
+  },
+  {
+   "start": 1870.03,
+   "end": 1874.99,
+   "speaker": null,
+   "text": "coming in to buy hedges like like i'd mentioned and that was what was driving that overreaction"
+  },
+  {
+   "start": 1874.99,
+   "end": 1880.47,
+   "speaker": null,
+   "text": "um and then vix and really like why this matters beyond just like positioning and kind of getting"
+  },
+  {
+   "start": 1880.47,
+   "end": 1883.95,
+   "speaker": null,
+   "text": "clues on where the market is going because when you think about from a hedging perspective"
+  },
+  {
+   "start": 1883.95,
+   "end": 1890.39,
+   "speaker": null,
+   "text": "the performance of vol relative to what the spot or the s&p is going to do it's a key question"
+  },
+  {
+   "start": 1890.97,
+   "end": 1892.65,
+   "speaker": null,
+   "text": "you have to answer when thinking about"
+  },
+  {
+   "start": 1892.65,
+   "end": 1894.55,
+   "speaker": null,
+   "text": "which instrument do you use to hedge, right?"
+  },
+  {
+   "start": 1894.61,
+   "end": 1897.33,
+   "speaker": null,
+   "text": "Do you buy S&P puts or do you buy VIX call?"
+  },
+  {
+   "start": 1897.51,
+   "end": 1899.75,
+   "speaker": null,
+   "text": "The two classic instruments people use to hedge,"
+  },
+  {
+   "start": 1900.15,
+   "end": 1902.85,
+   "speaker": null,
+   "text": "what is going to perform better in the next price it?"
+  },
+  {
+   "start": 1903.65,
+   "end": 1905.71,
+   "speaker": null,
+   "text": "And that spot, you know, that dynamic"
+  },
+  {
+   "start": 1905.71,
+   "end": 1907.21,
+   "speaker": null,
+   "text": "between what VIX is going to do,"
+  },
+  {
+   "start": 1907.25,
+   "end": 1908.95,
+   "speaker": null,
+   "text": "what the S&Ps do is really key"
+  },
+  {
+   "start": 1908.95,
+   "end": 1910.73,
+   "speaker": null,
+   "text": "to kind of determining which is a better hedge."
+  },
+  {
+   "start": 1910.73,
+   "end": 1915.03,
+   "speaker": null,
+   "text": "Not to mention what strikes to buy in the SPX"
+  },
+  {
+   "start": 1915.03,
+   "end": 1917.35,
+   "speaker": null,
+   "text": "or in the VIX, right?"
+  },
+  {
+   "start": 1918.07,
+   "end": 1920.07,
+   "speaker": null,
+   "text": "Critical, because the speed of the move"
+  },
+  {
+   "start": 1920.07,
+   "end": 1926.09,
+   "speaker": null,
+   "text": "in the relationship to vol is 100% going to inform how to hedge."
+  },
+  {
+   "start": 1926.17,
+   "end": 1926.27,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 1926.79,
+   "end": 1931.35,
+   "speaker": null,
+   "text": "Again, people often, and this is why the VIX decomposition tool is so valuable,"
+  },
+  {
+   "start": 1931.55,
+   "end": 1933.41,
+   "speaker": null,
+   "text": "often say, well, just buy vol or sell vol."
+  },
+  {
+   "start": 1933.41,
+   "end": 1935.39,
+   "speaker": null,
+   "text": "Well, vol isn't one thing."
+  },
+  {
+   "start": 1935.67,
+   "end": 1936.67,
+   "speaker": null,
+   "text": "And that's why it's what we're saying."
+  },
+  {
+   "start": 1937.09,
+   "end": 1939.37,
+   "speaker": null,
+   "text": "Vol is a distribution of outcomes,"
+  },
+  {
+   "start": 1939.37,
+   "end": 1942.31,
+   "speaker": null,
+   "text": "and understanding which parts of the distribution to own"
+  },
+  {
+   "start": 1942.31,
+   "end": 1946.09,
+   "speaker": null,
+   "text": "is so critical to getting that hedging right."
+  },
+  {
+   "start": 1946.09,
+   "end": 1951.21,
+   "speaker": null,
+   "text": "I'd like to dive a little bit more into the reflexive effects, because I really think it's so important."
+  },
+  {
+   "start": 1951.35,
+   "end": 1956.83,
+   "speaker": null,
+   "text": "So many people trade the underlying instruments and are trying to hedge the underlying instruments."
+  },
+  {
+   "start": 1957.81,
+   "end": 1967.61,
+   "speaker": null,
+   "text": "And so understanding how positioning on the option side can be really a great signal and so informative for the underlying."
+  },
+  {
+   "start": 1967.61,
+   "end": 1981.45,
+   "speaker": null,
+   "text": "I think because the world has generally started, like Wall Street started, with the assets themselves, most people think that options or, you know, vol broadly are somehow a reflection of the underlying move."
+  },
+  {
+   "start": 1981.59,
+   "end": 1982.89,
+   "speaker": null,
+   "text": "Everybody talks about it that way."
+  },
+  {
+   "start": 1982.95,
+   "end": 1984.51,
+   "speaker": null,
+   "text": "And yes, that's part of it."
+  },
+  {
+   "start": 1984.61,
+   "end": 1992.87,
+   "speaker": null,
+   "text": "But I think it's so critical to highlight that it's now, you know, as I was highlighting, the underlying distribution, you could argue, is now the three-dimensional dog."
+  },
+  {
+   "start": 1992.87,
+   "end": 1994.35,
+   "speaker": null,
+   "text": "It is the three-dimensional market."
+  },
+  {
+   "start": 1994.35,
+   "end": 2007.83,
+   "speaker": null,
+   "text": "And that expected value, which is the asset price. So there is a push-pull, right? There's a very reflexive, important effect of what is happening to that distribution, where it's that trading, and how does that affect the underlying stuff?"
+  },
+  {
+   "start": 2007.83,
+   "end": 2029.55,
+   "speaker": null,
+   "text": "And so when vol becomes so compressed and there's so much demand for puts, so much positioning in puts, for example, the way this tends to work, right, is if the market's going down and people have hedges, if those hedges aren't performing, they need to capture that as much as they can in order to capture some type of hedge against their underlying."
+  },
+  {
+   "start": 2029.55,
+   "end": 2040.69,
+   "speaker": null,
+   "text": "And what that does is if dealers keep getting long and long this fall, they're going to lower their volatility, as the decomposition tool will show, and they'll lower the skew, as the decomposition will show."
+  },
+  {
+   "start": 2041.07,
+   "end": 2043.75,
+   "speaker": null,
+   "text": "And if somebody has to warehouse that rest, the dealers have to."
+  },
+  {
+   "start": 2043.83,
+   "end": 2047.79,
+   "speaker": null,
+   "text": "Dealers will ultimately have to hedge that volatility."
+  },
+  {
+   "start": 2047.89,
+   "end": 2053.41,
+   "speaker": null,
+   "text": "They'll have to buy when the market goes down and so when it goes up, which reflexively slows down the decline."
+  },
+  {
+   "start": 2053.41,
+   "end": 2054.73,
+   "speaker": null,
+   "text": "And that's so critical, right?"
+  },
+  {
+   "start": 2054.73,
+   "end": 2059.85,
+   "speaker": null,
+   "text": "understanding those reflex effects whereas during the state of apocalypse it's the exact opposite"
+  },
+  {
+   "start": 2059.85,
+   "end": 2065.07,
+   "speaker": null,
+   "text": "the gamma effects of moving into these people being short that means they have to sell stock"
+  },
+  {
+   "start": 2065.07,
+   "end": 2068.61,
+   "speaker": null,
+   "text": "into it they need to uh you know as the market goes down they need to sell as the market goes"
+  },
+  {
+   "start": 2068.61,
+   "end": 2073.93,
+   "speaker": null,
+   "text": "up they need to buy and that unpinning of all could create traumatic moves so i think people"
+  },
+  {
+   "start": 2073.93,
+   "end": 2078.35,
+   "speaker": null,
+   "text": "really need to flip this idea on the head that that the options that we that are traded here"
+  },
+  {
+   "start": 2078.35,
+   "end": 2081.69,
+   "speaker": null,
+   "text": "and that options in general are a derivative"
+  },
+  {
+   "start": 2081.69,
+   "end": 2085.83,
+   "speaker": null,
+   "text": "or a kind of a secondary reflection of an underline."
+  },
+  {
+   "start": 2086.01,
+   "end": 2087.73,
+   "speaker": null,
+   "text": "I know this is a different,"
+  },
+  {
+   "start": 2087.87,
+   "end": 2089.23,
+   "speaker": null,
+   "text": "it's going to break some brains, right?"
+  },
+  {
+   "start": 2089.25,
+   "end": 2090.05,
+   "speaker": null,
+   "text": "But the reality is,"
+  },
+  {
+   "start": 2090.09,
+   "end": 2091.79,
+   "speaker": null,
+   "text": "is increasingly as volumes grow here"
+  },
+  {
+   "start": 2091.79,
+   "end": 2093.75,
+   "speaker": null,
+   "text": "and it becomes a more central part of the market"
+  },
+  {
+   "start": 2093.75,
+   "end": 2095.03,
+   "speaker": null,
+   "text": "and better technology than we said,"
+  },
+  {
+   "start": 2095.07,
+   "end": 2096.75,
+   "speaker": null,
+   "text": "that's hitting really a tipping point."
+  },
+  {
+   "start": 2097.25,
+   "end": 2099.53,
+   "speaker": null,
+   "text": "I think you really need to start flipping that"
+  },
+  {
+   "start": 2099.53,
+   "end": 2101.33,
+   "speaker": null,
+   "text": "and thinking, okay, how is the distribution"
+  },
+  {
+   "start": 2101.33,
+   "end": 2103.97,
+   "speaker": null,
+   "text": "and the trading and the position affecting that?"
+  },
+  {
+   "start": 2104.91,
+   "end": 2106.27,
+   "speaker": null,
+   "text": "Any thoughts on any of that?"
+  },
+  {
+   "start": 2106.27,
+   "end": 2112.03,
+   "speaker": null,
+   "text": "I think what we described in terms of the hedging and the positioning certainly is important."
+  },
+  {
+   "start": 2112.27,
+   "end": 2115.23,
+   "speaker": null,
+   "text": "I think the debate or the question of just how big is that?"
+  },
+  {
+   "start": 2115.31,
+   "end": 2122.67,
+   "speaker": null,
+   "text": "I think a lot of times people reflexively kind of point to dealer positioning as a reason why the market is moving one way or the other."
+  },
+  {
+   "start": 2123.29,
+   "end": 2125.33,
+   "speaker": null,
+   "text": "And we think it's one factor."
+  },
+  {
+   "start": 2125.53,
+   "end": 2128.75,
+   "speaker": null,
+   "text": "I don't think it's necessarily the dominant factor right now."
+  },
+  {
+   "start": 2128.75,
+   "end": 2136.17,
+   "speaker": null,
+   "text": "And a lot of times, you know, like the way that people get to this deal of positioning, because keep in mind that it's actually very difficult to move."
+  },
+  {
+   "start": 2136.29,
+   "end": 2136.85,
+   "speaker": null,
+   "text": "Oh, incredibly difficult."
+  },
+  {
+   "start": 2136.87,
+   "end": 2137.05,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 2137.07,
+   "end": 2137.93,
+   "speaker": null,
+   "text": "So there are a lot of assumptions."
+  },
+  {
+   "start": 2138.07,
+   "end": 2140.75,
+   "speaker": null,
+   "text": "So that's why it's like a lot of assumptions are based on that."
+  },
+  {
+   "start": 2141.15,
+   "end": 2148.51,
+   "speaker": null,
+   "text": "And maybe I'll just use the example of SGX zero DTE, because that's the one that's been in the press a lot, what people talk about positioning."
+  },
+  {
+   "start": 2148.75,
+   "end": 2152.31,
+   "speaker": null,
+   "text": "And they're focusing a lot of times on the gross volume number."
+  },
+  {
+   "start": 2152.45,
+   "end": 2156.75,
+   "speaker": null,
+   "text": "Like, look, two million contracts are trading in zero day options every single day."
+  },
+  {
+   "start": 2156.87,
+   "end": 2158.01,
+   "speaker": null,
+   "text": "One trillion notional."
+  },
+  {
+   "start": 2158.01,
+   "end": 2163.51,
+   "speaker": null,
+   "text": "how could this not be moving the market but as we all know what really drives positioning is the"
+  },
+  {
+   "start": 2163.51,
+   "end": 2168.11,
+   "speaker": null,
+   "text": "net buys and sells right how much net the net positioning is what market makers and dealers"
+  },
+  {
+   "start": 2168.11,
+   "end": 2173.95,
+   "speaker": null,
+   "text": "have to hedge so it matters how balanced that flow is now in longer dated options i would say most"
+  },
+  {
+   "start": 2173.95,
+   "end": 2178.83,
+   "speaker": null,
+   "text": "people are using the head but in extremely short day like zero dt options we actually get very"
+  },
+  {
+   "start": 2178.83,
+   "end": 2185.37,
+   "speaker": null,
+   "text": "balanced buys and sells puts and calls so that the the net amount you actually head tends to be"
+  },
+  {
+   "start": 2185.37,
+   "end": 2189.91,
+   "speaker": null,
+   "text": "actually a lot lower than what maybe the headline number would suggest just looking at the gross"
+  },
+  {
+   "start": 2189.91,
+   "end": 2195.23,
+   "speaker": null,
+   "text": "motion but certainly i think positioning is important i think sometimes it gets a little bit"
+  },
+  {
+   "start": 2195.23,
+   "end": 2200.17,
+   "speaker": null,
+   "text": "overused as a reason why markets moving one way with the other but absolutely just like anything"
+  },
+  {
+   "start": 2200.17,
+   "end": 2205.77,
+   "speaker": null,
+   "text": "new is scary right people people get uh too too concerned i agree about about that but but like"
+  },
+  {
+   "start": 2205.77,
+   "end": 2209.21,
+   "speaker": null,
+   "text": "we said it's all interconnected right if you're a market maker you're trading everything versus"
+  },
+  {
+   "start": 2209.21,
+   "end": 2214.13,
+   "speaker": null,
+   "text": "everything and there's a a natural mathematical connection between them all um so any positioning"
+  },
+  {
+   "start": 2214.13,
+   "end": 2218.89,
+   "speaker": null,
+   "text": "on one side will definitely affect the other um the one thing i'll highlight is on on the market"
+  },
+  {
+   "start": 2218.89,
+   "end": 2224.03,
+   "speaker": null,
+   "text": "maker net positioning uh you know market makers tend to also want to be flat right so a lot of"
+  },
+  {
+   "start": 2224.03,
+   "end": 2230.39,
+   "speaker": null,
+   "text": "the reason that that that is flat now uh point is all all parts of the distribution matter they all"
+  },
+  {
+   "start": 2230.39,
+   "end": 2234.71,
+   "speaker": null,
+   "text": "have effects it's just extent to what scale i think certainly there could be there's certainly"
+  },
+  {
+   "start": 2234.71,
+   "end": 2239.33,
+   "speaker": null,
+   "text": "moves that are pure positioning driven like boom again as we talked about right like the in just"
+  },
+  {
+   "start": 2239.33,
+   "end": 2241.33,
+   "speaker": null,
+   "text": "how big the short vol trend gotten,"
+  },
+  {
+   "start": 2241.51,
+   "end": 2243.27,
+   "speaker": null,
+   "text": "especially in the VIX ETPs."
+  },
+  {
+   "start": 2243.69,
+   "end": 2244.67,
+   "speaker": null,
+   "text": "And you can kind of tell,"
+  },
+  {
+   "start": 2244.93,
+   "end": 2245.97,
+   "speaker": null,
+   "text": "actually one of the indicators"
+  },
+  {
+   "start": 2245.97,
+   "end": 2247.61,
+   "speaker": null,
+   "text": "that we came out with fairly recently"
+  },
+  {
+   "start": 2247.61,
+   "end": 2251.31,
+   "speaker": null,
+   "text": "to help investors tell when a vol move"
+  },
+  {
+   "start": 2251.31,
+   "end": 2252.65,
+   "speaker": null,
+   "text": "is fundamentally driven"
+  },
+  {
+   "start": 2252.65,
+   "end": 2255.03,
+   "speaker": null,
+   "text": "versus pure technical or positioning driven"
+  },
+  {
+   "start": 2255.03,
+   "end": 2257.55,
+   "speaker": null,
+   "text": "is something called DSPX, right?"
+  },
+  {
+   "start": 2257.81,
+   "end": 2259.99,
+   "speaker": null,
+   "text": "So DSPX or dispersion at its core"
+  },
+  {
+   "start": 2259.99,
+   "end": 2262.69,
+   "speaker": null,
+   "text": "is a measure of single stock volatility,"
+  },
+  {
+   "start": 2262.69,
+   "end": 2265.53,
+   "speaker": null,
+   "text": "which is tend to be driven mostly by fundamentals."
+  },
+  {
+   "start": 2266.03,
+   "end": 2267.43,
+   "speaker": null,
+   "text": "Now, when you have a VIX spike,"
+  },
+  {
+   "start": 2267.49,
+   "end": 2268.85,
+   "speaker": null,
+   "text": "as you did in volmageddon,"
+  },
+  {
+   "start": 2269.33,
+   "end": 2277.45,
+   "speaker": null,
+   "text": "When VIX went up, but DSPX actually went down, that told you that this was a pure technical move in the market."
+  },
+  {
+   "start": 2277.45,
+   "end": 2292.67,
+   "speaker": null,
+   "text": "It was not about single stock fundamentals versus, say, in 2022, you actually had both VIX going up and DSPX going up, telling you that, yes, there's systemic market-wide risk, but also earnings and fundamental risk were also increasing because of COVID."
+  },
+  {
+   "start": 2292.67,
+   "end": 2305.35,
+   "speaker": null,
+   "text": "So having kind of using it like a toolbox of, you know, VIX, DSPX, a couple of different indicators can really help paint, I think, a better picture of what exactly is grinding, you know, the market lower and volatility higher."
+  },
+  {
+   "start": 2305.55,
+   "end": 2310.47,
+   "speaker": null,
+   "text": "I completely agree. Actually, I mentioned it before, but let's circle back 2017, right?"
+  },
+  {
+   "start": 2310.97,
+   "end": 2315.17,
+   "speaker": null,
+   "text": "We had the lowest realizing implied volatility in 125 years to complete outline."
+  },
+  {
+   "start": 2315.35,
+   "end": 2315.57,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 2315.57,
+   "end": 2322.07,
+   "speaker": null,
+   "text": "If you look at kind of a scatterplot of all those years, and the question is, when you"
+  },
+  {
+   "start": 2322.07,
+   "end": 2324.05,
+   "speaker": null,
+   "text": "see a dramatic outlier, like, why is that?"
+  },
+  {
+   "start": 2324.53,
+   "end": 2328.71,
+   "speaker": null,
+   "text": "And a lot of it was because, and there's no way to prove this, to be clear, but I was"
+  },
+  {
+   "start": 2328.71,
+   "end": 2329.39,
+   "speaker": null,
+   "text": "standing in these pits."
+  },
+  {
+   "start": 2329.49,
+   "end": 2330.99,
+   "speaker": null,
+   "text": "I was one of the biggest market makers in a year."
+  },
+  {
+   "start": 2332.17,
+   "end": 2334.13,
+   "speaker": null,
+   "text": "And a lot of it was because of this massive volume."
+  },
+  {
+   "start": 2334.61,
+   "end": 2335.89,
+   "speaker": null,
+   "text": "And we would pin exact strikes."
+  },
+  {
+   "start": 2336.17,
+   "end": 2340.11,
+   "speaker": null,
+   "text": "So, you know, anecdotally, I can tell you, like, there is this massive reflexive effect."
+  },
+  {
+   "start": 2340.79,
+   "end": 2343.69,
+   "speaker": null,
+   "text": "But what that drove, interestingly, is dispersion."
+  },
+  {
+   "start": 2344.01,
+   "end": 2348.05,
+   "speaker": null,
+   "text": "We saw at the same time, and we kind of noticed, you can take the data and understand this,"
+  },
+  {
+   "start": 2348.11,
+   "end": 2352.93,
+   "speaker": null,
+   "text": "because we also, at the same time, we saw an outlier in terms of underlying vol of the index."
+  },
+  {
+   "start": 2353.11,
+   "end": 2356.11,
+   "speaker": null,
+   "text": "We saw a historic correlation break down."
+  },
+  {
+   "start": 2356.49,
+   "end": 2361.67,
+   "speaker": null,
+   "text": "We saw a 25% lower correlation between the constituents of the S&P 500 than any other"
+  },
+  {
+   "start": 2361.67,
+   "end": 2362.19,
+   "speaker": null,
+   "text": "time in history."
+  },
+  {
+   "start": 2362.35,
+   "end": 2363.61,
+   "speaker": null,
+   "text": "Again, two massive outliers."
+  },
+  {
+   "start": 2364.13,
+   "end": 2365.33,
+   "speaker": null,
+   "text": "Those two things, that's not close."
+  },
+  {
+   "start": 2365.55,
+   "end": 2369.25,
+   "speaker": null,
+   "text": "Those two things are intrinsically tied, but not in the way people think."
+  },
+  {
+   "start": 2369.51,
+   "end": 2373.19,
+   "speaker": null,
+   "text": "People, again, take a first order asset view and they say, oh, well,"
+  },
+  {
+   "start": 2373.19,
+   "end": 2377.09,
+   "speaker": null,
+   "text": "things just broke down. There must have been a macro reality that things were moving away from"
+  },
+  {
+   "start": 2377.09,
+   "end": 2381.03,
+   "speaker": null,
+   "text": "each other. And that's what lowered the implied volatility. When the truth was greatly the"
+  },
+  {
+   "start": 2381.03,
+   "end": 2387.29,
+   "speaker": null,
+   "text": "opposite, that the index itself was relatively pinned due to the vol supply. And as you mentioned,"
+  },
+  {
+   "start": 2387.51,
+   "end": 2392.21,
+   "speaker": null,
+   "text": "underlying stocks, which were not the core vol senders, still experienced idiosyncratic"
+  },
+  {
+   "start": 2392.21,
+   "end": 2396.39,
+   "speaker": null,
+   "text": "risk. Oh, that's tons of idiosyncratic. And if you look at those single stocks and you look at"
+  },
+  {
+   "start": 2396.39,
+   "end": 2402.09,
+   "speaker": null,
+   "text": "the historic scatterplot of their volatility, it's actually within that one standard deviation."
+  },
+  {
+   "start": 2402.09,
+   "end": 2410.23,
+   "speaker": null,
+   "text": "So the underlying stocks experienced a similar volatility to history because they weren't being pinned by the vol, but the index did."
+  },
+  {
+   "start": 2410.65,
+   "end": 2415.97,
+   "speaker": null,
+   "text": "And that breakdown, and this is counterintuitive, actually rose things away from each other."
+  },
+  {
+   "start": 2415.97,
+   "end": 2430.83,
+   "speaker": null,
+   "text": "Yeah, so what happened in 2017 is actually very similar to what was happening in 2022 up until fairly recently, where you had, you know, a vol compression at the index level, but single stock volatility was actually average or around average."
+  },
+  {
+   "start": 2430.91,
+   "end": 2432.07,
+   "speaker": null,
+   "text": "It was not very, very low."
+  },
+  {
+   "start": 2432.15,
+   "end": 2434.93,
+   "speaker": null,
+   "text": "And actually, more recently, single stock volatility has been very high."
+  },
+  {
+   "start": 2435.27,
+   "end": 2440.25,
+   "speaker": null,
+   "text": "And what has kind of compressed the in-depth volatility is the fact that things are moving in different directions, right?"
+  },
+  {
+   "start": 2440.41,
+   "end": 2444.83,
+   "speaker": null,
+   "text": "In 2017, if you recall, that was on the back of the Trump tax bill."
+  },
+  {
+   "start": 2444.83,
+   "end": 2448.21,
+   "speaker": null,
+   "text": "But first, the tax bill, a lot of people were picking out the winners and losers."
+  },
+  {
+   "start": 2448.79,
+   "end": 2454.99,
+   "speaker": null,
+   "text": "Well, recently in 2022, 2023, it was higher inflation and higher rates, picking out winners and losers at that."
+  },
+  {
+   "start": 2455.05,
+   "end": 2455.57,
+   "speaker": null,
+   "text": "I'll jump in."
+  },
+  {
+   "start": 2455.67,
+   "end": 2457.55,
+   "speaker": null,
+   "text": "Everybody points to the macro reasons."
+  },
+  {
+   "start": 2457.67,
+   "end": 2458.49,
+   "speaker": null,
+   "text": "I do think those are relevant."
+  },
+  {
+   "start": 2458.75,
+   "end": 2459.47,
+   "speaker": null,
+   "text": "I'm not saying it's irrelevant."
+  },
+  {
+   "start": 2459.59,
+   "end": 2460.57,
+   "speaker": null,
+   "text": "They both affect each other."
+  },
+  {
+   "start": 2460.85,
+   "end": 2465.09,
+   "speaker": null,
+   "text": "But I also want to highlight it's also supply and demand on the actual vol products."
+  },
+  {
+   "start": 2465.59,
+   "end": 2468.33,
+   "speaker": null,
+   "text": "So they're both interacting together in a very powerful way."
+  },
+  {
+   "start": 2468.33,
+   "end": 2478.33,
+   "speaker": null,
+   "text": "If you look at dispersion historically, dispersion is actually, you know, a lot lower than it has been since 2017."
+  },
+  {
+   "start": 2478.75,
+   "end": 2481.71,
+   "speaker": null,
+   "text": "And really a lot of that is the growth here in vol."
+  },
+  {
+   "start": 2481.97,
+   "end": 2486.37,
+   "speaker": null,
+   "text": "It's also things like structured products and ETF issuance and the supply of vol."
+  },
+  {
+   "start": 2486.75,
+   "end": 2488.33,
+   "speaker": null,
+   "text": "And again, it's not one thing, right?"
+  },
+  {
+   "start": 2488.37,
+   "end": 2489.45,
+   "speaker": null,
+   "text": "It's also the macro."
+  },
+  {
+   "start": 2489.61,
+   "end": 2490.67,
+   "speaker": null,
+   "text": "I'm not saying that's not the case."
+  },
+  {
+   "start": 2490.67,
+   "end": 2499.25,
+   "speaker": null,
+   "text": "But I think it's a healthy debate and conversation that needs to be had, that both things are driving simultaneously a significant increase in dispersion and its efficacy."
+  },
+  {
+   "start": 2499.51,
+   "end": 2504.23,
+   "speaker": null,
+   "text": "Again, idiosyncratic risk is closer within the realm of historic norms."
+  },
+  {
+   "start": 2504.87,
+   "end": 2508.23,
+   "speaker": null,
+   "text": "Things go up, like, you know, NVIDIA beats earnings, they're going to go up."
+  },
+  {
+   "start": 2508.61,
+   "end": 2513.83,
+   "speaker": null,
+   "text": "But guess what? If the index is going nowhere because of all supply, something else has to go down."
+  },
+  {
+   "start": 2514.13,
+   "end": 2516.61,
+   "speaker": null,
+   "text": "And that's what a correlation breakdown looks like."
+  },
+  {
+   "start": 2516.61,
+   "end": 2522.09,
+   "speaker": null,
+   "text": "There's a natural arbitrage, you know, effect of things moving away from each other as a next volume."
+  },
+  {
+   "start": 2522.33,
+   "end": 2527.33,
+   "speaker": null,
+   "text": "And most of these structural products and most of the ETFs are here in the S&P 500."
+  },
+  {
+   "start": 2528.05,
+   "end": 2530.03,
+   "speaker": null,
+   "text": "And that's really what drives a lot of it."
+  },
+  {
+   "start": 2530.27,
+   "end": 2533.81,
+   "speaker": null,
+   "text": "Again, the macro world is also, no, no, they're both important."
+  },
+  {
+   "start": 2534.49,
+   "end": 2536.57,
+   "speaker": null,
+   "text": "Just like anything, it's never black or white."
+  },
+  {
+   "start": 2537.07,
+   "end": 2537.73,
+   "speaker": null,
+   "text": "It's gray."
+  },
+  {
+   "start": 2538.19,
+   "end": 2539.29,
+   "speaker": null,
+   "text": "And I think that's important."
+  },
+  {
+   "start": 2545.27,
+   "end": 2547.17,
+   "speaker": null,
+   "text": "Well, let's talk a little bit more about zero TTE."
+  },
+  {
+   "start": 2547.53,
+   "end": 2551.55,
+   "speaker": null,
+   "text": "I mean, you can't have a conversation with Cibon Market Intelligence about driving it."
+  },
+  {
+   "start": 2551.73,
+   "end": 2554.61,
+   "speaker": null,
+   "text": "Zero TT, where are we now in terms of volume percentages?"
+  },
+  {
+   "start": 2555.13,
+   "end": 2557.63,
+   "speaker": null,
+   "text": "What does that look like in terms of percentage, total volume growth?"
+  },
+  {
+   "start": 2557.75,
+   "end": 2558.69,
+   "speaker": null,
+   "text": "Talk to me a little bit about it."
+  },
+  {
+   "start": 2558.69,
+   "end": 2562.59,
+   "speaker": null,
+   "text": "Yeah, I think it's definitely bringing up a very hot topic, if you will."
+  },
+  {
+   "start": 2562.87,
+   "end": 2567.19,
+   "speaker": null,
+   "text": "So Zero TT options are now trading on average about 2 million contracts a day."
+  },
+  {
+   "start": 2567.55,
+   "end": 2569.53,
+   "speaker": null,
+   "text": "It's about 60% of overall SPX."
+  },
+  {
+   "start": 2570.03,
+   "end": 2570.55,
+   "speaker": null,
+   "text": "60%."
+  },
+  {
+   "start": 2570.55,
+   "end": 2571.27,
+   "speaker": null,
+   "text": "60%."
+  },
+  {
+   "start": 2571.27,
+   "end": 2574.55,
+   "speaker": null,
+   "text": "And that's up, I think, in 2020, it was about 20%."
+  },
+  {
+   "start": 2574.55,
+   "end": 2576.85,
+   "speaker": null,
+   "text": "So it's grown significantly since then."
+  },
+  {
+   "start": 2577.27,
+   "end": 2580.31,
+   "speaker": null,
+   "text": "And it's really grown, I think, on the back of two factors."
+  },
+  {
+   "start": 2580.31,
+   "end": 2583.93,
+   "speaker": null,
+   "text": "So one is broader access and increased adoption."
+  },
+  {
+   "start": 2584.33,
+   "end": 2588.23,
+   "speaker": null,
+   "text": "So a lot of new retail investors coming in and understanding options trading."
+  },
+  {
+   "start": 2588.37,
+   "end": 2590.53,
+   "speaker": null,
+   "text": "We talked about the growth and option trading since the pandemic."
+  },
+  {
+   "start": 2590.93,
+   "end": 2591.75,
+   "speaker": null,
+   "text": "That's been huge."
+  },
+  {
+   "start": 2591.85,
+   "end": 2596.29,
+   "speaker": null,
+   "text": "I mean, I would say in 2020, 2021, most of that growth was actually focused at the single"
+  },
+  {
+   "start": 2596.29,
+   "end": 2601.73,
+   "speaker": null,
+   "text": "stock level, people coming in to trade Apple or GameStop, right, if you remember our calls."
+  },
+  {
+   "start": 2602.13,
+   "end": 2606.17,
+   "speaker": null,
+   "text": "But since 2022, actually, a lot of the growth has come from the in-depth side."
+  },
+  {
+   "start": 2606.17,
+   "end": 2614.81,
+   "speaker": null,
+   "text": "And with the zero-day to export options, CBO introduced a Tuesday, Thursday, back in 2022 that completed, if you will, the set of daily expirations available."
+  },
+  {
+   "start": 2615.13,
+   "end": 2620.99,
+   "speaker": null,
+   "text": "And that allowed investors to really kind of increase the type of strategies that they can trade using zero DTE options."
+  },
+  {
+   "start": 2621.53,
+   "end": 2623.09,
+   "speaker": null,
+   "text": "So one is, I would say, increased adoption."
+  },
+  {
+   "start": 2623.23,
+   "end": 2626.21,
+   "speaker": null,
+   "text": "And the second is just diversity of use cases, right?"
+  },
+  {
+   "start": 2626.37,
+   "end": 2631.73,
+   "speaker": null,
+   "text": "I would say the biggest difference when it comes to a retail trading of SKF zero DTE options,"
+  },
+  {
+   "start": 2631.73,
+   "end": 2635.71,
+   "speaker": null,
+   "text": "supposed to say what they're doing is on the single stock level is the single stock level"
+  },
+  {
+   "start": 2635.71,
+   "end": 2640.91,
+   "speaker": null,
+   "text": "most of the trading is for directional leverage at the index level we actually see a very"
+  },
+  {
+   "start": 2640.91,
+   "end": 2645.85,
+   "speaker": null,
+   "text": "balance between yes a lot of people are using these calls and puts for directional exposure"
+  },
+  {
+   "start": 2645.85,
+   "end": 2650.29,
+   "speaker": null,
+   "text": "right because they're so cheap and you can get incredible leverage to the underlying fmc move"
+  },
+  {
+   "start": 2650.29,
+   "end": 2654.85,
+   "speaker": null,
+   "text": "but actually a lot of people are using these options for income so systematically selling"
+  },
+  {
+   "start": 2654.85,
+   "end": 2660.93,
+   "speaker": null,
+   "text": "put spreads call spreads on condors butterflies um to collect yield that's been a very popular"
+  },
+  {
+   "start": 2660.93,
+   "end": 2664.53,
+   "speaker": null,
+   "text": "trade and i think that surprises a lot i want to dive into this because i think this is so"
+  },
+  {
+   "start": 2665.17,
+   "end": 2668.45,
+   "speaker": null,
+   "text": "important and i'm going to get circled back to something you were saying before"
+  },
+  {
+   "start": 2669.25,
+   "end": 2676.29,
+   "speaker": null,
+   "text": "you know in 2020 when we were trading you know uh options everybody saw this you know the spike and"
+  },
+  {
+   "start": 2676.85,
+   "end": 2681.81,
+   "speaker": null,
+   "text": "it was attributable in the media to the the speculation and the the attendees like people"
+  },
+  {
+   "start": 2681.81,
+   "end": 2686.77,
+   "speaker": null,
+   "text": "getting you know like the money and sitting at home and and and like this is the time of gme and"
+  },
+  {
+   "start": 2686.77,
+   "end": 2687.89,
+   "speaker": null,
+   "text": "and all the speculation."
+  },
+  {
+   "start": 2688.73,
+   "end": 2690.25,
+   "speaker": null,
+   "text": "And I was very clear four years ago"
+  },
+  {
+   "start": 2690.25,
+   "end": 2692.15,
+   "speaker": null,
+   "text": "that this is much like a lot of things,"
+  },
+  {
+   "start": 2692.23,
+   "end": 2693.33,
+   "speaker": null,
+   "text": "like the work from home,"
+  },
+  {
+   "start": 2693.45,
+   "end": 2695.85,
+   "speaker": null,
+   "text": "this is just an acceleration of a trend that's been here."
+  },
+  {
+   "start": 2696.15,
+   "end": 2698.55,
+   "speaker": null,
+   "text": "And it's actually really a tipping point."
+  },
+  {
+   "start": 2698.67,
+   "end": 2699.61,
+   "speaker": null,
+   "text": "And what I mean by that,"
+  },
+  {
+   "start": 2699.69,
+   "end": 2701.31,
+   "speaker": null,
+   "text": "there's this concept, as you guys know,"
+  },
+  {
+   "start": 2701.35,
+   "end": 2704.69,
+   "speaker": null,
+   "text": "in technology where if there is a superior technology,"
+  },
+  {
+   "start": 2705.11,
+   "end": 2706.59,
+   "speaker": null,
+   "text": "it doesn't get adopted right away"
+  },
+  {
+   "start": 2706.59,
+   "end": 2709.15,
+   "speaker": null,
+   "text": "because things are hard to access, hard to use."
+  },
+  {
+   "start": 2709.51,
+   "end": 2711.91,
+   "speaker": null,
+   "text": "You need something like network effects."
+  },
+  {
+   "start": 2711.91,
+   "end": 2714.89,
+   "speaker": null,
+   "text": "You need more explorations in this case,"
+  },
+  {
+   "start": 2715.37,
+   "end": 2717.81,
+   "speaker": null,
+   "text": "more smaller strike increments."
+  },
+  {
+   "start": 2718.27,
+   "end": 2720.13,
+   "speaker": null,
+   "text": "You need to go from a 250 multiplier"
+  },
+  {
+   "start": 2720.13,
+   "end": 2722.75,
+   "speaker": null,
+   "text": "to 100 to 50 to 10 to one to 0.1."
+  },
+  {
+   "start": 2723.27,
+   "end": 2725.05,
+   "speaker": null,
+   "text": "You need access to Robinhood"
+  },
+  {
+   "start": 2725.05,
+   "end": 2726.37,
+   "speaker": null,
+   "text": "and to the Ameritrade"
+  },
+  {
+   "start": 2726.37,
+   "end": 2728.43,
+   "speaker": null,
+   "text": "and any number of zero commissions."
+  },
+  {
+   "start": 2728.85,
+   "end": 2729.97,
+   "speaker": null,
+   "text": "You need education."
+  },
+  {
+   "start": 2730.23,
+   "end": 2731.39,
+   "speaker": null,
+   "text": "That's what we're doing here, right?"
+  },
+  {
+   "start": 2731.79,
+   "end": 2733.09,
+   "speaker": null,
+   "text": "You need more people to get involved."
+  },
+  {
+   "start": 2733.17,
+   "end": 2734.27,
+   "speaker": null,
+   "text": "But the more people that get involved,"
+  },
+  {
+   "start": 2734.37,
+   "end": 2734.77,
+   "speaker": null,
+   "text": "guess what?"
+  },
+  {
+   "start": 2735.33,
+   "end": 2736.79,
+   "speaker": null,
+   "text": "The more liquidity there is,"
+  },
+  {
+   "start": 2737.15,
+   "end": 2738.83,
+   "speaker": null,
+   "text": "the more network effects there are,"
+  },
+  {
+   "start": 2739.23,
+   "end": 2740.41,
+   "speaker": null,
+   "text": "and the more volume that people,"
+  },
+  {
+   "start": 2740.41,
+   "end": 2742.03,
+   "speaker": null,
+   "text": "more comfortably people can execute"
+  },
+  {
+   "start": 2742.03,
+   "end": 2743.33,
+   "speaker": null,
+   "text": "and manage risk and do."
+  },
+  {
+   "start": 2743.33,
+   "end": 2749.73,
+   "speaker": null,
+   "text": "So this whole infrastructure has been building really since way before, from that very beginning, 1848, right?"
+  },
+  {
+   "start": 2750.11,
+   "end": 2752.43,
+   "speaker": null,
+   "text": "Slowly, but it builds exponentially."
+  },
+  {
+   "start": 2753.17,
+   "end": 2755.41,
+   "speaker": null,
+   "text": "And the thing is, we've really hit a tipping point."
+  },
+  {
+   "start": 2755.51,
+   "end": 2757.23,
+   "speaker": null,
+   "text": "I feel like COVID was an accelerant."
+  },
+  {
+   "start": 2757.49,
+   "end": 2762.51,
+   "speaker": null,
+   "text": "And I really do believe it's accelerated also by the macro environment, as you mentioned."
+  },
+  {
+   "start": 2762.93,
+   "end": 2768.23,
+   "speaker": null,
+   "text": "Because, you know, in a world where things are consistently going up, right?"
+  },
+  {
+   "start": 2768.23,
+   "end": 2772.59,
+   "speaker": null,
+   "text": "And the Fed has dominance and it's a very one-dimensional world."
+  },
+  {
+   "start": 2773.33,
+   "end": 2775.61,
+   "speaker": null,
+   "text": "markets are much more one-directional."
+  },
+  {
+   "start": 2775.75,
+   "end": 2777.63,
+   "speaker": null,
+   "text": "You can be long stocks and long bonds"
+  },
+  {
+   "start": 2777.63,
+   "end": 2778.59,
+   "speaker": null,
+   "text": "and kind of sleep better at night."
+  },
+  {
+   "start": 2778.65,
+   "end": 2779.85,
+   "speaker": null,
+   "text": "Yes, you may have some volatility events,"
+  },
+  {
+   "start": 2780.33,
+   "end": 2782.77,
+   "speaker": null,
+   "text": "but the more markets become tariffs"
+  },
+  {
+   "start": 2782.77,
+   "end": 2784.37,
+   "speaker": null,
+   "text": "and they become more disjointed,"
+  },
+  {
+   "start": 2785.51,
+   "end": 2786.85,
+   "speaker": null,
+   "text": "non-correlation matters more,"
+  },
+  {
+   "start": 2787.47,
+   "end": 2788.73,
+   "speaker": null,
+   "text": "risk management matters more,"
+  },
+  {
+   "start": 2789.43,
+   "end": 2791.83,
+   "speaker": null,
+   "text": "and understanding how to position"
+  },
+  {
+   "start": 2791.83,
+   "end": 2793.01,
+   "speaker": null,
+   "text": "in a more non-correlated way"
+  },
+  {
+   "start": 2793.01,
+   "end": 2794.83,
+   "speaker": null,
+   "text": "and thinking about risk matters more."
+  },
+  {
+   "start": 2795.31,
+   "end": 2796.47,
+   "speaker": null,
+   "text": "And so as that's happening,"
+  },
+  {
+   "start": 2796.51,
+   "end": 2798.25,
+   "speaker": null,
+   "text": "we're also hitting this tipping point in adoption."
+  },
+  {
+   "start": 2798.91,
+   "end": 2799.95,
+   "speaker": null,
+   "text": "I really think there's a reason"
+  },
+  {
+   "start": 2799.95,
+   "end": 2802.03,
+   "speaker": null,
+   "text": "that the SIBO is,"
+  },
+  {
+   "start": 2802.03,
+   "end": 2804.51,
+   "speaker": null,
+   "text": "The volumes are accelerating, but the use cases are accelerating."
+  },
+  {
+   "start": 2804.61,
+   "end": 2807.19,
+   "speaker": null,
+   "text": "I only expect that to be happening, not just for like 10 years."
+  },
+  {
+   "start": 2807.55,
+   "end": 2811.87,
+   "speaker": null,
+   "text": "But like I said, I really genuinely believe that this will eat the asset market itself."
+  },
+  {
+   "start": 2811.93,
+   "end": 2813.39,
+   "speaker": null,
+   "text": "It is the three-dimensional dog."
+  },
+  {
+   "start": 2814.07,
+   "end": 2817.57,
+   "speaker": null,
+   "text": "And so I really, really believe that's where we're going ultimately."
+  },
+  {
+   "start": 2818.53,
+   "end": 2821.95,
+   "speaker": null,
+   "text": "And ultimately, this is just one more step towards that direction."
+  },
+  {
+   "start": 2821.95,
+   "end": 2829.23,
+   "speaker": null,
+   "text": "I think to a point that people understanding that you can use options, not just for the directional leverage, right, but for many other reasons, right?"
+  },
+  {
+   "start": 2829.23,
+   "end": 2838.87,
+   "speaker": null,
+   "text": "And then to isolate what part of distribution you want access to, for income, for many different reasons, is why we've taken this next, we've got a higher interest in terms of volume."
+  },
+  {
+   "start": 2839.23,
+   "end": 2845.59,
+   "speaker": null,
+   "text": "Because if you look at the single stock option volume in 2012, when the market went down, single stock option volume actually went down that year."
+  },
+  {
+   "start": 2845.65,
+   "end": 2850.41,
+   "speaker": null,
+   "text": "Because if you're mostly buying upside calls and the market was down 20%, you're probably out of capital."
+  },
+  {
+   "start": 2850.63,
+   "end": 2852.09,
+   "speaker": null,
+   "text": "You've probably lost a lot of money."
+  },
+  {
+   "start": 2852.09,
+   "end": 2859.93,
+   "speaker": null,
+   "text": "But if you're using options for not just directional, but for systematic yield harvesting, that's more sustainable."
+  },
+  {
+   "start": 2860.37,
+   "end": 2863.59,
+   "speaker": null,
+   "text": "And I think that's what's been surprising about the zero DTEs."
+  },
+  {
+   "start": 2863.63,
+   "end": 2866.01,
+   "speaker": null,
+   "text": "Like from the very beginning, people said, oh, this is just speculative."
+  },
+  {
+   "start": 2866.23,
+   "end": 2869.67,
+   "speaker": null,
+   "text": "This is just another iteration of the mean stock era."
+  },
+  {
+   "start": 2870.05,
+   "end": 2873.15,
+   "speaker": null,
+   "text": "But since 2022, we've gone through an extended bear market."
+  },
+  {
+   "start": 2873.57,
+   "end": 2875.63,
+   "speaker": null,
+   "text": "We've gone through many vol shocks, right?"
+  },
+  {
+   "start": 2875.67,
+   "end": 2879.71,
+   "speaker": null,
+   "text": "So the August one of last year and April one of this year when VIX went up to 65."
+  },
+  {
+   "start": 2880.51,
+   "end": 2884.17,
+   "speaker": null,
+   "text": "We've gone through days when S&P moved 10% in a single day,"
+  },
+  {
+   "start": 2884.53,
+   "end": 2887.29,
+   "speaker": null,
+   "text": "and yet the zero DTE flow continues to grow."
+  },
+  {
+   "start": 2887.63,
+   "end": 2891.51,
+   "speaker": null,
+   "text": "It tells you that it's not just one dominant trade or one direction."
+  },
+  {
+   "start": 2891.95,
+   "end": 2894.41,
+   "speaker": null,
+   "text": "It's many different things and how balanced it is."
+  },
+  {
+   "start": 2894.43,
+   "end": 2895.31,
+   "speaker": null,
+   "text": "Much like the distribution."
+  },
+  {
+   "start": 2895.53,
+   "end": 2897.71,
+   "speaker": null,
+   "text": "You can bet on any outcome in the market."
+  },
+  {
+   "start": 2898.23,
+   "end": 2899.19,
+   "speaker": null,
+   "text": "That's the key, I think."
+  },
+  {
+   "start": 2899.37,
+   "end": 2902.29,
+   "speaker": null,
+   "text": "We talk about volatility in the VIX, and those are critical."
+  },
+  {
+   "start": 2902.55,
+   "end": 2906.67,
+   "speaker": null,
+   "text": "And we've always, the CEO has at its core had a risk management kind of focus."
+  },
+  {
+   "start": 2906.67,
+   "end": 2908.75,
+   "speaker": null,
+   "text": "You can call the conference the risk management conference, right?"
+  },
+  {
+   "start": 2908.75,
+   "end": 2912.95,
+   "speaker": null,
+   "text": "it's been about hedging but i think what what the world is waking up to is options are great"
+  },
+  {
+   "start": 2912.95,
+   "end": 2918.27,
+   "speaker": null,
+   "text": "for not just hedging they're not just great for uh you know offsetting a long exposure"
+  },
+  {
+   "start": 2918.27,
+   "end": 2925.29,
+   "speaker": null,
+   "text": "they're great for positioning at large with much more precise uh you know risk reward metrics in"
+  },
+  {
+   "start": 2925.29,
+   "end": 2930.61,
+   "speaker": null,
+   "text": "any direction and that's why i think zero dt is very popular um that's why the single list stocks"
+  },
+  {
+   "start": 2930.61,
+   "end": 2935.37,
+   "speaker": null,
+   "text": "are popular and that's where a lot of the growth is coming from because essentially the 99 of the"
+  },
+  {
+   "start": 2935.37,
+   "end": 2940.25,
+   "speaker": null,
+   "text": "The rest of the market is moving towards a better way to position this."
+  },
+  {
+   "start": 2940.25,
+   "end": 2941.71,
+   "speaker": null,
+   "text": "Here's a stat for you to illustrate what you just said."
+  },
+  {
+   "start": 2941.83,
+   "end": 2945.97,
+   "speaker": null,
+   "text": "If you look at SPX options, non-zero DTE, it's more tilted towards put,"
+  },
+  {
+   "start": 2946.07,
+   "end": 2946.89,
+   "speaker": null,
+   "text": "could be used for hedging."
+  },
+  {
+   "start": 2947.27,
+   "end": 2949.81,
+   "speaker": null,
+   "text": "For zero DTE, it's one for one versus one for one."
+  },
+  {
+   "start": 2949.93,
+   "end": 2950.39,
+   "speaker": null,
+   "text": "Oh, yeah, interesting."
+  },
+  {
+   "start": 2950.61,
+   "end": 2954.59,
+   "speaker": null,
+   "text": "It's extremely balanced, and it's balanced regardless of what the market is doing,"
+  },
+  {
+   "start": 2954.73,
+   "end": 2955.87,
+   "speaker": null,
+   "text": "regardless of what vol is doing."
+  },
+  {
+   "start": 2956.21,
+   "end": 2958.43,
+   "speaker": null,
+   "text": "It's always consistently one-to-one."
+  },
+  {
+   "start": 2958.57,
+   "end": 2960.27,
+   "speaker": null,
+   "text": "To that point of the whole discovering,"
+  },
+  {
+   "start": 2960.57,
+   "end": 2962.33,
+   "speaker": null,
+   "text": "there are many different ways it can bring this option."
+  },
+  {
+   "start": 2962.67,
+   "end": 2964.09,
+   "speaker": null,
+   "text": "And I think the popularity of zero DTE,"
+  },
+  {
+   "start": 2964.09,
+   "end": 2965.83,
+   "speaker": null,
+   "text": "not that the other parts of the distribution,"
+  },
+  {
+   "start": 2965.95,
+   "end": 2967.81,
+   "speaker": null,
+   "text": "the other explorations aren't trading more"
+  },
+  {
+   "start": 2967.81,
+   "end": 2968.71,
+   "speaker": null,
+   "text": "because they are as well,"
+  },
+  {
+   "start": 2969.01,
+   "end": 2971.35,
+   "speaker": null,
+   "text": "but the dramatic increase in zero DTE, I think,"
+  },
+  {
+   "start": 2971.79,
+   "end": 2976.33,
+   "speaker": null,
+   "text": "as well as single stock are really a function of not,"
+  },
+  {
+   "start": 2976.55,
+   "end": 2977.83,
+   "speaker": null,
+   "text": "it's simplifying in a bit."
+  },
+  {
+   "start": 2978.11,
+   "end": 2979.25,
+   "speaker": null,
+   "text": "Some of the things we're talking about."
+  },
+  {
+   "start": 2979.35,
+   "end": 2980.93,
+   "speaker": null,
+   "text": "I think that, you know, when you look at the VIX,"
+  },
+  {
+   "start": 2980.97,
+   "end": 2982.05,
+   "speaker": null,
+   "text": "you have to worry about implied vol,"
+  },
+  {
+   "start": 2982.13,
+   "end": 2982.97,
+   "speaker": null,
+   "text": "what's skew happening."
+  },
+  {
+   "start": 2983.27,
+   "end": 2984.51,
+   "speaker": null,
+   "text": "But if you're dealing with a one day option,"
+  },
+  {
+   "start": 2984.93,
+   "end": 2986.63,
+   "speaker": null,
+   "text": "it's where is it going to end today?"
+  },
+  {
+   "start": 2986.65,
+   "end": 2986.97,
+   "speaker": null,
+   "text": "Exactly."
+  },
+  {
+   "start": 2987.11,
+   "end": 2987.31,
+   "speaker": null,
+   "text": "Right."
+  },
+  {
+   "start": 2987.37,
+   "end": 2989.03,
+   "speaker": null,
+   "text": "It's really a break even story."
+  },
+  {
+   "start": 2989.03,
+   "end": 2990.55,
+   "speaker": null,
+   "text": "And I think that's part of that position"
+  },
+  {
+   "start": 2990.55,
+   "end": 2992.47,
+   "speaker": null,
+   "text": "that's made it so popular."
+  },
+  {
+   "start": 2992.95,
+   "end": 2993.73,
+   "speaker": null,
+   "text": "But again, to your point,"
+  },
+  {
+   "start": 2993.73,
+   "end": 2998.33,
+   "speaker": null,
+   "text": "I think it definitely gets overdone that zero DTE is somehow some systemic issue."
+  },
+  {
+   "start": 2998.81,
+   "end": 2999.47,
+   "speaker": null,
+   "text": "Definitely not."
+  },
+  {
+   "start": 2999.65,
+   "end": 3004.75,
+   "speaker": null,
+   "text": "It is definitely, though, important to the market structure and critical to that ecosystem."
+  },
+  {
+   "start": 3005.07,
+   "end": 3013.37,
+   "speaker": null,
+   "text": "I would argue as zero DTE grows, it'll actually create much more stability in the sense that the optioning flexibility of positioning will be dramatically higher."
+  },
+  {
+   "start": 3013.37,
+   "end": 3027.41,
+   "speaker": null,
+   "text": "So one of the things we've heard on market making, actually, is that the liquidity and all the volume in zero to two E actually helps them manage and hedge their books and actually being able to provide more liquidity in the back end of the curve for longer data options."
+  },
+  {
+   "start": 3027.61,
+   "end": 3028.99,
+   "speaker": null,
+   "text": "So there is that step, right?"
+  },
+  {
+   "start": 3029.07,
+   "end": 3030.49,
+   "speaker": null,
+   "text": "I couldn't agree more."
+  },
+  {
+   "start": 3032.61,
+   "end": 3032.83,
+   "speaker": null,
+   "text": "All right."
+  },
+  {
+   "start": 3032.85,
+   "end": 3034.81,
+   "speaker": null,
+   "text": "Well, last of all, like, how do we use options?"
+  },
+  {
+   "start": 3034.81,
+   "end": 3042.23,
+   "speaker": null,
+   "text": "We kind of talked about, you know, what do you think the optimal ways to use the VIX is to manage vol, to position more broadly?"
+  },
+  {
+   "start": 3042.23,
+   "end": 3046.69,
+   "speaker": null,
+   "text": "I mean, we talked about, obviously, position-wise, you can take any part of the distribution, but let's be more specific."
+  },
+  {
+   "start": 3046.81,
+   "end": 3050.47,
+   "speaker": null,
+   "text": "What are some of the better ways to hedge and use options out there?"
+  },
+  {
+   "start": 3051.47,
+   "end": 3062.25,
+   "speaker": null,
+   "text": "So basically, I think that part of the elements that one needs to consider is how much premium do you want to expense, right?"
+  },
+  {
+   "start": 3062.25,
+   "end": 3073.41,
+   "speaker": null,
+   "text": "And a lot of times what smarter option players do is they basically like target the portion of the distribution that they actually want."
+  },
+  {
+   "start": 3073.53,
+   "end": 3078.07,
+   "speaker": null,
+   "text": "They buy that and they sell the other parts they don't want."
+  },
+  {
+   "start": 3078.45,
+   "end": 3083.85,
+   "speaker": null,
+   "text": "So basically they fund their trade by selling the improbable parts of the distribution."
+  },
+  {
+   "start": 3083.99,
+   "end": 3084.97,
+   "speaker": null,
+   "text": "I couldn't agree more, right?"
+  },
+  {
+   "start": 3084.99,
+   "end": 3087.15,
+   "speaker": null,
+   "text": "So you want to model your own distribution."
+  },
+  {
+   "start": 3087.15,
+   "end": 3089.73,
+   "speaker": null,
+   "text": "What do I think is likely to happen in general?"
+  },
+  {
+   "start": 3089.73,
+   "end": 3092.91,
+   "speaker": null,
+   "text": "Not just up-down, but what are the probabilities of different outcomes?"
+  },
+  {
+   "start": 3093.03,
+   "end": 3098.91,
+   "speaker": null,
+   "text": "And if you find parts that are expensive, you can use those to fund the parts that you think are essentially cheap."
+  },
+  {
+   "start": 3099.01,
+   "end": 3099.63,
+   "speaker": null,
+   "text": "I couldn't agree more."
+  },
+  {
+   "start": 3100.01,
+   "end": 3110.15,
+   "speaker": null,
+   "text": "That's the key, is understanding what your probability distribution of outcomes are and then pairing that with the positioning, which you can also get some information on your decomposition tool."
+  },
+  {
+   "start": 3110.89,
+   "end": 3112.43,
+   "speaker": null,
+   "text": "Wonderful chatting with you guys today."
+  },
+  {
+   "start": 3112.51,
+   "end": 3114.45,
+   "speaker": null,
+   "text": "Thank you for what a wonderful, rich conversation."
+  },
+  {
+   "start": 3114.45,
+   "end": 3114.91,
+   "speaker": null,
+   "text": "Thank you for having us here."
+  },
+  {
+   "start": 3115.05,
+   "end": 3115.57,
+   "speaker": null,
+   "text": "Yeah, my pleasure."
+  },
+  {
+   "start": 3115.93,
+   "end": 3118.49,
+   "speaker": null,
+   "text": "Where should people go if they want to go see the decomposition tool?"
+  },
+  {
+   "start": 3118.49,
+   "end": 3123.23,
+   "speaker": null,
+   "text": "when will they get a more give us a little uh kind of background so the the white paper or the"
+  },
+  {
+   "start": 3123.23,
+   "end": 3127.43,
+   "speaker": null,
+   "text": "report that we have outlining the the the framework and the intuition behind the framework"
+  },
+  {
+   "start": 3127.43,
+   "end": 3133.27,
+   "speaker": null,
+   "text": "is available on our website as as well as some historical snapshots and big vol moves in the"
+  },
+  {
+   "start": 3133.27,
+   "end": 3138.11,
+   "speaker": null,
+   "text": "market and running that decomposition to kind of give you further color um where we would like"
+  },
+  {
+   "start": 3138.11,
+   "end": 3142.85,
+   "speaker": null,
+   "text": "eventually to be is actually provide this decomposition in real time and so we are"
+  },
+  {
+   "start": 3142.85,
+   "end": 3147.49,
+   "speaker": null,
+   "text": "developing a tool hopefully it will be out in october but please check back where you can"
+  },
+  {
+   "start": 3147.49,
+   "end": 3152.75,
+   "speaker": null,
+   "text": "actually come and run the decomposition on a daily basis and potentially even intraday basis"
+  },
+  {
+   "start": 3152.75,
+   "end": 3158.03,
+   "speaker": null,
+   "text": "to look at what exactly is driving the VIX and get some of that insight into the positioning as"
+  },
+  {
+   "start": 3158.03,
+   "end": 3163.49,
+   "speaker": null,
+   "text": "it puts, as it calls, as it downsides, you know, and that will hope to be available sometime in"
+  },
+  {
+   "start": 3163.49,
+   "end": 3167.37,
+   "speaker": null,
+   "text": "October. Yeah, and that's essentially providing insights that you would otherwise have needed,"
+  },
+  {
+   "start": 3167.81,
+   "end": 3171.95,
+   "speaker": null,
+   "text": "you know, somebody like me or somebody, right, who's an expert in these spaces to understand."
+  },
+  {
+   "start": 3172.03,
+   "end": 3176.05,
+   "speaker": null,
+   "text": "That's incredibly valuable. Are there going to be historic data too? Yeah, there will be some"
+  },
+  {
+   "start": 3176.05,
+   "end": 3177.91,
+   "speaker": null,
+   "text": "of the historical data available as well."
+  },
+  {
+   "start": 3178.03,
+   "end": 3180.03,
+   "speaker": null,
+   "text": "Okay. Amazing. Amazing. Thank you, guys."
+  },
+  {
+   "start": 3180.13,
+   "end": 3180.79,
+   "speaker": null,
+   "text": "Wonderful conversation."
+  },
+  {
+   "start": 3184.79,
+   "end": 3188.23,
+   "speaker": null,
+   "text": "Thanks for listening to Top Traders Unplugged."
+  },
+  {
+   "start": 3188.53,
+   "end": 3190.27,
+   "speaker": null,
+   "text": "If you feel you learned something of value"
+  },
+  {
+   "start": 3190.27,
+   "end": 3192.13,
+   "speaker": null,
+   "text": "from today's episode, the best way"
+  },
+  {
+   "start": 3192.13,
+   "end": 3194.07,
+   "speaker": null,
+   "text": "to stay updated is to go on over to your"
+  },
+  {
+   "start": 3194.07,
+   "end": 3196.03,
+   "speaker": null,
+   "text": "favorite podcast platform and follow"
+  },
+  {
+   "start": 3196.03,
+   "end": 3198.07,
+   "speaker": null,
+   "text": "the show so that you'll be sure to get all the"
+  },
+  {
+   "start": 3198.07,
+   "end": 3199.51,
+   "speaker": null,
+   "text": "new episodes as they're released."
+  },
+  {
+   "start": 3199.51,
+   "end": 3201.51,
+   "speaker": null,
+   "text": "We have some amazing guests lined up"
+  },
+  {
+   "start": 3201.51,
+   "end": 3203.41,
+   "speaker": null,
+   "text": "for you, and to ensure our show continues to"
+  },
+  {
+   "start": 3203.41,
+   "end": 3205.37,
+   "speaker": null,
+   "text": "grow, please leave us an honest rating and"
+  },
+  {
+   "start": 3205.37,
+   "end": 3210.51,
+   "speaker": null,
+   "text": "review? It only takes a minute and it's the best way to show us you love the podcast. We'll see you"
+  },
+  {
+   "start": 3210.51,
+   "end": 3215.65,
+   "speaker": null,
+   "text": "next time on Top Traders Unplugged. But before we go, we just need to remind you that this podcast"
+  },
+  {
+   "start": 3215.65,
+   "end": 3220.37,
+   "speaker": null,
+   "text": "expresses the view of KaiNexus LLC and the guests appearing on the podcast as of the date of its"
+  },
+  {
+   "start": 3220.37,
+   "end": 3224.49,
+   "speaker": null,
+   "text": "recording, and such views are subject to change without notice. KaiNexus LLC and Top Traders"
+  },
+  {
+   "start": 3224.49,
+   "end": 3228.09,
+   "speaker": null,
+   "text": "Unplugged do not have any duty or obligation to update the information contained herein."
+  },
+  {
+   "start": 3228.25,
+   "end": 3232.41,
+   "speaker": null,
+   "text": "Furthermore, KaiNexus LLC and Top Traders Unplugged make no representation to its accuracy,"
+  },
+  {
+   "start": 3232.41,
+   "end": 3236.41,
+   "speaker": null,
+   "text": "and it shall not be assumed that past investment performance is an indication of future results."
+  },
+  {
+   "start": 3236.65,
+   "end": 3239.97,
+   "speaker": null,
+   "text": "Moreover, wherever there is a potential for profit, there is also the possibility of loss."
+  },
+  {
+   "start": 3240.15,
+   "end": 3243.57,
+   "speaker": null,
+   "text": "This content is made available for educational purposes only and should not be used for any"
+  },
+  {
+   "start": 3243.57,
+   "end": 3247.11,
+   "speaker": null,
+   "text": "other purpose. The information contained in this podcast does not constitute and should not be"
+  },
+  {
+   "start": 3247.11,
+   "end": 3251.23,
+   "speaker": null,
+   "text": "construed as investment advice or an offering of advisory services or an offer to sell or a"
+  },
+  {
+   "start": 3251.23,
+   "end": 3254.97,
+   "speaker": null,
+   "text": "solicitation to buy any securities or related financial instruments in any jurisdiction."
+  },
+  {
+   "start": 3255.37,
+   "end": 3259.07,
+   "speaker": null,
+   "text": "Certain information contained herein concerning economic trends, performance, and other data is"
+  },
+  {
+   "start": 3259.07,
+   "end": 3262.49,
+   "speaker": null,
+   "text": "based on or derived from information provided by independent third-party sources."
+  },
+  {
+   "start": 3262.75,
+   "end": 3266.17,
+   "speaker": null,
+   "text": "Kinexus LLC and Top Traders Unplugged may believe that the sources from which such"
+  },
+  {
+   "start": 3266.17,
+   "end": 3270.29,
+   "speaker": null,
+   "text": "information are obtained are reliable. However, each of Kinexus LLC and Top Traders Unplugged"
+  },
+  {
+   "start": 3270.29,
+   "end": 3274.39,
+   "speaker": null,
+   "text": "cannot guarantee the accuracy of such information and has not independently verified the accuracy"
+  },
+  {
+   "start": 3274.39,
+   "end": 3278.19,
+   "speaker": null,
+   "text": "or completeness of such information or the assumptions on which such information is based."
+  },
+  {
+   "start": 3278.29,
+   "end": 3281.37,
+   "speaker": null,
+   "text": "This podcast, including the information contained herein, may not be reproduced,"
+  },
+  {
+   "start": 3281.37,
+   "end": 3284.97,
+   "speaker": null,
+   "text": "copied, republished, or posted in whole or in part in any form without the prior"
+  },
+  {
+   "start": 3284.97,
+   "end": 3287.75,
+   "speaker": null,
+   "text": "written consent of Kinexus LLC and Top Traders Unplugged."
+  }
+ ]
+}

@@ -1,0 +1,4014 @@
+{
+ "filename": "75c67a7c8e6bd28f",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: 318 · Dave Mabe - The Shift to Systematic Trading — Building Backtested Confidence"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: When Dave Mabe backtested his strategy, it outperformed his own discretionary trading — and changed how he approached everything."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "In this episode, we discuss gapping breakouts, expectancy, systematic trading, drawdowns, and the reality gap between backtests and live execution. A practical conversation for traders serious about building durable edge."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "In this episode, we explore: · How Dave got introduced to markets: From early exposure to investing through his family to actively seeking more control over his capital and moving from swing trading into day trading."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "· Why rules matter: The transition from discretionary decisions to systematic frameworks — and why trading without a process is a fast path to inconsistency. · Backtesting as a “superpower”: What backtesting really does for strategy development and confidence in your edge."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "· Reconciling backtests with real life: Practical realities of execution, slippage, and market structure — and how to build a feedback loop so your live results get closer to your simulations."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "· Drawdowns and mindset: How to handle periods where a strategy doesn’t behave as expected, and why many traders quit in drawdowns rather than at all-time highs. · Scaling a trading business: The difference between scaling size versus scaling breadth — and why uncorrelated strategies matter."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "· Practical first step for systematic traders: How to start adding structure to your trading with backtesting, even if you’re not a programmer. About the guest: Dave has been a professional trader and technologist for over two decades."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "As a former CTO of Trade-Ideas, he has unique experience at the intersection of algorithm design, real-time market data, and automated execution."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Outside trading, he writes a popular daily newsletter on backtesting and systematic strategy development, and hosts the Line Your Own Pockets podcast focused on systematic approaches to markets."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Links + Resources: · Link to Better Backtesting —Dave’s free multi-day email course on building strategies and improving them over time. · Trade-Ideas, Amibroker, RealTest — examples of backtesting and strategy development platforms discussed in context."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Sponsor of Chat With Traders Podcast: Trade The Pool: http://www.tradethepool.com Time Stamps: Please note: Exact times will vary depending on current ads."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "00:00 Intro and Background 08:29 Stock Selection and Systematic Trading Rules 11:32 Position Sizing, Expectancy and Risk Management 16:50 Discovering Backtesting and First Backtests 18:40 Backtesting Principles, Sample Size and Common Pitfalls 20:34 Gradual Automation and Live Trading Implementation"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "22:17 Trading Journal and Reconciling Backtest vs Live 27:27 Scaling through Automation: More Trades, Better Results 29:26 Drawdowns, Psychology and Handling Setbacks 34:14 Tools, AI and Software for Backtesting and Coding 39:56 Common Trading Myths Debunked (Partials, Stops) 48:01 Getting Started:"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Practical Steps, Resources and Closing Trading Disclaimer: Trading in the financial markets involves a risk of loss."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episodes and other content produced by Chat With Traders are for informational or educational purposes only and do not constitute trading or investment recommendations or advice. Learn more about your ad choices. Visit megaphone.fm/adchoices"
+  },
+  {
+   "start": 0.11,
+   "end": 3.49,
+   "speaker": null,
+   "text": "What would your trading look like if capital wasn't the constraint?"
+  },
+  {
+   "start": 3.65,
+   "end": 5.17,
+   "speaker": null,
+   "text": "That's the reality for most traders."
+  },
+  {
+   "start": 5.45,
+   "end": 8.05,
+   "speaker": null,
+   "text": "It's not skill holding them back, it's size."
+  },
+  {
+   "start": 8.35,
+   "end": 10.01,
+   "speaker": null,
+   "text": "Trade the pool changes that."
+  },
+  {
+   "start": 10.01,
+   "end": 16.27,
+   "speaker": null,
+   "text": "Step into the U.S. equity markets with up to $200,000 in buying power without committing your own capital."
+  },
+  {
+   "start": 16.45,
+   "end": 19.39,
+   "speaker": null,
+   "text": "Full access to stocks and ETFs, long or short."
+  },
+  {
+   "start": 19.51,
+   "end": 22.75,
+   "speaker": null,
+   "text": "Executed with the precision and freedom serious traders expect."
+  },
+  {
+   "start": 23.01,
+   "end": 27.85,
+   "speaker": null,
+   "text": "Your performance is measured by one standard, disciplined risk management and consistent execution."
+  },
+  {
+   "start": 27.85,
+   "end": 30.67,
+   "speaker": null,
+   "text": "Meet that standard, and you operate at scale."
+  },
+  {
+   "start": 30.87,
+   "end": 34.91,
+   "speaker": null,
+   "text": "No subscriptions, no ongoing obligations, just a clear path forward."
+  },
+  {
+   "start": 35.45,
+   "end": 39.49,
+   "speaker": null,
+   "text": "For those ready to trade beyond limitations, this is the next level."
+  },
+  {
+   "start": 40.15,
+   "end": 45.99,
+   "speaker": null,
+   "text": "This episode of Chat with Traders is brought to you by SageTrader, a featured broker on Chat with Traders."
+  },
+  {
+   "start": 46.19,
+   "end": 48.17,
+   "speaker": null,
+   "text": "SageTrader gives traders two ways to trade."
+  },
+  {
+   "start": 48.51,
+   "end": 51.29,
+   "speaker": null,
+   "text": "Commission free U.S. equities through its web and mobile platform,"
+  },
+  {
+   "start": 51.49,
+   "end": 56.95,
+   "speaker": null,
+   "text": "or SageTrader Pro for day and swing traders who want low-cost commissions, advanced routing, and short locates."
+  },
+  {
+   "start": 56.95,
+   "end": 61.99,
+   "speaker": null,
+   "text": "plus SageTrader Lab with an AI stock screener, performance analytics, and risk controls built"
+  },
+  {
+   "start": 61.99,
+   "end": 66.51,
+   "speaker": null,
+   "text": "right in. With every trade, they give back to the SageTrader Foundation. Choose commission-free"
+  },
+  {
+   "start": 66.51,
+   "end": 71.79,
+   "speaker": null,
+   "text": "trading or enjoy five mils a share commissions on SageTrader Pro for your first month. Claim"
+  },
+  {
+   "start": 71.79,
+   "end": 77.53,
+   "speaker": null,
+   "text": "your offer at sagetrader.com slash cwt. SageTrader is a member of FINRA and SIPC. Trading involves"
+  },
+  {
+   "start": 77.53,
+   "end": 82.59,
+   "speaker": null,
+   "text": "risk, terms, and fees apply. Trading in the financial markets involves a risk of loss."
+  },
+  {
+   "start": 82.59,
+   "end": 92.37,
+   "speaker": null,
+   "text": "Podcast episodes and other content produced by Chat with Traders are for informational or educational purposes only and do not constitute trading or investment recommendations or advice."
+  },
+  {
+   "start": 93.19,
+   "end": 96.97,
+   "speaker": null,
+   "text": "People think that trading automated is, you know, unemotional."
+  },
+  {
+   "start": 97.39,
+   "end": 100.85,
+   "speaker": null,
+   "text": "There's a lot of emotion and it's exactly what you just described there."
+  },
+  {
+   "start": 100.99,
+   "end": 103.07,
+   "speaker": null,
+   "text": "What do I do here? I'm in this drawdown. What do I do?"
+  },
+  {
+   "start": 103.13,
+   "end": 104.41,
+   "speaker": null,
+   "text": "That's an emotional thing."
+  },
+  {
+   "start": 104.47,
+   "end": 109.67,
+   "speaker": null,
+   "text": "You're not making a decision during the day about that, but it's definitely an emotional decision."
+  },
+  {
+   "start": 109.67,
+   "end": 114.43,
+   "speaker": null,
+   "text": "And every trader that ever quit trading did so during a drawdown, right?"
+  },
+  {
+   "start": 114.73,
+   "end": 116.55,
+   "speaker": null,
+   "text": "They're not quitting at all-time highs."
+  },
+  {
+   "start": 116.99,
+   "end": 122.43,
+   "speaker": null,
+   "text": "So that's the hardest part of trading is having the confidence to trade through a drawdown."
+  },
+  {
+   "start": 125.09,
+   "end": 127.51,
+   "speaker": null,
+   "text": "Markets, speculation, and risk."
+  },
+  {
+   "start": 127.93,
+   "end": 129.89,
+   "speaker": null,
+   "text": "This is the Chat with Traders podcast."
+  },
+  {
+   "start": 135.36,
+   "end": 136.66,
+   "speaker": null,
+   "text": "Hey, traders, Tessa here."
+  },
+  {
+   "start": 136.86,
+   "end": 140.06,
+   "speaker": null,
+   "text": "As always, thank you for tuning in to Chat with Traders."
+  },
+  {
+   "start": 140.06,
+   "end": 146.96,
+   "speaker": null,
+   "text": "You know, since 2015, we're one of the longest running long-form podcasts in the world dedicated"
+  },
+  {
+   "start": 146.96,
+   "end": 147.68,
+   "speaker": null,
+   "text": "to trading."
+  },
+  {
+   "start": 148.22,
+   "end": 153.58,
+   "speaker": null,
+   "text": "We've had in-depth conversations with professional traders and industry experts exploring the"
+  },
+  {
+   "start": 153.58,
+   "end": 159.08,
+   "speaker": null,
+   "text": "realities of markets, speculation, risk, and what it truly takes to achieve sustained performance."
+  },
+  {
+   "start": 159.84,
+   "end": 163.36,
+   "speaker": null,
+   "text": "Today's episode 318 is another strong example of that."
+  },
+  {
+   "start": 163.84,
+   "end": 168.62,
+   "speaker": null,
+   "text": "What happens when the thing you believe is your edge, your intuition, gets beaten by"
+  },
+  {
+   "start": 168.62,
+   "end": 169.88,
+   "speaker": null,
+   "text": "your own backtest?"
+  },
+  {
+   "start": 170.06,
+   "end": 176.52,
+   "speaker": null,
+   "text": "Today, my co-host Ian speaks with Dave Mabe, a trader of over two decades who began trading"
+  },
+  {
+   "start": 176.52,
+   "end": 182.24,
+   "speaker": null,
+   "text": "during the dot-com era, moved from swing trading into day trading, and built a rule-based"
+  },
+  {
+   "start": 182.24,
+   "end": 187.34,
+   "speaker": null,
+   "text": "gapping breakout framework centered on defined risk, position sizing, and expectancy."
+  },
+  {
+   "start": 188.2,
+   "end": 191.98,
+   "speaker": null,
+   "text": "But the real turning point in his career wasn't the strategy itself."
+  },
+  {
+   "start": 192.5,
+   "end": 198.04,
+   "speaker": null,
+   "text": "It was the moment he tested it and discovered a systematic version that outperformed his"
+  },
+  {
+   "start": 198.04,
+   "end": 199.34,
+   "speaker": null,
+   "text": "own discretionary trading."
+  },
+  {
+   "start": 199.92,
+   "end": 204.9,
+   "speaker": null,
+   "text": "That humbling realization pushed him toward automation, scaling from hundreds of trades"
+  },
+  {
+   "start": 204.9,
+   "end": 209.98,
+   "speaker": null,
+   "text": "a year to thousands, and rethinking how to manage drawdowns and diversification."
+  },
+  {
+   "start": 210.68,
+   "end": 216.3,
+   "speaker": null,
+   "text": "We also dig into gapping breakouts, R multiples, why traders often misunderstand backtesting,"
+  },
+  {
+   "start": 216.3,
+   "end": 222.26,
+   "speaker": null,
+   "text": "the gap between simulation and live results, and how to build real confidence in the system"
+  },
+  {
+   "start": 222.26,
+   "end": 223.46,
+   "speaker": null,
+   "text": "before sizing up."
+  },
+  {
+   "start": 223.82,
+   "end": 227.04,
+   "speaker": null,
+   "text": "You'll find additional background and resources from Dave in the show notes."
+  },
+  {
+   "start": 227.8,
+   "end": 229.32,
+   "speaker": null,
+   "text": "Now let's get to the conversation."
+  },
+  {
+   "start": 230.14,
+   "end": 236.14,
+   "speaker": null,
+   "text": "Ladies and gentlemen, we're so pleased to present Dave Mabe from North Carolina."
+  },
+  {
+   "start": 237.08,
+   "end": 239.86,
+   "speaker": null,
+   "text": "Well, Dave, I'd like to welcome you to Chat with Traders."
+  },
+  {
+   "start": 240.64,
+   "end": 241.74,
+   "speaker": null,
+   "text": "Thanks very much for having me."
+  },
+  {
+   "start": 241.8,
+   "end": 243.02,
+   "speaker": null,
+   "text": "This is quite an honor."
+  },
+  {
+   "start": 243.9,
+   "end": 244.16,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 244.36,
+   "end": 248.28,
+   "speaker": null,
+   "text": "So where are you at now and where did you grow up?"
+  },
+  {
+   "start": 249.18,
+   "end": 253.66,
+   "speaker": null,
+   "text": "I live in Carrboro, North Carolina, which is just outside of Chapel Hill, which is sort"
+  },
+  {
+   "start": 253.66,
+   "end": 254.32,
+   "speaker": null,
+   "text": "of near Raleigh."
+  },
+  {
+   "start": 254.32,
+   "end": 261.0,
+   "speaker": null,
+   "text": "I grew up not far away in a small town called Pofftown, which is near Winston-Salem, North Carolina."
+  },
+  {
+   "start": 261.22,
+   "end": 263.5,
+   "speaker": null,
+   "text": "So, yeah, I'm a lifetime North Carolinian."
+  },
+  {
+   "start": 264.6,
+   "end": 266.28,
+   "speaker": null,
+   "text": "With the accent, too."
+  },
+  {
+   "start": 266.46,
+   "end": 266.6,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 267.34,
+   "end": 267.9,
+   "speaker": null,
+   "text": "Yep."
+  },
+  {
+   "start": 268.48,
+   "end": 271.98,
+   "speaker": null,
+   "text": "How did you first get introduced to the financial markets?"
+  },
+  {
+   "start": 272.5,
+   "end": 276.78,
+   "speaker": null,
+   "text": "So, my dad was always investing in some way."
+  },
+  {
+   "start": 276.94,
+   "end": 281.3,
+   "speaker": null,
+   "text": "In fact, we had cattle for a couple of years as an investment."
+  },
+  {
+   "start": 281.3,
+   "end": 284.48,
+   "speaker": null,
+   "text": "So he was always kind of dabbling around."
+  },
+  {
+   "start": 284.66,
+   "end": 294.98,
+   "speaker": null,
+   "text": "He was very conservative with money, but always sort of dabbling around investing and very much a saver instilled that mindset in me."
+  },
+  {
+   "start": 295.52,
+   "end": 299.4,
+   "speaker": null,
+   "text": "So I had sort of exposed to it at kind of an early age."
+  },
+  {
+   "start": 299.92,
+   "end": 307.12,
+   "speaker": null,
+   "text": "And when I went to college, I went to UNC, go Heels, I had a modest scholarship at the time."
+  },
+  {
+   "start": 307.12,
+   "end": 313.48,
+   "speaker": null,
+   "text": "And my dad said, hey, if you get a scholarship, I'll give you the money that we've saved for you when you graduate."
+  },
+  {
+   "start": 313.76,
+   "end": 316.22,
+   "speaker": null,
+   "text": "So he did that, which was a great idea."
+  },
+  {
+   "start": 316.32,
+   "end": 317.44,
+   "speaker": null,
+   "text": "I did the same for my daughter."
+  },
+  {
+   "start": 318.22,
+   "end": 322.92,
+   "speaker": null,
+   "text": "And the first thing I did when I graduated was put it into a mutual fund."
+  },
+  {
+   "start": 323.36,
+   "end": 327.4,
+   "speaker": null,
+   "text": "So that was my first real trade, so to speak."
+  },
+  {
+   "start": 328.16,
+   "end": 332.32,
+   "speaker": null,
+   "text": "And over the years, my time frame just got shorter and shorter."
+  },
+  {
+   "start": 332.32,
+   "end": 336.84,
+   "speaker": null,
+   "text": "But that was my very first interaction with the markets."
+  },
+  {
+   "start": 337.5,
+   "end": 341.4,
+   "speaker": null,
+   "text": "And were you pleased with its performance over the years?"
+  },
+  {
+   "start": 341.56,
+   "end": 343.0,
+   "speaker": null,
+   "text": "And did you track it frequently?"
+  },
+  {
+   "start": 343.5,
+   "end": 345.84,
+   "speaker": null,
+   "text": "So I held it for about a year."
+  },
+  {
+   "start": 345.96,
+   "end": 348.84,
+   "speaker": null,
+   "text": "This was right during the dot-com era."
+  },
+  {
+   "start": 349.42,
+   "end": 351.1,
+   "speaker": null,
+   "text": "So it worked pretty well."
+  },
+  {
+   "start": 351.82,
+   "end": 356.16,
+   "speaker": null,
+   "text": "But something in the back of my mind, I felt like I didn't have control."
+  },
+  {
+   "start": 356.16,
+   "end": 361.38,
+   "speaker": null,
+   "text": "I just wanted to be more in control of what was going on."
+  },
+  {
+   "start": 362.06,
+   "end": 365.88,
+   "speaker": null,
+   "text": "At that point, I started doing a little bit of research and started swing trading."
+  },
+  {
+   "start": 366.6,
+   "end": 371.64,
+   "speaker": null,
+   "text": "And were you following much what was going on there in the dot-com mania?"
+  },
+  {
+   "start": 371.88,
+   "end": 374.02,
+   "speaker": null,
+   "text": "And what kind of stocks did you get into?"
+  },
+  {
+   "start": 374.82,
+   "end": 383.56,
+   "speaker": null,
+   "text": "Growing up with my father, who's, like I said, very conservative, I wasn't very risky at all."
+  },
+  {
+   "start": 383.56,
+   "end": 387.68,
+   "speaker": null,
+   "text": "So this mutual fund purchase was kind of a big deal."
+  },
+  {
+   "start": 388.34,
+   "end": 394.36,
+   "speaker": null,
+   "text": "So I knew that my dad, the more I started inching toward trading,"
+  },
+  {
+   "start": 394.36,
+   "end": 398.16,
+   "speaker": null,
+   "text": "the more he was going to sort of raise his eyebrows and like, what in the world are you"
+  },
+  {
+   "start": 398.16,
+   "end": 406.46,
+   "speaker": null,
+   "text": "doing? This seems so crazy. So I was always very skeptical, very just uber prepared. I keep"
+  },
+  {
+   "start": 406.46,
+   "end": 411.78,
+   "speaker": null,
+   "text": "thinking through worst case scenarios all the time, but I started swing trading and I actually"
+  },
+  {
+   "start": 411.78,
+   "end": 417.44,
+   "speaker": null,
+   "text": "was just following somebody who has given me picks, right? Like a, like a trading room sort"
+  },
+  {
+   "start": 417.44,
+   "end": 423.86,
+   "speaker": null,
+   "text": "of at the time that it worked pretty well, but all of a sudden the guy went on vacation. So"
+  },
+  {
+   "start": 423.86,
+   "end": 429.78,
+   "speaker": null,
+   "text": "there were no stock picks. I was like, well, this is not going to work. Like I can't be reliant on"
+  },
+  {
+   "start": 429.78,
+   "end": 437.18,
+   "speaker": null,
+   "text": "somebody else's schedule to take trades or not. So that got me just thinking about, okay,"
+  },
+  {
+   "start": 437.18,
+   "end": 443.32,
+   "speaker": null,
+   "text": "what might the next step be? And I remember a particular trade at the time I was in,"
+  },
+  {
+   "start": 443.54,
+   "end": 448.2,
+   "speaker": null,
+   "text": "I think it was, I'm pretty sure it was RFMD, which was a local North Carolina company,"
+  },
+  {
+   "start": 448.66,
+   "end": 453.78,
+   "speaker": null,
+   "text": "sort of a darling company at the time. And people that I respected were, it's, oh yeah,"
+  },
+  {
+   "start": 453.78,
+   "end": 458.44,
+   "speaker": null,
+   "text": "this is a great, a great thing to buy. So I bought some, I think right before earnings"
+  },
+  {
+   "start": 458.44,
+   "end": 464.16,
+   "speaker": null,
+   "text": "and earnings came out, lo and behold, they beat earnings. And I was like, man, this is going to"
+  },
+  {
+   "start": 464.16,
+   "end": 471.8,
+   "speaker": null,
+   "text": "be great. And then of course the stock tanks. So I'm like, okay, this makes no sense. I'll never"
+  },
+  {
+   "start": 471.8,
+   "end": 478.06,
+   "speaker": null,
+   "text": "be able to predict that. So just like with one trade, I was like, okay, I need to take some"
+  },
+  {
+   "start": 478.06,
+   "end": 483.58,
+   "speaker": null,
+   "text": "other approach that I can really get my mind around and feel like I have some sort of edge."
+  },
+  {
+   "start": 483.58,
+   "end": 488.46,
+   "speaker": null,
+   "text": "I knew I was never going to have an edge in predicting how the market was going to react to an earnings thing."
+  },
+  {
+   "start": 488.54,
+   "end": 489.98,
+   "speaker": null,
+   "text": "That just didn't make any sense to me."
+  },
+  {
+   "start": 490.6,
+   "end": 496.72,
+   "speaker": null,
+   "text": "So at the time, there was sort of a vibrant, a very vibrant trading blogosphere."
+  },
+  {
+   "start": 497.74,
+   "end": 500.2,
+   "speaker": null,
+   "text": "And there are a lot of people sharing different ideas."
+  },
+  {
+   "start": 500.9,
+   "end": 511.54,
+   "speaker": null,
+   "text": "So I sort of dove in there, you know, exchanged ideas with some well-known bloggers at the time and came upon this day trading system that they were trading."
+  },
+  {
+   "start": 512.08,
+   "end": 518.74,
+   "speaker": null,
+   "text": "So I looked closely into that and said, okay, let me see how this would work."
+  },
+  {
+   "start": 518.82,
+   "end": 520.62,
+   "speaker": null,
+   "text": "And like I said, conservative background."
+  },
+  {
+   "start": 520.82,
+   "end": 523.36,
+   "speaker": null,
+   "text": "I knew I was going to tell my dad I was going to be day trading now."
+  },
+  {
+   "start": 524.02,
+   "end": 531.54,
+   "speaker": null,
+   "text": "So I really wanted to cross my T's, dot all my I's, and really think, okay, does this make sense?"
+  },
+  {
+   "start": 531.58,
+   "end": 532.94,
+   "speaker": null,
+   "text": "There's a lot of snake oil out there."
+  },
+  {
+   "start": 532.94,
+   "end": 539.82,
+   "speaker": null,
+   "text": "Let me think through this and make sure I think of every sort of scenario that could happen."
+  },
+  {
+   "start": 539.82,
+   "end": 542.56,
+   "speaker": null,
+   "text": "And a lot of it made sense to me."
+  },
+  {
+   "start": 543.04,
+   "end": 548.48,
+   "speaker": null,
+   "text": "When I started making trades, this is probably 2005 when I made my first day trade."
+  },
+  {
+   "start": 548.88,
+   "end": 552.8,
+   "speaker": null,
+   "text": "And I really feel like that was kind of the first real trade I made."
+  },
+  {
+   "start": 553.32,
+   "end": 557.46,
+   "speaker": null,
+   "text": "You know, the more I thought about it and the more I was interacting with other people,"
+  },
+  {
+   "start": 557.46,
+   "end": 562.92,
+   "speaker": null,
+   "text": "I was like, well, this makes so much sense because I'm not holding overnight."
+  },
+  {
+   "start": 563.52,
+   "end": 566.22,
+   "speaker": null,
+   "text": "At the time, there was not much after hours trading."
+  },
+  {
+   "start": 566.58,
+   "end": 568.36,
+   "speaker": null,
+   "text": "So that's when all the news came out."
+  },
+  {
+   "start": 568.36,
+   "end": 571.6,
+   "speaker": null,
+   "text": "I knew there was going to be times where I couldn't avoid an overnight gap."
+  },
+  {
+   "start": 571.94,
+   "end": 573.38,
+   "speaker": null,
+   "text": "It just made a lot more sense."
+  },
+  {
+   "start": 573.82,
+   "end": 580.1,
+   "speaker": null,
+   "text": "And then plus you have four times your equity and buying power intraday versus overnight."
+  },
+  {
+   "start": 580.42,
+   "end": 583.46,
+   "speaker": null,
+   "text": "So I was like, wow, this makes a ton of sense to me."
+  },
+  {
+   "start": 584.1,
+   "end": 588.1,
+   "speaker": null,
+   "text": "And so I started doing that very cautiously to start."
+  },
+  {
+   "start": 588.3,
+   "end": 591.04,
+   "speaker": null,
+   "text": "And it worked well right from the beginning."
+  },
+  {
+   "start": 591.86,
+   "end": 592.38,
+   "speaker": null,
+   "text": "Define well."
+  },
+  {
+   "start": 592.38,
+   "end": 599.5,
+   "speaker": null,
+   "text": "Like, how did it perform compared to your previous trading that you had done in the"
+  },
+  {
+   "start": 599.5,
+   "end": 600.24,
+   "speaker": null,
+   "text": "preceding years?"
+  },
+  {
+   "start": 600.84,
+   "end": 605.98,
+   "speaker": null,
+   "text": "So the swing trading I had done was actually, it was not bad, but what I realized pretty"
+  },
+  {
+   "start": 605.98,
+   "end": 612.6,
+   "speaker": null,
+   "text": "quickly was it was going to be many months really before I could get enough at-bats or"
+  },
+  {
+   "start": 612.6,
+   "end": 616.6,
+   "speaker": null,
+   "text": "enough trades to really see if it works or not, to really convince myself that it works."
+  },
+  {
+   "start": 617.08,
+   "end": 621.48,
+   "speaker": null,
+   "text": "So that was another thing that drew me to day trading was, okay, I'm going to get a"
+  },
+  {
+   "start": 621.48,
+   "end": 626.78,
+   "speaker": null,
+   "text": "ton of at-bats or the potential for a ton of at-bats. So I could see much more quickly whether"
+  },
+  {
+   "start": 626.78,
+   "end": 631.86,
+   "speaker": null,
+   "text": "something was going to work or not. And that just really resonated with me. So even though the swing"
+  },
+  {
+   "start": 631.86,
+   "end": 639.2,
+   "speaker": null,
+   "text": "trading did fine, it did well, I really felt like this was a better path for me. And I could get"
+  },
+  {
+   "start": 639.2,
+   "end": 646.1,
+   "speaker": null,
+   "text": "away from following a guru and really taking full control of what I was doing. How did you go about"
+  },
+  {
+   "start": 646.1,
+   "end": 651.46,
+   "speaker": null,
+   "text": "the stock selection of what to day trade. Did you just wait for this group to tell you"
+  },
+  {
+   "start": 651.46,
+   "end": 658.32,
+   "speaker": null,
+   "text": "what to day trade or did you venture out on your own? So they were trading a very specific system"
+  },
+  {
+   "start": 658.32,
+   "end": 666.28,
+   "speaker": null,
+   "text": "and I just, I mean, the rules were out there and I just started following the rules and interacting"
+  },
+  {
+   "start": 666.28,
+   "end": 672.5,
+   "speaker": null,
+   "text": "with one of the bloggers who was somewhat of a mentor at the time for this system. I started"
+  },
+  {
+   "start": 672.5,
+   "end": 677.92,
+   "speaker": null,
+   "text": "trading the system and i would you know follow up with the trader at the end of the day say"
+  },
+  {
+   "start": 677.92,
+   "end": 683.68,
+   "speaker": null,
+   "text": "you know the mentor hey you know it was a good day or bad day what do you think about this trade"
+  },
+  {
+   "start": 683.68,
+   "end": 689.88,
+   "speaker": null,
+   "text": "that trade so while it was i didn't realize at the time but it was pretty it was pretty systematic"
+  },
+  {
+   "start": 689.88,
+   "end": 695.86,
+   "speaker": null,
+   "text": "there was there was a little bit of discretion in there and like what trades you would you know"
+  },
+  {
+   "start": 695.86,
+   "end": 701.66,
+   "speaker": null,
+   "text": "what names you would put on the list or or take off the list based on some intuition but but it"
+  },
+  {
+   "start": 701.66,
+   "end": 708.44,
+   "speaker": null,
+   "text": "was really good to have these rules. Thinking back, the big part of it was rules that I didn't"
+  },
+  {
+   "start": 708.44,
+   "end": 714.4,
+   "speaker": null,
+   "text": "have to make decisions during the day or that many decisions during the trading day. Humans are just"
+  },
+  {
+   "start": 714.4,
+   "end": 718.82,
+   "speaker": null,
+   "text": "hardwired to do the least profitable thing if you don't have a plan."
+  },
+  {
+   "start": 719.88,
+   "end": 724.74,
+   "speaker": null,
+   "text": "Now, why is that? What is it about human psychology? Why would we want to do the most"
+  },
+  {
+   "start": 724.74,
+   "end": 732.68,
+   "speaker": null,
+   "text": "unprofitable path? I think that there's just so much emotion with money and the way people think"
+  },
+  {
+   "start": 732.68,
+   "end": 740.0,
+   "speaker": null,
+   "text": "about money and their history with money. You're always wanting to get out early or hold on too"
+  },
+  {
+   "start": 740.0,
+   "end": 745.8,
+   "speaker": null,
+   "text": "long. And coming up with a plan is hard. You have to look at a lot of data and figure out what works"
+  },
+  {
+   "start": 745.8,
+   "end": 750.1,
+   "speaker": null,
+   "text": "across a large number of trades. I mean, just think about how long that takes after hours."
+  },
+  {
+   "start": 750.1,
+   "end": 765.84,
+   "speaker": null,
+   "text": "Now, if you try to do that during the day when you're in a trade and you've got this, you know, you're seeing your P&L bounce up and down, waiting on you to make a decision, like you're really like coming up with a strategy on the fly, which is really, that's just too hard."
+  },
+  {
+   "start": 765.92,
+   "end": 766.82,
+   "speaker": null,
+   "text": "It's not going to work."
+  },
+  {
+   "start": 767.18,
+   "end": 772.8,
+   "speaker": null,
+   "text": "It may work for a little bit, but it's just a way harder approach for a lot of people."
+  },
+  {
+   "start": 772.8,
+   "end": 781.9,
+   "speaker": null,
+   "text": "So what were some of the so-called rules or systematic approaches that this group had that you learned early on?"
+  },
+  {
+   "start": 782.22,
+   "end": 785.68,
+   "speaker": null,
+   "text": "I actually trade a version of this strategy still to this day."
+  },
+  {
+   "start": 785.68,
+   "end": 794.5,
+   "speaker": null,
+   "text": "So they're basically trading gapping stocks and looking for a narrowing range after the open, after they're gapping up."
+  },
+  {
+   "start": 795.44,
+   "end": 801.66,
+   "speaker": null,
+   "text": "They would get in on a breakout of the range and use a stop on the other side of the tightening range."
+  },
+  {
+   "start": 801.66,
+   "end": 828.34,
+   "speaker": null,
+   "text": "And then they would just hold all day. And it wasn't, you know, a group to call this group, a group was sort of maybe a little too much. It was sort of just a loose conglomeration of blogs at the time, which is kind of a shame that the, that blogosphere disappeared. I mean, a lot of social media has sort of taken the place of that, but it was a pretty vibrant blogosphere where a lot of people sharing ideas at the time."
+  },
+  {
+   "start": 828.34,
+   "end": 837.94,
+   "speaker": null,
+   "text": "What was your approach to, or what did you learn about position sizing and when or whether to add to a position?"
+  },
+  {
+   "start": 838.38,
+   "end": 847.84,
+   "speaker": null,
+   "text": "That's one of the things that I knew from my research before I even made the first day trade that I had to get position sizing down pat."
+  },
+  {
+   "start": 848.0,
+   "end": 850.12,
+   "speaker": null,
+   "text": "There was no, that was like non-negotiable."
+  },
+  {
+   "start": 850.48,
+   "end": 856.14,
+   "speaker": null,
+   "text": "So that's one of the things I was uber prepared for is how to compute position size."
+  },
+  {
+   "start": 856.84,
+   "end": 862.22,
+   "speaker": null,
+   "text": "And that's sort of one of the reasons this strategy works is when the range is pretty"
+  },
+  {
+   "start": 862.22,
+   "end": 864.8,
+   "speaker": null,
+   "text": "tight, you get to take a large position size."
+  },
+  {
+   "start": 865.7,
+   "end": 867.66,
+   "speaker": null,
+   "text": "You're risking the same amount of money."
+  },
+  {
+   "start": 868.3,
+   "end": 871.26,
+   "speaker": null,
+   "text": "And with the tightening range, you can take a lot of shares."
+  },
+  {
+   "start": 871.26,
+   "end": 875.96,
+   "speaker": null,
+   "text": "So you end up with these pretty large position sizes and you can make a lot of money on a"
+  },
+  {
+   "start": 875.96,
+   "end": 876.98,
+   "speaker": null,
+   "text": "pretty small move."
+  },
+  {
+   "start": 877.24,
+   "end": 880.18,
+   "speaker": null,
+   "text": "That's sort of the reason this strategy works."
+  },
+  {
+   "start": 880.18,
+   "end": 890.74,
+   "speaker": null,
+   "text": "You know, another thing that I had down pat before I made the trade was the concept of expectancy and R multiples and evaluating your performance in terms of R."
+  },
+  {
+   "start": 891.02,
+   "end": 895.38,
+   "speaker": null,
+   "text": "So important. And there's just so many benefits to doing that."
+  },
+  {
+   "start": 895.74,
+   "end": 902.0,
+   "speaker": null,
+   "text": "And this particular strategy lends itself really well to using that approach for evaluating it."
+  },
+  {
+   "start": 902.0,
+   "end": 917.34,
+   "speaker": null,
+   "text": "And so what were your risk management strategies? Did you just set a stop at a percentage below your current price, or was it contingent on what you saw in the charts at that moment, and it would vary significantly?"
+  },
+  {
+   "start": 917.34,
+   "end": 927.1,
+   "speaker": null,
+   "text": "so the setups would come along and and materialize and then the setup was would determine the stop"
+  },
+  {
+   "start": 927.1,
+   "end": 933.68,
+   "speaker": null,
+   "text": "distance and then i had my criteria was you know i was going to i was going to risk a certain dollar"
+  },
+  {
+   "start": 933.68,
+   "end": 940.38,
+   "speaker": null,
+   "text": "amount per trade and then over time as i got more confident i would raise that over time slowly"
+  },
+  {
+   "start": 940.38,
+   "end": 946.06,
+   "speaker": null,
+   "text": "yeah once the signal came along it was there was no discretion about what to do okay you take it"
+  },
+  {
+   "start": 946.06,
+   "end": 952.48,
+   "speaker": null,
+   "text": "you take it with size X. So you traded this one strategy for a while. Were you happy with"
+  },
+  {
+   "start": 952.48,
+   "end": 960.1,
+   "speaker": null,
+   "text": "the performance and just kept milking it until something happened? So I kept trading it and"
+  },
+  {
+   "start": 960.1,
+   "end": 965.98,
+   "speaker": null,
+   "text": "I traded it for probably three or four years. And it wouldn't make money every month, but it was"
+  },
+  {
+   "start": 965.98,
+   "end": 973.32,
+   "speaker": null,
+   "text": "making money each year. And I would notice some things. One of the first things that I realized"
+  },
+  {
+   "start": 973.32,
+   "end": 975.92,
+   "speaker": null,
+   "text": "was the people that I was interacting with"
+  },
+  {
+   "start": 975.92,
+   "end": 978.88,
+   "speaker": null,
+   "text": "were essentially trading the same system, sort of."
+  },
+  {
+   "start": 979.2,
+   "end": 981.54,
+   "speaker": null,
+   "text": "But there were days where I would say,"
+  },
+  {
+   "start": 981.86,
+   "end": 984.56,
+   "speaker": null,
+   "text": "okay, here, you know, man, we had a really bad day today."
+  },
+  {
+   "start": 984.56,
+   "end": 986.46,
+   "speaker": null,
+   "text": "And the other guy would say, oh, I made money."
+  },
+  {
+   "start": 986.54,
+   "end": 987.84,
+   "speaker": null,
+   "text": "What's, what happened?"
+  },
+  {
+   "start": 988.1,
+   "end": 992.3,
+   "speaker": null,
+   "text": "And I realized that, I said, well, you didn't take trade XYZ."
+  },
+  {
+   "start": 992.52,
+   "end": 994.5,
+   "speaker": null,
+   "text": "And he would say, no, no, I've got a rule"
+  },
+  {
+   "start": 994.5,
+   "end": 998.8,
+   "speaker": null,
+   "text": "that where I exclude trades like that based on,"
+  },
+  {
+   "start": 998.86,
+   "end": 1000.68,
+   "speaker": null,
+   "text": "you know, I think it was like relative volume"
+  },
+  {
+   "start": 1000.68,
+   "end": 1002.2,
+   "speaker": null,
+   "text": "above three or something."
+  },
+  {
+   "start": 1002.2,
+   "end": 1026.16,
+   "speaker": null,
+   "text": "And I was like, oh, well, that's interesting. So how'd you come up with that rule? And he told me, you know, just basic intuition or, you know, some experience, blah, blah, blah. But it made me realize that that's why people who think they're trading the same system can end up with so, so much different results. It's because some people are better at skipping the right trades and taking the right trades, right?"
+  },
+  {
+   "start": 1026.16,
+   "end": 1038.34,
+   "speaker": null,
+   "text": "So when you see people trading this basically the same strategy and having different results, somebody just has a much better way of figuring out which trades to skip and which ones to take."
+  },
+  {
+   "start": 1039.16,
+   "end": 1046.48,
+   "speaker": null,
+   "text": "So how often were you taking trades that, in retrospect, you felt you should have skipped even though they met the criteria for that strategy?"
+  },
+  {
+   "start": 1046.94,
+   "end": 1054.48,
+   "speaker": null,
+   "text": "I think the whole name of the game and what I came to realize was that is the entire point."
+  },
+  {
+   "start": 1054.48,
+   "end": 1061.36,
+   "speaker": null,
+   "text": "point. That was a path for me to come up with strategies was come up with the initial idea."
+  },
+  {
+   "start": 1061.84,
+   "end": 1068.44,
+   "speaker": null,
+   "text": "Don't really worry about applying too many rules. You've got a general concept and then figure out"
+  },
+  {
+   "start": 1068.44,
+   "end": 1072.72,
+   "speaker": null,
+   "text": "what rules to apply to figure out, okay, I'm skipping these, but I'm taking these."
+  },
+  {
+   "start": 1073.5,
+   "end": 1079.4,
+   "speaker": null,
+   "text": "And it wasn't until I started backtesting where this really dawned on me as a way to"
+  },
+  {
+   "start": 1079.4,
+   "end": 1087.58,
+   "speaker": null,
+   "text": "really create my own strategies. At the time, backtesting was a little bit, I would say,"
+  },
+  {
+   "start": 1087.66,
+   "end": 1093.36,
+   "speaker": null,
+   "text": "frowned upon. It didn't reflect reality. So a lot of the people in this group were"
+  },
+  {
+   "start": 1093.36,
+   "end": 1099.46,
+   "speaker": null,
+   "text": "kind of down on it. Why is that? Why would they be down on collecting more data to improve their"
+  },
+  {
+   "start": 1099.46,
+   "end": 1107.26,
+   "speaker": null,
+   "text": "system? I think they thought that it just didn't reflect reality enough. And probably they had"
+  },
+  {
+   "start": 1107.26,
+   "end": 1113.22,
+   "speaker": null,
+   "text": "some discretionary intuition that they didn't feel like could be recreated. And that's kind of what"
+  },
+  {
+   "start": 1113.22,
+   "end": 1118.76,
+   "speaker": null,
+   "text": "I thought too. You know, I would have, you know, stocks that would meet the loose criteria. I would"
+  },
+  {
+   "start": 1118.76,
+   "end": 1122.8,
+   "speaker": null,
+   "text": "sort of use my intuition to say, yes, this one should go on the list. This one shouldn't go on"
+  },
+  {
+   "start": 1122.8,
+   "end": 1128.18,
+   "speaker": null,
+   "text": "the list. And I was doing that in real time. My assumption was I had been doing this for a while,"
+  },
+  {
+   "start": 1128.22,
+   "end": 1133.44,
+   "speaker": null,
+   "text": "but doing it, you know, making money with it. So I was like, well, there's no possible way you"
+  },
+  {
+   "start": 1133.44,
+   "end": 1140.2,
+   "speaker": null,
+   "text": "could capture my awesome intuition with the backtest, right? So also at the time, I was"
+  },
+  {
+   "start": 1140.2,
+   "end": 1147.84,
+   "speaker": null,
+   "text": "working for AT&T, the job on the side, and I was doing a lot of automation work there. So I was"
+  },
+  {
+   "start": 1147.84,
+   "end": 1153.18,
+   "speaker": null,
+   "text": "doing a lot of development. And the more I did that, the more I realized, you know, backtesting"
+  },
+  {
+   "start": 1153.18,
+   "end": 1159.54,
+   "speaker": null,
+   "text": "makes a ton of sense. Why would I not do that? Why would I not try? I was like, okay, I don't"
+  },
+  {
+   "start": 1159.54,
+   "end": 1165.26,
+   "speaker": null,
+   "text": "care what these other people are saying, I'm going to try it. I did the work to create my first back"
+  },
+  {
+   "start": 1165.26,
+   "end": 1171.26,
+   "speaker": null,
+   "text": "test and I was trying to recreate what I was doing. And my thought process was, well, yeah,"
+  },
+  {
+   "start": 1171.26,
+   "end": 1177.12,
+   "speaker": null,
+   "text": "I've got some discretion in there, but let me see. And whatever back test I come up with can't"
+  },
+  {
+   "start": 1177.12,
+   "end": 1183.02,
+   "speaker": null,
+   "text": "possibly be as good as that, but let me see. Maybe there's something I can learn to apply to this."
+  },
+  {
+   "start": 1183.02,
+   "end": 1190.44,
+   "speaker": null,
+   "text": "So, what shocked me was the very first backtest I ran was better than my manual trading."
+  },
+  {
+   "start": 1191.16,
+   "end": 1191.94,
+   "speaker": null,
+   "text": "Why is that?"
+  },
+  {
+   "start": 1192.3,
+   "end": 1201.82,
+   "speaker": null,
+   "text": "I think what I found was just like a methodical way to figure out which trades to skip and which ones to take."
+  },
+  {
+   "start": 1201.82,
+   "end": 1211.04,
+   "speaker": null,
+   "text": "And comparing that to my intuition, and I was keeping meticulous records of all the trades I was taking."
+  },
+  {
+   "start": 1211.04,
+   "end": 1217.66,
+   "speaker": null,
+   "text": "and I was keeping meticulous records of the discretion I was using for, okay, does this"
+  },
+  {
+   "start": 1217.66,
+   "end": 1224.14,
+   "speaker": null,
+   "text": "meet the criteria? Does it not? And, you know, does this meet my sniff test? And what I found"
+  },
+  {
+   "start": 1224.14,
+   "end": 1230.74,
+   "speaker": null,
+   "text": "was my discretion wasn't nearly as good as I thought it was. So I was like, okay, which as"
+  },
+  {
+   "start": 1230.74,
+   "end": 1237.06,
+   "speaker": null,
+   "text": "you can imagine, is pretty humbling right here. You were still doing good with it anyway, right?"
+  },
+  {
+   "start": 1237.06,
+   "end": 1239.4,
+   "speaker": null,
+   "text": "But you thought in your backtesting, it was better?"
+  },
+  {
+   "start": 1239.98,
+   "end": 1240.42,
+   "speaker": null,
+   "text": "It was better."
+  },
+  {
+   "start": 1240.88,
+   "end": 1244.56,
+   "speaker": null,
+   "text": "So my thought was, okay, well, this is crazy."
+  },
+  {
+   "start": 1244.68,
+   "end": 1246.28,
+   "speaker": null,
+   "text": "I never thought this would be the outcome."
+  },
+  {
+   "start": 1246.38,
+   "end": 1248.48,
+   "speaker": null,
+   "text": "The very first backtest I did, that seems insane."
+  },
+  {
+   "start": 1248.78,
+   "end": 1254.8,
+   "speaker": null,
+   "text": "But it really opened my eyes to, wow, there's a whole world out here that I'm ignoring by"
+  },
+  {
+   "start": 1254.8,
+   "end": 1255.7,
+   "speaker": null,
+   "text": "not backtesting."
+  },
+  {
+   "start": 1256.26,
+   "end": 1263.62,
+   "speaker": null,
+   "text": "And there's paths to new strategies, paths to improve the strategies I'm trading by"
+  },
+  {
+   "start": 1263.62,
+   "end": 1270.0,
+   "speaker": null,
+   "text": "Like really diving in and taking a fully automated approach with how I was trading."
+  },
+  {
+   "start": 1270.54,
+   "end": 1276.06,
+   "speaker": null,
+   "text": "Chat with Traders is proud to collaborate with SageTrader, a featured broker on Chat with Traders."
+  },
+  {
+   "start": 1276.06,
+   "end": 1278.88,
+   "speaker": null,
+   "text": "As traders, we know the little things add up."
+  },
+  {
+   "start": 1279.12,
+   "end": 1284.98,
+   "speaker": null,
+   "text": "Commissions, executions, routing, platform costs, and even being able to locate the stock you actually want to trade."
+  },
+  {
+   "start": 1285.2,
+   "end": 1287.1,
+   "speaker": null,
+   "text": "SageTrader gives traders two ways to trade."
+  },
+  {
+   "start": 1287.24,
+   "end": 1290.72,
+   "speaker": null,
+   "text": "You can trade commission-free U.S. equities through their web and mobile platform."
+  },
+  {
+   "start": 1290.72,
+   "end": 1303.16,
+   "speaker": null,
+   "text": "Or step up to SageTrader Pro if you're a day or swing trader looking for low-cost, active trading, advanced order routing, short locates, options, and access to platforms including DOSTrader Pro and Black Arrow."
+  },
+  {
+   "start": 1303.3,
+   "end": 1311.74,
+   "speaker": null,
+   "text": "For high-volume traders, SageTrader Pro offers equity commissions as low as 3 mils per share and options as low as 10 cents per contract."
+  },
+  {
+   "start": 1311.74,
+   "end": 1323.28,
+   "speaker": null,
+   "text": "And there's SageTrader Lab, an AI-powered stock screener, a full-performance analytics dashboard, and built-in risk controls, so you're not just trading, you're actually tracking and improving how you trade."
+  },
+  {
+   "start": 1323.46,
+   "end": 1326.16,
+   "speaker": null,
+   "text": "With every trade, they give back to the SageTrader Foundation."
+  },
+  {
+   "start": 1326.46,
+   "end": 1332.62,
+   "speaker": null,
+   "text": "Choose commission-free trading or enjoy 5 mils of share commissions on SageTrader Pro for your first month."
+  },
+  {
+   "start": 1332.74,
+   "end": 1336.42,
+   "speaker": null,
+   "text": "Claim your offer at sagetrader.com slash cwt."
+  },
+  {
+   "start": 1336.42,
+   "end": 1342.24,
+   "speaker": null,
+   "text": "Sage Trader is a member of FINRA and SIPC. Trading involves substantial risk. Terms, fees, and eligibility requirements apply."
+  },
+  {
+   "start": 1343.36,
+   "end": 1348.42,
+   "speaker": null,
+   "text": "Ever watch a stock rip and think, I could have nailed that if I had real capital?"
+  },
+  {
+   "start": 1348.66,
+   "end": 1354.6,
+   "speaker": null,
+   "text": "The truth is, many capable traders never reach their potential. Not due to lack of skill, but lack of scale."
+  },
+  {
+   "start": 1355.0,
+   "end": 1357.38,
+   "speaker": null,
+   "text": "Trade the Pool was built to solve exactly that."
+  },
+  {
+   "start": 1357.38,
+   "end": 1362.26,
+   "speaker": null,
+   "text": "a firm designed for serious individuals who want access to the U.S. equity markets with"
+  },
+  {
+   "start": 1362.26,
+   "end": 1367.18,
+   "speaker": null,
+   "text": "meaningful buying power up to $200,000 without committing their own capital."
+  },
+  {
+   "start": 1367.42,
+   "end": 1372.12,
+   "speaker": null,
+   "text": "Get access to virtually every stock and ETF. Go long or short freely with the flexibility"
+  },
+  {
+   "start": 1372.12,
+   "end": 1377.56,
+   "speaker": null,
+   "text": "professional traders expect. You're evaluated on one thing, your ability to manage risk and"
+  },
+  {
+   "start": 1377.56,
+   "end": 1383.16,
+   "speaker": null,
+   "text": "execute with consistency. Meet the standard and you trade at scale. No subscriptions,"
+  },
+  {
+   "start": 1383.16,
+   "end": 1387.88,
+   "speaker": null,
+   "text": "no ongoing commitments. Whether you're still refining your strategy, a trader with experience"
+  },
+  {
+   "start": 1387.88,
+   "end": 1393.14,
+   "speaker": null,
+   "text": "who hasn't yet broken through, or a seasoned professional simply looking for more capital,"
+  },
+  {
+   "start": 1393.72,
+   "end": 1398.12,
+   "speaker": null,
+   "text": "Trade the Pool is built to meet you where you are and take you that next step further."
+  },
+  {
+   "start": 1398.42,
+   "end": 1404.16,
+   "speaker": null,
+   "text": "The markets have evolved, access has evolved, now so has the way traders operate within them."
+  },
+  {
+   "start": 1404.48,
+   "end": 1411.61,
+   "speaker": null,
+   "text": "Trade the Pool. This episode is brought to you by Indeed. You're ready to level up your business,"
+  },
+  {
+   "start": 1411.61,
+   "end": 1417.27,
+   "speaker": null,
+   "text": "but the pressure to find the right person to make that happen is intense. Indeed Sponsored Jobs can"
+  },
+  {
+   "start": 1417.27,
+   "end": 1422.69,
+   "speaker": null,
+   "text": "help carry the load. It boosts your job post to help it reach quality talent fast. Cut through"
+  },
+  {
+   "start": 1422.69,
+   "end": 1429.05,
+   "speaker": null,
+   "text": "the chaos with Indeed Sponsored Jobs. Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 1429.49,
+   "end": 1434.43,
+   "speaker": null,
+   "text": "Terms and conditions apply. Hiring now? Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 1434.97,
+   "end": 1444.65,
+   "speaker": null,
+   "text": "So speaking of, so for back tests, what are the essentials in a back test?"
+  },
+  {
+   "start": 1444.71,
+   "end": 1449.35,
+   "speaker": null,
+   "text": "And how do we know if we're just cramming too many things in the back test, always trying"
+  },
+  {
+   "start": 1449.35,
+   "end": 1452.37,
+   "speaker": null,
+   "text": "to perfect it and tweak it and what have you?"
+  },
+  {
+   "start": 1452.81,
+   "end": 1454.05,
+   "speaker": null,
+   "text": "Yeah, it's a bit of an art."
+  },
+  {
+   "start": 1454.89,
+   "end": 1462.11,
+   "speaker": null,
+   "text": "I think the best way to approach it is to do, to create a back test that's sort of tangential"
+  },
+  {
+   "start": 1462.11,
+   "end": 1463.57,
+   "speaker": null,
+   "text": "to what you're already trading."
+  },
+  {
+   "start": 1464.23,
+   "end": 1468.85,
+   "speaker": null,
+   "text": "You know, a lot of traders will try to completely replace what's already working."
+  },
+  {
+   "start": 1468.85,
+   "end": 1471.11,
+   "speaker": null,
+   "text": "Like maybe they're a discretionary trader."
+  },
+  {
+   "start": 1471.25,
+   "end": 1473.91,
+   "speaker": null,
+   "text": "They want to completely replace what they're doing."
+  },
+  {
+   "start": 1473.99,
+   "end": 1475.53,
+   "speaker": null,
+   "text": "But I don't think that's the right approach."
+  },
+  {
+   "start": 1476.15,
+   "end": 1478.85,
+   "speaker": null,
+   "text": "A much better approach is to keep doing what's working."
+  },
+  {
+   "start": 1479.31,
+   "end": 1482.07,
+   "speaker": null,
+   "text": "Create something from the ground up to be automated."
+  },
+  {
+   "start": 1482.85,
+   "end": 1485.85,
+   "speaker": null,
+   "text": "And so that way, it's completely additive to what you're doing."
+  },
+  {
+   "start": 1485.85,
+   "end": 1489.89,
+   "speaker": null,
+   "text": "and there's not this cutoff point where you say,"
+  },
+  {
+   "start": 1489.95,
+   "end": 1492.25,
+   "speaker": null,
+   "text": "okay, I'm discretionary now"
+  },
+  {
+   "start": 1492.25,
+   "end": 1494.57,
+   "speaker": null,
+   "text": "and then tomorrow I'm going to be automated"
+  },
+  {
+   "start": 1494.57,
+   "end": 1495.35,
+   "speaker": null,
+   "text": "with the same thing."
+  },
+  {
+   "start": 1495.43,
+   "end": 1498.31,
+   "speaker": null,
+   "text": "I mean, it's like software projects in general,"
+  },
+  {
+   "start": 1498.31,
+   "end": 1500.67,
+   "speaker": null,
+   "text": "they take way longer than you imagine they will."
+  },
+  {
+   "start": 1501.61,
+   "end": 1504.07,
+   "speaker": null,
+   "text": "There's always going to be problems that come up"
+  },
+  {
+   "start": 1504.07,
+   "end": 1505.11,
+   "speaker": null,
+   "text": "that you haven't thought about."
+  },
+  {
+   "start": 1505.55,
+   "end": 1507.25,
+   "speaker": null,
+   "text": "So there's just a lot of pressure,"
+  },
+  {
+   "start": 1507.37,
+   "end": 1509.01,
+   "speaker": null,
+   "text": "especially with something that's working already"
+  },
+  {
+   "start": 1509.01,
+   "end": 1509.91,
+   "speaker": null,
+   "text": "and you want to cut over."
+  },
+  {
+   "start": 1510.55,
+   "end": 1513.31,
+   "speaker": null,
+   "text": "And a lot of discretionary traders I work with,"
+  },
+  {
+   "start": 1513.31,
+   "end": 1522.59,
+   "speaker": null,
+   "text": "will, they don't realize how much intuition and experience they have to create ideas that"
+  },
+  {
+   "start": 1522.59,
+   "end": 1524.05,
+   "speaker": null,
+   "text": "are automated from the ground up."
+  },
+  {
+   "start": 1524.49,
+   "end": 1531.11,
+   "speaker": null,
+   "text": "If you've been able to trade discretionary and you've had some success, you have more"
+  },
+  {
+   "start": 1531.11,
+   "end": 1535.19,
+   "speaker": null,
+   "text": "intuition and experience that you can draw from than people realize."
+  },
+  {
+   "start": 1536.19,
+   "end": 1541.47,
+   "speaker": null,
+   "text": "So after you did this first back test and you say, wow, this is better than what I'm"
+  },
+  {
+   "start": 1541.47,
+   "end": 1547.11,
+   "speaker": null,
+   "text": "doing now. Did you just run with that, say, great, I found the solution and here we go. Let's"
+  },
+  {
+   "start": 1547.11,
+   "end": 1554.81,
+   "speaker": null,
+   "text": "maybe even increase the position size. What I did there was, I didn't do it overnight,"
+  },
+  {
+   "start": 1554.99,
+   "end": 1561.63,
+   "speaker": null,
+   "text": "but I realized, okay, this has to be better than what I'm doing. So I didn't switch overnight,"
+  },
+  {
+   "start": 1561.63,
+   "end": 1569.29,
+   "speaker": null,
+   "text": "but I did start gradually automating some parts of what I was doing to get closer to that back"
+  },
+  {
+   "start": 1569.29,
+   "end": 1575.89,
+   "speaker": null,
+   "text": "test. You know, I would, you know, automatically compute the position size for a while. And then"
+  },
+  {
+   "start": 1575.89,
+   "end": 1583.13,
+   "speaker": null,
+   "text": "I would automatically enter my exit orders after entering a position. Then maybe another step would"
+  },
+  {
+   "start": 1583.13,
+   "end": 1589.97,
+   "speaker": null,
+   "text": "be, you know, actually entering the entry orders and have those submitted by the computer, but then"
+  },
+  {
+   "start": 1589.97,
+   "end": 1595.87,
+   "speaker": null,
+   "text": "have to manually hit transmit in my broker to actually make them live. So there was this whole"
+  },
+  {
+   "start": 1595.87,
+   "end": 1602.53,
+   "speaker": null,
+   "text": "series of steps that I was going through to sort of get more and more confident so that it wasn't"
+  },
+  {
+   "start": 1602.53,
+   "end": 1608.07,
+   "speaker": null,
+   "text": "just, you know, wake up day one and have the software that I'd written, try to make all the"
+  },
+  {
+   "start": 1608.07,
+   "end": 1613.73,
+   "speaker": null,
+   "text": "trades with a lot of size, right? That would, I knew enough about software to know that that"
+  },
+  {
+   "start": 1613.73,
+   "end": 1621.11,
+   "speaker": null,
+   "text": "was not the right approach. And so how did the early live trading experiences compare to what"
+  },
+  {
+   "start": 1621.11,
+   "end": 1627.31,
+   "speaker": null,
+   "text": "the back test showed? They were pretty close, but it's never going to be perfect. And I knew"
+  },
+  {
+   "start": 1627.31,
+   "end": 1635.23,
+   "speaker": null,
+   "text": "that going in. I knew that having a back test was a great reference, but I also knew that you're"
+  },
+  {
+   "start": 1635.23,
+   "end": 1641.41,
+   "speaker": null,
+   "text": "never going to get all those fills that the back test can get. But the back test was good enough"
+  },
+  {
+   "start": 1641.41,
+   "end": 1647.23,
+   "speaker": null,
+   "text": "where I knew I had a lot of leeway there. So even if I got just some portion of them, it was going"
+  },
+  {
+   "start": 1647.23,
+   "end": 1654.69,
+   "speaker": null,
+   "text": "to be worth it. At the time I had created a online trading journal. This was the first"
+  },
+  {
+   "start": 1654.69,
+   "end": 1662.49,
+   "speaker": null,
+   "text": "online trading journal that existed as far as I know. It was called StockTicker. So I had an API"
+  },
+  {
+   "start": 1662.49,
+   "end": 1668.53,
+   "speaker": null,
+   "text": "for that and I hooked up my software to it. So it was automatically entering trades into my journal"
+  },
+  {
+   "start": 1668.53,
+   "end": 1674.83,
+   "speaker": null,
+   "text": "with all the slippage accounted for. And it gave me a way to very easily do a backtest at the end"
+  },
+  {
+   "start": 1674.83,
+   "end": 1680.35,
+   "speaker": null,
+   "text": "of the day and compare my actual trades to the back test so i could see i was in a report that"
+  },
+  {
+   "start": 1680.35,
+   "end": 1684.51,
+   "speaker": null,
+   "text": "was automatically generated for me here's the trades you missed that were in the back test"
+  },
+  {
+   "start": 1684.51,
+   "end": 1690.51,
+   "speaker": null,
+   "text": "and then i would go back and look and see okay well how could i have gotten that one like could"
+  },
+  {
+   "start": 1690.51,
+   "end": 1695.85,
+   "speaker": null,
+   "text": "i adjust my entry order to be able to capture that trade that i missed like why did i miss it"
+  },
+  {
+   "start": 1695.85,
+   "end": 1702.79,
+   "speaker": null,
+   "text": "it was just this feedback loop that i created for myself that i i knew was a path to confidence for"
+  },
+  {
+   "start": 1702.79,
+   "end": 1709.31,
+   "speaker": null,
+   "text": "me, because if you think about discretionary trading, it's, you don't really have, your only"
+  },
+  {
+   "start": 1709.31,
+   "end": 1716.33,
+   "speaker": null,
+   "text": "reference is your experience or what somebody's told you. And it's really important to have"
+  },
+  {
+   "start": 1716.33,
+   "end": 1721.43,
+   "speaker": null,
+   "text": "a path to confidence. I like to say that it's, you know, trading is not super hard if you're"
+  },
+  {
+   "start": 1721.43,
+   "end": 1726.53,
+   "speaker": null,
+   "text": "trading with small amounts of money, but as soon as you start really trying to scale up to make"
+  },
+  {
+   "start": 1726.53,
+   "end": 1733.27,
+   "speaker": null,
+   "text": "lots of money, that's when things get really difficult. Why is that? I mean, why shouldn't"
+  },
+  {
+   "start": 1733.27,
+   "end": 1741.25,
+   "speaker": null,
+   "text": "it be the same? Is it because we're trying to trade large sizes relative to these securities?"
+  },
+  {
+   "start": 1742.17,
+   "end": 1746.51,
+   "speaker": null,
+   "text": "There's a whole host of reasons. That's one of them. But another is just the way you think about"
+  },
+  {
+   "start": 1746.51,
+   "end": 1751.77,
+   "speaker": null,
+   "text": "money. As you trade higher and higher, the numbers get bigger and bigger. It takes a certain kind of"
+  },
+  {
+   "start": 1751.77,
+   "end": 1756.99,
+   "speaker": null,
+   "text": "mindset to be good with that. And still, at some point, once you reach a certain size,"
+  },
+  {
+   "start": 1757.09,
+   "end": 1763.43,
+   "speaker": null,
+   "text": "sometimes you sort of have to earn your keep at that size and spend some time at that size"
+  },
+  {
+   "start": 1763.43,
+   "end": 1769.29,
+   "speaker": null,
+   "text": "before you can go higher. A lot of times you'll see mistakes that you made earlier kind of crop"
+  },
+  {
+   "start": 1769.29,
+   "end": 1777.03,
+   "speaker": null,
+   "text": "back up when you go to a higher size. And the mistakes with automated trading are different"
+  },
+  {
+   "start": 1777.03,
+   "end": 1782.09,
+   "speaker": null,
+   "text": "than discretionary. You know, a lot of traders will try to go completely automated to get rid"
+  },
+  {
+   "start": 1782.09,
+   "end": 1787.53,
+   "speaker": null,
+   "text": "of their emotional, you know, emotions that they think is affecting their trading. But, you know,"
+  },
+  {
+   "start": 1787.53,
+   "end": 1794.85,
+   "speaker": null,
+   "text": "there's a lot of sizing mistakes that are emotional and can crop up when even with automated trading."
+  },
+  {
+   "start": 1795.43,
+   "end": 1802.65,
+   "speaker": null,
+   "text": "Often I hear people talk about how important it is to get live, to do the live trading and compare"
+  },
+  {
+   "start": 1802.65,
+   "end": 1811.03,
+   "speaker": null,
+   "text": "to the backtesting and how often, how different it can be. What are the scenarios that people can"
+  },
+  {
+   "start": 1811.03,
+   "end": 1817.23,
+   "speaker": null,
+   "text": "use to narrow that difference? Why do you think that some people experience huge differences"
+  },
+  {
+   "start": 1817.23,
+   "end": 1822.45,
+   "speaker": null,
+   "text": "between the live and the backtest? And how can we get those two to be more similar?"
+  },
+  {
+   "start": 1822.45,
+   "end": 1833.49,
+   "speaker": null,
+   "text": "So it varies a lot by strategy. So some strategies are really fast, some are slow, and so the"
+  },
+  {
+   "start": 1833.49,
+   "end": 1840.19,
+   "speaker": null,
+   "text": "differences you see are going to vary a lot by strategy. But there's typically things you can do"
+  },
+  {
+   "start": 1840.19,
+   "end": 1847.91,
+   "speaker": null,
+   "text": "to get a handle on it and make some adjustments to capture more of the trades that the backtest"
+  },
+  {
+   "start": 1847.91,
+   "end": 1852.91,
+   "speaker": null,
+   "text": "is taking that maybe you're missing live, really before you make your first automated trade,"
+  },
+  {
+   "start": 1853.05,
+   "end": 1860.01,
+   "speaker": null,
+   "text": "have a process for reconciling. So you're at least seeing the differences and brainstorming,"
+  },
+  {
+   "start": 1860.07,
+   "end": 1865.23,
+   "speaker": null,
+   "text": "okay, what could I have done differently here? Or how can I adjust the entry technique I'm using"
+  },
+  {
+   "start": 1865.23,
+   "end": 1870.81,
+   "speaker": null,
+   "text": "to capture more of these? So is one back test usually good enough? Or I mean,"
+  },
+  {
+   "start": 1870.81,
+   "end": 1876.45,
+   "speaker": null,
+   "text": "to get some statistical significance, how many would be optimal?"
+  },
+  {
+   "start": 1877.11,
+   "end": 1880.65,
+   "speaker": null,
+   "text": "Well, I think about it as the number of trades in the backtest."
+  },
+  {
+   "start": 1881.35,
+   "end": 1883.87,
+   "speaker": null,
+   "text": "And that varies a lot, of course, by strategy."
+  },
+  {
+   "start": 1884.53,
+   "end": 1888.53,
+   "speaker": null,
+   "text": "And depending on the number of trades that your signal produces,"
+  },
+  {
+   "start": 1889.19,
+   "end": 1894.25,
+   "speaker": null,
+   "text": "you may have to go further back in history to create a big enough sample set"
+  },
+  {
+   "start": 1894.25,
+   "end": 1897.73,
+   "speaker": null,
+   "text": "to really come up with a good strategy for."
+  },
+  {
+   "start": 1898.43,
+   "end": 1900.31,
+   "speaker": null,
+   "text": "And those are the things you can vary it by."
+  },
+  {
+   "start": 1900.81,
+   "end": 1907.75,
+   "speaker": null,
+   "text": "But in general, the more trades you have in a system, the more profitable it could be."
+  },
+  {
+   "start": 1908.59,
+   "end": 1912.93,
+   "speaker": null,
+   "text": "And I realized that pretty quickly when I was introducing this automation."
+  },
+  {
+   "start": 1913.57,
+   "end": 1915.05,
+   "speaker": null,
+   "text": "It was making no mistakes."
+  },
+  {
+   "start": 1915.41,
+   "end": 1919.19,
+   "speaker": null,
+   "text": "Like, you know, all the mistakes that I was making, it was not making."
+  },
+  {
+   "start": 1919.43,
+   "end": 1926.27,
+   "speaker": null,
+   "text": "Like, you know, I don't know if you've probably made a trade with a size that has one too many zeros or one too few zeros."
+  },
+  {
+   "start": 1926.27,
+   "end": 1932.11,
+   "speaker": null,
+   "text": "you're like wow this is i think the one too few zeros is a lot more frustrating than one too many"
+  },
+  {
+   "start": 1932.11,
+   "end": 1937.77,
+   "speaker": null,
+   "text": "zeros so all those mistakes were eliminated it was getting better fills because it's just much"
+  },
+  {
+   "start": 1937.77,
+   "end": 1944.53,
+   "speaker": null,
+   "text": "faster than i could have been just it felt like i was coming up on a ceiling discretionarily"
+  },
+  {
+   "start": 1944.53,
+   "end": 1950.87,
+   "speaker": null,
+   "text": "with how many trades i could take all of a sudden that went away with automation so i could take"
+  },
+  {
+   "start": 1950.87,
+   "end": 1956.75,
+   "speaker": null,
+   "text": "like I was taking, I went, I was just looking at my results recently. And there was one year where"
+  },
+  {
+   "start": 1956.75,
+   "end": 1961.49,
+   "speaker": null,
+   "text": "I took, I don't know, 300 trades. And then the next year I took 3000 and it was right around"
+  },
+  {
+   "start": 1961.49,
+   "end": 1967.67,
+   "speaker": null,
+   "text": "the time that I introduced the automation. So it just opened up so many things for me to think"
+  },
+  {
+   "start": 1967.67,
+   "end": 1973.21,
+   "speaker": null,
+   "text": "about. And it allowed me to use my, you know, more efficiently use the buying power I had in a,"
+  },
+  {
+   "start": 1973.21,
+   "end": 1977.75,
+   "speaker": null,
+   "text": "in a way that was just great and really resonated with me."
+  },
+  {
+   "start": 1977.75,
+   "end": 1987.71,
+   "speaker": null,
+   "text": "How did your performance vary just prior to implementing this and then the year after using your strategy?"
+  },
+  {
+   "start": 1988.37,
+   "end": 1990.75,
+   "speaker": null,
+   "text": "What was the difference there?"
+  },
+  {
+   "start": 1991.23,
+   "end": 1995.11,
+   "speaker": null,
+   "text": "I mean, it was probably five times the profit based on this."
+  },
+  {
+   "start": 1995.49,
+   "end": 1996.33,
+   "speaker": null,
+   "text": "It was a lot, yeah."
+  },
+  {
+   "start": 1996.87,
+   "end": 2005.27,
+   "speaker": null,
+   "text": "And it was, you know, I think about, I wouldn't think about this at the time, but really I was scaling wide versus scaling up."
+  },
+  {
+   "start": 2005.27,
+   "end": 2006.67,
+   "speaker": null,
+   "text": "That's the way I like to think about it."
+  },
+  {
+   "start": 2006.67,
+   "end": 2015.29,
+   "speaker": null,
+   "text": "You can have one system and just keep increasing the position size, the better it does, and just get bigger and bigger and bigger and bigger."
+  },
+  {
+   "start": 2015.65,
+   "end": 2017.69,
+   "speaker": null,
+   "text": "That's what I call scaling up."
+  },
+  {
+   "start": 2017.87,
+   "end": 2020.81,
+   "speaker": null,
+   "text": "But then you could also take another approach and scale wide."
+  },
+  {
+   "start": 2021.05,
+   "end": 2023.89,
+   "speaker": null,
+   "text": "That's another way to scale your trading business."
+  },
+  {
+   "start": 2024.19,
+   "end": 2031.79,
+   "speaker": null,
+   "text": "Just take more trades, find more profitable trades, and maybe at the same size, but just take more trades, and that's another way to scale."
+  },
+  {
+   "start": 2031.79,
+   "end": 2039.23,
+   "speaker": null,
+   "text": "Using the same strategy? I mean, you were very content, obviously, probably with that single breakout strategy, right?"
+  },
+  {
+   "start": 2039.73,
+   "end": 2047.47,
+   "speaker": null,
+   "text": "Yeah. So I just felt like being able to take more trades would be a better long-term approach."
+  },
+  {
+   "start": 2048.15,
+   "end": 2057.19,
+   "speaker": null,
+   "text": "So I remember having a significant drawdown one year in this particular strategy, and I finally came out of it."
+  },
+  {
+   "start": 2057.19,
+   "end": 2062.41,
+   "speaker": null,
+   "text": "And I scaled back my size and I ran the back test afterwards."
+  },
+  {
+   "start": 2062.41,
+   "end": 2068.09,
+   "speaker": null,
+   "text": "And I thought, man, if I had not reduced my size, I would have made a lot more money."
+  },
+  {
+   "start": 2068.79,
+   "end": 2073.13,
+   "speaker": null,
+   "text": "And so the next year, the next year, now the drawdown comes."
+  },
+  {
+   "start": 2073.23,
+   "end": 2075.69,
+   "speaker": null,
+   "text": "But I was like, no, I've learned my lesson here."
+  },
+  {
+   "start": 2076.15,
+   "end": 2080.85,
+   "speaker": null,
+   "text": "I'm not reducing my size because I know that it's going to take me a while to get my size"
+  },
+  {
+   "start": 2080.85,
+   "end": 2082.53,
+   "speaker": null,
+   "text": "back up when I come out of this drawdown."
+  },
+  {
+   "start": 2082.77,
+   "end": 2084.93,
+   "speaker": null,
+   "text": "So I'm not going to reduce my size."
+  },
+  {
+   "start": 2085.11,
+   "end": 2086.71,
+   "speaker": null,
+   "text": "And of course, you can imagine what happens."
+  },
+  {
+   "start": 2086.71,
+   "end": 2093.81,
+   "speaker": null,
+   "text": "the drawdown just gets deeper and deeper. Right. So that was kind of the low point of my career,"
+  },
+  {
+   "start": 2093.81,
+   "end": 2098.95,
+   "speaker": null,
+   "text": "I'd say, because I almost quit. I mean, here, you know, imagine, you know, I had this basically"
+  },
+  {
+   "start": 2098.95,
+   "end": 2104.45,
+   "speaker": null,
+   "text": "this one strategy and put a lot of work into it and made a lot of money from it. This is what I"
+  },
+  {
+   "start": 2104.45,
+   "end": 2110.29,
+   "speaker": null,
+   "text": "was. This is what I did. Right. And then I've got this huge drawdown. So I really, I thought about"
+  },
+  {
+   "start": 2110.29,
+   "end": 2114.09,
+   "speaker": null,
+   "text": "quitting because, you know, here you are doing all this work and you're losing money. That's"
+  },
+  {
+   "start": 2114.09,
+   "end": 2122.03,
+   "speaker": null,
+   "text": "terrible. I mean, it's a horrible feeling. So, I knew that I needed to come up with some way to"
+  },
+  {
+   "start": 2122.03,
+   "end": 2129.01,
+   "speaker": null,
+   "text": "have more strategies. So, how important is it to find the reason for the drawdowns? You know,"
+  },
+  {
+   "start": 2129.05,
+   "end": 2133.73,
+   "speaker": null,
+   "text": "when is, I don't know why, but the stats say, you know, it happens, you know, good enough?"
+  },
+  {
+   "start": 2134.79,
+   "end": 2141.11,
+   "speaker": null,
+   "text": "I think the more backtesting you do and the longer your backtest window, the better and"
+  },
+  {
+   "start": 2141.11,
+   "end": 2146.11,
+   "speaker": null,
+   "text": "easier it is for you to make decisions about that. And that's another huge difference between"
+  },
+  {
+   "start": 2146.11,
+   "end": 2150.17,
+   "speaker": null,
+   "text": "discretionary trading and automated trading. You just don't have that reference to see, okay,"
+  },
+  {
+   "start": 2150.17,
+   "end": 2157.73,
+   "speaker": null,
+   "text": "is this unusual or not? And sometimes there's a bit of a randomness element to matching the"
+  },
+  {
+   "start": 2157.73,
+   "end": 2166.15,
+   "speaker": null,
+   "text": "backtest and drawdowns in general. That's why I say it's a bit of an art. And as much as people"
+  },
+  {
+   "start": 2166.15,
+   "end": 2174.73,
+   "speaker": null,
+   "text": "want it to be a science, there's still some kind of unknowable or something that you just can't"
+  },
+  {
+   "start": 2174.73,
+   "end": 2182.69,
+   "speaker": null,
+   "text": "reduce down to numbers sometimes in trading like this. What gave you the confidence to stick with"
+  },
+  {
+   "start": 2182.69,
+   "end": 2187.77,
+   "speaker": null,
+   "text": "it? I mean, did you discover something in a new back test or did you create a new strategy?"
+  },
+  {
+   "start": 2188.77,
+   "end": 2192.37,
+   "speaker": null,
+   "text": "I imagine you probably felt tempted to tweak the system, right?"
+  },
+  {
+   "start": 2193.19,
+   "end": 2193.33,
+   "speaker": null,
+   "text": "Sure."
+  },
+  {
+   "start": 2193.45,
+   "end": 2193.61,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 2193.89,
+   "end": 2197.67,
+   "speaker": null,
+   "text": "I was tweaking the system pretty regularly."
+  },
+  {
+   "start": 2198.49,
+   "end": 2203.39,
+   "speaker": null,
+   "text": "I think a lot of traders aren't quick enough to do that."
+  },
+  {
+   "start": 2203.87,
+   "end": 2210.31,
+   "speaker": null,
+   "text": "They get stuck with a certain system and don't want to change it for fear of curve fitting."
+  },
+  {
+   "start": 2210.85,
+   "end": 2215.37,
+   "speaker": null,
+   "text": "I see people all the time that are sort of too scared of curve fitting, I think."
+  },
+  {
+   "start": 2216.01,
+   "end": 2221.29,
+   "speaker": null,
+   "text": "And as long as I don't think curve fitting is that hard to avoid, but you need to start"
+  },
+  {
+   "start": 2221.29,
+   "end": 2228.85,
+   "speaker": null,
+   "text": "from a backtest with a lot of trades and each rule you add to the strategy, you need to make"
+  },
+  {
+   "start": 2228.85,
+   "end": 2234.79,
+   "speaker": null,
+   "text": "sure, I call it, it needs to tell a coherent story. So you need to think deeply about the"
+  },
+  {
+   "start": 2234.79,
+   "end": 2240.09,
+   "speaker": null,
+   "text": "rules you apply to the strategy and why you're adding them and what makes you think they're"
+  },
+  {
+   "start": 2240.09,
+   "end": 2245.97,
+   "speaker": null,
+   "text": "going to continue into the future. Yeah, that's such a critical piece. I realized during that"
+  },
+  {
+   "start": 2245.97,
+   "end": 2250.89,
+   "speaker": null,
+   "text": "drawdown, every trader that ever quit trading did so during a drawdown, right? They're not"
+  },
+  {
+   "start": 2250.89,
+   "end": 2252.43,
+   "speaker": null,
+   "text": "They're not quitting at all-time highs."
+  },
+  {
+   "start": 2253.33,
+   "end": 2253.75,
+   "speaker": null,
+   "text": "Right, right."
+  },
+  {
+   "start": 2253.81,
+   "end": 2259.25,
+   "speaker": null,
+   "text": "So that's the hardest part of trading is having the confidence to trade through a drawdown."
+  },
+  {
+   "start": 2259.91,
+   "end": 2263.23,
+   "speaker": null,
+   "text": "Do we set the amount of the drawdown, like the percentage in advance?"
+  },
+  {
+   "start": 2263.33,
+   "end": 2270.17,
+   "speaker": null,
+   "text": "Say, okay, if I have a 10%, 15%, 20% drawdown, once it hits that level of a drawdown, then I will do this?"
+  },
+  {
+   "start": 2270.27,
+   "end": 2274.57,
+   "speaker": null,
+   "text": "Do you pre-plan that ahead of time so that you don't get your emotions involved in?"
+  },
+  {
+   "start": 2274.57,
+   "end": 2284.51,
+   "speaker": null,
+   "text": "And that's definitely helps a lot because, you know, like I said earlier, that people think that trading automated is, you know, unemotional."
+  },
+  {
+   "start": 2284.97,
+   "end": 2288.39,
+   "speaker": null,
+   "text": "There's a lot of emotion and it's exactly what you just described there."
+  },
+  {
+   "start": 2288.53,
+   "end": 2291.95,
+   "speaker": null,
+   "text": "What do I do here? I'm in this drawdown. What do I do? That's an emotional thing."
+  },
+  {
+   "start": 2291.95,
+   "end": 2297.21,
+   "speaker": null,
+   "text": "You're not making a decision during the day about that, but it's definitely an emotional decision."
+  },
+  {
+   "start": 2297.21,
+   "end": 2305.37,
+   "speaker": null,
+   "text": "And yeah, anytime you can have some sort of pre-planned way to handle that is great."
+  },
+  {
+   "start": 2306.05,
+   "end": 2313.71,
+   "speaker": null,
+   "text": "Can you give us a concrete example of backtesting a strategy, like just a few of the things that go into that?"
+  },
+  {
+   "start": 2314.01,
+   "end": 2314.25,
+   "speaker": null,
+   "text": "Right."
+  },
+  {
+   "start": 2314.41,
+   "end": 2326.35,
+   "speaker": null,
+   "text": "So this original strategy that I traded and I created a backtest from, the rules were already, it was pretty much a systematic strategy already."
+  },
+  {
+   "start": 2326.35,
+   "end": 2337.33,
+   "speaker": null,
+   "text": "It was just applying the rules to it and realizing that, yeah, I had this discretion involved, but okay, if I had to trade it without the discretion, what would that have been?"
+  },
+  {
+   "start": 2337.67,
+   "end": 2347.91,
+   "speaker": null,
+   "text": "So I created a backtest in Amabroker, which is software that I use to backtest and trade, and I still use that same software to this day."
+  },
+  {
+   "start": 2347.91,
+   "end": 2366.45,
+   "speaker": null,
+   "text": "And then it's just about, you know, clearly defining the rules. And that's, a lot of times, discretionary traders, that's a hard part. But the really good traders really have a keen sense of what ideas are modelable and which ones are discretionary."
+  },
+  {
+   "start": 2366.45,
+   "end": 2375.27,
+   "speaker": null,
+   "text": "So they're constantly looking for ideas that could be modelable that they could put to the side and automate and have that be part of their business."
+  },
+  {
+   "start": 2375.75,
+   "end": 2383.59,
+   "speaker": null,
+   "text": "It's helpful to have a programming mindset, but it's not a requirement, especially these days with LLMs and ChatGPT and such."
+  },
+  {
+   "start": 2384.03,
+   "end": 2387.93,
+   "speaker": null,
+   "text": "It's never been an easier time to do backtesting."
+  },
+  {
+   "start": 2389.03,
+   "end": 2389.39,
+   "speaker": null,
+   "text": "Oh, I see."
+  },
+  {
+   "start": 2389.51,
+   "end": 2393.35,
+   "speaker": null,
+   "text": "So do you use AI currently or in the recent years?"
+  },
+  {
+   "start": 2393.35,
+   "end": 2396.07,
+   "speaker": null,
+   "text": "And if so, how do you use it exactly?"
+  },
+  {
+   "start": 2396.45,
+   "end": 2411.01,
+   "speaker": null,
+   "text": "Sure. I use it all the time. I think you're kind of silly to not use it. It's really helpful as a programmer to be able to sort of audit what it does and step in when it's doing the wrong thing."
+  },
+  {
+   "start": 2411.01,
+   "end": 2423.09,
+   "speaker": null,
+   "text": "I see a lot of people kind of create spaghetti code using LLMs these days, but because they don't, you need to have a basic understanding of what you're asking it to do."
+  },
+  {
+   "start": 2423.23,
+   "end": 2428.51,
+   "speaker": null,
+   "text": "And the better, the more understanding you have of it, the better your outcomes are going to be from using it."
+  },
+  {
+   "start": 2428.83,
+   "end": 2430.29,
+   "speaker": null,
+   "text": "So, yeah, I use it to create code."
+  },
+  {
+   "start": 2430.37,
+   "end": 2438.41,
+   "speaker": null,
+   "text": "I mean, I've created code for 30 years now, but I absolutely use ChatGPT and Claude to create code for me now."
+  },
+  {
+   "start": 2438.41,
+   "end": 2452.25,
+   "speaker": null,
+   "text": "You mentioned something about working with traders. I don't know if you've worked with traditional prop traders and some of the challenges that they might have transitioning to a systematic trading."
+  },
+  {
+   "start": 2452.91,
+   "end": 2461.77,
+   "speaker": null,
+   "text": "Yeah, so there are traders that trade with proprietary trading firms that I work with in varying levels."
+  },
+  {
+   "start": 2461.77,
+   "end": 2467.19,
+   "speaker": null,
+   "text": "You know, the prop space has changed pretty dramatically over the last several years."
+  },
+  {
+   "start": 2467.29,
+   "end": 2468.95,
+   "speaker": null,
+   "text": "I mean, there's a lot more players in the space."
+  },
+  {
+   "start": 2469.59,
+   "end": 2471.95,
+   "speaker": null,
+   "text": "Yeah, so I think it's an interesting model."
+  },
+  {
+   "start": 2472.77,
+   "end": 2480.01,
+   "speaker": null,
+   "text": "I work with a lot of traders at S&B Capital, which is a well-known firm."
+  },
+  {
+   "start": 2480.79,
+   "end": 2485.43,
+   "speaker": null,
+   "text": "Yeah, and it's definitely a different mindset to trade prop versus trading your own money."
+  },
+  {
+   "start": 2485.73,
+   "end": 2488.85,
+   "speaker": null,
+   "text": "And there's advantages and disadvantages of doing it."
+  },
+  {
+   "start": 2488.85,
+   "end": 2495.25,
+   "speaker": null,
+   "text": "But yeah, I think it's an approach that a lot of traders could benefit from and should think about."
+  },
+  {
+   "start": 2496.29,
+   "end": 2501.89,
+   "speaker": null,
+   "text": "In some of your earlier videos that I saw, you mentioned that the majority of your profits come from shorting."
+  },
+  {
+   "start": 2502.23,
+   "end": 2507.33,
+   "speaker": null,
+   "text": "What do you think are the unique practical problems of shorting that backtests often ignore?"
+  },
+  {
+   "start": 2507.63,
+   "end": 2512.11,
+   "speaker": null,
+   "text": "Like, for example, borrow costs, locate availability, hard-to-borrow spikes, and buy-ins?"
+  },
+  {
+   "start": 2512.71,
+   "end": 2516.17,
+   "speaker": null,
+   "text": "Sure, yeah, those are definitely issues."
+  },
+  {
+   "start": 2516.17,
+   "end": 2524.45,
+   "speaker": null,
+   "text": "The way I think about it is a back test should be like the perfection that you're trying to achieve."
+  },
+  {
+   "start": 2524.91,
+   "end": 2531.47,
+   "speaker": null,
+   "text": "You're never going to achieve it perfectly, but I like having a back test that is sort of pristine."
+  },
+  {
+   "start": 2531.93,
+   "end": 2538.91,
+   "speaker": null,
+   "text": "So I include commissions in the back test, but I don't try to model slippage directly in the back test."
+  },
+  {
+   "start": 2538.91,
+   "end": 2546.89,
+   "speaker": null,
+   "text": "I just know that after the backtest, I know that I'll lose some money to slippage and"
+  },
+  {
+   "start": 2546.89,
+   "end": 2549.63,
+   "speaker": null,
+   "text": "miss trades, but I'm doing that after the fact."
+  },
+  {
+   "start": 2550.11,
+   "end": 2551.73,
+   "speaker": null,
+   "text": "And the same thing with locate costs."
+  },
+  {
+   "start": 2551.81,
+   "end": 2557.09,
+   "speaker": null,
+   "text": "You can't predict exactly with your backtest what the locate costs are going to be, but"
+  },
+  {
+   "start": 2557.09,
+   "end": 2557.53,
+   "speaker": null,
+   "text": "that's fine."
+  },
+  {
+   "start": 2557.63,
+   "end": 2559.83,
+   "speaker": null,
+   "text": "You can do that after the fact."
+  },
+  {
+   "start": 2560.25,
+   "end": 2566.15,
+   "speaker": null,
+   "text": "And depending on the strategy, you may or may not have significant locate costs."
+  },
+  {
+   "start": 2566.15,
+   "end": 2568.65,
+   "speaker": null,
+   "text": "So that's going to vary by strategy."
+  },
+  {
+   "start": 2568.91,
+   "end": 2575.99,
+   "speaker": null,
+   "text": "So yeah, I find it better to have the backtest as sort of this pristine thing that I'm trying"
+  },
+  {
+   "start": 2575.99,
+   "end": 2579.43,
+   "speaker": null,
+   "text": "to achieve, knowing that I'll never quite achieve it."
+  },
+  {
+   "start": 2579.67,
+   "end": 2581.85,
+   "speaker": null,
+   "text": "But I think that's a better approach."
+  },
+  {
+   "start": 2581.95,
+   "end": 2588.31,
+   "speaker": null,
+   "text": "A lot of people get stuck trying to model slippage in the perfect way and try to make"
+  },
+  {
+   "start": 2588.31,
+   "end": 2590.61,
+   "speaker": null,
+   "text": "their backtest reflect reality exactly."
+  },
+  {
+   "start": 2590.93,
+   "end": 2593.21,
+   "speaker": null,
+   "text": "But I think it's sort of a fool's errand."
+  },
+  {
+   "start": 2593.29,
+   "end": 2596.61,
+   "speaker": null,
+   "text": "You're never going to be able to model it exactly, but that's fine."
+  },
+  {
+   "start": 2596.67,
+   "end": 2598.09,
+   "speaker": null,
+   "text": "You don't need to model it exactly."
+  },
+  {
+   "start": 2598.09,
+   "end": 2604.29,
+   "speaker": null,
+   "text": "You don't have to have a perfect simulation to make money, and you don't need to have"
+  },
+  {
+   "start": 2604.29,
+   "end": 2607.39,
+   "speaker": null,
+   "text": "perfect confidence to go live with something."
+  },
+  {
+   "start": 2607.81,
+   "end": 2613.35,
+   "speaker": null,
+   "text": "So a lot of what you'll learn when you go live, a lot of people think that their work"
+  },
+  {
+   "start": 2613.35,
+   "end": 2617.93,
+   "speaker": null,
+   "text": "is done when the backtest is complete, but really that's when the work starts, right?"
+  },
+  {
+   "start": 2618.07,
+   "end": 2625.79,
+   "speaker": null,
+   "text": "You're going to learn a lot after you even take tiny position sizes trading live."
+  },
+  {
+   "start": 2626.67,
+   "end": 2631.61,
+   "speaker": null,
+   "text": "What are some of the, a few things that you learn and then what do you do? Do you do more back"
+  },
+  {
+   "start": 2631.61,
+   "end": 2635.29,
+   "speaker": null,
+   "text": "tests and tweak this and that? And like, kind of what's that process look like?"
+  },
+  {
+   "start": 2635.79,
+   "end": 2641.39,
+   "speaker": null,
+   "text": "So there's a, there's an economist that goes, that works at Duke university. It's got a really"
+  },
+  {
+   "start": 2641.39,
+   "end": 2645.43,
+   "speaker": null,
+   "text": "good analogy here. He's got a thought experiment that says, okay, let's say you're building a"
+  },
+  {
+   "start": 2645.43,
+   "end": 2652.39,
+   "speaker": null,
+   "text": "university. You've got plans for the big ornate buildings. You've got plans for your quads,"
+  },
+  {
+   "start": 2652.39,
+   "end": 2655.11,
+   "speaker": null,
+   "text": "You know, your grassy areas that are so beautiful."
+  },
+  {
+   "start": 2655.55,
+   "end": 2657.27,
+   "speaker": null,
+   "text": "But then where are you going to put the sidewalks?"
+  },
+  {
+   "start": 2657.61,
+   "end": 2668.47,
+   "speaker": null,
+   "text": "So one thing you could do is you could form a committee of the professors and the students and have them sort of vote by committee where the sidewalk should go."
+  },
+  {
+   "start": 2668.75,
+   "end": 2672.05,
+   "speaker": null,
+   "text": "Or you could hire an engineer to figure out where they should go, right?"
+  },
+  {
+   "start": 2672.39,
+   "end": 2674.35,
+   "speaker": null,
+   "text": "But he says, no, there's a much better way to do it."
+  },
+  {
+   "start": 2674.61,
+   "end": 2679.35,
+   "speaker": null,
+   "text": "And that's build the university, put a bunch of grass everywhere, no sidewalks."
+  },
+  {
+   "start": 2679.35,
+   "end": 2684.31,
+   "speaker": null,
+   "text": "wait two years, and then go and look at where the brown spots have formed for people walking"
+  },
+  {
+   "start": 2684.31,
+   "end": 2689.13,
+   "speaker": null,
+   "text": "and put the sidewalks there. That's where you should put them. So there's a little bit of an"
+  },
+  {
+   "start": 2689.13,
+   "end": 2694.11,
+   "speaker": null,
+   "text": "analogy there with trading strategies. A lot of people want to really come up with the perfect"
+  },
+  {
+   "start": 2694.11,
+   "end": 2700.11,
+   "speaker": null,
+   "text": "backtest, tweak it to get exactly right. But you're not going to be able to, you're missing out"
+  },
+  {
+   "start": 2700.11,
+   "end": 2706.63,
+   "speaker": null,
+   "text": "on a lot of learning by not going live and trying to make a perfect backtest. The quicker you can"
+  },
+  {
+   "start": 2706.63,
+   "end": 2712.57,
+   "speaker": null,
+   "text": "go live, even at very tiny amounts, the quicker you're going to learn and be able to apply back"
+  },
+  {
+   "start": 2712.57,
+   "end": 2718.15,
+   "speaker": null,
+   "text": "to your backtest some things you discover by seeing the live trades, even at minuscule size."
+  },
+  {
+   "start": 2718.81,
+   "end": 2725.89,
+   "speaker": null,
+   "text": "What are some of the common wisdoms that you found that you debunked when you did backtesting?"
+  },
+  {
+   "start": 2726.45,
+   "end": 2731.27,
+   "speaker": null,
+   "text": "You find that there's a lot of BS out there. Backtesting, I felt like, is a superpower for"
+  },
+  {
+   "start": 2731.27,
+   "end": 2736.47,
+   "speaker": null,
+   "text": "traders. You don't have to believe, you don't have to take things at face value that you"
+  },
+  {
+   "start": 2736.47,
+   "end": 2744.63,
+   "speaker": null,
+   "text": "hear everywhere. I mean, there's all sorts of things that traders say or gurus say that are"
+  },
+  {
+   "start": 2744.63,
+   "end": 2752.05,
+   "speaker": null,
+   "text": "just completely false. One of my favorite ones is, let's say you're in a profitable trade and"
+  },
+  {
+   "start": 2752.05,
+   "end": 2757.11,
+   "speaker": null,
+   "text": "you're not sure what to do. A lot of people will say, all right, take half off, move your stop to"
+  },
+  {
+   "start": 2757.11,
+   "end": 2763.51,
+   "speaker": null,
+   "text": "break even, and that's what you should do. Take a partial profit. But if you ever go and do the"
+  },
+  {
+   "start": 2763.51,
+   "end": 2769.31,
+   "speaker": null,
+   "text": "backtest on that and compare it to not taking a partial profit, it's like night and day. You're"
+  },
+  {
+   "start": 2769.31,
+   "end": 2778.19,
+   "speaker": null,
+   "text": "losing so much money by doing that and not carrying your full position size to your natural"
+  },
+  {
+   "start": 2778.19,
+   "end": 2783.23,
+   "speaker": null,
+   "text": "exit. You can just go and do the backtest and see that it's a terrible idea if you do that over and"
+  },
+  {
+   "start": 2783.23,
+   "end": 2791.61,
+   "speaker": null,
+   "text": "over and over. And what about setting stops? What have you learned about that? So I learned that"
+  },
+  {
+   "start": 2791.61,
+   "end": 2799.55,
+   "speaker": null,
+   "text": "stops in general make strategies worse of course they're required to actually for mere mortals to"
+  },
+  {
+   "start": 2799.55,
+   "end": 2805.77,
+   "speaker": null,
+   "text": "to trade a strategy right you have to limit your risk but one of the things i like doing with the"
+  },
+  {
+   "start": 2805.77,
+   "end": 2812.55,
+   "speaker": null,
+   "text": "back test is making sure the back test works without stops and targets initially like run"
+  },
+  {
+   "start": 2812.55,
+   "end": 2819.21,
+   "speaker": null,
+   "text": "a version without stops and it should work then it better work then because the stop applying stops"
+  },
+  {
+   "start": 2819.21,
+   "end": 2823.33,
+   "speaker": null,
+   "text": "which you should always do, is going to make that worse."
+  },
+  {
+   "start": 2823.57,
+   "end": 2825.61,
+   "speaker": null,
+   "text": "But I like running it without stops"
+  },
+  {
+   "start": 2825.61,
+   "end": 2829.01,
+   "speaker": null,
+   "text": "because you're going to avoid some of the biases"
+  },
+  {
+   "start": 2829.01,
+   "end": 2831.13,
+   "speaker": null,
+   "text": "that come with backtesting."
+  },
+  {
+   "start": 2831.67,
+   "end": 2833.93,
+   "speaker": null,
+   "text": "Using a very tight stop,"
+  },
+  {
+   "start": 2833.99,
+   "end": 2836.55,
+   "speaker": null,
+   "text": "a lot of times you could make a strategy appear to be good"
+  },
+  {
+   "start": 2836.55,
+   "end": 2838.17,
+   "speaker": null,
+   "text": "when you use a really tight stop."
+  },
+  {
+   "start": 2838.59,
+   "end": 2842.13,
+   "speaker": null,
+   "text": "But in reality, that stop is going to get hit,"
+  },
+  {
+   "start": 2842.21,
+   "end": 2844.29,
+   "speaker": null,
+   "text": "but the backtest doesn't suggest that it would."
+  },
+  {
+   "start": 2844.79,
+   "end": 2845.27,
+   "speaker": null,
+   "text": "Why is that?"
+  },
+  {
+   "start": 2845.69,
+   "end": 2848.79,
+   "speaker": null,
+   "text": "It's because the precision on the backtest"
+  },
+  {
+   "start": 2848.79,
+   "end": 2856.05,
+   "speaker": null,
+   "text": "isn't precise enough. So like, let's say you're backtesting on one minute bars and you got a"
+  },
+  {
+   "start": 2856.05,
+   "end": 2861.09,
+   "speaker": null,
+   "text": "really tight stop in there. Well, on the entry bar, there's a decision you have to make. Are"
+  },
+  {
+   "start": 2861.09,
+   "end": 2865.49,
+   "speaker": null,
+   "text": "you going to let yourself in the backtest get stopped out on the initial bar? Are you going"
+  },
+  {
+   "start": 2865.49,
+   "end": 2871.97,
+   "speaker": null,
+   "text": "to wait one bar? A lot of traders choose to wait one bar. And if they got a really tight stop that"
+  },
+  {
+   "start": 2871.97,
+   "end": 2878.35,
+   "speaker": null,
+   "text": "would have gotten hit on that entry bar in the next bar, it's not going to get reached. So a lot"
+  },
+  {
+   "start": 2878.35,
+   "end": 2883.61,
+   "speaker": null,
+   "text": "of those trades that you would get stopped out in real life end up looking good in the back test."
+  },
+  {
+   "start": 2884.27,
+   "end": 2890.97,
+   "speaker": null,
+   "text": "So understanding that is really important. And a lot of traders will say, okay, well,"
+  },
+  {
+   "start": 2890.97,
+   "end": 2897.71,
+   "speaker": null,
+   "text": "I need to create a tick-by-tick back tester. That's the answer. And there's some back testers"
+  },
+  {
+   "start": 2897.71,
+   "end": 2904.39,
+   "speaker": null,
+   "text": "like that that exist, but it's a really hard and resource-intensive thing to create. So"
+  },
+  {
+   "start": 2904.39,
+   "end": 2911.87,
+   "speaker": null,
+   "text": "there's a cost-benefit analysis there. And you could get by without that extreme level of precision"
+  },
+  {
+   "start": 2911.87,
+   "end": 2920.63,
+   "speaker": null,
+   "text": "as long as you understand how the backtest works and how those precision issues will"
+  },
+  {
+   "start": 2920.63,
+   "end": 2925.29,
+   "speaker": null,
+   "text": "sometimes make the backtest look too optimistic. This is Kevin. We hope you're enjoying this"
+  },
+  {
+   "start": 2925.29,
+   "end": 2930.33,
+   "speaker": null,
+   "text": "episode so far. If you are, take a second to leave a comment. We read them all and truly"
+  },
+  {
+   "start": 2930.33,
+   "end": 2935.59,
+   "speaker": null,
+   "text": "care about what you think. And if you haven't yet subscribed to our email list, visit chatwithtraders.com"
+  },
+  {
+   "start": 2935.59,
+   "end": 2940.83,
+   "speaker": null,
+   "text": "and click subscribe so we can keep you posted on information that matters. Now, back to the chat"
+  },
+  {
+   "start": 2940.83,
+   "end": 2946.83,
+   "speaker": null,
+   "text": "with our guest. Do you ever do forward testing? I mean, if so, what are your thoughts on forward"
+  },
+  {
+   "start": 2946.83,
+   "end": 2953.03,
+   "speaker": null,
+   "text": "testing? I think about forward testing as just taking live trades with really small size. As"
+  },
+  {
+   "start": 2953.03,
+   "end": 2959.83,
+   "speaker": null,
+   "text": "long as you have a good process for reconciling and noticing where the backtest isn't measuring"
+  },
+  {
+   "start": 2959.83,
+   "end": 2965.79,
+   "speaker": null,
+   "text": "up and why, then you can learn very quickly, and you have a much quicker path to confidence."
+  },
+  {
+   "start": 2966.29,
+   "end": 2972.87,
+   "speaker": null,
+   "text": "I only know of two ways to gain confidence in a trading system. One is just trade it over and"
+  },
+  {
+   "start": 2972.87,
+   "end": 2977.69,
+   "speaker": null,
+   "text": "over for a long period of time, and the other one is backtesting. So it's sort of a shortcut"
+  },
+  {
+   "start": 2977.69,
+   "end": 2984.53,
+   "speaker": null,
+   "text": "to confidence. And confidence is really, it's so important because if you don't have confidence"
+  },
+  {
+   "start": 2984.53,
+   "end": 2988.73,
+   "speaker": null,
+   "text": "in strategy, you're not going to be able to trade it with significant size, which is required to"
+  },
+  {
+   "start": 2988.73,
+   "end": 2994.49,
+   "speaker": null,
+   "text": "make a lot of money with it. So having a, I talk a lot about a path to confidence. Like what is"
+  },
+  {
+   "start": 2994.49,
+   "end": 2998.49,
+   "speaker": null,
+   "text": "your path to confidence? Why are you not trading the strategy now with your full account size?"
+  },
+  {
+   "start": 2998.97,
+   "end": 3003.03,
+   "speaker": null,
+   "text": "There's probably good reasons why you're not. Figure out what those are and see if you can"
+  },
+  {
+   "start": 3003.03,
+   "end": 3009.13,
+   "speaker": null,
+   "text": "get answers for some of those to alleviate those concerns and continue to get more and more"
+  },
+  {
+   "start": 3009.13,
+   "end": 3014.67,
+   "speaker": null,
+   "text": "confident in your strategy. What about like drawdowns and say diversification? What are"
+  },
+  {
+   "start": 3014.67,
+   "end": 3022.27,
+   "speaker": null,
+   "text": "your thoughts on having multiple different strategies and so that maybe you have uncorrelated"
+  },
+  {
+   "start": 3022.27,
+   "end": 3028.99,
+   "speaker": null,
+   "text": "strategies hopefully to smooth out that equity curve. Yeah, that's exactly why when I was in"
+  },
+  {
+   "start": 3028.99,
+   "end": 3034.97,
+   "speaker": null,
+   "text": "that big drawdown, I knew that's what I needed. I was too reliant on this particular strategy that"
+  },
+  {
+   "start": 3034.97,
+   "end": 3041.97,
+   "speaker": null,
+   "text": "could go away. So I knew I needed more strategies and I needed a much faster way to come up with"
+  },
+  {
+   "start": 3041.97,
+   "end": 3048.41,
+   "speaker": null,
+   "text": "them. So I really buckled down and created tools for myself to be able to quickly come up with"
+  },
+  {
+   "start": 3048.41,
+   "end": 3053.57,
+   "speaker": null,
+   "text": "ideas and quickly backtest them and figure out how to create strategies that I could go live with."
+  },
+  {
+   "start": 3053.85,
+   "end": 3062.05,
+   "speaker": null,
+   "text": "So that was really a key insight for me. And I see it so frequently now, traders that have"
+  },
+  {
+   "start": 3062.05,
+   "end": 3066.85,
+   "speaker": null,
+   "text": "one good strategy. The only thing harder than coming up with their first profitable strategy"
+  },
+  {
+   "start": 3066.85,
+   "end": 3071.69,
+   "speaker": null,
+   "text": "is coming up with your second because you feel like you have you feel like you have it figured"
+  },
+  {
+   "start": 3071.69,
+   "end": 3076.13,
+   "speaker": null,
+   "text": "out and you're like okay well i don't i don't care what anybody says this is working for me now this"
+  },
+  {
+   "start": 3076.13,
+   "end": 3082.71,
+   "speaker": null,
+   "text": "is how trading works and you kind of you can't even you don't even allow you don't even realize"
+  },
+  {
+   "start": 3082.71,
+   "end": 3088.33,
+   "speaker": null,
+   "text": "it but you're not even allowing yourself to think of other ideas you kind of get fossilized in one"
+  },
+  {
+   "start": 3088.33,
+   "end": 3095.53,
+   "speaker": null,
+   "text": "way of thinking but really the way to scale is to add additional strategies and that are"
+  },
+  {
+   "start": 3095.53,
+   "end": 3103.91,
+   "speaker": null,
+   "text": "uncorrelated. And I see that day in and day out. But it is really surprisingly hard for people that"
+  },
+  {
+   "start": 3103.91,
+   "end": 3108.55,
+   "speaker": null,
+   "text": "are successful with a single strategy to come up with that second one."
+  },
+  {
+   "start": 3109.23,
+   "end": 3116.31,
+   "speaker": null,
+   "text": "Well, aren't there a lot of strategies off the shelf that's already been created that one could"
+  },
+  {
+   "start": 3116.31,
+   "end": 3124.81,
+   "speaker": null,
+   "text": "tap into and say, hey, this strategy here looks good. Let me add that. Why would it be necessary"
+  },
+  {
+   "start": 3124.81,
+   "end": 3127.21,
+   "speaker": null,
+   "text": "to always have to come up with your own strategy"
+  },
+  {
+   "start": 3127.21,
+   "end": 3130.69,
+   "speaker": null,
+   "text": "as opposed to adopting one that's already on the shelf?"
+  },
+  {
+   "start": 3131.09,
+   "end": 3132.77,
+   "speaker": null,
+   "text": "Because the one that's already on the shelf"
+  },
+  {
+   "start": 3132.77,
+   "end": 3134.25,
+   "speaker": null,
+   "text": "probably isn't that good"
+  },
+  {
+   "start": 3134.25,
+   "end": 3136.53,
+   "speaker": null,
+   "text": "because it wouldn't be on the shelf otherwise."
+  },
+  {
+   "start": 3138.43,
+   "end": 3140.03,
+   "speaker": null,
+   "text": "Well, do they ever come back into,"
+  },
+  {
+   "start": 3140.23,
+   "end": 3142.41,
+   "speaker": null,
+   "text": "does a strategy that goes dead for a while,"
+  },
+  {
+   "start": 3142.51,
+   "end": 3143.87,
+   "speaker": null,
+   "text": "does it ever come back into vogue?"
+  },
+  {
+   "start": 3143.93,
+   "end": 3144.75,
+   "speaker": null,
+   "text": "Have you ever seen that?"
+  },
+  {
+   "start": 3145.23,
+   "end": 3146.77,
+   "speaker": null,
+   "text": "Sure, I see that."
+  },
+  {
+   "start": 3146.77,
+   "end": 3150.19,
+   "speaker": null,
+   "text": "I see, you know, the tools that I created for myself"
+  },
+  {
+   "start": 3150.19,
+   "end": 3154.41,
+   "speaker": null,
+   "text": "are basically give me a way to make adjustments"
+  },
+  {
+   "start": 3154.41,
+   "end": 3162.87,
+   "speaker": null,
+   "text": "to a strategy over time so that as it deteriorates, I've got a way to apply another rule to get"
+  },
+  {
+   "start": 3162.87,
+   "end": 3165.11,
+   "speaker": null,
+   "text": "rid of the poorest trades in the system."
+  },
+  {
+   "start": 3165.95,
+   "end": 3173.05,
+   "speaker": null,
+   "text": "So over time, when I go live with a strategy, I've gone through my optimization process"
+  },
+  {
+   "start": 3173.05,
+   "end": 3177.63,
+   "speaker": null,
+   "text": "where I've selected my rules, and then I've selected the set that I'm going to go live"
+  },
+  {
+   "start": 3177.63,
+   "end": 3177.93,
+   "speaker": null,
+   "text": "with."
+  },
+  {
+   "start": 3178.11,
+   "end": 3182.51,
+   "speaker": null,
+   "text": "But then I continue with the optimization process, so I've got another rule kind of"
+  },
+  {
+   "start": 3182.51,
+   "end": 3189.01,
+   "speaker": null,
+   "text": "in my back pocket so that a few months from now or however long when the strategy goes in drawdown,"
+  },
+  {
+   "start": 3189.33,
+   "end": 3195.93,
+   "speaker": null,
+   "text": "I can say, okay, I'm not caught flat-footed. That was the problem with that big drawdown I was in."
+  },
+  {
+   "start": 3196.03,
+   "end": 3201.61,
+   "speaker": null,
+   "text": "I was flat-footed. I was at a dead end and didn't know where to go. And I never wanted that feeling"
+  },
+  {
+   "start": 3201.61,
+   "end": 3208.69,
+   "speaker": null,
+   "text": "again. So I keep kind of a rule in my back pocket that, okay, here's one that I could apply because"
+  },
+  {
+   "start": 3208.69,
+   "end": 3213.35,
+   "speaker": null,
+   "text": "I've already done the research for that. And I'm not completely starting from ground zero"
+  },
+  {
+   "start": 3213.35,
+   "end": 3218.81,
+   "speaker": null,
+   "text": "with the strategy at that point. And that's just a much better, it's a much better mindset."
+  },
+  {
+   "start": 3220.03,
+   "end": 3227.03,
+   "speaker": null,
+   "text": "For discretionary traders, what's a simple first step toward automation or being more"
+  },
+  {
+   "start": 3227.03,
+   "end": 3233.91,
+   "speaker": null,
+   "text": "systematized they can do, say this week to get started? Yeah. So I would say brainstorm some"
+  },
+  {
+   "start": 3233.91,
+   "end": 3241.99,
+   "speaker": null,
+   "text": "ideas that you probably already have beneath the surface related to the strategy you're already"
+  },
+  {
+   "start": 3241.99,
+   "end": 3250.59,
+   "speaker": null,
+   "text": "trading. What's some set of trades that almost meet your criteria, but not quite? That's a good"
+  },
+  {
+   "start": 3250.59,
+   "end": 3255.67,
+   "speaker": null,
+   "text": "area because you're already probably pretty familiar with that universe. Figure out how to"
+  },
+  {
+   "start": 3255.67,
+   "end": 3261.73,
+   "speaker": null,
+   "text": "create a strategy from those. Come up with just an initial idea and create a backtest from it."
+  },
+  {
+   "start": 3261.73,
+   "end": 3270.35,
+   "speaker": null,
+   "text": "Get in a habit of coming up with ideas like this and creating a list and prioritizing those ideas for which ones to work on next."
+  },
+  {
+   "start": 3271.11,
+   "end": 3276.23,
+   "speaker": null,
+   "text": "A lot of traders have lots more ideas than they realize they do."
+  },
+  {
+   "start": 3277.05,
+   "end": 3277.45,
+   "speaker": null,
+   "text": "Great."
+  },
+  {
+   "start": 3277.69,
+   "end": 3285.43,
+   "speaker": null,
+   "text": "So to wrap up, for those wanting to get into backtesting and who are not programmers, any particular software that you'd recommend?"
+  },
+  {
+   "start": 3285.43,
+   "end": 3293.13,
+   "speaker": null,
+   "text": "I have a free backtesting course that goes through the ones I recommend."
+  },
+  {
+   "start": 3293.61,
+   "end": 3294.99,
+   "speaker": null,
+   "text": "It's called Better Backtesting."
+  },
+  {
+   "start": 3295.47,
+   "end": 3298.25,
+   "speaker": null,
+   "text": "So you can go to betterbacktesting.com and sign up for that."
+  },
+  {
+   "start": 3298.91,
+   "end": 3300.95,
+   "speaker": null,
+   "text": "But the ones I recommend are on there."
+  },
+  {
+   "start": 3301.95,
+   "end": 3303.97,
+   "speaker": null,
+   "text": "AmiBroker is one I really like."
+  },
+  {
+   "start": 3304.49,
+   "end": 3305.43,
+   "speaker": null,
+   "text": "Trade Ideas."
+  },
+  {
+   "start": 3305.65,
+   "end": 3308.63,
+   "speaker": null,
+   "text": "I was a CTO for Trade Ideas for many years."
+  },
+  {
+   "start": 3309.21,
+   "end": 3313.31,
+   "speaker": null,
+   "text": "It's great because you don't have to write code and you can do some backtesting in it."
+  },
+  {
+   "start": 3314.13,
+   "end": 3316.11,
+   "speaker": null,
+   "text": "The other one is Realtest."
+  },
+  {
+   "start": 3316.55,
+   "end": 3321.37,
+   "speaker": null,
+   "text": "Realtest is, the only problem is it's daily data only."
+  },
+  {
+   "start": 3321.83,
+   "end": 3327.65,
+   "speaker": null,
+   "text": "If you need intraday data and you need a backtest on intraday data, then you're not going to be able to use it for that."
+  },
+  {
+   "start": 3328.15,
+   "end": 3329.59,
+   "speaker": null,
+   "text": "But yeah, those are the ones I recommend."
+  },
+  {
+   "start": 3330.31,
+   "end": 3332.17,
+   "speaker": null,
+   "text": "That's probably the best way to get started."
+  },
+  {
+   "start": 3333.07,
+   "end": 3335.71,
+   "speaker": null,
+   "text": "Well, Dave, I'd like to thank you for coming on Chat with Traders."
+  },
+  {
+   "start": 3336.41,
+   "end": 3338.53,
+   "speaker": null,
+   "text": "Yeah, well, I appreciate you having me on."
+  },
+  {
+   "start": 3338.53,
+   "end": 3346.75,
+   "speaker": null,
+   "text": "There have been many hours where I've spent cycling in my shed, listening to this podcast over the years."
+  },
+  {
+   "start": 3347.05,
+   "end": 3349.61,
+   "speaker": null,
+   "text": "So, yeah, it's an honor to be on here."
+  },
+  {
+   "start": 3349.69,
+   "end": 3350.41,
+   "speaker": null,
+   "text": "I appreciate the invite."
+  },
+  {
+   "start": 3351.35,
+   "end": 3351.59,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 3351.91,
+   "end": 3354.35,
+   "speaker": null,
+   "text": "And how can our listeners reach you?"
+  },
+  {
+   "start": 3355.11,
+   "end": 3358.57,
+   "speaker": null,
+   "text": "Yeah, the best way is to sign up for that email course."
+  },
+  {
+   "start": 3358.57,
+   "end": 3359.45,
+   "speaker": null,
+   "text": "It's totally free."
+  },
+  {
+   "start": 3360.01,
+   "end": 3362.51,
+   "speaker": null,
+   "text": "You'll get emails directly from my personal email."
+  },
+  {
+   "start": 3363.19,
+   "end": 3365.29,
+   "speaker": null,
+   "text": "And that's betterbacktesting.com."
+  },
+  {
+   "start": 3365.97,
+   "end": 3367.49,
+   "speaker": null,
+   "text": "And, yeah, feel free to reply."
+  },
+  {
+   "start": 3367.49,
+   "end": 3369.85,
+   "speaker": null,
+   "text": "And yeah, I read all those emails."
+  },
+  {
+   "start": 3370.63,
+   "end": 3370.87,
+   "speaker": null,
+   "text": "Fantastic."
+  },
+  {
+   "start": 3371.03,
+   "end": 3371.93,
+   "speaker": null,
+   "text": "Thanks for coming on the show."
+  },
+  {
+   "start": 3372.37,
+   "end": 3372.77,
+   "speaker": null,
+   "text": "Thank you."
+  },
+  {
+   "start": 3375.59,
+   "end": 3385.73,
+   "speaker": null,
+   "text": "You've reached the end of this episode of Chat with Traders, but rest assured there are more episodes loaded with real market insight and zero hype on the way soon."
+  },
+  {
+   "start": 3386.23,
+   "end": 3390.95,
+   "speaker": null,
+   "text": "So to stay updated with each great new release, subscribe to the podcast and iTunes."
+  },
+  {
+   "start": 3391.25,
+   "end": 3393.53,
+   "speaker": null,
+   "text": "And we'd love it if you'd leave a rating and review."
+  },
+  {
+   "start": 3393.97,
+   "end": 3396.55,
+   "speaker": null,
+   "text": "We'll catch you next time on Chat with Traders."
+  },
+  {
+   "start": 3396.55,
+   "end": 3441.01,
+   "speaker": null,
+   "text": "unlike other ai slackbot lives in slack it understands you your team and your work so"
+  },
+  {
+   "start": 3441.01,
+   "end": 3446.59,
+   "speaker": null,
+   "text": "you can ask it for help with anything can i ask it to summarize client feedback yes can i ask it"
+  },
+  {
+   "start": 3446.59,
+   "end": 3451.55,
+   "speaker": null,
+   "text": "to find time for a meeting absolutely can i ask it to turn our meeting notes into a launch plan"
+  },
+  {
+   "start": 3451.55,
+   "end": 3460.21,
+   "speaker": null,
+   "text": "sure can i ask it to call me the boss actually you can see how slackbot can turn you into"
+  },
+  {
+   "start": 3460.21,
+   "end": 3464.05,
+   "speaker": null,
+   "text": "at slack.com slash meet slackbot"
+  }
+ ]
+}

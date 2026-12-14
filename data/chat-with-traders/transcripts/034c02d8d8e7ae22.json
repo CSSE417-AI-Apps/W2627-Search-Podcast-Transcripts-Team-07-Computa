@@ -1,0 +1,5148 @@
+{
+ "filename": "034c02d8d8e7ae22",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: 231: James Chen – Obscure Edges, Outsized Alpha"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: James Chen is an equities trader and a partner at Sydney-based fund BlueLake Partners."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Furthermore, he’s a heavy-hitter who operates on a different level to most… For well over a decade, James has been discovering edges and developing trades that the typical trader would consider as rather obscure."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "And for that reason, we’re fortunate to have James on the record—being able to learn about how his brain ticks. Our interview starts with James telling how he cut his teeth trading retail, then how he exploited a loophole in an ASX trading competition, won and got hired."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Next, we discuss trades surrounding index rebalances and dual-listed stocks, and lastly, James imparts with comprehensive thoughts on finding alpha. — Application, Google Form: U.S. ADR Support Trader Learn more about your ad choices. Visit megaphone.fm/adchoices"
+  },
+  {
+   "start": 0.98,
+   "end": 3.26,
+   "speaker": null,
+   "text": "This episode is brought to you by Google Chrome."
+  },
+  {
+   "start": 3.48,
+   "end": 6.48,
+   "speaker": null,
+   "text": "You think you know a browser, but Gemini and Chrome, that's new."
+  },
+  {
+   "start": 6.76,
+   "end": 8.7,
+   "speaker": null,
+   "text": "It can help you with practically anything on the web,"
+  },
+  {
+   "start": 8.98,
+   "end": 12.38,
+   "speaker": null,
+   "text": "like restoring a vintage motorcycle from a 50-page restoration block,"
+  },
+  {
+   "start": 12.48,
+   "end": 15.44,
+   "speaker": null,
+   "text": "or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 15.88,
+   "end": 17.22,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 17.5,
+   "end": 19.26,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 19.62,
+   "end": 20.94,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 21.24,
+   "end": 24.56,
+   "speaker": null,
+   "text": "Check responses set up required, compatibility and availability varies 18+."
+  },
+  {
+   "start": 24.56,
+   "end": 28.52,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed."
+  },
+  {
+   "start": 28.8,
+   "end": 30.7,
+   "speaker": null,
+   "text": "You're ready to level up your business,"
+  },
+  {
+   "start": 30.7,
+   "end": 36.36,
+   "speaker": null,
+   "text": "but the pressure to find the right person to make that happen is intense. Indeed Sponsored Jobs can"
+  },
+  {
+   "start": 36.36,
+   "end": 41.78,
+   "speaker": null,
+   "text": "help carry the load. It boosts your job post to help it reach quality talent fast. Cut through"
+  },
+  {
+   "start": 41.78,
+   "end": 48.14,
+   "speaker": null,
+   "text": "the chaos with Indeed Sponsored Jobs. Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 48.56,
+   "end": 53.54,
+   "speaker": null,
+   "text": "Terms and conditions apply. Hiring now? Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 58.85,
+   "end": 65.21,
+   "speaker": null,
+   "text": "Markets, speculation, and risk. This is the Chat with Traders podcast, hosted by Aaron"
+  },
+  {
+   "start": 65.21,
+   "end": 73.77,
+   "speaker": null,
+   "text": "Fifield. Welcome to Chat with Traders podcast. This is episode 231, and I have the great pleasure"
+  },
+  {
+   "start": 73.77,
+   "end": 81.37,
+   "speaker": null,
+   "text": "of introducing to you another heavy hitter, James Chen. James is an equities trader and"
+  },
+  {
+   "start": 81.37,
+   "end": 87.25,
+   "speaker": null,
+   "text": "a partner at Sydney-based fund, Blue Lake Partners. It's probably a safe bet to assume"
+  },
+  {
+   "start": 87.25,
+   "end": 90.09,
+   "speaker": null,
+   "text": "that this is your first time hearing of James"
+  },
+  {
+   "start": 90.09,
+   "end": 92.45,
+   "speaker": null,
+   "text": "as he's a fairly private person."
+  },
+  {
+   "start": 93.27,
+   "end": 94.61,
+   "speaker": null,
+   "text": "So let me put it like this."
+  },
+  {
+   "start": 94.81,
+   "end": 97.93,
+   "speaker": null,
+   "text": "There are good traders, there are great traders,"
+  },
+  {
+   "start": 98.15,
+   "end": 99.63,
+   "speaker": null,
+   "text": "and then there is James."
+  },
+  {
+   "start": 99.63,
+   "end": 103.41,
+   "speaker": null,
+   "text": "He operates on an entirely different level to most."
+  },
+  {
+   "start": 104.27,
+   "end": 105.59,
+   "speaker": null,
+   "text": "For well over a decade now,"
+  },
+  {
+   "start": 105.79,
+   "end": 109.29,
+   "speaker": null,
+   "text": "James has been discovering edges and developing trades"
+  },
+  {
+   "start": 109.29,
+   "end": 112.67,
+   "speaker": null,
+   "text": "that I know the typical trader would consider"
+  },
+  {
+   "start": 112.67,
+   "end": 114.25,
+   "speaker": null,
+   "text": "as rather obscure."
+  },
+  {
+   "start": 115.21,
+   "end": 116.09,
+   "speaker": null,
+   "text": "And for that reason,"
+  },
+  {
+   "start": 116.09,
+   "end": 122.05,
+   "speaker": null,
+   "text": "I think you and I were quite fortunate to have James on the record here, able to learn a bit"
+  },
+  {
+   "start": 122.05,
+   "end": 128.79,
+   "speaker": null,
+   "text": "about how his brain ticks. Which starts with James telling how he cut his teeth trading retail,"
+  },
+  {
+   "start": 129.33,
+   "end": 137.87,
+   "speaker": null,
+   "text": "then how he exploited a loophole in an ASX trading competition, won and got hired. We then discuss"
+  },
+  {
+   "start": 137.87,
+   "end": 144.95,
+   "speaker": null,
+   "text": "trades surrounding index rebalances and dual listed stocks, otherwise known as ADRs,"
+  },
+  {
+   "start": 144.95,
+   "end": 152.47,
+   "speaker": null,
+   "text": "including specific examples too. Next, James imparts with comprehensive thoughts on finding"
+  },
+  {
+   "start": 152.47,
+   "end": 160.13,
+   "speaker": null,
+   "text": "alpha. Then last thing, James mentions that he's actually looking to hire someone for a US support"
+  },
+  {
+   "start": 160.13,
+   "end": 166.13,
+   "speaker": null,
+   "text": "trader role. If you're interested to find out more, I've included a link to the application form"
+  },
+  {
+   "start": 166.13,
+   "end": 175.03,
+   "speaker": null,
+   "text": "in the show notes at chatwithtraders.com slash 231. And for some reason, I don't know why,"
+  },
+  {
+   "start": 175.03,
+   "end": 181.11,
+   "speaker": null,
+   "text": "at the end, I forgot to ask James to share his Twitter handle, as I usually ask every guest."
+  },
+  {
+   "start": 181.61,
+   "end": 188.33,
+   "speaker": null,
+   "text": "Should you wish to follow James on Twitter, his handle is at skyquake underscore one."
+  },
+  {
+   "start": 189.43,
+   "end": 194.15,
+   "speaker": null,
+   "text": "Now I've done enough talking. Here is special guest, James Chen."
+  },
+  {
+   "start": 194.15,
+   "end": 201.6,
+   "speaker": null,
+   "text": "we won't spend too much time here but uh obviously because there's plenty of other"
+  },
+  {
+   "start": 201.6,
+   "end": 206.6,
+   "speaker": null,
+   "text": "things that i want to get into with you uh but i think it's good to get some perspective on"
+  },
+  {
+   "start": 206.6,
+   "end": 215.82,
+   "speaker": null,
+   "text": "where you did begin so i think uh your origins as a trader was uh you started trading a personal"
+  },
+  {
+   "start": 215.82,
+   "end": 222.44,
+   "speaker": null,
+   "text": "account in university yep you know how did you go then were you a gun trader from the outset did"
+  },
+  {
+   "start": 222.44,
+   "end": 226.74,
+   "speaker": null,
+   "text": "you have a bit of a knack for this naturally um you know what sort of things we're doing in those"
+  },
+  {
+   "start": 226.74,
+   "end": 235.56,
+   "speaker": null,
+   "text": "early days uh i certainly thought i did it was i think 04 or 05 it was like a commodities bull"
+  },
+  {
+   "start": 235.56,
+   "end": 242.58,
+   "speaker": null,
+   "text": "market i do distinctly call bhp would go up every day and i would buy um warrants in the thing"
+  },
+  {
+   "start": 242.58,
+   "end": 251.84,
+   "speaker": null,
+   "text": "warrants are just basically um options for retail and commodities are generally um they're less"
+  },
+  {
+   "start": 251.84,
+   "end": 256.3,
+   "speaker": null,
+   "text": "mean reverting they have a lot of momentum so every day you feel like a genius right and the"
+  },
+  {
+   "start": 256.3,
+   "end": 261.8,
+   "speaker": null,
+   "text": "thing goes up every day and then because i was leveraged via warrants um i felt like i was doing"
+  },
+  {
+   "start": 261.8,
+   "end": 268.14,
+   "speaker": null,
+   "text": "like every day the warrants got by like 40 or something and i roll into um more leveraged"
+  },
+  {
+   "start": 268.14,
+   "end": 272.72,
+   "speaker": null,
+   "text": "warrants and then those who got 40 the next day i was dealing with small amounts of capital but"
+  },
+  {
+   "start": 272.72,
+   "end": 278.96,
+   "speaker": null,
+   "text": "like it felt really good thinking wow look at these losers making 20 a year when i can make"
+  },
+  {
+   "start": 278.96,
+   "end": 281.06,
+   "speaker": null,
+   "text": "40% a day. And I think"
+  },
+  {
+   "start": 281.06,
+   "end": 283.04,
+   "speaker": null,
+   "text": "there was like a random pullback and then everything went to"
+  },
+  {
+   "start": 283.04,
+   "end": 284.08,
+   "speaker": null,
+   "text": "zero. I was like, oh, okay."
+  },
+  {
+   "start": 284.8,
+   "end": 286.0,
+   "speaker": null,
+   "text": "There's some nuance to this thing."
+  },
+  {
+   "start": 287.2,
+   "end": 288.54,
+   "speaker": null,
+   "text": "But yeah, that was how I"
+  },
+  {
+   "start": 288.54,
+   "end": 290.02,
+   "speaker": null,
+   "text": "cut my teeth on"
+  },
+  {
+   "start": 290.02,
+   "end": 292.9,
+   "speaker": null,
+   "text": "retail trading and getting into"
+  },
+  {
+   "start": 292.9,
+   "end": 293.92,
+   "speaker": null,
+   "text": "the market. And this is"
+  },
+  {
+   "start": 293.92,
+   "end": 296.84,
+   "speaker": null,
+   "text": "while I was learning about the CAPM"
+  },
+  {
+   "start": 296.84,
+   "end": 298.8,
+   "speaker": null,
+   "text": "doing finance, learning about"
+  },
+  {
+   "start": 298.8,
+   "end": 299.96,
+   "speaker": null,
+   "text": "how to value an option"
+  },
+  {
+   "start": 299.96,
+   "end": 302.76,
+   "speaker": null,
+   "text": "and other"
+  },
+  {
+   "start": 302.76,
+   "end": 303.84,
+   "speaker": null,
+   "text": "interesting courses like"
+  },
+  {
+   "start": 303.84,
+   "end": 306.12,
+   "speaker": null,
+   "text": "when I was trying to teach us compound"
+  },
+  {
+   "start": 306.12,
+   "end": 307.8,
+   "speaker": null,
+   "text": "interest in"
+  },
+  {
+   "start": 307.8,
+   "end": 314.06,
+   "speaker": null,
+   "text": "economics 101 I was thinking what the hell is going on here so you were at university like"
+  },
+  {
+   "start": 314.06,
+   "end": 319.76,
+   "speaker": null,
+   "text": "what were you studying what was the original plan didn't really much have original plan I was doing"
+  },
+  {
+   "start": 319.76,
+   "end": 326.3,
+   "speaker": null,
+   "text": "a commerce slash law double degree didn't really enjoy the law part I always enjoy the finance"
+  },
+  {
+   "start": 326.3,
+   "end": 333.54,
+   "speaker": null,
+   "text": "math side a bit more yeah but as I said back then like just kids that had no idea what was going"
+  },
+  {
+   "start": 333.54,
+   "end": 339.38,
+   "speaker": null,
+   "text": "what was going on what I wanted to do just wanted um yeah crave the uh crave the excitement"
+  },
+  {
+   "start": 339.38,
+   "end": 347.4,
+   "speaker": null,
+   "text": "and that obviously led you into uh joining a prop trading firm yeah I think this was maybe a couple"
+  },
+  {
+   "start": 347.4,
+   "end": 354.68,
+   "speaker": null,
+   "text": "years later um during the GFC what was that like so I joined Propex as part of their trainee group"
+  },
+  {
+   "start": 354.68,
+   "end": 361.98,
+   "speaker": null,
+   "text": "um in 2008 right during the heat of the GFC I think I was trading all kinds of derivatives"
+  },
+  {
+   "start": 361.98,
+   "end": 366.14,
+   "speaker": null,
+   "text": "but scalping on the ladder was quite fun"
+  },
+  {
+   "start": 366.14,
+   "end": 373.44,
+   "speaker": null,
+   "text": "because instead of learning how to scalp properly,"
+  },
+  {
+   "start": 375.38,
+   "end": 380.38,
+   "speaker": null,
+   "text": "the market environment rewarded a different kind of trading."
+  },
+  {
+   "start": 380.94,
+   "end": 385.68,
+   "speaker": null,
+   "text": "If you held onto a position and the market would have a big move,"
+  },
+  {
+   "start": 385.96,
+   "end": 388.34,
+   "speaker": null,
+   "text": "you'll make it like scalping wasn't rewarded."
+  },
+  {
+   "start": 388.48,
+   "end": 390.42,
+   "speaker": null,
+   "text": "You were there for the really big moves."
+  },
+  {
+   "start": 390.42,
+   "end": 400.66,
+   "speaker": null,
+   "text": "and i guess everyone in that um in the area was doing really really well because you're trying"
+  },
+  {
+   "start": 400.66,
+   "end": 405.24,
+   "speaker": null,
+   "text": "to make two or three ticks normally but then you have these 50 60 point moves in a straight line"
+  },
+  {
+   "start": 405.24,
+   "end": 410.88,
+   "speaker": null,
+   "text": "because a fund needed to get out or needed to get in it was a very interesting experience"
+  },
+  {
+   "start": 410.88,
+   "end": 416.96,
+   "speaker": null,
+   "text": "you make it sound like there was kind of um i don't know if incentive is the right word but"
+  },
+  {
+   "start": 416.96,
+   "end": 423.2,
+   "speaker": null,
+   "text": "you were kind of you were ideally there to be a scalper but yeah gravitated more towards the"
+  },
+  {
+   "start": 423.2,
+   "end": 430.82,
+   "speaker": null,
+   "text": "holding on for those those bigger moves at the time yeah it was also um i guess lazier rather"
+  },
+  {
+   "start": 430.82,
+   "end": 434.7,
+   "speaker": null,
+   "text": "than scalping reading a book you just buy a set a two-point stop or something and then"
+  },
+  {
+   "start": 434.7,
+   "end": 440.18,
+   "speaker": null,
+   "text": "hope it goes your way okay and there was a bit of um bias because on the simulator"
+  },
+  {
+   "start": 440.18,
+   "end": 447.28,
+   "speaker": null,
+   "text": "there was no slippage you got instantly filled and if it gapped against you you got stopped out"
+  },
+  {
+   "start": 447.28,
+   "end": 452.46,
+   "speaker": null,
+   "text": "usually for your two tick stop and if it goes your way it goes 50 points or something"
+  },
+  {
+   "start": 452.46,
+   "end": 459.78,
+   "speaker": null,
+   "text": "and is this i presume this was trading um treasury futures like you're an equities trader today"
+  },
+  {
+   "start": 459.78,
+   "end": 466.28,
+   "speaker": null,
+   "text": "we traded everything um it was we traded treasuries um spy uh hung sang footsie"
+  },
+  {
+   "start": 466.28,
+   "end": 470.24,
+   "speaker": null,
+   "text": "um a lot of things but basically all the instruments that were available during the"
+  },
+  {
+   "start": 470.24,
+   "end": 478.2,
+   "speaker": null,
+   "text": "uk during the aussie session okay so it was all futures though yeah it was all futures okay um"
+  },
+  {
+   "start": 478.2,
+   "end": 483.02,
+   "speaker": null,
+   "text": "and so you came in during the trainee program um you know how did you go did you did you make it"
+  },
+  {
+   "start": 483.02,
+   "end": 491.28,
+   "speaker": null,
+   "text": "past that uh no towards the end um didn't make it past the trainee thing it was i guess it didn't"
+  },
+  {
+   "start": 491.28,
+   "end": 499.92,
+   "speaker": null,
+   "text": "really fit um my personality and then um i moved on okay and what was what was next at that time"
+  },
+  {
+   "start": 499.92,
+   "end": 507.66,
+   "speaker": null,
+   "text": "i was still at uni because the propex program was over um was over the holiday so was over the uni"
+  },
+  {
+   "start": 507.66,
+   "end": 514.02,
+   "speaker": null,
+   "text": "holiday so it didn't really affect my studies as much but um so after that went back uni and then"
+  },
+  {
+   "start": 514.02,
+   "end": 515.66,
+   "speaker": null,
+   "text": "there was the Trading Places game."
+  },
+  {
+   "start": 516.78,
+   "end": 519.2,
+   "speaker": null,
+   "text": "At that time, it was run by JP Morgan."
+  },
+  {
+   "start": 520.34,
+   "end": 523.86,
+   "speaker": null,
+   "text": "Yeah, the game was sponsored by Droga Capital,"
+  },
+  {
+   "start": 524.24,
+   "end": 525.96,
+   "speaker": null,
+   "text": "which is now Blue Lake Partners, where I work."
+  },
+  {
+   "start": 526.6,
+   "end": 530.46,
+   "speaker": null,
+   "text": "Basically, the game ran for about a month,"
+  },
+  {
+   "start": 531.0,
+   "end": 535.04,
+   "speaker": null,
+   "text": "and the winner was supposed to get an internship at JP Morgan."
+  },
+  {
+   "start": 535.8,
+   "end": 538.74,
+   "speaker": null,
+   "text": "Unfortunately, it was right at the heart of GFC,"
+  },
+  {
+   "start": 539.02,
+   "end": 543.16,
+   "speaker": null,
+   "text": "and JP Morgan did not see fit to offer any internships to anyone that year."
+  },
+  {
+   "start": 543.82,
+   "end": 544.18,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 544.9,
+   "end": 547.06,
+   "speaker": null,
+   "text": "So you won that competition, right?"
+  },
+  {
+   "start": 547.52,
+   "end": 547.86,
+   "speaker": null,
+   "text": "Yes."
+  },
+  {
+   "start": 548.2,
+   "end": 548.52,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 548.7,
+   "end": 551.9,
+   "speaker": null,
+   "text": "And I believe there is a bit of a story as to how you won that."
+  },
+  {
+   "start": 552.2,
+   "end": 553.48,
+   "speaker": null,
+   "text": "I mean, would you mind sharing that?"
+  },
+  {
+   "start": 554.1,
+   "end": 554.58,
+   "speaker": null,
+   "text": "Sure."
+  },
+  {
+   "start": 556.16,
+   "end": 556.4,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 556.4,
+   "end": 562.62,
+   "speaker": null,
+   "text": "So the system is designed where you could, to be slightly realistic,"
+  },
+  {
+   "start": 562.8,
+   "end": 566.24,
+   "speaker": null,
+   "text": "where if you're selling a stock, you're selling at the bid."
+  },
+  {
+   "start": 566.5,
+   "end": 569.52,
+   "speaker": null,
+   "text": "And if you're buying a stock, you're buying at the offer."
+  },
+  {
+   "start": 569.68,
+   "end": 572.04,
+   "speaker": null,
+   "text": "So you're basically crossing the spread every time."
+  },
+  {
+   "start": 573.16,
+   "end": 579.72,
+   "speaker": null,
+   "text": "I think at the time, it was also limited to the ASX 500, the All Lords, not just the ASX 300."
+  },
+  {
+   "start": 579.96,
+   "end": 583.14,
+   "speaker": null,
+   "text": "So there were quite a few illiquid stocks to choose from."
+  },
+  {
+   "start": 584.16,
+   "end": 588.68,
+   "speaker": null,
+   "text": "So what I found out, and also liquidity wasn't an issue either."
+  },
+  {
+   "start": 589.14,
+   "end": 593.06,
+   "speaker": null,
+   "text": "You were soon to be able to do your full size on the bid offer, and that was key."
+  },
+  {
+   "start": 593.44,
+   "end": 602.28,
+   "speaker": null,
+   "text": "So what I did was I would find a micro-cap stock that doesn't do any volume whatsoever with extremely wide spread."
+  },
+  {
+   "start": 602.28,
+   "end": 605.74,
+   "speaker": null,
+   "text": "I found a stock that had a bid of $0.02 and an offer of $0.10."
+  },
+  {
+   "start": 606.74,
+   "end": 612.74,
+   "speaker": null,
+   "text": "And in my PA real trading account, I would put in an offer to sell like one share at $0.03."
+  },
+  {
+   "start": 613.48,
+   "end": 617.68,
+   "speaker": null,
+   "text": "And no algorithm would come and pick it off because the stock was so liquid."
+  },
+  {
+   "start": 618.18,
+   "end": 622.2,
+   "speaker": null,
+   "text": "And in a trading places game, I'll buy millions and millions of shares at $0.03."
+  },
+  {
+   "start": 623.24,
+   "end": 628.92,
+   "speaker": null,
+   "text": "Once that order is filled, I'll cancel my $0.03 offer in the real market."
+  },
+  {
+   "start": 628.92,
+   "end": 635.14,
+   "speaker": null,
+   "text": "then put in a bid at $0.09 in the real market."
+  },
+  {
+   "start": 635.26,
+   "end": 637.92,
+   "speaker": null,
+   "text": "So now the stock is trading 9 bid, 10 offered."
+  },
+  {
+   "start": 638.5,
+   "end": 641.58,
+   "speaker": null,
+   "text": "And then I'll go into trading places and sell millions of shares at $0.09."
+  },
+  {
+   "start": 643.06,
+   "end": 647.9,
+   "speaker": null,
+   "text": "I actually did get hit once or twice by real orders from real traders."
+  },
+  {
+   "start": 648.94,
+   "end": 653.24,
+   "speaker": null,
+   "text": "Got a call from E-Trade after that asking me,"
+  },
+  {
+   "start": 653.24,
+   "end": 654.54,
+   "speaker": null,
+   "text": "what the hell are you doing?"
+  },
+  {
+   "start": 655.46,
+   "end": 658.56,
+   "speaker": null,
+   "text": "And I had to lie and say, oh, I was testing a couple of algos,"
+  },
+  {
+   "start": 658.56,
+   "end": 664.74,
+   "speaker": null,
+   "text": "testing on small size blah blah blah and they let me off the hook that's that's hilarious i mean what"
+  },
+  {
+   "start": 664.74,
+   "end": 671.1,
+   "speaker": null,
+   "text": "was the i mean what's the issue really like why did e-trade take um take an issue with that i guess"
+  },
+  {
+   "start": 671.1,
+   "end": 676.86,
+   "speaker": null,
+   "text": "i was printing the stock up printing the stock down like i did the intent to trade thing and"
+  },
+  {
+   "start": 676.86,
+   "end": 679.92,
+   "speaker": null,
+   "text": "i guess it doesn't look good when you have a two cent stock selling trades at 10 cents"
+  },
+  {
+   "start": 679.92,
+   "end": 688.32,
+   "speaker": null,
+   "text": "yeah i guess so so if i understand correctly this is kind of like winning the competition"
+  },
+  {
+   "start": 688.32,
+   "end": 692.88,
+   "speaker": null,
+   "text": "originally you were meant to get a job at jp morgan they weren't taking anyone but it sounds"
+  },
+  {
+   "start": 692.88,
+   "end": 699.0,
+   "speaker": null,
+   "text": "like blue lake took you in yeah exactly is that correct so how come they looked at this did they"
+  },
+  {
+   "start": 699.0,
+   "end": 707.26,
+   "speaker": null,
+   "text": "know how you won the competition oh they did they did so um they basically called me up and said"
+  },
+  {
+   "start": 707.26,
+   "end": 712.48,
+   "speaker": null,
+   "text": "look we know what you're doing um we're gonna take away your ill-gotten gains"
+  },
+  {
+   "start": 712.48,
+   "end": 717.84,
+   "speaker": null,
+   "text": "and you're gonna have to start again so i wasn't banned from the competition which was very"
+  },
+  {
+   "start": 717.84,
+   "end": 725.1,
+   "speaker": null,
+   "text": "generous of them um i think because i was really making some good money before i stumbled upon the"
+  },
+  {
+   "start": 725.1,
+   "end": 732.52,
+   "speaker": null,
+   "text": "exploit and then um so then i kind of had to continue trading and um got pretty lucky here"
+  },
+  {
+   "start": 732.52,
+   "end": 738.02,
+   "speaker": null,
+   "text": "and there and eventually i did win the competition through our skill alone even without the benefit"
+  },
+  {
+   "start": 738.02,
+   "end": 744.72,
+   "speaker": null,
+   "text": "of my ill-gotten gains interesting i thought that was partly the the reason why they hired you"
+  },
+  {
+   "start": 744.72,
+   "end": 751.28,
+   "speaker": null,
+   "text": "is because they sort of they figured it was like some kind of outside of the box thinking you were"
+  },
+  {
+   "start": 751.28,
+   "end": 754.52,
+   "speaker": null,
+   "text": "you know looking for looking for a unique edge"
+  },
+  {
+   "start": 754.52,
+   "end": 764.34,
+   "speaker": null,
+   "text": "anyway okay so what year was this when you started at blue lake i was 2009 2009 okay right after the"
+  },
+  {
+   "start": 764.34,
+   "end": 770.24,
+   "speaker": null,
+   "text": "basically right after the worst of the gfc and all the market all the big caps were doing placements"
+  },
+  {
+   "start": 770.24,
+   "end": 775.62,
+   "speaker": null,
+   "text": "I was helping Blue Lake basically fill out all the forms"
+  },
+  {
+   "start": 775.62,
+   "end": 779.38,
+   "speaker": null,
+   "text": "for the various placements, back office, corporate action stuff."
+  },
+  {
+   "start": 780.62,
+   "end": 782.54,
+   "speaker": null,
+   "text": "Okay, so you weren't really doing much in the way of trading."
+  },
+  {
+   "start": 783.08,
+   "end": 786.32,
+   "speaker": null,
+   "text": "I was given a very small account to trade in the beginning"
+  },
+  {
+   "start": 786.32,
+   "end": 788.68,
+   "speaker": null,
+   "text": "because when I joined, they were just so busy"
+  },
+  {
+   "start": 788.68,
+   "end": 791.18,
+   "speaker": null,
+   "text": "with all the back office stuff."
+  },
+  {
+   "start": 792.24,
+   "end": 797.26,
+   "speaker": null,
+   "text": "Yeah, and after that period, I was given a small book to trade"
+  },
+  {
+   "start": 797.26,
+   "end": 802.48,
+   "speaker": null,
+   "text": "and I was told to focus on ADRs and index rebalancings."
+  },
+  {
+   "start": 803.2,
+   "end": 804.56,
+   "speaker": null,
+   "text": "It was a bit of a legacy book."
+  },
+  {
+   "start": 804.74,
+   "end": 806.82,
+   "speaker": null,
+   "text": "At that time, I had no idea what any of those things were"
+  },
+  {
+   "start": 806.82,
+   "end": 809.48,
+   "speaker": null,
+   "text": "and I kind of grew into the role"
+  },
+  {
+   "start": 809.48,
+   "end": 812.98,
+   "speaker": null,
+   "text": "with a bit of mentorship from the senior traders there."
+  },
+  {
+   "start": 814.84,
+   "end": 815.8,
+   "speaker": null,
+   "text": "Okay, cool."
+  },
+  {
+   "start": 815.98,
+   "end": 819.26,
+   "speaker": null,
+   "text": "Well, that leads us into index rebalances nicely."
+  },
+  {
+   "start": 819.5,
+   "end": 821.74,
+   "speaker": null,
+   "text": "So let's just talk about that."
+  },
+  {
+   "start": 822.04,
+   "end": 824.24,
+   "speaker": null,
+   "text": "I'm not sure if this is something you still do"
+  },
+  {
+   "start": 824.24,
+   "end": 826.44,
+   "speaker": null,
+   "text": "to the same extent nowadays."
+  },
+  {
+   "start": 826.44,
+   "end": 828.88,
+   "speaker": null,
+   "text": "I know ADRs are definitely a big part of what you do."
+  },
+  {
+   "start": 829.08,
+   "end": 835.42,
+   "speaker": null,
+   "text": "So we're going to dig into ADRs, but on the index rebalances,"
+  },
+  {
+   "start": 835.58,
+   "end": 838.3,
+   "speaker": null,
+   "text": "can you just talk a bit about, you know, some of the trades"
+  },
+  {
+   "start": 838.3,
+   "end": 840.0,
+   "speaker": null,
+   "text": "and what that actually means?"
+  },
+  {
+   "start": 840.78,
+   "end": 840.96,
+   "speaker": null,
+   "text": "Sure."
+  },
+  {
+   "start": 841.3,
+   "end": 843.5,
+   "speaker": null,
+   "text": "Just a brief introduction on index rebalancing."
+  },
+  {
+   "start": 843.64,
+   "end": 847.9,
+   "speaker": null,
+   "text": "Every quarter generally, funds need to rebalance their portfolios"
+  },
+  {
+   "start": 847.9,
+   "end": 851.06,
+   "speaker": null,
+   "text": "according to the S&P or the FTSE or the MISCI."
+  },
+  {
+   "start": 851.06,
+   "end": 854.1,
+   "speaker": null,
+   "text": "and based on the changes,"
+  },
+  {
+   "start": 854.38,
+   "end": 856.78,
+   "speaker": null,
+   "text": "the funds have to buy large quantities"
+  },
+  {
+   "start": 856.78,
+   "end": 858.24,
+   "speaker": null,
+   "text": "and sell large quantities of stock."
+  },
+  {
+   "start": 858.96,
+   "end": 861.22,
+   "speaker": null,
+   "text": "Since passive investing has grown so much"
+  },
+  {
+   "start": 861.22,
+   "end": 862.42,
+   "speaker": null,
+   "text": "in the past few years,"
+  },
+  {
+   "start": 862.62,
+   "end": 867.44,
+   "speaker": null,
+   "text": "these funds can have significant market impact."
+  },
+  {
+   "start": 868.58,
+   "end": 870.6,
+   "speaker": null,
+   "text": "When I first started trading them,"
+  },
+  {
+   "start": 870.68,
+   "end": 872.02,
+   "speaker": null,
+   "text": "it wasn't very well understood,"
+  },
+  {
+   "start": 872.74,
+   "end": 874.8,
+   "speaker": null,
+   "text": "even though the funds weren't very big."
+  },
+  {
+   "start": 874.8,
+   "end": 877.84,
+   "speaker": null,
+   "text": "They were having outsized market impacts"
+  },
+  {
+   "start": 877.84,
+   "end": 880.12,
+   "speaker": null,
+   "text": "and it was very lucrative."
+  },
+  {
+   "start": 880.12,
+   "end": 888.62,
+   "speaker": null,
+   "text": "Like when I started training them, I would get set two or three days before the rebalance actually happened to minimize my risk."
+  },
+  {
+   "start": 889.34,
+   "end": 898.26,
+   "speaker": null,
+   "text": "Like if a rebalance would be happening on Friday, Arvo, I'll be buying it Wednesday or even Thursday and flipping out everything on a Friday."
+  },
+  {
+   "start": 899.24,
+   "end": 902.98,
+   "speaker": null,
+   "text": "But as time has progressed, it has become remarkably more efficient."
+  },
+  {
+   "start": 902.98,
+   "end": 906.24,
+   "speaker": null,
+   "text": "rather than buying what gets added to the index,"
+  },
+  {
+   "start": 907.1,
+   "end": 908.62,
+   "speaker": null,
+   "text": "you had to then start predicting"
+  },
+  {
+   "start": 908.62,
+   "end": 910.16,
+   "speaker": null,
+   "text": "what would be added to the index."
+  },
+  {
+   "start": 911.02,
+   "end": 912.2,
+   "speaker": null,
+   "text": "And then eventually it started being,"
+  },
+  {
+   "start": 912.4,
+   "end": 915.9,
+   "speaker": null,
+   "text": "I had to get in a week before the predictions were released,"
+  },
+  {
+   "start": 916.02,
+   "end": 918.36,
+   "speaker": null,
+   "text": "then a month before the predictions were released."
+  },
+  {
+   "start": 919.22,
+   "end": 922.28,
+   "speaker": null,
+   "text": "And then it became like a metagame."
+  },
+  {
+   "start": 923.4,
+   "end": 924.98,
+   "speaker": null,
+   "text": "In the last couple of years,"
+  },
+  {
+   "start": 924.98,
+   "end": 926.66,
+   "speaker": null,
+   "text": "I would be trying to predict"
+  },
+  {
+   "start": 926.66,
+   "end": 929.6,
+   "speaker": null,
+   "text": "what Macquarie were going to release in the index node."
+  },
+  {
+   "start": 929.6,
+   "end": 936.1,
+   "speaker": null,
+   "text": "so then i'll be selling on the when mccrory releases their note and you know all the clients"
+  },
+  {
+   "start": 936.1,
+   "end": 942.3,
+   "speaker": null,
+   "text": "start buying those stocks it just became too much of um yeah it became too much of a metagame and"
+  },
+  {
+   "start": 942.3,
+   "end": 945.76,
+   "speaker": null,
+   "text": "then the returns weren't there anymore you probably had the same amount of returns but"
+  },
+  {
+   "start": 945.76,
+   "end": 953.34,
+   "speaker": null,
+   "text": "was spread over three months instead of two days okay so how did you know what was likely to get"
+  },
+  {
+   "start": 953.34,
+   "end": 959.28,
+   "speaker": null,
+   "text": "added to the index like you know two days ahead of the official announcement i guess"
+  },
+  {
+   "start": 959.28,
+   "end": 965.74,
+   "speaker": null,
+   "text": "how were you able to predict what was most likely to be added oh no um in the beginning um they"
+  },
+  {
+   "start": 965.74,
+   "end": 969.34,
+   "speaker": null,
+   "text": "were announced at two weeks before the announcement they were announced at two weeks before the"
+  },
+  {
+   "start": 969.34,
+   "end": 974.68,
+   "speaker": null,
+   "text": "rebalance event and i would get in two days before the actual rebalance event so i was just like"
+  },
+  {
+   "start": 974.68,
+   "end": 979.66,
+   "speaker": null,
+   "text": "reading an announcement and then you know copy pasting a bunch of stocks into an order blotter"
+  },
+  {
+   "start": 979.66,
+   "end": 995.4,
+   "speaker": null,
+   "text": "But as the question goes, right now, the indices release guidelines and consultation notes about the mechanics of how these balances happen."
+  },
+  {
+   "start": 996.12,
+   "end": 1008.34,
+   "speaker": null,
+   "text": "So then you kind of need to do the math, go through the index universe and find stocks that you think match the criteria, match the guidelines, and will be added to the index."
+  },
+  {
+   "start": 1008.34,
+   "end": 1011.18,
+   "speaker": null,
+   "text": "for the more mechanical indices"
+  },
+  {
+   "start": 1011.18,
+   "end": 1013.62,
+   "speaker": null,
+   "text": "it's not too hard"
+  },
+  {
+   "start": 1013.62,
+   "end": 1014.12,
+   "speaker": null,
+   "text": "but like"
+  },
+  {
+   "start": 1014.12,
+   "end": 1015.48,
+   "speaker": null,
+   "text": "there could be like"
+  },
+  {
+   "start": 1015.48,
+   "end": 1016.94,
+   "speaker": null,
+   "text": "20 stocks"
+  },
+  {
+   "start": 1016.94,
+   "end": 1018.24,
+   "speaker": null,
+   "text": "trying to fill 10 spots"
+  },
+  {
+   "start": 1018.24,
+   "end": 1018.9,
+   "speaker": null,
+   "text": "and a lot of them"
+  },
+  {
+   "start": 1018.9,
+   "end": 1019.8,
+   "speaker": null,
+   "text": "are on the knife edge"
+  },
+  {
+   "start": 1019.8,
+   "end": 1022.6,
+   "speaker": null,
+   "text": "and you could be buying them"
+  },
+  {
+   "start": 1022.6,
+   "end": 1024.2,
+   "speaker": null,
+   "text": "out three months in advance"
+  },
+  {
+   "start": 1024.2,
+   "end": 1025.64,
+   "speaker": null,
+   "text": "and half the stocks"
+  },
+  {
+   "start": 1025.64,
+   "end": 1026.06,
+   "speaker": null,
+   "text": "could have"
+  },
+  {
+   "start": 1026.06,
+   "end": 1026.62,
+   "speaker": null,
+   "text": "for example"
+  },
+  {
+   "start": 1026.62,
+   "end": 1027.36,
+   "speaker": null,
+   "text": "bad earnings"
+  },
+  {
+   "start": 1027.36,
+   "end": 1028.82,
+   "speaker": null,
+   "text": "and then they will fall"
+  },
+  {
+   "start": 1028.82,
+   "end": 1030.04,
+   "speaker": null,
+   "text": "below the threshold"
+  },
+  {
+   "start": 1030.04,
+   "end": 1030.62,
+   "speaker": null,
+   "text": "and then"
+  },
+  {
+   "start": 1030.62,
+   "end": 1031.94,
+   "speaker": null,
+   "text": "they would not be added"
+  },
+  {
+   "start": 1031.94,
+   "end": 1032.44,
+   "speaker": null,
+   "text": "to the index"
+  },
+  {
+   "start": 1032.44,
+   "end": 1033.74,
+   "speaker": null,
+   "text": "and then you have to cut those"
+  },
+  {
+   "start": 1033.74,
+   "end": 1035.64,
+   "speaker": null,
+   "text": "I guess"
+  },
+  {
+   "start": 1035.64,
+   "end": 1036.78,
+   "speaker": null,
+   "text": "slightly different question"
+  },
+  {
+   "start": 1036.78,
+   "end": 1037.14,
+   "speaker": null,
+   "text": "but"
+  },
+  {
+   "start": 1037.14,
+   "end": 1044.98,
+   "speaker": null,
+   "text": "when you first started trading index rebalances and you were buying the stocks that were going"
+  },
+  {
+   "start": 1044.98,
+   "end": 1050.26,
+   "speaker": null,
+   "text": "to be added two to three days before the you know if it was if they were getting added on"
+  },
+  {
+   "start": 1050.26,
+   "end": 1056.92,
+   "speaker": null,
+   "text": "friday you would be buying them on uh you know tuesday or wednesday yeah why this might sound"
+  },
+  {
+   "start": 1056.92,
+   "end": 1062.84,
+   "speaker": null,
+   "text": "like a silly question but why did you think those stocks would be higher in two or three days time"
+  },
+  {
+   "start": 1062.84,
+   "end": 1065.42,
+   "speaker": null,
+   "text": "I did the brief back test"
+  },
+  {
+   "start": 1065.42,
+   "end": 1065.92,
+   "speaker": null,
+   "text": "and"
+  },
+  {
+   "start": 1065.92,
+   "end": 1069.5,
+   "speaker": null,
+   "text": "I looked at previous index rebalancings"
+  },
+  {
+   "start": 1069.5,
+   "end": 1070.24,
+   "speaker": null,
+   "text": "and then they would"
+  },
+  {
+   "start": 1070.24,
+   "end": 1071.86,
+   "speaker": null,
+   "text": "I would notice these"
+  },
+  {
+   "start": 1071.86,
+   "end": 1073.98,
+   "speaker": null,
+   "text": "massive Friday spikes in the auction"
+  },
+  {
+   "start": 1073.98,
+   "end": 1074.3,
+   "speaker": null,
+   "text": "like"
+  },
+  {
+   "start": 1074.3,
+   "end": 1075.64,
+   "speaker": null,
+   "text": "I remember one year"
+  },
+  {
+   "start": 1075.64,
+   "end": 1076.36,
+   "speaker": null,
+   "text": "Northern Star"
+  },
+  {
+   "start": 1076.36,
+   "end": 1078.02,
+   "speaker": null,
+   "text": "capped up 10% in the auction"
+  },
+  {
+   "start": 1078.02,
+   "end": 1079.58,
+   "speaker": null,
+   "text": "right"
+  },
+  {
+   "start": 1079.58,
+   "end": 1080.46,
+   "speaker": null,
+   "text": "and everyone's asking"
+  },
+  {
+   "start": 1080.46,
+   "end": 1081.9,
+   "speaker": null,
+   "text": "oh what the hell's going on"
+  },
+  {
+   "start": 1081.9,
+   "end": 1083.6,
+   "speaker": null,
+   "text": "this was when Northern Star"
+  },
+  {
+   "start": 1083.6,
+   "end": 1084.78,
+   "speaker": null,
+   "text": "was like a $1 stock"
+  },
+  {
+   "start": 1084.78,
+   "end": 1085.44,
+   "speaker": null,
+   "text": "and it capped down"
+  },
+  {
+   "start": 1085.44,
+   "end": 1086.14,
+   "speaker": null,
+   "text": "capped up to"
+  },
+  {
+   "start": 1086.14,
+   "end": 1088.04,
+   "speaker": null,
+   "text": "$1.12 or something"
+  },
+  {
+   "start": 1088.04,
+   "end": 1089.1,
+   "speaker": null,
+   "text": "and later on"
+  },
+  {
+   "start": 1089.1,
+   "end": 1089.48,
+   "speaker": null,
+   "text": "I found out"
+  },
+  {
+   "start": 1089.48,
+   "end": 1090.74,
+   "speaker": null,
+   "text": "oh the GDX"
+  },
+  {
+   "start": 1090.74,
+   "end": 1092.52,
+   "speaker": null,
+   "text": "gold index"
+  },
+  {
+   "start": 1092.52,
+   "end": 1099.16,
+   "speaker": null,
+   "text": "was buying northern star and after people became very confident that you know this is a two billion"
+  },
+  {
+   "start": 1099.16,
+   "end": 1103.56,
+   "speaker": null,
+   "text": "dollar fund this is a five billion dollar fund blah blah blah um there's a lot of money to be"
+  },
+  {
+   "start": 1103.56,
+   "end": 1111.52,
+   "speaker": null,
+   "text": "made front running these uh index additions and deletions all right so the adr's let's get into"
+  },
+  {
+   "start": 1111.52,
+   "end": 1119.04,
+   "speaker": null,
+   "text": "this this makes up a big part of your trading from what i understand um adr's if i'm not mistaken"
+  },
+  {
+   "start": 1119.04,
+   "end": 1122.76,
+   "speaker": null,
+   "text": "is an abbreviation for American Depository Receipts?"
+  },
+  {
+   "start": 1123.36,
+   "end": 1123.52,
+   "speaker": null,
+   "text": "Yep."
+  },
+  {
+   "start": 1124.3,
+   "end": 1129.8,
+   "speaker": null,
+   "text": "I'll use ADR interchangeably with all kinds of cross-listed CDIs,"
+  },
+  {
+   "start": 1129.86,
+   "end": 1131.1,
+   "speaker": null,
+   "text": "dual listings and whatever."
+  },
+  {
+   "start": 1131.78,
+   "end": 1135.86,
+   "speaker": null,
+   "text": "To me, they just mean if a stock trades in both Australia"
+  },
+  {
+   "start": 1135.86,
+   "end": 1137.68,
+   "speaker": null,
+   "text": "and a foreign jurisdiction."
+  },
+  {
+   "start": 1138.34,
+   "end": 1138.62,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 1139.08,
+   "end": 1143.76,
+   "speaker": null,
+   "text": "So an ADR is just, yeah, a dual-listed stock, yeah?"
+  },
+  {
+   "start": 1144.16,
+   "end": 1144.9,
+   "speaker": null,
+   "text": "Yep, exactly."
+  },
+  {
+   "start": 1145.42,
+   "end": 1147.16,
+   "speaker": null,
+   "text": "So what's the attraction here?"
+  },
+  {
+   "start": 1147.16,
+   "end": 1152.92,
+   "speaker": null,
+   "text": "you know can you just give a very brief overview for kind of how they function"
+  },
+  {
+   "start": 1152.92,
+   "end": 1161.22,
+   "speaker": null,
+   "text": "it's essentially the same stock but it trades in multiple jurisdictions think of it as trading the"
+  },
+  {
+   "start": 1161.22,
+   "end": 1168.14,
+   "speaker": null,
+   "text": "es during asian hours trading the es during european hours and then trading es during the"
+  },
+  {
+   "start": 1168.14,
+   "end": 1173.4,
+   "speaker": null,
+   "text": "us hours they will have a slightly different tinge to it except with an um just i'll take"
+  },
+  {
+   "start": 1173.4,
+   "end": 1178.82,
+   "speaker": null,
+   "text": "BHP as the premier ADR, it trades in the Australian market and Australian fund managers have a"
+  },
+  {
+   "start": 1178.82,
+   "end": 1183.54,
+   "speaker": null,
+   "text": "certain view of it. It will trade in London and the London fund managers will have a certain view"
+  },
+  {
+   "start": 1183.54,
+   "end": 1189.72,
+   "speaker": null,
+   "text": "of it and it'll trade in the US on the NYSE and the US fund managers again will have a maybe a"
+  },
+  {
+   "start": 1189.72,
+   "end": 1198.74,
+   "speaker": null,
+   "text": "slightly different view of it. So you can have these wildly different valuations prior to the"
+  },
+  {
+   "start": 1198.74,
+   "end": 1203.56,
+   "speaker": null,
+   "text": "same stock like australian fund managers could be extremely bullish and the u.s fund managers could"
+  },
+  {
+   "start": 1203.56,
+   "end": 1209.62,
+   "speaker": null,
+   "text": "be extremely bearish on it so you can have um every night u.s would get sold off and everything"
+  },
+  {
+   "start": 1209.62,
+   "end": 1218.14,
+   "speaker": null,
+   "text": "australia the share will get bought and that creates um opportunity are these adrs presuming"
+  },
+  {
+   "start": 1218.14,
+   "end": 1224.28,
+   "speaker": null,
+   "text": "that australia is kind of like the main listing is that right and then these other ones are kind"
+  },
+  {
+   "start": 1224.28,
+   "end": 1231.02,
+   "speaker": null,
+   "text": "of like secondary listings is that one way to think of it is that generally accurate it's just"
+  },
+  {
+   "start": 1231.02,
+   "end": 1235.22,
+   "speaker": null,
+   "text": "generally the case but there'll be a couple of stock like a resmed where it trades um"
+  },
+  {
+   "start": 1235.22,
+   "end": 1240.8,
+   "speaker": null,
+   "text": "it's an australian company but trades far more volume in the u.s than it does in australia"
+  },
+  {
+   "start": 1240.8,
+   "end": 1246.62,
+   "speaker": null,
+   "text": "unibow romanco is another example trades far more volume in europe than it does in australia"
+  },
+  {
+   "start": 1246.62,
+   "end": 1253.88,
+   "speaker": null,
+   "text": "do you prefer to trade stocks one way or the other uh what do you mean as in like do you"
+  },
+  {
+   "start": 1253.88,
+   "end": 1258.56,
+   "speaker": null,
+   "text": "prefer to trade stocks where they do the majority of the volume let's say uh locally here in"
+  },
+  {
+   "start": 1258.56,
+   "end": 1267.5,
+   "speaker": null,
+   "text": "australia well i kind of have to trade on both sides but um uh i would try to um i would i would"
+  },
+  {
+   "start": 1267.5,
+   "end": 1272.86,
+   "speaker": null,
+   "text": "generally try to trade the side with less volume first because that's a harder side to do more"
+  },
+  {
+   "start": 1272.86,
+   "end": 1280.74,
+   "speaker": null,
+   "text": "volume is just taking a step back um one interesting quirk of these of adrs is um they're not it's"
+  },
+  {
+   "start": 1280.74,
+   "end": 1286.34,
+   "speaker": null,
+   "text": "never a live up like australia is never open at the same time as the u.s excluding post-market"
+  },
+  {
+   "start": 1286.34,
+   "end": 1291.58,
+   "speaker": null,
+   "text": "you know australia is never open at the same time as europe so you can't directly you know"
+  },
+  {
+   "start": 1291.58,
+   "end": 1298.14,
+   "speaker": null,
+   "text": "buy australia and sell europe to up a free profit you have to take timing risk like you could buy"
+  },
+  {
+   "start": 1298.14,
+   "end": 1302.78,
+   "speaker": null,
+   "text": "australia and then during the european hours something happens and the stock is significantly"
+  },
+  {
+   "start": 1302.78,
+   "end": 1308.9,
+   "speaker": null,
+   "text": "higher or significantly lower and you kind of had to make a judgment call on whether it's well"
+  },
+  {
+   "start": 1308.9,
+   "end": 1315.22,
+   "speaker": null,
+   "text": "it's still cheap versus australia or it's still expensive versus australia okay i guess uh just"
+  },
+  {
+   "start": 1315.22,
+   "end": 1321.78,
+   "speaker": null,
+   "text": "to my previous question what i was sort of trying to get at is you know when you gave that example"
+  },
+  {
+   "start": 1321.78,
+   "end": 1329.3,
+   "speaker": null,
+   "text": "of um you know australian fund managers might have a certain view on bhp and then uh you know"
+  },
+  {
+   "start": 1329.3,
+   "end": 1336.46,
+   "speaker": null,
+   "text": "fund managers in the u.s might have a certain view on bhp over there um like is there if the"
+  },
+  {
+   "start": 1336.46,
+   "end": 1342.96,
+   "speaker": null,
+   "text": "primary listings in australia where it does the most volume here locally you kind of presume that"
+  },
+  {
+   "start": 1342.96,
+   "end": 1351.14,
+   "speaker": null,
+   "text": "that's maybe the more efficiently or correctly priced yeah yeah as you said the more um correct"
+  },
+  {
+   "start": 1351.14,
+   "end": 1359.8,
+   "speaker": null,
+   "text": "price so if australia is up 10 versus the u.s i might not try to fade it because um the the u.s"
+  },
+  {
+   "start": 1359.8,
+   "end": 1365.6,
+   "speaker": null,
+   "text": "would be like well australia is up 10 we'll just follow along but um if the u.s is up 10"
+  },
+  {
+   "start": 1365.6,
+   "end": 1372.88,
+   "speaker": null,
+   "text": "on low volume versus australia um there is a and especially australia does more volume um"
+  },
+  {
+   "start": 1372.88,
+   "end": 1376.08,
+   "speaker": null,
+   "text": "the australian farm management going look those yanks have no idea what they're talking about"
+  },
+  {
+   "start": 1376.08,
+   "end": 1381.66,
+   "speaker": null,
+   "text": "this is an australian stock i know exactly how it should behave and you know i'll only trade up"
+  },
+  {
+   "start": 1381.66,
+   "end": 1389.06,
+   "speaker": null,
+   "text": "five percent or something so you can have this massive discrepancies um in pricing right so"
+  },
+  {
+   "start": 1389.06,
+   "end": 1395.9,
+   "speaker": null,
+   "text": "let's let's talk about this because like you just said it's not really i know some people kind of"
+  },
+  {
+   "start": 1395.9,
+   "end": 1402.4,
+   "speaker": null,
+   "text": "refer to it as an arbitrage kind of play but like you said there's definitely the timing risk is a"
+  },
+  {
+   "start": 1402.4,
+   "end": 1411.52,
+   "speaker": null,
+   "text": "factor so it's not really a a true arbitrage right yeah it's um often it's uh it's a very mixed"
+  },
+  {
+   "start": 1411.52,
+   "end": 1418.96,
+   "speaker": null,
+   "text": "scenario like um okay again i'll take bhp as an example right so overnight um the general"
+  },
+  {
+   "start": 1418.96,
+   "end": 1425.78,
+   "speaker": null,
+   "text": "trade is up if bhp is a discount i'll buy it if it's at a premium i'll sell it then i have to"
+  },
+  {
+   "start": 1425.78,
+   "end": 1432.32,
+   "speaker": null,
+   "text": "consider okay is the s&p up 200 points if the s&p is up 200 points and bhp is only at a one"
+  },
+  {
+   "start": 1432.32,
+   "end": 1438.44,
+   "speaker": null,
+   "text": "premium to australia i'll most likely be buying it and then have to look at okay what else drives"
+  },
+  {
+   "start": 1438.44,
+   "end": 1444.26,
+   "speaker": null,
+   "text": "BHP it's a copper price up a lot as well generally copper is positively correlated with the S&P"
+  },
+  {
+   "start": 1444.26,
+   "end": 1454.5,
+   "speaker": null,
+   "text": "so I tend to be you know the usual scenario is that S&P is up copper is up iron ore is up and"
+  },
+  {
+   "start": 1454.5,
+   "end": 1458.94,
+   "speaker": null,
+   "text": "I'll be trying to buy BHP at a you know one percent premium to Australia because tomorrow"
+  },
+  {
+   "start": 1458.94,
+   "end": 1466.54,
+   "speaker": null,
+   "text": "I think BHP will be up at least three percent okay yeah so I guess that's kind of the nuance"
+  },
+  {
+   "start": 1466.54,
+   "end": 1472.22,
+   "speaker": null,
+   "text": "in the trade right yeah exactly it gets more complicated if um it has a lot of different"
+  },
+  {
+   "start": 1472.22,
+   "end": 1481.22,
+   "speaker": null,
+   "text": "leads like uh the S&P is up but the miners are down and copper is down but R&O is up but Rio"
+  },
+  {
+   "start": 1481.22,
+   "end": 1485.76,
+   "speaker": null,
+   "text": "Tinto is down in London as well so then you get all these mixed signals about where you think"
+  },
+  {
+   "start": 1485.76,
+   "end": 1492.78,
+   "speaker": null,
+   "text": "BHP should be trading and that's when you kind of widen your I guess your valuation band of where"
+  },
+  {
+   "start": 1492.78,
+   "end": 1497.26,
+   "speaker": null,
+   "text": "you think bhp should be rather than saying i'm you know bhp should be up one percent tomorrow"
+  },
+  {
+   "start": 1497.26,
+   "end": 1505.8,
+   "speaker": null,
+   "text": "i'll say bhp should be up zero to two percent tomorrow so i won't buy it if it's flat but i'll"
+  },
+  {
+   "start": 1505.8,
+   "end": 1512.65,
+   "speaker": null,
+   "text": "buy at you know maybe a one or maybe even two percent discount to australia this episode is"
+  },
+  {
+   "start": 1512.65,
+   "end": 1517.07,
+   "speaker": null,
+   "text": "brought to you by google chrome you think you know a browser but gemini and chrome that's new"
+  },
+  {
+   "start": 1517.07,
+   "end": 1521.45,
+   "speaker": null,
+   "text": "it can help you with practically anything on the web like restoring a vintage motorcycle from a"
+  },
+  {
+   "start": 1521.45,
+   "end": 1526.03,
+   "speaker": null,
+   "text": "50-page restoration block or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 1526.47,
+   "end": 1531.25,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it. Ready to make anything online make sense? There's no place like"
+  },
+  {
+   "start": 1531.25,
+   "end": 1535.13,
+   "speaker": null,
+   "text": "Chrome. Check responses set up required compatibility and availability varies 18+."
+  },
+  {
+   "start": 1535.13,
+   "end": 1541.29,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed. You're ready to level up your business,"
+  },
+  {
+   "start": 1541.29,
+   "end": 1546.95,
+   "speaker": null,
+   "text": "but the pressure to find the right person to make that happen is intense. Indeed-sponsored jobs can"
+  },
+  {
+   "start": 1546.95,
+   "end": 1552.37,
+   "speaker": null,
+   "text": "help carry the load. It boosts your job post to help it reach quality talent fast. Cut through"
+  },
+  {
+   "start": 1552.37,
+   "end": 1558.73,
+   "speaker": null,
+   "text": "the chaos with Indeed Sponsored Jobs. Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 1558.73,
+   "end": 1564.09,
+   "speaker": null,
+   "text": "Terms and conditions apply. Hiring now? Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 1564.65,
+   "end": 1574.61,
+   "speaker": null,
+   "text": "How much discretion is going into this versus how much of these decisions are systematic?"
+  },
+  {
+   "start": 1575.55,
+   "end": 1582.59,
+   "speaker": null,
+   "text": "I've been trying to automate this for many years now because I'm only trading this at night."
+  },
+  {
+   "start": 1582.59,
+   "end": 1587.25,
+   "speaker": null,
+   "text": "and I would like to click a button"
+  },
+  {
+   "start": 1587.25,
+   "end": 1588.09,
+   "speaker": null,
+   "text": "and then go to sleep"
+  },
+  {
+   "start": 1588.09,
+   "end": 1590.07,
+   "speaker": null,
+   "text": "but often that's quite impossible."
+  },
+  {
+   "start": 1591.25,
+   "end": 1592.67,
+   "speaker": null,
+   "text": "I like to think there's quite a,"
+  },
+  {
+   "start": 1592.79,
+   "end": 1593.99,
+   "speaker": null,
+   "text": "like I have various spreadsheets"
+  },
+  {
+   "start": 1593.99,
+   "end": 1595.05,
+   "speaker": null,
+   "text": "to take advantage of this"
+  },
+  {
+   "start": 1595.05,
+   "end": 1597.03,
+   "speaker": null,
+   "text": "but often I'm looking at charts of the S&P,"
+  },
+  {
+   "start": 1597.49,
+   "end": 1598.77,
+   "speaker": null,
+   "text": "I'm looking at how Valley is going,"
+  },
+  {
+   "start": 1598.91,
+   "end": 1600.01,
+   "speaker": null,
+   "text": "I'm looking at the Aussie dollar,"
+  },
+  {
+   "start": 1600.77,
+   "end": 1602.07,
+   "speaker": null,
+   "text": "I'm looking at how Rio is going,"
+  },
+  {
+   "start": 1602.21,
+   "end": 1605.63,
+   "speaker": null,
+   "text": "I'm looking at how the US minus ETF is going,"
+  },
+  {
+   "start": 1606.43,
+   "end": 1608.09,
+   "speaker": null,
+   "text": "I'm looking at how South32 is performing."
+  },
+  {
+   "start": 1608.85,
+   "end": 1610.59,
+   "speaker": null,
+   "text": "There are factors I can code into it"
+  },
+  {
+   "start": 1610.59,
+   "end": 1612.57,
+   "speaker": null,
+   "text": "but there's always a discretionary element"
+  },
+  {
+   "start": 1612.57,
+   "end": 1621.15,
+   "speaker": null,
+   "text": "which makes it a bit tricky uh i'd say 50 discretionary 50 systematic now the part you"
+  },
+  {
+   "start": 1621.15,
+   "end": 1626.53,
+   "speaker": null,
+   "text": "haven't really addressed here is um you know should you you know if you just want to stick"
+  },
+  {
+   "start": 1626.53,
+   "end": 1634.61,
+   "speaker": null,
+   "text": "with this example of bhp here um let's say you buy bhp um in the us overnight or overnight for"
+  },
+  {
+   "start": 1634.61,
+   "end": 1642.43,
+   "speaker": null,
+   "text": "us in australia what's the exit plan yep that's also another tricky bit um often i found"
+  },
+  {
+   "start": 1642.43,
+   "end": 1650.37,
+   "speaker": null,
+   "text": "it's best if i just try to sell it asap the next day sell it in australia yeah sell in australia"
+  },
+  {
+   "start": 1650.37,
+   "end": 1656.69,
+   "speaker": null,
+   "text": "as soon as possible a lot of people were gonna sort of not know how you're able to do that can"
+  },
+  {
+   "start": 1656.69,
+   "end": 1664.45,
+   "speaker": null,
+   "text": "you just explain that part of it several ways i can do it if i'm buying the the u.s stock if i'm"
+  },
+  {
+   "start": 1664.45,
+   "end": 1672.03,
+   "speaker": null,
+   "text": "buying bhp in u.s um i can a convert the stock to australia via my broker so i'll buy bhp us and"
+  },
+  {
+   "start": 1672.03,
+   "end": 1677.91,
+   "speaker": null,
+   "text": "they'll deliver me BHP Australia and they'll take out Forex for me or I can do it manually myself"
+  },
+  {
+   "start": 1677.91,
+   "end": 1686.07,
+   "speaker": null,
+   "text": "which means in the end I end up long say 10,000 BHP US and short 10,000 BHP Australia and sooner"
+  },
+  {
+   "start": 1686.07,
+   "end": 1693.67,
+   "speaker": null,
+   "text": "later I have to collapse that or take the opposing trade. Which approach is most common like how do"
+  },
+  {
+   "start": 1693.67,
+   "end": 1698.21,
+   "speaker": null,
+   "text": "you decide when you're going to you know if you're long US you're going to short Australia on the"
+  },
+  {
+   "start": 1698.21,
+   "end": 1706.09,
+   "speaker": null,
+   "text": "open or whether you're going to convert the shares um through your broker um generally i try to do"
+  },
+  {
+   "start": 1706.09,
+   "end": 1712.15,
+   "speaker": null,
+   "text": "most of the dma um because if i pay because brokerage for these things because it's a"
+  },
+  {
+   "start": 1712.15,
+   "end": 1720.17,
+   "speaker": null,
+   "text": "a fairly special transaction um brokerage is quite expensive and the edge is um the edge"
+  },
+  {
+   "start": 1720.17,
+   "end": 1725.45,
+   "speaker": null,
+   "text": "obviously gets eaten up if i'm paying um full commission on these trades every single time"
+  },
+  {
+   "start": 1725.45,
+   "end": 1728.03,
+   "speaker": null,
+   "text": "there's also conversion fees on top of the brokerage"
+  },
+  {
+   "start": 1728.03,
+   "end": 1729.81,
+   "speaker": null,
+   "text": "so often"
+  },
+  {
+   "start": 1729.81,
+   "end": 1731.91,
+   "speaker": null,
+   "text": "what I'll do is I'll look at my"
+  },
+  {
+   "start": 1731.91,
+   "end": 1733.89,
+   "speaker": null,
+   "text": "current positions, for example"
+  },
+  {
+   "start": 1733.89,
+   "end": 1735.83,
+   "speaker": null,
+   "text": "currently I'm short, let's say"
+  },
+  {
+   "start": 1735.83,
+   "end": 1737.33,
+   "speaker": null,
+   "text": "I'm short 100,000 BHP"
+  },
+  {
+   "start": 1737.33,
+   "end": 1739.91,
+   "speaker": null,
+   "text": "US and I'm long 100,000"
+  },
+  {
+   "start": 1739.91,
+   "end": 1740.99,
+   "speaker": null,
+   "text": "BHP in Australia"
+  },
+  {
+   "start": 1740.99,
+   "end": 1743.11,
+   "speaker": null,
+   "text": "if my trade"
+  },
+  {
+   "start": 1743.11,
+   "end": 1745.81,
+   "speaker": null,
+   "text": "is to increase"
+  },
+  {
+   "start": 1745.81,
+   "end": 1747.59,
+   "speaker": null,
+   "text": "that position on both sides, I might say well look"
+  },
+  {
+   "start": 1747.59,
+   "end": 1749.53,
+   "speaker": null,
+   "text": "I don't really want to increase both sides anymore"
+  },
+  {
+   "start": 1749.53,
+   "end": 1751.11,
+   "speaker": null,
+   "text": "I'll do it through a broker"
+  },
+  {
+   "start": 1751.11,
+   "end": 1753.67,
+   "speaker": null,
+   "text": "but if my position would decrease"
+  },
+  {
+   "start": 1753.67,
+   "end": 1759.97,
+   "speaker": null,
+   "text": "both sides it's like okay cool i'll do that um i'll do those dma so then i'll kind of naturally"
+  },
+  {
+   "start": 1759.97,
+   "end": 1768.23,
+   "speaker": null,
+   "text": "um wind down that position okay and dma is i'll just be hitting the market directly okay"
+  },
+  {
+   "start": 1768.23,
+   "end": 1777.31,
+   "speaker": null,
+   "text": "um now i think there might be a concrete example you can share um for a pls trade that you did"
+  },
+  {
+   "start": 1777.31,
+   "end": 1787.87,
+   "speaker": null,
+   "text": "yes so that was one um on the 24th of february right during the uh ukraine fears and um the"
+  },
+  {
+   "start": 1787.87,
+   "end": 1794.93,
+   "speaker": null,
+   "text": "ukraine russia uh invasion fears um i don't specifically remember which geopolitical headline"
+  },
+  {
+   "start": 1794.93,
+   "end": 1800.65,
+   "speaker": null,
+   "text": "caused it but australia got sold off very hard and the es that was down like 60 points"
+  },
+  {
+   "start": 1801.39,
+   "end": 1805.45,
+   "speaker": null,
+   "text": "POS is not really an idea,"
+  },
+  {
+   "start": 1805.59,
+   "end": 1809.23,
+   "speaker": null,
+   "text": "but it does trade in Germany on the Frankfurt Exchange"
+  },
+  {
+   "start": 1809.23,
+   "end": 1810.31,
+   "speaker": null,
+   "text": "and on Tradegate."
+  },
+  {
+   "start": 1810.73,
+   "end": 1813.21,
+   "speaker": null,
+   "text": "It's obviously much, much more liquid in Australia,"
+  },
+  {
+   "start": 1813.75,
+   "end": 1816.33,
+   "speaker": null,
+   "text": "but you have a bunch of European investors"
+  },
+  {
+   "start": 1816.33,
+   "end": 1818.11,
+   "speaker": null,
+   "text": "who love the lithium game,"
+  },
+  {
+   "start": 1818.43,
+   "end": 1819.55,
+   "speaker": null,
+   "text": "and they invest in this thing."
+  },
+  {
+   "start": 1820.37,
+   "end": 1823.63,
+   "speaker": null,
+   "text": "So, you know, when Australia was down,"
+  },
+  {
+   "start": 1823.63,
+   "end": 1827.07,
+   "speaker": null,
+   "text": "I think 5% or so, had a pretty bad day."
+  },
+  {
+   "start": 1827.19,
+   "end": 1828.45,
+   "speaker": null,
+   "text": "All the lithiums got smashed,"
+  },
+  {
+   "start": 1828.45,
+   "end": 1830.99,
+   "speaker": null,
+   "text": "and all the risk-on names got smashed."
+  },
+  {
+   "start": 1831.09,
+   "end": 1833.91,
+   "speaker": null,
+   "text": "But when Europe opened, there was like a full-blown panic."
+  },
+  {
+   "start": 1834.67,
+   "end": 1836.41,
+   "speaker": null,
+   "text": "Okay, so let me just interrupt you there."
+  },
+  {
+   "start": 1837.07,
+   "end": 1840.13,
+   "speaker": null,
+   "text": "PLS was down 5% in Australia for the day?"
+  },
+  {
+   "start": 1840.17,
+   "end": 1840.31,
+   "speaker": null,
+   "text": "Yep."
+  },
+  {
+   "start": 1840.51,
+   "end": 1841.31,
+   "speaker": null,
+   "text": "Okay, yep."
+  },
+  {
+   "start": 1841.99,
+   "end": 1845.83,
+   "speaker": null,
+   "text": "So the European indices opened down about 5% as well"
+  },
+  {
+   "start": 1845.83,
+   "end": 1852.71,
+   "speaker": null,
+   "text": "and PLS and a couple of the other European ADRs of Australia,"
+  },
+  {
+   "start": 1853.13,
+   "end": 1855.31,
+   "speaker": null,
+   "text": "they opened down nearly 10%."
+  },
+  {
+   "start": 1855.73,
+   "end": 1858.59,
+   "speaker": null,
+   "text": "So they will add an additional 5% discount to Australia."
+  },
+  {
+   "start": 1859.73,
+   "end": 1864.53,
+   "speaker": null,
+   "text": "So with something like POS, it's a very volatile stock."
+  },
+  {
+   "start": 1865.09,
+   "end": 1868.69,
+   "speaker": null,
+   "text": "So like a 5% move can be considered not too uncommon."
+  },
+  {
+   "start": 1869.49,
+   "end": 1873.19,
+   "speaker": null,
+   "text": "So then it comes to a decision like, okay, what's the S&P doing?"
+  },
+  {
+   "start": 1873.29,
+   "end": 1874.77,
+   "speaker": null,
+   "text": "Is the SPI up the rest of the close?"
+  },
+  {
+   "start": 1875.39,
+   "end": 1876.67,
+   "speaker": null,
+   "text": "What's BHP doing?"
+  },
+  {
+   "start": 1878.41,
+   "end": 1882.21,
+   "speaker": null,
+   "text": "At that time, the market looked like it was kind of bouncing."
+  },
+  {
+   "start": 1882.51,
+   "end": 1884.87,
+   "speaker": null,
+   "text": "SPI was up a little bit from where Australia closed."
+  },
+  {
+   "start": 1885.31,
+   "end": 1890.31,
+   "speaker": null,
+   "text": "And POS being a 5% discount was, yeah, it just felt incredibly cheap."
+  },
+  {
+   "start": 1891.65,
+   "end": 1892.17,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 1892.53,
+   "end": 1898.21,
+   "speaker": null,
+   "text": "So how much was it down then in, where does it trade?"
+  },
+  {
+   "start": 1898.35,
+   "end": 1898.69,
+   "speaker": null,
+   "text": "Germany."
+  },
+  {
+   "start": 1899.31,
+   "end": 1900.61,
+   "speaker": null,
+   "text": "Yeah, this one's trading in Germany."
+  },
+  {
+   "start": 1900.81,
+   "end": 1903.41,
+   "speaker": null,
+   "text": "So how much was it down like in Germany on the day?"
+  },
+  {
+   "start": 1903.89,
+   "end": 1904.69,
+   "speaker": null,
+   "text": "Down 10%."
+  },
+  {
+   "start": 1904.69,
+   "end": 1905.83,
+   "speaker": null,
+   "text": "10%, okay."
+  },
+  {
+   "start": 1906.75,
+   "end": 1909.47,
+   "speaker": null,
+   "text": "So which was at a 5% discount to Australia."
+  },
+  {
+   "start": 1909.95,
+   "end": 1910.23,
+   "speaker": null,
+   "text": "Gotcha."
+  },
+  {
+   "start": 1910.93,
+   "end": 1911.31,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 1911.31,
+   "end": 1914.09,
+   "speaker": null,
+   "text": "and as the ES started rally"
+  },
+  {
+   "start": 1914.09,
+   "end": 1915.51,
+   "speaker": null,
+   "text": "and Europe kind of rallied"
+  },
+  {
+   "start": 1915.51,
+   "end": 1917.75,
+   "speaker": null,
+   "text": "there was a seller in POS"
+  },
+  {
+   "start": 1917.75,
+   "end": 1921.81,
+   "speaker": null,
+   "text": "and generally"
+  },
+  {
+   "start": 1921.81,
+   "end": 1926.13,
+   "speaker": null,
+   "text": "POS doesn't do a lot of volume in Germany"
+  },
+  {
+   "start": 1926.13,
+   "end": 1928.15,
+   "speaker": null,
+   "text": "so when a lot of volume comes in"
+  },
+  {
+   "start": 1928.15,
+   "end": 1930.15,
+   "speaker": null,
+   "text": "I have to check and make sure"
+  },
+  {
+   "start": 1930.15,
+   "end": 1931.97,
+   "speaker": null,
+   "text": "there's no negative news"
+  },
+  {
+   "start": 1931.97,
+   "end": 1934.27,
+   "speaker": null,
+   "text": "and someone's trying to take advantage of"
+  },
+  {
+   "start": 1934.27,
+   "end": 1936.77,
+   "speaker": null,
+   "text": "yeah someone's trying to take advantage of it"
+  },
+  {
+   "start": 1936.77,
+   "end": 1937.81,
+   "speaker": null,
+   "text": "and try to offload it"
+  },
+  {
+   "start": 1937.81,
+   "end": 1939.83,
+   "speaker": null,
+   "text": "checked around everywhere"
+  },
+  {
+   "start": 1939.83,
+   "end": 1940.95,
+   "speaker": null,
+   "text": "made sure there was no news"
+  },
+  {
+   "start": 1940.95,
+   "end": 1943.23,
+   "speaker": null,
+   "text": "and I was happy to buy POS as a discount"
+  },
+  {
+   "start": 1943.23,
+   "end": 1945.99,
+   "speaker": null,
+   "text": "when the SPY, I think at the time, was up 1%."
+  },
+  {
+   "start": 1945.99,
+   "end": 1949.37,
+   "speaker": null,
+   "text": "And this continued on for a while."
+  },
+  {
+   "start": 1949.47,
+   "end": 1952.65,
+   "speaker": null,
+   "text": "So I was buying everything the seller had to sell."
+  },
+  {
+   "start": 1953.37,
+   "end": 1955.31,
+   "speaker": null,
+   "text": "And by the time the US had opened,"
+  },
+  {
+   "start": 1955.97,
+   "end": 1957.69,
+   "speaker": null,
+   "text": "I think the market was up nearly 2%"
+  },
+  {
+   "start": 1957.69,
+   "end": 1960.17,
+   "speaker": null,
+   "text": "and the seller in POS got more aggressive."
+  },
+  {
+   "start": 1961.17,
+   "end": 1963.19,
+   "speaker": null,
+   "text": "At this point, I had to take a step back and think,"
+  },
+  {
+   "start": 1963.29,
+   "end": 1965.23,
+   "speaker": null,
+   "text": "okay, I have to double-check the news."
+  },
+  {
+   "start": 1965.51,
+   "end": 1966.49,
+   "speaker": null,
+   "text": "Has there been a coup?"
+  },
+  {
+   "start": 1966.97,
+   "end": 1969.23,
+   "speaker": null,
+   "text": "Is there something new I'm not sure about?"
+  },
+  {
+   "start": 1969.23,
+   "end": 1971.71,
+   "speaker": null,
+   "text": "has China said something new about"
+  },
+  {
+   "start": 1971.71,
+   "end": 1973.93,
+   "speaker": null,
+   "text": "lithium or whatever, had one of their partners blown up"
+  },
+  {
+   "start": 1973.93,
+   "end": 1975.83,
+   "speaker": null,
+   "text": "checked everywhere, checked Bloomberg"
+  },
+  {
+   "start": 1975.83,
+   "end": 1977.55,
+   "speaker": null,
+   "text": "Reuters, Twitter, all the"
+  },
+  {
+   "start": 1977.55,
+   "end": 1979.87,
+   "speaker": null,
+   "text": "social media sites, no news"
+  },
+  {
+   "start": 1979.87,
+   "end": 1981.87,
+   "speaker": null,
+   "text": "and meanwhile the ES was still"
+  },
+  {
+   "start": 1981.87,
+   "end": 1983.67,
+   "speaker": null,
+   "text": "rallying and the seller was still kind of walking"
+  },
+  {
+   "start": 1983.67,
+   "end": 1985.69,
+   "speaker": null,
+   "text": "the stock down, that's"
+  },
+  {
+   "start": 1985.69,
+   "end": 1987.29,
+   "speaker": null,
+   "text": "kind of like when you had to make a discretion"
+  },
+  {
+   "start": 1987.29,
+   "end": 1988.49,
+   "speaker": null,
+   "text": "judgment call that"
+  },
+  {
+   "start": 1988.49,
+   "end": 1991.71,
+   "speaker": null,
+   "text": "the seller just wanted to get out of the"
+  },
+  {
+   "start": 1991.71,
+   "end": 1993.61,
+   "speaker": null,
+   "text": "sector, had a bunch of stock in"
+  },
+  {
+   "start": 1993.61,
+   "end": 1995.99,
+   "speaker": null,
+   "text": "the illiquid exchange"
+  },
+  {
+   "start": 1995.99,
+   "end": 1997.73,
+   "speaker": null,
+   "text": "Germany and he probably"
+  },
+  {
+   "start": 1997.73,
+   "end": 2001.51,
+   "speaker": null,
+   "text": "wasn't able to sell in Australia so he just wanted the whole thing gone and I was happy to"
+  },
+  {
+   "start": 2001.51,
+   "end": 2009.15,
+   "speaker": null,
+   "text": "yeah and I was happy to take everything he had to sell. Okay so when you talk about just a couple"
+  },
+  {
+   "start": 2009.15,
+   "end": 2015.65,
+   "speaker": null,
+   "text": "things when you talk about the seller you make it sound like it's just one person and I know"
+  },
+  {
+   "start": 2015.65,
+   "end": 2022.99,
+   "speaker": null,
+   "text": "that's what you're getting at as well how were you able to identify that? I keep a spreadsheet"
+  },
+  {
+   "start": 2022.99,
+   "end": 2025.81,
+   "speaker": null,
+   "text": "of our role of premium and discounts."
+  },
+  {
+   "start": 2026.41,
+   "end": 2029.55,
+   "speaker": null,
+   "text": "Usually, if it's just a couple of retail trading volumes"
+  },
+  {
+   "start": 2029.55,
+   "end": 2031.99,
+   "speaker": null,
+   "text": "very low, the premiums and discounts"
+  },
+  {
+   "start": 2031.99,
+   "end": 2033.95,
+   "speaker": null,
+   "text": "can get absorbed by market makers."
+  },
+  {
+   "start": 2034.61,
+   "end": 2036.75,
+   "speaker": null,
+   "text": "But if there's a larger volume going through"
+  },
+  {
+   "start": 2036.75,
+   "end": 2040.77,
+   "speaker": null,
+   "text": "or if the premium discount to the Aussie price"
+  },
+  {
+   "start": 2040.77,
+   "end": 2042.53,
+   "speaker": null,
+   "text": "is very big, I'll have a closer look."
+  },
+  {
+   "start": 2043.71,
+   "end": 2045.91,
+   "speaker": null,
+   "text": "And again, I'll also look at liquidity"
+  },
+  {
+   "start": 2045.91,
+   "end": 2047.95,
+   "speaker": null,
+   "text": "on the different lines."
+  },
+  {
+   "start": 2048.45,
+   "end": 2049.97,
+   "speaker": null,
+   "text": "Like Germany does maybe, you know,"
+  },
+  {
+   "start": 2049.97,
+   "end": 2057.77,
+   "speaker": null,
+   "text": "usually 0.1 percent of australian volume so if germany starts approaching one percent australian"
+  },
+  {
+   "start": 2057.77,
+   "end": 2061.59,
+   "speaker": null,
+   "text": "volume then it's like okay this is you know a side to pay attention something's happening here"
+  },
+  {
+   "start": 2061.59,
+   "end": 2069.15,
+   "speaker": null,
+   "text": "either someone knows something in stumping stock or something else so what did pls close down"
+  },
+  {
+   "start": 2069.15,
+   "end": 2077.21,
+   "speaker": null,
+   "text": "on the day in germany like what percent um it got down as much as 15 but in the end um"
+  },
+  {
+   "start": 2077.21,
+   "end": 2083.91,
+   "speaker": null,
+   "text": "in the end because i was buying i was buying as much as i could get my hands on um in the end"
+  },
+  {
+   "start": 2083.91,
+   "end": 2089.71,
+   "speaker": null,
+   "text": "it closed down 10 which was a five percent discount to australia okay so what i mean is"
+  },
+  {
+   "start": 2089.71,
+   "end": 2096.01,
+   "speaker": null,
+   "text": "there any reason why you were so confident that you know you weren't going to come in the next"
+  },
+  {
+   "start": 2096.01,
+   "end": 2105.07,
+   "speaker": null,
+   "text": "morning and you know australian traders investors see pls is down 10 in germany overnight"
+  },
+  {
+   "start": 2105.07,
+   "end": 2113.59,
+   "speaker": null,
+   "text": "um and then it starts getting marked down on the open uh in australia yeah there's there's always"
+  },
+  {
+   "start": 2113.59,
+   "end": 2122.55,
+   "speaker": null,
+   "text": "that fear but that's when um again that's when um uh volume comes in like pls does um about 30"
+  },
+  {
+   "start": 2122.55,
+   "end": 2129.77,
+   "speaker": null,
+   "text": "million shares a day in australia right and then um so uh and in the in europe that night it did"
+  },
+  {
+   "start": 2129.77,
+   "end": 2136.79,
+   "speaker": null,
+   "text": "about a million shares a bit less actually so the australian and so i was able to buy a bunch of"
+  },
+  {
+   "start": 2136.79,
+   "end": 2141.33,
+   "speaker": null,
+   "text": "pos and sell them and i felt confident i could sell a million shares and also in australia"
+  },
+  {
+   "start": 2141.33,
+   "end": 2147.85,
+   "speaker": null,
+   "text": "without disturbing you know without pushing the prices down too much and because pos generally"
+  },
+  {
+   "start": 2147.85,
+   "end": 2153.37,
+   "speaker": null,
+   "text": "does maybe about 50 000 to 100 000 shares in germany australian investors do not care what's"
+  },
+  {
+   "start": 2153.37,
+   "end": 2159.19,
+   "speaker": null,
+   "text": "happened overnight in Germany got you okay because the relationship is so um it's generally"
+  },
+  {
+   "start": 2159.19,
+   "end": 2163.65,
+   "speaker": null,
+   "text": "incredibly one way Australia does something Germany follows Australia does something and"
+  },
+  {
+   "start": 2163.65,
+   "end": 2168.61,
+   "speaker": null,
+   "text": "then Germany follows to the T only when do you have these um deviations that I really kind of"
+  },
+  {
+   "start": 2168.61,
+   "end": 2175.13,
+   "speaker": null,
+   "text": "step in how did you uh flatten that trade did you convert those shares yeah I had to convert those"
+  },
+  {
+   "start": 2175.13,
+   "end": 2179.47,
+   "speaker": null,
+   "text": "shares because at the time I didn't know you know whether it was special dividend coming or something"
+  },
+  {
+   "start": 2179.47,
+   "end": 2186.25,
+   "speaker": null,
+   "text": "which we felt was just safer to convert okay so when you convert the shares you"
+  },
+  {
+   "start": 2186.25,
+   "end": 2191.79,
+   "speaker": null,
+   "text": "what you're effectively long a million shares or so of pls"
+  },
+  {
+   "start": 2191.79,
+   "end": 2200.27,
+   "speaker": null,
+   "text": "from the australian what equivalent like how are those shares priced it would be the german price"
+  },
+  {
+   "start": 2200.27,
+   "end": 2208.45,
+   "speaker": null,
+   "text": "multiplied by the um the forex rate so in the case of um so in that case i think was a bit"
+  },
+  {
+   "start": 2208.45,
+   "end": 2215.21,
+   "speaker": null,
+   "text": "under $2.50 and you'll print pre-market as a LTXT on the ASX."
+  },
+  {
+   "start": 2215.97,
+   "end": 2216.33,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 2216.83,
+   "end": 2220.03,
+   "speaker": null,
+   "text": "So do you recall the numbers like basically, you know,"
+  },
+  {
+   "start": 2220.03,
+   "end": 2224.49,
+   "speaker": null,
+   "text": "your average buy price and then kind of the price you were able to flip those"
+  },
+  {
+   "start": 2224.49,
+   "end": 2226.51,
+   "speaker": null,
+   "text": "on the ASX the next day?"
+  },
+  {
+   "start": 2227.37,
+   "end": 2227.93,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 2228.09,
+   "end": 2233.97,
+   "speaker": null,
+   "text": "So I bought 670,000 shares or so in Germany at a touch under $2.50"
+  },
+  {
+   "start": 2233.97,
+   "end": 2241.59,
+   "speaker": null,
+   "text": "and then i flipped them out um the next day at about two i think about 275 was my average price"
+  },
+  {
+   "start": 2241.59,
+   "end": 2250.05,
+   "speaker": null,
+   "text": "in the end jesus okay yeah okay very nice yeah that's a that's a really great example i love that"
+  },
+  {
+   "start": 2250.05,
+   "end": 2256.57,
+   "speaker": null,
+   "text": "that you could share that yeah it's uh it's nice when it works and um historically i'm"
+  },
+  {
+   "start": 2256.57,
+   "end": 2263.73,
+   "speaker": null,
+   "text": "very afraid of getting good volume done i think in my first and second year of trading adr's"
+  },
+  {
+   "start": 2263.73,
+   "end": 2266.41,
+   "speaker": null,
+   "text": "I was on the wrong side of a combined total"
+  },
+  {
+   "start": 2266.41,
+   "end": 2268.11,
+   "speaker": null,
+   "text": "I think of about 10 takeovers"
+  },
+  {
+   "start": 2268.11,
+   "end": 2269.17,
+   "speaker": null,
+   "text": "at capital raisings"
+  },
+  {
+   "start": 2269.17,
+   "end": 2272.07,
+   "speaker": null,
+   "text": "like every single time"
+  },
+  {
+   "start": 2272.07,
+   "end": 2272.93,
+   "speaker": null,
+   "text": "I'll be like"
+  },
+  {
+   "start": 2272.93,
+   "end": 2274.55,
+   "speaker": null,
+   "text": "oh cool there's a lot of volume"
+  },
+  {
+   "start": 2274.55,
+   "end": 2275.83,
+   "speaker": null,
+   "text": "oh cool this stock's very cheap"
+  },
+  {
+   "start": 2275.83,
+   "end": 2276.63,
+   "speaker": null,
+   "text": "next day it's like"
+  },
+  {
+   "start": 2276.63,
+   "end": 2277.91,
+   "speaker": null,
+   "text": "aha capital raising"
+  },
+  {
+   "start": 2277.91,
+   "end": 2279.49,
+   "speaker": null,
+   "text": "I remember"
+  },
+  {
+   "start": 2279.49,
+   "end": 2282.25,
+   "speaker": null,
+   "text": "when Bannerman got taken over"
+  },
+  {
+   "start": 2282.25,
+   "end": 2284.19,
+   "speaker": null,
+   "text": "or attempted to take over by"
+  },
+  {
+   "start": 2284.19,
+   "end": 2286.65,
+   "speaker": null,
+   "text": "I think it was Hanlong"
+  },
+  {
+   "start": 2286.65,
+   "end": 2288.49,
+   "speaker": null,
+   "text": "from China"
+  },
+  {
+   "start": 2288.49,
+   "end": 2290.53,
+   "speaker": null,
+   "text": "so on the Friday night before the takeover"
+  },
+  {
+   "start": 2290.53,
+   "end": 2292.55,
+   "speaker": null,
+   "text": "the stock was up 10%"
+  },
+  {
+   "start": 2292.55,
+   "end": 2293.89,
+   "speaker": null,
+   "text": "in Canada"
+  },
+  {
+   "start": 2293.89,
+   "end": 2296.49,
+   "speaker": null,
+   "text": "while the Dow was down a thousand points"
+  },
+  {
+   "start": 2296.49,
+   "end": 2297.47,
+   "speaker": null,
+   "text": "I was remembering that very clearly"
+  },
+  {
+   "start": 2297.47,
+   "end": 2297.87,
+   "speaker": null,
+   "text": "I was thinking"
+  },
+  {
+   "start": 2297.87,
+   "end": 2299.69,
+   "speaker": null,
+   "text": "who is this loser"
+  },
+  {
+   "start": 2299.69,
+   "end": 2301.83,
+   "speaker": null,
+   "text": "buying Bannerman up 10%"
+  },
+  {
+   "start": 2301.83,
+   "end": 2302.53,
+   "speaker": null,
+   "text": "you know"
+  },
+  {
+   "start": 2302.53,
+   "end": 2303.79,
+   "speaker": null,
+   "text": "Paladin was down five"
+  },
+  {
+   "start": 2303.79,
+   "end": 2304.47,
+   "speaker": null,
+   "text": "all these other"
+  },
+  {
+   "start": 2304.47,
+   "end": 2305.87,
+   "speaker": null,
+   "text": "Uranium was down five"
+  },
+  {
+   "start": 2305.87,
+   "end": 2308.05,
+   "speaker": null,
+   "text": "while this clown is buying stock"
+  },
+  {
+   "start": 2308.05,
+   "end": 2310.05,
+   "speaker": null,
+   "text": "I'm going to short as much as I possibly can"
+  },
+  {
+   "start": 2310.05,
+   "end": 2312.87,
+   "speaker": null,
+   "text": "and on Monday it became all clear"
+  },
+  {
+   "start": 2312.87,
+   "end": 2314.43,
+   "speaker": null,
+   "text": "no good"
+  },
+  {
+   "start": 2314.43,
+   "end": 2315.17,
+   "speaker": null,
+   "text": "no good"
+  },
+  {
+   "start": 2315.17,
+   "end": 2316.73,
+   "speaker": null,
+   "text": "yeah"
+  },
+  {
+   "start": 2316.73,
+   "end": 2318.95,
+   "speaker": null,
+   "text": "it did teach me to be a bit more cautious"
+  },
+  {
+   "start": 2318.95,
+   "end": 2319.93,
+   "speaker": null,
+   "text": "when I'm getting volume"
+  },
+  {
+   "start": 2319.93,
+   "end": 2322.29,
+   "speaker": null,
+   "text": "especially volume at great prices"
+  },
+  {
+   "start": 2322.29,
+   "end": 2328.19,
+   "speaker": null,
+   "text": "yeah i mean when you talk about this like you know i was short as much as i could or in this"
+  },
+  {
+   "start": 2328.19,
+   "end": 2335.01,
+   "speaker": null,
+   "text": "pls example i was buying as much as i could um i mean how are you thinking about size and thinking"
+  },
+  {
+   "start": 2335.01,
+   "end": 2341.45,
+   "speaker": null,
+   "text": "about your risk um i'm i'm definitely in the camp that when you have an a plus trade"
+  },
+  {
+   "start": 2341.45,
+   "end": 2349.63,
+   "speaker": null,
+   "text": "you should do exponentially more size not linear more linearly more size than your b trades or"
+  },
+  {
+   "start": 2349.63,
+   "end": 2355.67,
+   "speaker": null,
+   "text": "even your C trades because that is you know the point of having these A plus trades and with me"
+  },
+  {
+   "start": 2355.67,
+   "end": 2363.05,
+   "speaker": null,
+   "text": "especially when I trade these ADRs I'm often like 50 or 60 percent off the volume like sometimes"
+  },
+  {
+   "start": 2363.05,
+   "end": 2369.15,
+   "speaker": null,
+   "text": "like sometimes I'm 100 like in PLS example I think I was like 60 70 percent off the volume"
+  },
+  {
+   "start": 2369.15,
+   "end": 2377.03,
+   "speaker": null,
+   "text": "right because I don't want to share my of what volume of the total volume on Germany yeah okay"
+  },
+  {
+   "start": 2377.03,
+   "end": 2381.95,
+   "speaker": null,
+   "text": "it was just me and the other guy transacting with a couple of retail trades here and there"
+  },
+  {
+   "start": 2381.95,
+   "end": 2387.11,
+   "speaker": null,
+   "text": "because like when i have an a plus trade i'm gonna make that i felt very confident you know"
+  },
+  {
+   "start": 2387.11,
+   "end": 2391.41,
+   "speaker": null,
+   "text": "i'm gonna be an absolute pig about it generally you know if you do a breakout trade you're like"
+  },
+  {
+   "start": 2391.41,
+   "end": 2397.25,
+   "speaker": null,
+   "text": "yeah it'll probably work out you know you have you know 55 confidence you know or you"
+  },
+  {
+   "start": 2397.25,
+   "end": 2403.65,
+   "speaker": null,
+   "text": "or even lowers like breakouts tend to work or whatever or you have a technical system and you"
+  },
+  {
+   "start": 2403.65,
+   "end": 2405.73,
+   "speaker": null,
+   "text": "have 60% stats if you're very, very"
+  },
+  {
+   "start": 2405.73,
+   "end": 2407.35,
+   "speaker": null,
+   "text": "lucky. But with"
+  },
+  {
+   "start": 2407.35,
+   "end": 2408.97,
+   "speaker": null,
+   "text": "these more"
+  },
+  {
+   "start": 2408.97,
+   "end": 2411.83,
+   "speaker": null,
+   "text": "nuanced trades,"
+  },
+  {
+   "start": 2412.57,
+   "end": 2413.61,
+   "speaker": null,
+   "text": "you can have much higher"
+  },
+  {
+   "start": 2413.61,
+   "end": 2415.65,
+   "speaker": null,
+   "text": "confidence level. Like I'll give"
+  },
+  {
+   "start": 2415.65,
+   "end": 2417.63,
+   "speaker": null,
+   "text": "an example of if Apple trades at a dollar the"
+  },
+  {
+   "start": 2417.63,
+   "end": 2419.57,
+   "speaker": null,
+   "text": "next day, I'll have 100%"
+  },
+  {
+   "start": 2419.57,
+   "end": 2421.43,
+   "speaker": null,
+   "text": "confidence in buying it, assuming nothing"
+  },
+  {
+   "start": 2421.43,
+   "end": 2423.67,
+   "speaker": null,
+   "text": "fundamental has changed. It's just a bad print or something."
+  },
+  {
+   "start": 2424.89,
+   "end": 2425.33,
+   "speaker": null,
+   "text": "But"
+  },
+  {
+   "start": 2425.33,
+   "end": 2427.97,
+   "speaker": null,
+   "text": "rather than Apple being down 99%,"
+  },
+  {
+   "start": 2427.97,
+   "end": 2428.79,
+   "speaker": null,
+   "text": "what if it was only down"
+  },
+  {
+   "start": 2428.79,
+   "end": 2430.61,
+   "speaker": null,
+   "text": "5%,"
+  },
+  {
+   "start": 2430.61,
+   "end": 2433.55,
+   "speaker": null,
+   "text": "I'll be pretty confident"
+  },
+  {
+   "start": 2433.55,
+   "end": 2438.53,
+   "speaker": null,
+   "text": "in buying it as long as if Apple trades in, for example, Argentina"
+  },
+  {
+   "start": 2438.53,
+   "end": 2441.55,
+   "speaker": null,
+   "text": "and then there's some fund who's, you know, there's some funds"
+  },
+  {
+   "start": 2441.55,
+   "end": 2443.91,
+   "speaker": null,
+   "text": "and they're just selling everything as a fire sale."
+  },
+  {
+   "start": 2444.81,
+   "end": 2446.45,
+   "speaker": null,
+   "text": "It's exactly the same scenario."
+  },
+  {
+   "start": 2447.25,
+   "end": 2451.37,
+   "speaker": null,
+   "text": "You want to buy in a weird random market that no one else is looking at."
+  },
+  {
+   "start": 2452.73,
+   "end": 2458.87,
+   "speaker": null,
+   "text": "Yeah, this example you gave on PLS, that sounds like it was kind of,"
+  },
+  {
+   "start": 2459.51,
+   "end": 2463.07,
+   "speaker": null,
+   "text": "not an anomaly, but it was kind of quite an extreme case."
+  },
+  {
+   "start": 2463.55,
+   "end": 2471.37,
+   "speaker": null,
+   "text": "yeah obviously you don't have those types of scenarios you know every night no so i mean"
+  },
+  {
+   "start": 2471.37,
+   "end": 2477.77,
+   "speaker": null,
+   "text": "what's it like like how often do these kind of things roll around and what's kind of a"
+  },
+  {
+   "start": 2477.77,
+   "end": 2485.25,
+   "speaker": null,
+   "text": "like what are you normally looking for like what sort of uh discount or are you looking to buy at"
+  },
+  {
+   "start": 2485.25,
+   "end": 2491.63,
+   "speaker": null,
+   "text": "or premium are you looking to short at usually about so on the regular night you'll be you know"
+  },
+  {
+   "start": 2491.63,
+   "end": 2497.67,
+   "speaker": null,
+   "text": "one or two percent um depends how volatile the market is um right now markets are pretty volatile"
+  },
+  {
+   "start": 2497.67,
+   "end": 2504.39,
+   "speaker": null,
+   "text": "so you can have um you can have much more panic going on especially when the smp moves 100 points"
+  },
+  {
+   "start": 2504.39,
+   "end": 2508.09,
+   "speaker": null,
+   "text": "or something you can have people who just throw in the towel they just want to get out of position"
+  },
+  {
+   "start": 2508.09,
+   "end": 2513.45,
+   "speaker": null,
+   "text": "and then there can be some like truly massive premiums and discounts normally like i would say"
+  },
+  {
+   "start": 2513.45,
+   "end": 2518.47,
+   "speaker": null,
+   "text": "i get one of these um you know swing for the fence of scenarios one for a month once a month"
+  },
+  {
+   "start": 2518.47,
+   "end": 2524.71,
+   "speaker": null,
+   "text": "okay like but it would be you have a lot of clustering like i would have maybe"
+  },
+  {
+   "start": 2524.71,
+   "end": 2531.67,
+   "speaker": null,
+   "text": "10 of them 10 of them or maybe even more in february and then none in the past three months"
+  },
+  {
+   "start": 2531.67,
+   "end": 2538.51,
+   "speaker": null,
+   "text": "right yeah yeah it's just a factor of the market conditions i guess yeah yeah exactly like when"
+  },
+  {
+   "start": 2538.51,
+   "end": 2543.69,
+   "speaker": null,
+   "text": "volatility is low no one's panicked selling out their you know their small capital liquid stock"
+  },
+  {
+   "start": 2543.69,
+   "end": 2551.17,
+   "speaker": null,
+   "text": "foreign exchange if someone's listening to this and they're just a self-directed retail trader"
+  },
+  {
+   "start": 2551.17,
+   "end": 2558.69,
+   "speaker": null,
+   "text": "i mean is this the type of trade that they could that would be worthwhile exploring for them"
+  },
+  {
+   "start": 2558.69,
+   "end": 2567.81,
+   "speaker": null,
+   "text": "or you know you obviously have um you know some advantages of the um you know with brokers and"
+  },
+  {
+   "start": 2567.81,
+   "end": 2575.67,
+   "speaker": null,
+   "text": "access and that type of thing like how feasible is this or realistic is it for um you know a at"
+  },
+  {
+   "start": 2575.67,
+   "end": 2582.31,
+   "speaker": null,
+   "text": "home trader to to replicate this to a certain extent i think it's extremely hard to replicate"
+  },
+  {
+   "start": 2582.31,
+   "end": 2588.75,
+   "speaker": null,
+   "text": "but it doesn't mean that um you can't take advantage of you can't take advantage of it"
+  },
+  {
+   "start": 2588.75,
+   "end": 2596.13,
+   "speaker": null,
+   "text": "the infrastructure required for this is pretty onerous to set up and like even as an institutional"
+  },
+  {
+   "start": 2596.13,
+   "end": 2602.97,
+   "speaker": null,
+   "text": "trader it's a lot of work but um as a retail trader you can take advantage of um if you see"
+  },
+  {
+   "start": 2602.97,
+   "end": 2609.97,
+   "speaker": null,
+   "text": "you know if you're a retail trader trading bhp you can look at what bhp did overnight is trading"
+  },
+  {
+   "start": 2609.97,
+   "end": 2617.23,
+   "speaker": null,
+   "text": "the premium is trading a discount you know was bhp up five percent overnight and then maybe"
+  },
+  {
+   "start": 2617.23,
+   "end": 2623.11,
+   "speaker": null,
+   "text": "adjust your price accordingly and then for example we have um if you know if you see"
+  },
+  {
+   "start": 2623.11,
+   "end": 2629.17,
+   "speaker": null,
+   "text": "POS trade at a massive discount in Germany overnight and a lot of shares get done,"
+  },
+  {
+   "start": 2629.59,
+   "end": 2633.37,
+   "speaker": null,
+   "text": "you can kind of assume someone has bought a lot of shares and that someone needs to"
+  },
+  {
+   "start": 2633.37,
+   "end": 2638.51,
+   "speaker": null,
+   "text": "offload those shares the next day. And you can kind of say, oh, okay, there could be some"
+  },
+  {
+   "start": 2638.51,
+   "end": 2645.83,
+   "speaker": null,
+   "text": "selling in POS today. If we just move on from this now, there's one other area I'd like to get in"
+  },
+  {
+   "start": 2645.83,
+   "end": 2653.49,
+   "speaker": null,
+   "text": "with you and that is i guess talking about how you think about because obviously what we've"
+  },
+  {
+   "start": 2653.49,
+   "end": 2659.59,
+   "speaker": null,
+   "text": "spoken about here is just kind of a couple of your plays right a couple different strategies"
+  },
+  {
+   "start": 2659.59,
+   "end": 2664.21,
+   "speaker": null,
+   "text": "that you implement and the thing which is so interesting about you james is that"
+  },
+  {
+   "start": 2664.21,
+   "end": 2669.09,
+   "speaker": null,
+   "text": "the strategies that you trade and the edges which you exploit they're quite unique"
+  },
+  {
+   "start": 2669.09,
+   "end": 2677.77,
+   "speaker": null,
+   "text": "yeah and uh more or less sort of market neutral to a certain extent and if they're not unique"
+  },
+  {
+   "start": 2677.77,
+   "end": 2683.59,
+   "speaker": null,
+   "text": "they're certainly strategies which a lot of retail don't necessarily have exposure to or aren't"
+  },
+  {
+   "start": 2683.59,
+   "end": 2691.35,
+   "speaker": null,
+   "text": "familiar with so i'd just be interested to kind of ask you a bit more about how you think about"
+  },
+  {
+   "start": 2691.35,
+   "end": 2697.93,
+   "speaker": null,
+   "text": "finding alpha and how you actually think about uh getting an edge and i know there's an acronym"
+  },
+  {
+   "start": 2697.93,
+   "end": 2704.61,
+   "speaker": null,
+   "text": "that you use so I was maybe gonna just ask you to if you'd like to step through that"
+  },
+  {
+   "start": 2704.61,
+   "end": 2712.45,
+   "speaker": null,
+   "text": "sure just briefly I think if you're trading the same way as everyone else you know you're gonna"
+  },
+  {
+   "start": 2712.45,
+   "end": 2718.47,
+   "speaker": null,
+   "text": "get average results unless you are like a prodigy or something it's much easier to compete in places"
+  },
+  {
+   "start": 2718.47,
+   "end": 2721.73,
+   "speaker": null,
+   "text": "where other people don't, won't, or can't."
+  },
+  {
+   "start": 2723.71,
+   "end": 2725.65,
+   "speaker": null,
+   "text": "If you're trading in your own niche,"
+  },
+  {
+   "start": 2726.39,
+   "end": 2729.03,
+   "speaker": null,
+   "text": "you're much more likely to succeed"
+  },
+  {
+   "start": 2729.03,
+   "end": 2731.31,
+   "speaker": null,
+   "text": "because you're just simply facing less competition."
+  },
+  {
+   "start": 2732.13,
+   "end": 2735.15,
+   "speaker": null,
+   "text": "I stole this from Angus Cameron at Limitul Capital"
+  },
+  {
+   "start": 2735.15,
+   "end": 2739.73,
+   "speaker": null,
+   "text": "who explains EDGE with a very nice acronym."
+  },
+  {
+   "start": 2740.63,
+   "end": 2741.15,
+   "speaker": null,
+   "text": "It's ASIA."
+  },
+  {
+   "start": 2742.19,
+   "end": 2743.21,
+   "speaker": null,
+   "text": "And like all good acronyms,"
+  },
+  {
+   "start": 2743.21,
+   "end": 2745.07,
+   "speaker": null,
+   "text": "it has several letters repeated."
+  },
+  {
+   "start": 2745.07,
+   "end": 2755.81,
+   "speaker": null,
+   "text": "so the acronym stands for access speed information and analytics so access what i mean by that is um"
+  },
+  {
+   "start": 2755.81,
+   "end": 2762.33,
+   "speaker": null,
+   "text": "you have access to other markets for me it's adrs right i get to trade in the german market"
+  },
+  {
+   "start": 2762.33,
+   "end": 2770.45,
+   "speaker": null,
+   "text": "i get to buy um buy pls in germany i get to buy oceanic gold in canada right so this is"
+  },
+  {
+   "start": 2770.45,
+   "end": 2771.91,
+   "speaker": null,
+   "text": "and edge in itself"
+  },
+  {
+   "start": 2771.91,
+   "end": 2775.25,
+   "speaker": null,
+   "text": "it could also be access to liquidity"
+  },
+  {
+   "start": 2775.25,
+   "end": 2776.35,
+   "speaker": null,
+   "text": "where no one else can get"
+  },
+  {
+   "start": 2776.35,
+   "end": 2777.93,
+   "speaker": null,
+   "text": "it could be placements"
+  },
+  {
+   "start": 2777.93,
+   "end": 2779.89,
+   "speaker": null,
+   "text": "it could be IPOs"
+  },
+  {
+   "start": 2779.89,
+   "end": 2781.35,
+   "speaker": null,
+   "text": "it could be favorable treatment"
+  },
+  {
+   "start": 2781.35,
+   "end": 2782.77,
+   "speaker": null,
+   "text": "in special crossings"
+  },
+  {
+   "start": 2782.77,
+   "end": 2785.19,
+   "speaker": null,
+   "text": "so access itself could be edge"
+  },
+  {
+   "start": 2785.19,
+   "end": 2786.07,
+   "speaker": null,
+   "text": "there could be funds"
+  },
+  {
+   "start": 2786.07,
+   "end": 2788.87,
+   "speaker": null,
+   "text": "that are making money"
+  },
+  {
+   "start": 2788.87,
+   "end": 2790.47,
+   "speaker": null,
+   "text": "off the broker relationship"
+  },
+  {
+   "start": 2790.47,
+   "end": 2792.89,
+   "speaker": null,
+   "text": "just doing IPO after IPO after IPO"
+  },
+  {
+   "start": 2792.89,
+   "end": 2795.57,
+   "speaker": null,
+   "text": "next one, speed"
+  },
+  {
+   "start": 2795.57,
+   "end": 2798.29,
+   "speaker": null,
+   "text": "pretty self-explanatory"
+  },
+  {
+   "start": 2798.29,
+   "end": 2801.55,
+   "speaker": null,
+   "text": "is just reaction to info."
+  },
+  {
+   "start": 2802.17,
+   "end": 2803.51,
+   "speaker": null,
+   "text": "Like maybe it could be order speed."
+  },
+  {
+   "start": 2803.71,
+   "end": 2808.13,
+   "speaker": null,
+   "text": "Maybe you're always scanning"
+  },
+  {
+   "start": 2808.13,
+   "end": 2810.35,
+   "speaker": null,
+   "text": "Trader News or Squawk Box"
+  },
+  {
+   "start": 2810.35,
+   "end": 2811.33,
+   "speaker": null,
+   "text": "or Bloomberg Reuters"
+  },
+  {
+   "start": 2811.33,
+   "end": 2813.19,
+   "speaker": null,
+   "text": "and you always see"
+  },
+  {
+   "start": 2813.19,
+   "end": 2814.27,
+   "speaker": null,
+   "text": "the latest headline first"
+  },
+  {
+   "start": 2814.27,
+   "end": 2815.59,
+   "speaker": null,
+   "text": "and then you'll be the first one"
+  },
+  {
+   "start": 2815.59,
+   "end": 2817.75,
+   "speaker": null,
+   "text": "to smash an order in"
+  },
+  {
+   "start": 2817.75,
+   "end": 2819.13,
+   "speaker": null,
+   "text": "when everyone else is still reacting."
+  },
+  {
+   "start": 2820.83,
+   "end": 2821.99,
+   "speaker": null,
+   "text": "Next one I want to talk about"
+  },
+  {
+   "start": 2821.99,
+   "end": 2822.85,
+   "speaker": null,
+   "text": "is information."
+  },
+  {
+   "start": 2823.75,
+   "end": 2825.15,
+   "speaker": null,
+   "text": "Like information as in"
+  },
+  {
+   "start": 2825.15,
+   "end": 2828.07,
+   "speaker": null,
+   "text": "it could be data, news, opinion,"
+  },
+  {
+   "start": 2828.29,
+   "end": 2836.17,
+   "speaker": null,
+   "text": "or flow any kind of information that no one else has it's slightly related to speed because"
+  },
+  {
+   "start": 2836.17,
+   "end": 2841.89,
+   "speaker": null,
+   "text": "information kind of diffuses very quickly into the market like it could be um a broker upgrade"
+  },
+  {
+   "start": 2841.89,
+   "end": 2848.99,
+   "speaker": null,
+   "text": "or downgrade that you just heard straight from the analyst and it could be um you know like"
+  },
+  {
+   "start": 2848.99,
+   "end": 2855.67,
+   "speaker": null,
+   "text": "something that only you know about because it's your niche like an index rebalancing or"
+  },
+  {
+   "start": 2855.67,
+   "end": 2859.59,
+   "speaker": null,
+   "text": "or something like an intraday ETF flow mechanics"
+  },
+  {
+   "start": 2859.59,
+   "end": 2860.97,
+   "speaker": null,
+   "text": "that you're very familiar with"
+  },
+  {
+   "start": 2860.97,
+   "end": 2862.59,
+   "speaker": null,
+   "text": "and the rest of the market doesn't know about."
+  },
+  {
+   "start": 2864.7,
+   "end": 2866.16,
+   "speaker": null,
+   "text": "And the final one is analytics."
+  },
+  {
+   "start": 2866.94,
+   "end": 2868.98,
+   "speaker": null,
+   "text": "It's a little bit like information,"
+  },
+  {
+   "start": 2869.24,
+   "end": 2875.2,
+   "speaker": null,
+   "text": "but I guess this is your own set of understanding,"
+  },
+  {
+   "start": 2875.2,
+   "end": 2880.12,
+   "speaker": null,
+   "text": "like how you think things will react to events."
+  },
+  {
+   "start": 2882.0,
+   "end": 2883.9,
+   "speaker": null,
+   "text": "It could be as simple as,"
+  },
+  {
+   "start": 2884.56,
+   "end": 2885.5,
+   "speaker": null,
+   "text": "you can outsource,"
+  },
+  {
+   "start": 2885.5,
+   "end": 2893.92,
+   "speaker": null,
+   "text": "Like you could, you know, an event can happen and you call the analyst in the stock and they will give you a column whether this is bearish, bullish, whether it's priced in or not."
+  },
+  {
+   "start": 2895.36,
+   "end": 2899.3,
+   "speaker": null,
+   "text": "It could be being prepared for an event."
+  },
+  {
+   "start": 2899.3,
+   "end": 2900.64,
+   "speaker": null,
+   "text": "like for example"
+  },
+  {
+   "start": 2900.64,
+   "end": 2903.2,
+   "speaker": null,
+   "text": "last year"
+  },
+  {
+   "start": 2903.2,
+   "end": 2905.04,
+   "speaker": null,
+   "text": "when there was talk of an ETF"
+  },
+  {
+   "start": 2905.04,
+   "end": 2907.08,
+   "speaker": null,
+   "text": "going through for"
+  },
+  {
+   "start": 2907.08,
+   "end": 2909.12,
+   "speaker": null,
+   "text": "Bitcoin, those who"
+  },
+  {
+   "start": 2909.12,
+   "end": 2911.02,
+   "speaker": null,
+   "text": "did all the prep work and had set up"
+  },
+  {
+   "start": 2911.02,
+   "end": 2913.14,
+   "speaker": null,
+   "text": "all the alerts on various news wires"
+  },
+  {
+   "start": 2913.14,
+   "end": 2914.44,
+   "speaker": null,
+   "text": "were able to buy"
+  },
+  {
+   "start": 2914.44,
+   "end": 2917.28,
+   "speaker": null,
+   "text": "Bitcoin instantly when the news"
+  },
+  {
+   "start": 2917.28,
+   "end": 2919.08,
+   "speaker": null,
+   "text": "hit the wires, while everyone else"
+  },
+  {
+   "start": 2919.08,
+   "end": 2920.98,
+   "speaker": null,
+   "text": "was scrambling to see is this news"
+  },
+  {
+   "start": 2920.98,
+   "end": 2923.12,
+   "speaker": null,
+   "text": "legit, which wire did it come from"
+  },
+  {
+   "start": 2923.12,
+   "end": 2925.34,
+   "speaker": null,
+   "text": "what will it mean for the ETFs"
+  },
+  {
+   "start": 2925.34,
+   "end": 2927.3,
+   "speaker": null,
+   "text": "will this have second order effects"
+  },
+  {
+   "start": 2927.3,
+   "end": 2934.28,
+   "speaker": null,
+   "text": "so pre-gaming can be a source of like you know analytical score because you have pre-done all"
+  },
+  {
+   "start": 2934.28,
+   "end": 2938.02,
+   "speaker": null,
+   "text": "the analytics where everyone else is still thinking of the questions that you have answered"
+  },
+  {
+   "start": 2938.02,
+   "end": 2947.72,
+   "speaker": null,
+   "text": "months ago i like that point pre-gaming can you talk about you know back testing and or not just"
+  },
+  {
+   "start": 2947.72,
+   "end": 2953.48,
+   "speaker": null,
+   "text": "back testing but just general testing of your system to know whether an edge exists or not"
+  },
+  {
+   "start": 2953.48,
+   "end": 2959.02,
+   "speaker": null,
+   "text": "is that something you do much of you know obviously some of these things that you talk"
+  },
+  {
+   "start": 2959.02,
+   "end": 2965.9,
+   "speaker": null,
+   "text": "about here and you know as still a discretionary trader even though some aspects are systematic"
+  },
+  {
+   "start": 2965.9,
+   "end": 2973.28,
+   "speaker": null,
+   "text": "discretionary trades can be quite hard to you know test rigorously but what kind of testing"
+  },
+  {
+   "start": 2973.28,
+   "end": 2978.64,
+   "speaker": null,
+   "text": "do you do I guess this kind of ties into analytics a little bit basically any idea any"
+  },
+  {
+   "start": 2978.64,
+   "end": 2985.72,
+   "speaker": null,
+   "text": "correlation or relationship a lot of trading has these rules that people take for granted that"
+  },
+  {
+   "start": 2985.72,
+   "end": 2993.5,
+   "speaker": null,
+   "text": "actually don't really hold true and a lot of it um are seemingly like um common sense rules"
+  },
+  {
+   "start": 2993.5,
+   "end": 3003.94,
+   "speaker": null,
+   "text": "that might not actually hold water um an example i'll give is um you see gold go up right and"
+  },
+  {
+   "start": 3003.94,
+   "end": 3012.92,
+   "speaker": null,
+   "text": "they expect gold stocks to go up it makes sense in theory um because gold miners produce gold"
+  },
+  {
+   "start": 3012.92,
+   "end": 3020.02,
+   "speaker": null,
+   "text": "they you know then they sell the gold the gold prices up they make more money but if you test"
+  },
+  {
+   "start": 3020.02,
+   "end": 3025.34,
+   "speaker": null,
+   "text": "the performance of various gold stocks against gold itself you might find out that actually some"
+  },
+  {
+   "start": 3025.34,
+   "end": 3029.92,
+   "speaker": null,
+   "text": "stocks don't actually react really well to a gold price um it could be because they hedged or"
+  },
+  {
+   "start": 3029.92,
+   "end": 3037.14,
+   "speaker": null,
+   "text": "something right or it could be because um uh like a whole variety of um different reasons like for"
+  },
+  {
+   "start": 3037.14,
+   "end": 3042.94,
+   "speaker": null,
+   "text": "example australian gold stocks might actually be performing um worse because of the aussie dollar"
+  },
+  {
+   "start": 3042.94,
+   "end": 3048.74,
+   "speaker": null,
+   "text": "component like gold could be up but the aussie dollar could be up more meaning the gold price"
+  },
+  {
+   "start": 3048.74,
+   "end": 3054.16,
+   "speaker": null,
+   "text": "is actually down in aussie dollars and these aussie denominated miners are actually selling gold"
+  },
+  {
+   "start": 3054.16,
+   "end": 3063.28,
+   "speaker": null,
+   "text": "at less than what they did before the move a lot of these um seemingly i guess basic rules"
+  },
+  {
+   "start": 3063.28,
+   "end": 3071.06,
+   "speaker": null,
+   "text": "in trading um yeah i think people need to like cast a closer eye on them"
+  },
+  {
+   "start": 3071.06,
+   "end": 3080.1,
+   "speaker": null,
+   "text": "um because a lot of them is like they simply don't work can you speak or maybe just give"
+  },
+  {
+   "start": 3080.1,
+   "end": 3089.64,
+   "speaker": null,
+   "text": "some guidance to let's say again a self-directed retail trader at home who's maybe been at this a"
+  },
+  {
+   "start": 3089.64,
+   "end": 3094.7,
+   "speaker": null,
+   "text": "couple years maybe still trying to find their groove feeling a little bit lost um you know"
+  },
+  {
+   "start": 3094.7,
+   "end": 3102.52,
+   "speaker": null,
+   "text": "trying to find some of these more uh obscure edges that you know sort of take a page out of your book"
+  },
+  {
+   "start": 3102.52,
+   "end": 3110.24,
+   "speaker": null,
+   "text": "obviously they don't have the same access that you do um but like is there any guidance you"
+  },
+  {
+   "start": 3110.24,
+   "end": 3114.28,
+   "speaker": null,
+   "text": "could give to someone in that position for where they might be able to you know seek out a little"
+  },
+  {
+   "start": 3114.28,
+   "end": 3122.26,
+   "speaker": null,
+   "text": "bit of alpha uh playbook everything and then once you playbook something try to do a back test it"
+  },
+  {
+   "start": 3122.26,
+   "end": 3127.92,
+   "speaker": null,
+   "text": "if you can it's just screen time in the market you notice something weird that's going on and then"
+  },
+  {
+   "start": 3127.92,
+   "end": 3130.1,
+   "speaker": null,
+   "text": "it's just all pattern recognition"
+  },
+  {
+   "start": 3130.1,
+   "end": 3132.56,
+   "speaker": null,
+   "text": "does this thing happen and again and again"
+  },
+  {
+   "start": 3132.56,
+   "end": 3134.46,
+   "speaker": null,
+   "text": "if so maybe do a back"
+  },
+  {
+   "start": 3134.46,
+   "end": 3135.74,
+   "speaker": null,
+   "text": "test on it"
+  },
+  {
+   "start": 3135.74,
+   "end": 3138.14,
+   "speaker": null,
+   "text": "for example if"
+  },
+  {
+   "start": 3138.14,
+   "end": 3140.36,
+   "speaker": null,
+   "text": "again going back to the previous point"
+  },
+  {
+   "start": 3140.36,
+   "end": 3142.38,
+   "speaker": null,
+   "text": "most traders"
+  },
+  {
+   "start": 3142.38,
+   "end": 3144.88,
+   "speaker": null,
+   "text": "most traders"
+  },
+  {
+   "start": 3144.88,
+   "end": 3145.4,
+   "speaker": null,
+   "text": "that follow"
+  },
+  {
+   "start": 3145.4,
+   "end": 3148.22,
+   "speaker": null,
+   "text": "most day traders"
+  },
+  {
+   "start": 3148.22,
+   "end": 3150.76,
+   "speaker": null,
+   "text": "they'll buy a stock during the day"
+  },
+  {
+   "start": 3150.76,
+   "end": 3152.72,
+   "speaker": null,
+   "text": "and then want to be out before the"
+  },
+  {
+   "start": 3152.72,
+   "end": 3154.76,
+   "speaker": null,
+   "text": "close now if every"
+  },
+  {
+   "start": 3154.76,
+   "end": 3155.74,
+   "speaker": null,
+   "text": "single trader"
+  },
+  {
+   "start": 3155.74,
+   "end": 3157.44,
+   "speaker": null,
+   "text": "does that"
+  },
+  {
+   "start": 3157.44,
+   "end": 3164.34,
+   "speaker": null,
+   "text": "that implies the open of stocks will always be elevated and the close of stocks will always be"
+  },
+  {
+   "start": 3164.34,
+   "end": 3171.44,
+   "speaker": null,
+   "text": "depressed so maybe if you run a backtest on it you'll find that um if you hold stocks overnight"
+  },
+  {
+   "start": 3171.44,
+   "end": 3178.46,
+   "speaker": null,
+   "text": "and sell them the next morning sure you're at risk of gaps but over the long term maybe you'll be"
+  },
+  {
+   "start": 3178.46,
+   "end": 3184.62,
+   "speaker": null,
+   "text": "you'll be able to make 10 percent more every year if rather than holding selling at a close you"
+  },
+  {
+   "start": 3184.62,
+   "end": 3192.5,
+   "speaker": null,
+   "text": "always sell the next morning stuff like that stuff anything you see that um you feel is a bit oh this"
+  },
+  {
+   "start": 3192.5,
+   "end": 3201.5,
+   "speaker": null,
+   "text": "is strange i wonder if um this is a pattern or it's just a um like a a random scenario that"
+  },
+  {
+   "start": 3201.5,
+   "end": 3206.92,
+   "speaker": null,
+   "text": "might never happen again if you keep recording it testing it and seeing you know if something"
+  },
+  {
+   "start": 3206.92,
+   "end": 3211.64,
+   "speaker": null,
+   "text": "like this can happen again or has happened in similar markets you establish kind of like a"
+  },
+  {
+   "start": 3211.64,
+   "end": 3219.28,
+   "speaker": null,
+   "text": "a mental model of how markets operate and if you backtest everything and all these assumptions"
+  },
+  {
+   "start": 3219.28,
+   "end": 3224.6,
+   "speaker": null,
+   "text": "about the market you can i think form a very good understanding of how how markets actually operate"
+  },
+  {
+   "start": 3224.6,
+   "end": 3231.46,
+   "speaker": null,
+   "text": "yeah i love that answer and i love that you said if you see something that looks a little bit weird"
+  },
+  {
+   "start": 3231.46,
+   "end": 3236.82,
+   "speaker": null,
+   "text": "i think that's actually really key so just as we wrap things up here and sort of move towards the"
+  },
+  {
+   "start": 3236.82,
+   "end": 3244.48,
+   "speaker": null,
+   "text": "of our discussion there is one more topic which i would like to bring up and that's your uh more"
+  },
+  {
+   "start": 3244.48,
+   "end": 3250.76,
+   "speaker": null,
+   "text": "recent sort of involvements in crypto like what's the attraction there i first traded crypto i think"
+  },
+  {
+   "start": 3250.76,
+   "end": 3258.32,
+   "speaker": null,
+   "text": "in 2015 didn't really understand what's going on traded a bit as a retail you know got in got out"
+  },
+  {
+   "start": 3258.32,
+   "end": 3265.52,
+   "speaker": null,
+   "text": "um the environment wasn't very friendly for trading the commissions were huge spreads were huge"
+  },
+  {
+   "start": 3265.52,
+   "end": 3273.62,
+   "speaker": null,
+   "text": "it's only recently i've kind of started to recognize that um despite what you believe"
+  },
+  {
+   "start": 3273.62,
+   "end": 3278.68,
+   "speaker": null,
+   "text": "what crypto is or what it is in a way can do it's like a fantastic trading environment"
+  },
+  {
+   "start": 3278.68,
+   "end": 3283.98,
+   "speaker": null,
+   "text": "you're always trading against retail rather institutions like there are institutions coming"
+  },
+  {
+   "start": 3283.98,
+   "end": 3289.62,
+   "speaker": null,
+   "text": "in but the um you tend to not face the same kind of competition as you do in equities"
+  },
+  {
+   "start": 3289.62,
+   "end": 3293.84,
+   "speaker": null,
+   "text": "and it kind of goes back to the previous part"
+  },
+  {
+   "start": 3293.84,
+   "end": 3296.3,
+   "speaker": null,
+   "text": "if you can find a niche that isn't crowded"
+  },
+  {
+   "start": 3296.3,
+   "end": 3298.98,
+   "speaker": null,
+   "text": "you should definitely explore that niche"
+  },
+  {
+   "start": 3298.98,
+   "end": 3302.62,
+   "speaker": null,
+   "text": "if you're always trading in an environment"
+  },
+  {
+   "start": 3302.62,
+   "end": 3304.16,
+   "speaker": null,
+   "text": "where you have minimal competition"
+  },
+  {
+   "start": 3304.16,
+   "end": 3309.92,
+   "speaker": null,
+   "text": "where you're not competing against 10 other traders"
+  },
+  {
+   "start": 3309.92,
+   "end": 3312.56,
+   "speaker": null,
+   "text": "to fight for the best price"
+  },
+  {
+   "start": 3312.56,
+   "end": 3314.04,
+   "speaker": null,
+   "text": "to fight for the best tick"
+  },
+  {
+   "start": 3314.04,
+   "end": 3318.76,
+   "speaker": null,
+   "text": "and then the thing flushes because everyone"
+  },
+  {
+   "start": 3318.76,
+   "end": 3325.48,
+   "speaker": null,
+   "text": "is in the same crowded trade it's a great place to be it's kind of like um you know you could be"
+  },
+  {
+   "start": 3325.48,
+   "end": 3331.46,
+   "speaker": null,
+   "text": "the best poker player in your town or in your city but then poker has been shrinking in the"
+  },
+  {
+   "start": 3331.46,
+   "end": 3338.28,
+   "speaker": null,
+   "text": "past couple of years and you know eventually start you know all the easy opponents so to speak"
+  },
+  {
+   "start": 3338.28,
+   "end": 3343.8,
+   "speaker": null,
+   "text": "have left the game and eventually start playing against harder and harder opponents and you have"
+  },
+  {
+   "start": 3343.8,
+   "end": 3351.62,
+   "speaker": null,
+   "text": "to um work very very hard for a smaller slice of the pie or just to keep you know keeps standing"
+  },
+  {
+   "start": 3351.62,
+   "end": 3357.26,
+   "speaker": null,
+   "text": "still if the pie is growing exponentially and all this dumb money is coming in and all these"
+  },
+  {
+   "start": 3357.26,
+   "end": 3364.04,
+   "speaker": null,
+   "text": "institutions are coming in you can get away with just lazing around and just doing um well maybe"
+  },
+  {
+   "start": 3364.04,
+   "end": 3368.96,
+   "speaker": null,
+   "text": "not specifically lazing around but you can get away doing very little or even applying what you"
+  },
+  {
+   "start": 3368.96,
+   "end": 3375.6,
+   "speaker": null,
+   "text": "already know so what you're saying is crypto is uh a lot um more inefficient than stocks yeah it's"
+  },
+  {
+   "start": 3375.6,
+   "end": 3380.24,
+   "speaker": null,
+   "text": "a lot more inefficient than stock um an example i don't mind sharing because this edge will be gone"
+  },
+  {
+   "start": 3380.24,
+   "end": 3389.94,
+   "speaker": null,
+   "text": "soon is um uh ethereum tends to be a proxy uh yeah it tends to be a proxy of the nasdaq and um"
+  },
+  {
+   "start": 3389.94,
+   "end": 3397.96,
+   "speaker": null,
+   "text": "six months ago um it will during like big moves in the nasdaq you'll lag nasdaq by like minutes"
+  },
+  {
+   "start": 3397.96,
+   "end": 3400.32,
+   "speaker": null,
+   "text": "was absolutely ridiculous."
+  },
+  {
+   "start": 3401.44,
+   "end": 3404.42,
+   "speaker": null,
+   "text": "Now, especially recently in the past couple of months,"
+  },
+  {
+   "start": 3404.78,
+   "end": 3407.58,
+   "speaker": null,
+   "text": "it will still lag the NASDAQ by a couple of seconds,"
+  },
+  {
+   "start": 3408.32,
+   "end": 3411.56,
+   "speaker": null,
+   "text": "which anyone who trades futures knows is a massive advantage,"
+  },
+  {
+   "start": 3412.74,
+   "end": 3414.5,
+   "speaker": null,
+   "text": "especially when it's a big inflation print"
+  },
+  {
+   "start": 3414.5,
+   "end": 3418.1,
+   "speaker": null,
+   "text": "and the futures move, the ES moves, the NASDAQ moves."
+  },
+  {
+   "start": 3418.5,
+   "end": 3422.88,
+   "speaker": null,
+   "text": "Crypto will move a couple of seconds behind all that."
+  },
+  {
+   "start": 3422.88,
+   "end": 3429.36,
+   "speaker": null,
+   "text": "there's been a lot of um i've definitely seen a lot of um hubs have come in to try to reduce that"
+  },
+  {
+   "start": 3429.36,
+   "end": 3433.72,
+   "speaker": null,
+   "text": "to even lower and lower speeds but there's still like a little bit of time left i'm pretty sure in"
+  },
+  {
+   "start": 3433.72,
+   "end": 3438.74,
+   "speaker": null,
+   "text": "three months or whatever like this entire thing will be gone and then you know have to move on"
+  },
+  {
+   "start": 3438.74,
+   "end": 3446.62,
+   "speaker": null,
+   "text": "to some other source of alpha yeah see see those that that sort of example is like"
+  },
+  {
+   "start": 3446.62,
+   "end": 3453.44,
+   "speaker": null,
+   "text": "exactly why i was so keen to have you on the podcast like just those sort of unique little"
+  },
+  {
+   "start": 3453.44,
+   "end": 3459.76,
+   "speaker": null,
+   "text": "um little edges how did you uncover that like how did you spot that how did you spot that"
+  },
+  {
+   "start": 3459.76,
+   "end": 3465.42,
+   "speaker": null,
+   "text": "weird little thing i was waiting for i was waiting for the inflation print and then um"
+  },
+  {
+   "start": 3465.42,
+   "end": 3471.98,
+   "speaker": null,
+   "text": "saw the print you know inflation highly expected markets get smashed and then i realized i was like"
+  },
+  {
+   "start": 3471.98,
+   "end": 3478.44,
+   "speaker": null,
+   "text": "oh my god i'm long xyz coins it's like and then i log in to check them i was like oh it hasn't"
+  },
+  {
+   "start": 3478.44,
+   "end": 3484.78,
+   "speaker": null,
+   "text": "moved yet and then started moving i'm like oh my god like dma um just cut these things and then"
+  },
+  {
+   "start": 3484.78,
+   "end": 3489.8,
+   "speaker": null,
+   "text": "and i see start moving i was like what the hell is going on and look back at the past and say oh"
+  },
+  {
+   "start": 3489.8,
+   "end": 3495.34,
+   "speaker": null,
+   "text": "my god there used to be a you know a five minute delay and it became one minute and then it became"
+  },
+  {
+   "start": 3495.34,
+   "end": 3501.08,
+   "speaker": null,
+   "text": "you know a couple of seconds yeah and by the time this comes out it'll be gone yeah i'm sure"
+  },
+  {
+   "start": 3501.08,
+   "end": 3508.58,
+   "speaker": null,
+   "text": "jump crypto will be all over it yeah yeah just to wrap this up here james i know that you're"
+  },
+  {
+   "start": 3508.58,
+   "end": 3513.4,
+   "speaker": null,
+   "text": "actually looking to hire somebody do you want to just give a little bit of information about"
+  },
+  {
+   "start": 3513.4,
+   "end": 3519.44,
+   "speaker": null,
+   "text": "who you're looking for who should apply how to apply etc i've been trading ads for probably a"
+  },
+  {
+   "start": 3519.44,
+   "end": 3526.18,
+   "speaker": null,
+   "text": "decade now and i would like to sleep one day um and because i'm always up at night trading in the"
+  },
+  {
+   "start": 3526.18,
+   "end": 3532.56,
+   "speaker": null,
+   "text": "u.s um it's a lot of fun but i often can't keep track of everything that goes on especially if"
+  },
+  {
+   "start": 3532.56,
+   "end": 3535.98,
+   "speaker": null,
+   "text": "you have to keep track of what's going in europe keep track of everything that's going on"
+  },
+  {
+   "start": 3535.98,
+   "end": 3543.6,
+   "speaker": null,
+   "text": "um in australia as well so i'm looking at someone to um basically um start off as a support trader"
+  },
+  {
+   "start": 3543.6,
+   "end": 3549.26,
+   "speaker": null,
+   "text": "for me in the u.s um tell me what's going on and may eventually start placing trades for me as well"
+  },
+  {
+   "start": 3549.26,
+   "end": 3556.2,
+   "speaker": null,
+   "text": "okay and this would be someone who lives in the u.s right yeah um i did because yeah i wanted"
+  },
+  {
+   "start": 3556.2,
+   "end": 3560.78,
+   "speaker": null,
+   "text": "someone in the u.s because i wanted this to be a long-term position um i understand full well what"
+  },
+  {
+   "start": 3560.78,
+   "end": 3566.52,
+   "speaker": null,
+   "text": "happens if you stay up every night trying to do everything um you you get burnt out very quickly"
+  },
+  {
+   "start": 3566.52,
+   "end": 3573.3,
+   "speaker": null,
+   "text": "or you stop caring when the alarm goes off at 5 a.m it's just not a long-term solution to have"
+  },
+  {
+   "start": 3573.3,
+   "end": 3577.62,
+   "speaker": null,
+   "text": "someone in australia that's something i was going to ask you earlier actually it's like how do you"
+  },
+  {
+   "start": 3577.62,
+   "end": 3583.26,
+   "speaker": null,
+   "text": "monitor all this like you've got the australian market during the day and then u.s or what europe"
+  },
+  {
+   "start": 3583.26,
+   "end": 3590.64,
+   "speaker": null,
+   "text": "i guess is what early evening yeah um and then u.s like right through to the morning like how do you"
+  },
+  {
+   "start": 3590.64,
+   "end": 3596.44,
+   "speaker": null,
+   "text": "how do you manage it all at the moment um it's burst of activity and lots of i guess do nothing"
+  },
+  {
+   "start": 3596.44,
+   "end": 3603.1,
+   "speaker": null,
+   "text": "in between so i do stay up fairly late to trade it um so it's quite taxing in that sense but then"
+  },
+  {
+   "start": 3603.1,
+   "end": 3611.74,
+   "speaker": null,
+   "text": "i enjoy it immensely um watching the markets figuring stuff out and um i guess it's like"
+  },
+  {
+   "start": 3611.74,
+   "end": 3619.24,
+   "speaker": null,
+   "text": "the ultimate game yeah so okay so um just on the person you're looking for like who"
+  },
+  {
+   "start": 3619.24,
+   "end": 3625.24,
+   "speaker": null,
+   "text": "you know what sort of levels of experience or anything like that any more details you'd like"
+  },
+  {
+   "start": 3625.24,
+   "end": 3631.86,
+   "speaker": null,
+   "text": "to share yes as someone ideally with good u.s microstructure uh experience um adr experience"
+  },
+  {
+   "start": 3631.86,
+   "end": 3637.98,
+   "speaker": null,
+   "text": "not essential because it is quite a niche field um someone who's decent at short-term trading and"
+  },
+  {
+   "start": 3637.98,
+   "end": 3645.94,
+   "speaker": null,
+   "text": "understand the intraday drivers of a stock um i'll make a google um forms sheet with a couple"
+  },
+  {
+   "start": 3645.94,
+   "end": 3653.9,
+   "speaker": null,
+   "text": "of the specifications okay um all right so that's probably the best way to apply um is just through"
+  },
+  {
+   "start": 3653.9,
+   "end": 3659.74,
+   "speaker": null,
+   "text": "the google form yeah yeah that'd be best well i will set up a link i'll pop a link to that in"
+  },
+  {
+   "start": 3659.74,
+   "end": 3665.22,
+   "speaker": null,
+   "text": "the show notes how about that sounds good folks listening if you'd like to get that link go to"
+  },
+  {
+   "start": 3665.22,
+   "end": 3674.02,
+   "speaker": null,
+   "text": "chatwithtraders.com slash 231 as this will be episode 231 and you'll find a link there in the"
+  },
+  {
+   "start": 3674.02,
+   "end": 3680.3,
+   "speaker": null,
+   "text": "show notes awesome cool all right james well i just want to say i'm so glad we could uh have"
+  },
+  {
+   "start": 3680.3,
+   "end": 3684.94,
+   "speaker": null,
+   "text": "this conversation it's great to have finally had you on the podcast you know it's been in the back"
+  },
+  {
+   "start": 3684.94,
+   "end": 3689.54,
+   "speaker": null,
+   "text": "of my mind to reach out to you for a long time and anyway i'm glad we could uh make it happen"
+  },
+  {
+   "start": 3689.54,
+   "end": 3690.58,
+   "speaker": null,
+   "text": "So thank you."
+  },
+  {
+   "start": 3690.9,
+   "end": 3691.52,
+   "speaker": null,
+   "text": "Absolute pleasure."
+  },
+  {
+   "start": 3755.99,
+   "end": 3757.53,
+   "speaker": null,
+   "text": "this season, Walmart Plus."
+  },
+  {
+   "start": 3757.87,
+   "end": 3759.99,
+   "speaker": null,
+   "text": "Yep, Sam's Club Plus membership now comes"
+  },
+  {
+   "start": 3759.99,
+   "end": 3762.17,
+   "speaker": null,
+   "text": "with Walmart Plus at no extra cost."
+  },
+  {
+   "start": 3762.45,
+   "end": 3764.03,
+   "speaker": null,
+   "text": "Two memberships, one great price."
+  },
+  {
+   "start": 3764.33,
+   "end": 3766.05,
+   "speaker": null,
+   "text": "Just 120 bucks a year can save you"
+  },
+  {
+   "start": 3766.05,
+   "end": 3767.51,
+   "speaker": null,
+   "text": "time and over $700."
+  },
+  {
+   "start": 3768.13,
+   "end": 3769.91,
+   "speaker": null,
+   "text": "Want to get in on the membership duo of the century?"
+  },
+  {
+   "start": 3770.13,
+   "end": 3772.13,
+   "speaker": null,
+   "text": "Visit samsclub.com. Come join"
+  },
+  {
+   "start": 3772.13,
+   "end": 3774.13,
+   "speaker": null,
+   "text": "us. Sam's Club. Annual plan only, auto"
+  },
+  {
+   "start": 3774.13,
+   "end": 3775.97,
+   "speaker": null,
+   "text": "renews, TNC apply, estimate based on average combined Walmart"
+  },
+  {
+   "start": 3775.97,
+   "end": 3777.99,
+   "speaker": null,
+   "text": "Plus and Sam's Club Plus savings among members of both for one plus year"
+  },
+  {
+   "start": 3777.99,
+   "end": 3780.05,
+   "speaker": null,
+   "text": "versus non-member or club member pricing slash fees. Excludes"
+  },
+  {
+   "start": 3780.05,
+   "end": 3782.07,
+   "speaker": null,
+   "text": "membership fees. See Walmart Plus terms and Sam's Club terms for more"
+  },
+  {
+   "start": 3782.07,
+   "end": 3782.29,
+   "speaker": null,
+   "text": "info."
+  }
+ ]
+}

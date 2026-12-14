@@ -1,0 +1,5406 @@
+{
+ "filename": "6d0b2fdc3e38710e",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: TTU148: CTAs - The Good, The Bad, and The Misunderstood ft. Rob Carver, Graham Robertson and Yoav Git"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: Today, we’re diving deep into the world of CTAs and their role in investment portfolios. We discuss the balance between focusing on a single asset class versus a multi-asset approach, emphasizing that different asset classes offer unique utilities to investors."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Our guests share insights from their experiences, highlighting the importance of tailored execution strategies and how technology can enhance trading performance."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "We also explore the growing interest from major players like Fidelity and BlackRock in trend-following strategies, raising questions about the future of CTAs in institutional portfolios. Join us as we unpack these themes and share our thoughts on the evolving landscape of systematic trading."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "----- JOIN THE TREND FOLLOWING MANIFESTO BOOK LAUNCH LIST TO GET SPECIAL LOW PRICE ON OUR UPCOMING BOOK DURING THE FIRST WEEK! - CLICK HERE ----- Follow Niels on Twitter , LinkedIn , YouTube or via the TTU website . IT’s TRUE ?"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "– most CIO’s read 50+ books each year – get your FREE copy of the Ultimate Guide to the Best Investment Books ever written here . And you can get a free copy of my latest book “ Ten Reasons to Add Trend Following to Your Portfolio ” here . Learn more about the Trend Barometer here ."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Send your questions to info@toptradersunplugged.com And please share this episode with a like-minded friend and leave an honest Rating & Review on iTunes or Spotify so more people can discover the podcast. Follow Rob on Twitter . Follow Graham on LinkedIn . Follow Yoav on LinkedIn ."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Find out more about DUNN Capital Episode Timestamps: 04:02 - Introduction to Yoav Git 06:16 - The background behind Graham, Rob and Yoav's relationship 12:15 - What is common about people working at Man AHL? 15:47 - Should you focus on single or multi asset classes?"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "24:58 - The state and outlook for fixed income and 29:47 - Liquidity and how it plays a role in alternative markets 36:09 - Are investors misunderstanding liquidity? 37:28 - How do you actually measure and think about liquidity? 39:50 - Why are CTAs not widely represented in portfolio?"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "49:14 - How to understand and master execution 58:01 - Research and technology in systematic trading 01:02:36 - \"My love for you is like a magnitude 6 earthquake, your sharpe ratio makes me tremble in size\" 01:05:00 - Are we at a turning point for trend following?"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Copyright © 2026 – CMC AG – All Rights Reserved ---- PLUS: Whenever you're ready... here are 3 ways I can help you in your investment Journey: 1."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "eBooks that cover key topics that you need to know about In my eBooks, I put together some key discoveries and things I have learnt during the more than 3 decades I have worked in the Trend Following industry, which I hope you will find useful. Click Here 2."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Daily Trend Barometer and Market Score One of the things I’m really proud of, is the fact that I have managed to published the Trend Barometer and Market Score each day for more than a decade...as these tools are really good at describing the environment for trend following managers as well as"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "giving insights into the general positioning of a trend following strategy! Click Here 3. Other Resources that can help you And if you are hungry for more useful resources from the trend following world...check out some precious resources that I have found over the years to be really valuable."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Click Here Privacy Policy Disclaimer"
+  },
+  {
+   "start": 6.86,
+   "end": 16.12,
+   "speaker": null,
+   "text": "So I actually am a little bit afraid that we will be essentially getting more people saying, oh, CTAs is a sharp 0.5 strategy."
+  },
+  {
+   "start": 16.12,
+   "end": 18.26,
+   "speaker": null,
+   "text": "And that, to me, is actually a danger."
+  },
+  {
+   "start": 19.02,
+   "end": 21.0,
+   "speaker": null,
+   "text": "I think CTA is a wonderful strategy."
+  },
+  {
+   "start": 21.76,
+   "end": 24.6,
+   "speaker": null,
+   "text": "It has positive skew, positive alpha."
+  },
+  {
+   "start": 25.08,
+   "end": 26.84,
+   "speaker": null,
+   "text": "We can create beautiful portfolios."
+  },
+  {
+   "start": 27.44,
+   "end": 29.66,
+   "speaker": null,
+   "text": "And I'm kind of afraid, actually, of that happening."
+  },
+  {
+   "start": 31.89,
+   "end": 35.05,
+   "speaker": null,
+   "text": "Imagine spending an hour with the world's greatest traders."
+  },
+  {
+   "start": 35.73,
+   "end": 39.49,
+   "speaker": null,
+   "text": "Imagine learning from their experiences, their successes, and their failures."
+  },
+  {
+   "start": 40.15,
+   "end": 41.53,
+   "speaker": null,
+   "text": "Imagine no more."
+  },
+  {
+   "start": 42.07,
+   "end": 47.99,
+   "speaker": null,
+   "text": "Welcome to Top Traders Unplugged, the place where you can learn from the best hedge fund managers in the world"
+  },
+  {
+   "start": 47.99,
+   "end": 52.43,
+   "speaker": null,
+   "text": "so you can take your manager, due diligence, or investment career to the next level."
+  },
+  {
+   "start": 52.87,
+   "end": 56.43,
+   "speaker": null,
+   "text": "Before we begin today's conversation, remember to keep two things in mind."
+  },
+  {
+   "start": 56.43,
+   "end": 60.29,
+   "speaker": null,
+   "text": "All the discussion we'll have about investment performance is about the past,"
+  },
+  {
+   "start": 60.29,
+   "end": 65.21,
+   "speaker": null,
+   "text": "and past performance does not guarantee or even infer anything about future performance."
+  },
+  {
+   "start": 65.59,
+   "end": 69.83,
+   "speaker": null,
+   "text": "Also understand that there's a significant risk of financial loss with all investment strategies,"
+  },
+  {
+   "start": 70.29,
+   "end": 74.41,
+   "speaker": null,
+   "text": "and you need to request and understand the specific risks from the investment manager"
+  },
+  {
+   "start": 74.41,
+   "end": 77.05,
+   "speaker": null,
+   "text": "about their product before you make investment decisions."
+  },
+  {
+   "start": 77.71,
+   "end": 81.87,
+   "speaker": null,
+   "text": "Here's your host, veteran hedge fund manager, Niels Kostrup-Larsen."
+  },
+  {
+   "start": 82.61,
+   "end": 90.51,
+   "speaker": null,
+   "text": "Hey everyone, and welcome to another edition of Top Traders Unplugged,"
+  },
+  {
+   "start": 90.51,
+   "end": 93.39,
+   "speaker": null,
+   "text": "where today I'm joined by no less than three wonderful guests"
+  },
+  {
+   "start": 93.39,
+   "end": 96.19,
+   "speaker": null,
+   "text": "from the world of systematic trading and trend following,"
+  },
+  {
+   "start": 96.49,
+   "end": 99.29,
+   "speaker": null,
+   "text": "namely Graham Robertson, Rob Carver, and Joop Gitt."
+  },
+  {
+   "start": 99.71,
+   "end": 101.97,
+   "speaker": null,
+   "text": "Now, for those of you who are wondering"
+  },
+  {
+   "start": 101.97,
+   "end": 104.79,
+   "speaker": null,
+   "text": "what the connection is between our guests,"
+  },
+  {
+   "start": 105.01,
+   "end": 107.97,
+   "speaker": null,
+   "text": "well, they all used to work together at AHL."
+  },
+  {
+   "start": 108.15,
+   "end": 111.41,
+   "speaker": null,
+   "text": "So this will be the second time I sit down with three people"
+  },
+  {
+   "start": 111.41,
+   "end": 113.57,
+   "speaker": null,
+   "text": "with roots leading back to AHL."
+  },
+  {
+   "start": 113.73,
+   "end": 116.85,
+   "speaker": null,
+   "text": "The first time, of course, was in fact with the founders of AHL"
+  },
+  {
+   "start": 116.85,
+   "end": 119.63,
+   "speaker": null,
+   "text": "when we sat down in Abbey Road Studios in London"
+  },
+  {
+   "start": 119.63,
+   "end": 126.37,
+   "speaker": null,
+   "text": "to record a conversation for their 30th anniversary, a three-part conversation I hope you may be"
+  },
+  {
+   "start": 126.37,
+   "end": 131.71,
+   "speaker": null,
+   "text": "inspired to check out after you've listened to today's episode. Gentlemen, welcome to"
+  },
+  {
+   "start": 131.71,
+   "end": 135.75,
+   "speaker": null,
+   "text": "the show. How are you doing? Where do I find you? Graham, where are you today?"
+  },
+  {
+   "start": 136.73,
+   "end": 143.35,
+   "speaker": null,
+   "text": "Niels, yes, hi. I am sitting in London. It is, I think, about the fourth or fifth absolutely"
+  },
+  {
+   "start": 143.35,
+   "end": 148.17,
+   "speaker": null,
+   "text": "glorious day we've had. People are sitting by the river enjoying the sunshine. Spring"
+  },
+  {
+   "start": 148.17,
+   "end": 154.57,
+   "speaker": null,
+   "text": "is in the air i'm looking at two wonderful former colleagues here and very much looking forward to"
+  },
+  {
+   "start": 154.57,
+   "end": 160.01,
+   "speaker": null,
+   "text": "the conversation me too rob what about you i i recognize the place but of course people can't"
+  },
+  {
+   "start": 160.01,
+   "end": 165.49,
+   "speaker": null,
+   "text": "see you that's where i usually do my podcasting from so it's uh the the shed the glorious shed"
+  },
+  {
+   "start": 165.49,
+   "end": 169.79,
+   "speaker": null,
+   "text": "in my garden which is about probably about 30 miles east of where graham is and about"
+  },
+  {
+   "start": 169.79,
+   "end": 175.59,
+   "speaker": null,
+   "text": "30 miles southeast of where yarv is so we're kind of forming a geographical triangle the weather"
+  },
+  {
+   "start": 175.59,
+   "end": 180.91,
+   "speaker": null,
+   "text": "here is also glorious and in fact i've just been for a very pleasant bike ride and feeling"
+  },
+  {
+   "start": 180.91,
+   "end": 185.61,
+   "speaker": null,
+   "text": "refreshed and very much looking forward to the conversation fantastic i i like the preparation"
+  },
+  {
+   "start": 185.61,
+   "end": 191.31,
+   "speaker": null,
+   "text": "that goes into this you have um we've kind of had an indication now from rob where we might find you"
+  },
+  {
+   "start": 191.31,
+   "end": 199.07,
+   "speaker": null,
+   "text": "but for those who may not be that well versed in uk geography where is about so yeah i'm actually"
+  },
+  {
+   "start": 199.07,
+   "end": 202.77,
+   "speaker": null,
+   "text": "in cambridge i moved to cambridge as an undergraduate and fell in love with it so i've"
+  },
+  {
+   "start": 202.77,
+   "end": 209.05,
+   "speaker": null,
+   "text": "stayed in cambridge ever since my wife is is a cambridge researcher as well and enjoying the"
+  },
+  {
+   "start": 209.05,
+   "end": 215.27,
+   "speaker": null,
+   "text": "sunshine and very much looking forward to um the discussing cta is with my former colleagues yes"
+  },
+  {
+   "start": 215.27,
+   "end": 220.73,
+   "speaker": null,
+   "text": "well me too me too and i was just saying to you when i heard he was based in cambridge that i"
+  },
+  {
+   "start": 220.73,
+   "end": 225.05,
+   "speaker": null,
+   "text": "don't know if you've watched this uh series on netflix i think it's on netflix or apple tv actually"
+  },
+  {
+   "start": 225.05,
+   "end": 231.67,
+   "speaker": null,
+   "text": "probably apple tv called prime target but it's uh recorded in cambridge and uh yeah it's pretty"
+  },
+  {
+   "start": 231.67,
+   "end": 236.97,
+   "speaker": null,
+   "text": "good actually. I was more of an Inspector Morse fan. That's all I'm going to say. Yeah, I watched"
+  },
+  {
+   "start": 236.97,
+   "end": 241.65,
+   "speaker": null,
+   "text": "this crime series for Grantchester, which is also obviously set in Cambridge, which is a bit more"
+  },
+  {
+   "start": 241.65,
+   "end": 247.13,
+   "speaker": null,
+   "text": "gentle and old-fashioned, I suspect, but still quite nice. Fair enough. Now, since Rob and Graham"
+  },
+  {
+   "start": 247.13,
+   "end": 253.87,
+   "speaker": null,
+   "text": "are well known to our audience, I think it would be polite to ask you, Joff, maybe to give us a"
+  },
+  {
+   "start": 253.87,
+   "end": 260.05,
+   "speaker": null,
+   "text": "little bit of background to your road into trend following, maybe how you ended up at AHL and what"
+  },
+  {
+   "start": 260.05,
+   "end": 261.81,
+   "speaker": null,
+   "text": "you've been up to since leaving AHL?"
+  },
+  {
+   "start": 262.23,
+   "end": 262.93,
+   "speaker": null,
+   "text": "Ah, thank you."
+  },
+  {
+   "start": 263.27,
+   "end": 265.97,
+   "speaker": null,
+   "text": "So I've actually had quite a diverse career."
+  },
+  {
+   "start": 266.15,
+   "end": 266.93,
+   "speaker": null,
+   "text": "I've been an academic."
+  },
+  {
+   "start": 267.15,
+   "end": 270.37,
+   "speaker": null,
+   "text": "I started my life as a maths lecturer at Cambridge."
+  },
+  {
+   "start": 270.91,
+   "end": 274.23,
+   "speaker": null,
+   "text": "And also I was an associate research fellow at Imperial."
+  },
+  {
+   "start": 274.99,
+   "end": 277.47,
+   "speaker": null,
+   "text": "Then I went to the cell side."
+  },
+  {
+   "start": 277.47,
+   "end": 279.81,
+   "speaker": null,
+   "text": "I was a risk quant at Credit Suisse."
+  },
+  {
+   "start": 280.35,
+   "end": 282.83,
+   "speaker": null,
+   "text": "And then moved to the truly dark side"
+  },
+  {
+   "start": 282.83,
+   "end": 286.53,
+   "speaker": null,
+   "text": "and joined Brevin Howard as head of research"
+  },
+  {
+   "start": 286.53,
+   "end": 288.17,
+   "speaker": null,
+   "text": "of development in Israel."
+  },
+  {
+   "start": 288.17,
+   "end": 304.51,
+   "speaker": null,
+   "text": "And that really started my journey into Systematic. And I moved in 2007 to Winton, also a very AHL child, and was head of fixed income in Winton."
+  },
+  {
+   "start": 304.51,
+   "end": 310.39,
+   "speaker": null,
+   "text": "And then I joined my two esteemed colleagues here in AHL in 2011, I think."
+  },
+  {
+   "start": 310.89,
+   "end": 318.59,
+   "speaker": null,
+   "text": "Firstly, looking after the fixed income portfolio in the Dimension product, which is the multi-strat arm of AHL."
+  },
+  {
+   "start": 319.15,
+   "end": 333.09,
+   "speaker": null,
+   "text": "And then in 2013, when Rob very kindly decided to leave AHL, I took over his job as the head of fixed income for AHL as a whole, and then later as head of innovation in AHL."
+  },
+  {
+   "start": 334.01,
+   "end": 340.81,
+   "speaker": null,
+   "text": "After that, I actually moved to become an independent PM in another macro hedge fund"
+  },
+  {
+   "start": 340.81,
+   "end": 344.65,
+   "speaker": null,
+   "text": "called Element, which specializes in macro and volatility."
+  },
+  {
+   "start": 345.47,
+   "end": 351.89,
+   "speaker": null,
+   "text": "And since 2022, July 2022, I've been building my little baby called Safi, which is a fixed"
+  },
+  {
+   "start": 351.89,
+   "end": 352.47,
+   "speaker": null,
+   "text": "income CTA."
+  },
+  {
+   "start": 353.39,
+   "end": 353.99,
+   "speaker": null,
+   "text": "Fantastic."
+  },
+  {
+   "start": 354.29,
+   "end": 354.75,
+   "speaker": null,
+   "text": "Good start."
+  },
+  {
+   "start": 354.99,
+   "end": 355.31,
+   "speaker": null,
+   "text": "All right."
+  },
+  {
+   "start": 355.73,
+   "end": 356.05,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 356.21,
+   "end": 358.73,
+   "speaker": null,
+   "text": "So just full disclosure for our audience."
+  },
+  {
+   "start": 358.73,
+   "end": 363.41,
+   "speaker": null,
+   "text": "Since the topics today were generally conceived between the three of you,"
+  },
+  {
+   "start": 363.75,
+   "end": 366.95,
+   "speaker": null,
+   "text": "people will be able to tell afterwards whether they were conceived"
+  },
+  {
+   "start": 366.95,
+   "end": 370.37,
+   "speaker": null,
+   "text": "before you started having pints or after you started having pints."
+  },
+  {
+   "start": 370.39,
+   "end": 372.43,
+   "speaker": null,
+   "text": "Oh, come on. It was coffee. It was over coffee."
+  },
+  {
+   "start": 372.47,
+   "end": 374.13,
+   "speaker": null,
+   "text": "It was very civilized."
+  },
+  {
+   "start": 374.35,
+   "end": 377.57,
+   "speaker": null,
+   "text": "Okay, fantastic. Oh, then we'll definitely know."
+  },
+  {
+   "start": 377.97,
+   "end": 380.57,
+   "speaker": null,
+   "text": "But let's just kick off with the kind of the first"
+  },
+  {
+   "start": 380.57,
+   "end": 383.89,
+   "speaker": null,
+   "text": "and obviously with a little bit of background."
+  },
+  {
+   "start": 383.89,
+   "end": 393.89,
+   "speaker": null,
+   "text": "you know you ended up working together at AHL. I'm kind of curious to in one sense kind of how"
+  },
+  {
+   "start": 393.89,
+   "end": 399.27,
+   "speaker": null,
+   "text": "you work together but also you know what was sort of the main themes back then and that you were"
+  },
+  {
+   "start": 399.27,
+   "end": 404.21,
+   "speaker": null,
+   "text": "working on and maybe some of the breakthroughs that you discovered while working together at"
+  },
+  {
+   "start": 404.21,
+   "end": 411.45,
+   "speaker": null,
+   "text": "the time. I can kick that one off to start with. So I guess my first recollection was really"
+  },
+  {
+   "start": 411.45,
+   "end": 417.33,
+   "speaker": null,
+   "text": "I was tasked with looking after the fixed income side of things when we were split by"
+  },
+  {
+   "start": 417.33,
+   "end": 425.81,
+   "speaker": null,
+   "text": "research topic and I have great memories of sitting in in meetings with fixed income meetings led by"
+  },
+  {
+   "start": 425.81,
+   "end": 433.21,
+   "speaker": null,
+   "text": "Rob it was at first really cutting my teeth in CTAs how we think about things how we think"
+  },
+  {
+   "start": 433.21,
+   "end": 439.33,
+   "speaker": null,
+   "text": "systematically which was very different for me to the environment I'd come from so very much"
+  },
+  {
+   "start": 439.33,
+   "end": 445.71,
+   "speaker": null,
+   "text": "indebted to rob for for teaching me um in the basics if you like in in the essentials of what"
+  },
+  {
+   "start": 445.71,
+   "end": 453.43,
+   "speaker": null,
+   "text": "i know and then as as you have alluded to he picked it up when rob left and i think as we'll"
+  },
+  {
+   "start": 453.43,
+   "end": 460.77,
+   "speaker": null,
+   "text": "find out today you obviously take on many things is um unusual different and certainly uh worthy"
+  },
+  {
+   "start": 460.77,
+   "end": 468.63,
+   "speaker": null,
+   "text": "of thought yeah what about you rob they all talk about you as being the great master here so well"
+  },
+  {
+   "start": 468.63,
+   "end": 472.31,
+   "speaker": null,
+   "text": "Well, no, I mean, I think, let's be honest, it's probably a case of being in the right place at the right time."
+  },
+  {
+   "start": 472.49,
+   "end": 481.87,
+   "speaker": null,
+   "text": "So as Graham sort of hinted at, AHL prior to 2011 had a, I'd want to call, a sort of strategy-focused split."
+  },
+  {
+   "start": 482.03,
+   "end": 484.79,
+   "speaker": null,
+   "text": "So there was a team running the trend following, which is obviously a very big team."
+  },
+  {
+   "start": 484.85,
+   "end": 487.39,
+   "speaker": null,
+   "text": "Then there was a team running relative value."
+  },
+  {
+   "start": 487.51,
+   "end": 490.05,
+   "speaker": null,
+   "text": "I was running a global, systematic global macro team and so on."
+  },
+  {
+   "start": 490.49,
+   "end": 493.55,
+   "speaker": null,
+   "text": "And then they decided it would make more sense to organize things around asset class."
+  },
+  {
+   "start": 493.55,
+   "end": 495.69,
+   "speaker": null,
+   "text": "And I was put in charge of fixed income."
+  },
+  {
+   "start": 495.85,
+   "end": 497.57,
+   "speaker": null,
+   "text": "So I just happened to be in the right place at the right time."
+  },
+  {
+   "start": 497.57,
+   "end": 503.13,
+   "speaker": null,
+   "text": "and it was a very diverse um asset class because as well as obviously bond futures interest rate"
+  },
+  {
+   "start": 503.13,
+   "end": 507.77,
+   "speaker": null,
+   "text": "futures we also had we had cash bonds we had credit default swaps we had interest rate swaps"
+  },
+  {
+   "start": 507.77,
+   "end": 514.81,
+   "speaker": null,
+   "text": "um we had some um some unusual really unusual things right at chel a lot of which were in both"
+  },
+  {
+   "start": 514.81,
+   "end": 519.69,
+   "speaker": null,
+   "text": "the the evolution products which is the sort of alt trend following product alt assets trend"
+  },
+  {
+   "start": 519.69,
+   "end": 524.41,
+   "speaker": null,
+   "text": "following and also in dimension which um yeah i've mentioned which is that was the kind of"
+  },
+  {
+   "start": 524.41,
+   "end": 529.07,
+   "speaker": null,
+   "text": "things that weren't trend following so the old strategy if you like view so we had a very diverse"
+  },
+  {
+   "start": 529.07,
+   "end": 535.75,
+   "speaker": null,
+   "text": "and interesting um group group of assets and strategies to play with and i was very um fortunate"
+  },
+  {
+   "start": 535.75,
+   "end": 540.99,
+   "speaker": null,
+   "text": "to to work with some people who knew a lot about these individual buckets um people like yara for"
+  },
+  {
+   "start": 540.99,
+   "end": 546.41,
+   "speaker": null,
+   "text": "example who who'd um had exposure to to fixed income outside the cta world they were able to"
+  },
+  {
+   "start": 546.41,
+   "end": 551.23,
+   "speaker": null,
+   "text": "bring in a different perspective as i as i had as well so so yeah it was it was a very challenging"
+  },
+  {
+   "start": 551.23,
+   "end": 556.45,
+   "speaker": null,
+   "text": "time to be in that particular asset class because of course you know we we had the qe we had the"
+  },
+  {
+   "start": 556.45,
+   "end": 562.59,
+   "speaker": null,
+   "text": "taper tantrum and it was all terribly exciting um and but uh yeah great bunch of people to work"
+  },
+  {
+   "start": 562.59,
+   "end": 569.45,
+   "speaker": null,
+   "text": "with definitely so i think what was interesting at the time also was that um a liquid trend"
+  },
+  {
+   "start": 569.45,
+   "end": 575.45,
+   "speaker": null,
+   "text": "sort of stopped working for a while and that put a lot of pressure on the company because a lot of"
+  },
+  {
+   "start": 575.45,
+   "end": 581.85,
+   "speaker": null,
+   "text": "a lot of the earning was tied to the liquid CTA program. And then they noticed that actually"
+  },
+  {
+   "start": 581.85,
+   "end": 588.45,
+   "speaker": null,
+   "text": "evolution was still printing money very nicely. And there was a huge drive that I think Rob"
+  },
+  {
+   "start": 588.45,
+   "end": 595.29,
+   "speaker": null,
+   "text": "started leading in terms of increasing the AUM, increasing the diversity within the evolution"
+  },
+  {
+   "start": 595.29,
+   "end": 602.23,
+   "speaker": null,
+   "text": "program. And my focus when I was running the fixed income was actually adding more diversity"
+  },
+  {
+   "start": 602.23,
+   "end": 604.17,
+   "speaker": null,
+   "text": "and really launching the Frontier,"
+  },
+  {
+   "start": 604.31,
+   "end": 605.85,
+   "speaker": null,
+   "text": "AHL Evolution Frontier product."
+  },
+  {
+   "start": 605.85,
+   "end": 610.81,
+   "speaker": null,
+   "text": "So, Andrea and Juliana were in the fixed income team,"
+  },
+  {
+   "start": 610.89,
+   "end": 614.85,
+   "speaker": null,
+   "text": "but we still led innovation into TBAs,"
+  },
+  {
+   "start": 615.59,
+   "end": 616.65,
+   "speaker": null,
+   "text": "into swaptions,"
+  },
+  {
+   "start": 616.93,
+   "end": 619.99,
+   "speaker": null,
+   "text": "into lots of very good, interesting things"
+  },
+  {
+   "start": 619.99,
+   "end": 622.95,
+   "speaker": null,
+   "text": "that just add diversity to your portfolio."
+  },
+  {
+   "start": 623.83,
+   "end": 625.17,
+   "speaker": null,
+   "text": "So, maybe a question for you, Graham,"
+  },
+  {
+   "start": 625.31,
+   "end": 626.67,
+   "speaker": null,
+   "text": "since you're still with AHL."
+  },
+  {
+   "start": 627.53,
+   "end": 628.79,
+   "speaker": null,
+   "text": "It sounds to me,"
+  },
+  {
+   "start": 629.01,
+   "end": 630.91,
+   "speaker": null,
+   "text": "so I come from the world where,"
+  },
+  {
+   "start": 630.91,
+   "end": 636.33,
+   "speaker": null,
+   "text": "research is done on the portfolio, meaning the researchers will develop models that basically"
+  },
+  {
+   "start": 636.33,
+   "end": 641.43,
+   "speaker": null,
+   "text": "are just applied to all sorts of markets, right? It sounds to me a little bit like you have a"
+  },
+  {
+   "start": 641.43,
+   "end": 647.49,
+   "speaker": null,
+   "text": "slightly different approach here and that you, or maybe I'm misunderstanding it, that you kind of"
+  },
+  {
+   "start": 647.49,
+   "end": 652.47,
+   "speaker": null,
+   "text": "focus on asset classes, develop models for specific asset classes, and maybe not so much"
+  },
+  {
+   "start": 652.47,
+   "end": 657.25,
+   "speaker": null,
+   "text": "models that are universal. Is that correctly understood? I think I would probably say it a"
+  },
+  {
+   "start": 657.25,
+   "end": 661.87,
+   "speaker": null,
+   "text": "little bit differently i mean you've obviously got the two threads you've got the model research"
+  },
+  {
+   "start": 661.87,
+   "end": 669.05,
+   "speaker": null,
+   "text": "and the markets research and both are important but i think you have hit the nail on the head"
+  },
+  {
+   "start": 669.05,
+   "end": 673.73,
+   "speaker": null,
+   "text": "there he's what was really key at the time and really the time that three of us were working"
+  },
+  {
+   "start": 673.73,
+   "end": 679.55,
+   "speaker": null,
+   "text": "together was that traditional trend was struggling you know things were range bound you could argue"
+  },
+  {
+   "start": 679.55,
+   "end": 688.21,
+   "speaker": null,
+   "text": "you know um you know greenspans sorry um Paulson or central bankers you know were all saying"
+  },
+  {
+   "start": 688.21,
+   "end": 693.57,
+   "speaker": null,
+   "text": "whatever and equities were rebounding as a result it was a difficult environment"
+  },
+  {
+   "start": 693.57,
+   "end": 700.03,
+   "speaker": null,
+   "text": "for trend following the Fed put was really in its nascent beginnings and what we certainly noticed"
+  },
+  {
+   "start": 700.03,
+   "end": 705.47,
+   "speaker": null,
+   "text": "and as I said you have alluded to it is that there were a lot of markets out there that"
+  },
+  {
+   "start": 705.47,
+   "end": 710.79,
+   "speaker": null,
+   "text": "were far less affected by that they were generally harder to access they were generally"
+  },
+  {
+   "start": 710.79,
+   "end": 715.75,
+   "speaker": null,
+   "text": "OTC markets and this in a nutshell was the evolution program so I would have said at that"
+  },
+  {
+   "start": 715.75,
+   "end": 722.15,
+   "speaker": null,
+   "text": "point the research was very much focused on on markets you know markets were clearly different"
+  },
+  {
+   "start": 722.15,
+   "end": 728.21,
+   "speaker": null,
+   "text": "researching new markets was genuine value add and that really helped in that I think people call it"
+  },
+  {
+   "start": 728.21,
+   "end": 735.15,
+   "speaker": null,
+   "text": "the CTA winter now that diversification in terms of price drivers markets was was really helpful"
+  },
+  {
+   "start": 735.15,
+   "end": 741.51,
+   "speaker": null,
+   "text": "to us yeah well before we leave this topic which is a little bit of a background in a sense to um"
+  },
+  {
+   "start": 741.51,
+   "end": 746.89,
+   "speaker": null,
+   "text": "to how you guys work together it was one of my small contributions to the to the questions and"
+  },
+  {
+   "start": 746.89,
+   "end": 754.17,
+   "speaker": null,
+   "text": "that is is there something that most people who have worked at ahl you think might have in common"
+  },
+  {
+   "start": 754.17,
+   "end": 761.15,
+   "speaker": null,
+   "text": "could be like a belief or a certain way to think about markets um one thing i have noticed they"
+  },
+  {
+   "start": 761.15,
+   "end": 765.59,
+   "speaker": null,
+   "text": "have in common is that when i walk around the offices of ahl in london they all come out with"
+  },
+  {
+   "start": 765.59,
+   "end": 773.63,
+   "speaker": null,
+   "text": "very nice merch they wear the same nice you know vests and t-shirts with man ahl on but other than"
+  },
+  {
+   "start": 773.63,
+   "end": 779.33,
+   "speaker": null,
+   "text": "that what what would you say what's common about people who leave ahl because it's such an important"
+  },
+  {
+   "start": 779.33,
+   "end": 785.51,
+   "speaker": null,
+   "text": "institution for for for our industry in europe i've got a take on it which others might disagree"
+  },
+  {
+   "start": 785.51,
+   "end": 790.01,
+   "speaker": null,
+   "text": "with i mean obviously everyone who works from ahl is very good looking and very smart but actually"
+  },
+  {
+   "start": 790.01,
+   "end": 795.91,
+   "speaker": null,
+   "text": "in all seriousness um ehl tends to employ people who are quite nice um which can be unusual in"
+  },
+  {
+   "start": 795.91,
+   "end": 802.25,
+   "speaker": null,
+   "text": "finance um and um who are good working together and could collect a very collaborative and it's"
+  },
+  {
+   "start": 802.25,
+   "end": 805.67,
+   "speaker": null,
+   "text": "the kind of place at least when i was there and i think it's probably still the case where"
+  },
+  {
+   "start": 805.67,
+   "end": 811.37,
+   "speaker": null,
+   "text": "um you know you you people are very open about ideas and research and about and where there's"
+  },
+  {
+   "start": 811.37,
+   "end": 816.29,
+   "speaker": null,
+   "text": "a lot of kind of open discussion of ideas and things um and so i think ehl tends to attract"
+  },
+  {
+   "start": 816.29,
+   "end": 820.99,
+   "speaker": null,
+   "text": "and breed people who are kind of very sort of openly intellectually curious um and that's the"
+  },
+  {
+   "start": 820.99,
+   "end": 824.99,
+   "speaker": null,
+   "text": "one thing i've certainly taken with me sort of away from that is you know in the last 10 years"
+  },
+  {
+   "start": 824.99,
+   "end": 830.53,
+   "speaker": null,
+   "text": "when i've sort of been doing my own research mainly um i've i've sort of feel like the ahl"
+  },
+  {
+   "start": 830.53,
+   "end": 836.57,
+   "speaker": null,
+   "text": "trained me to be like a really good researcher um and in terms of being open to ideas and and"
+  },
+  {
+   "start": 836.57,
+   "end": 839.73,
+   "speaker": null,
+   "text": "sort of intellectually curious and that's because you know we had these open discussions and it"
+  },
+  {
+   "start": 839.73,
+   "end": 843.69,
+   "speaker": null,
+   "text": "wasn't like the kind of place where everyone's sort of sitting in their silos visually blinded"
+  },
+  {
+   "start": 843.69,
+   "end": 847.65,
+   "speaker": null,
+   "text": "are not knowing what's going on around them and not willing to speak up and kind of question"
+  },
+  {
+   "start": 847.65,
+   "end": 852.33,
+   "speaker": null,
+   "text": "ideas. So that's my take anyway. We didn't have the merch back then, I have to say. That's a new"
+  },
+  {
+   "start": 852.33,
+   "end": 859.23,
+   "speaker": null,
+   "text": "thing. I think there are two things that I noticed when I work with other researchers from other"
+  },
+  {
+   "start": 859.23,
+   "end": 868.69,
+   "speaker": null,
+   "text": "CTAs or other non-CTAs as well, is quite a bit of structure and willingness to think about the"
+  },
+  {
+   "start": 868.69,
+   "end": 875.29,
+   "speaker": null,
+   "text": "mathematics, to think about doing something properly. A lot of research is very hacky in"
+  },
+  {
+   "start": 875.29,
+   "end": 880.85,
+   "speaker": null,
+   "text": "many cases. And you get the discipline in AHL, you get the training into discipline about"
+  },
+  {
+   "start": 880.85,
+   "end": 886.75,
+   "speaker": null,
+   "text": "thinking the problems in a correct framework. And that has been very good. The other thing"
+  },
+  {
+   "start": 886.75,
+   "end": 894.03,
+   "speaker": null,
+   "text": "which I found is the open source in AHL. I must admit, I was infected by that at AHL."
+  },
+  {
+   "start": 894.03,
+   "end": 896.59,
+   "speaker": null,
+   "text": "I wasn't a buyer in the first instance"
+  },
+  {
+   "start": 896.59,
+   "end": 898.71,
+   "speaker": null,
+   "text": "but I think the willingness to give back"
+  },
+  {
+   "start": 898.71,
+   "end": 900.71,
+   "speaker": null,
+   "text": "to the community is something"
+  },
+  {
+   "start": 900.71,
+   "end": 902.73,
+   "speaker": null,
+   "text": "which is very important and it's"
+  },
+  {
+   "start": 902.73,
+   "end": 904.73,
+   "speaker": null,
+   "text": "something that I really value about"
+  },
+  {
+   "start": 904.73,
+   "end": 906.69,
+   "speaker": null,
+   "text": "HL. Maybe I can"
+  },
+  {
+   "start": 906.69,
+   "end": 908.43,
+   "speaker": null,
+   "text": "just add one thing to that as well"
+  },
+  {
+   "start": 908.43,
+   "end": 910.75,
+   "speaker": null,
+   "text": "touching on what Ob said"
+  },
+  {
+   "start": 910.75,
+   "end": 912.31,
+   "speaker": null,
+   "text": "I mean obviously in my"
+  },
+  {
+   "start": 912.31,
+   "end": 914.41,
+   "speaker": null,
+   "text": "14th year here"
+  },
+  {
+   "start": 914.41,
+   "end": 916.47,
+   "speaker": null,
+   "text": "one thing that struck me"
+  },
+  {
+   "start": 916.47,
+   "end": 918.57,
+   "speaker": null,
+   "text": "back in 2011 when I started"
+  },
+  {
+   "start": 918.57,
+   "end": 920.35,
+   "speaker": null,
+   "text": "was it was the most academic"
+  },
+  {
+   "start": 920.35,
+   "end": 922.47,
+   "speaker": null,
+   "text": "commercial institution"
+  },
+  {
+   "start": 922.47,
+   "end": 929.07,
+   "speaker": null,
+   "text": "I'd ever been at obviously I've got an academic background but I'd been in various funds and"
+  },
+  {
+   "start": 929.07,
+   "end": 935.35,
+   "speaker": null,
+   "text": "various banks up to that point and I just found that the academic open discussion"
+  },
+  {
+   "start": 935.35,
+   "end": 941.93,
+   "speaker": null,
+   "text": "complitive that environment was just really suited to broad thinking and that's just been"
+  },
+  {
+   "start": 941.93,
+   "end": 953.79,
+   "speaker": null,
+   "text": "a great place to be. All right let's jump into kind of the sort of the first real topic that"
+  },
+  {
+   "start": 953.79,
+   "end": 961.31,
+   "speaker": null,
+   "text": "you thought would be a good thing to discuss. And it relates to this idea of whether to focus"
+  },
+  {
+   "start": 961.31,
+   "end": 967.13,
+   "speaker": null,
+   "text": "on a single asset class or whether you should focus more on sort of a multi-asset class"
+  },
+  {
+   "start": 967.13,
+   "end": 974.43,
+   "speaker": null,
+   "text": "perspective. And actually, where you are today at Gresham is a kind of a good example of a"
+  },
+  {
+   "start": 974.43,
+   "end": 980.75,
+   "speaker": null,
+   "text": "slightly unusual maybe setup. And that is where you kind of offer products that are asset class"
+  },
+  {
+   "start": 980.75,
+   "end": 985.07,
+   "speaker": null,
+   "text": "related. And then, of course, people can mix it. It's kind of building blocks. But, you know,"
+  },
+  {
+   "start": 985.13,
+   "end": 990.01,
+   "speaker": null,
+   "text": "one is focusing on one area, kind of the financials, and one is mainly the interest rate and"
+  },
+  {
+   "start": 990.01,
+   "end": 996.33,
+   "speaker": null,
+   "text": "currencies. And then the other one is on commodities. And actually, we had your"
+  },
+  {
+   "start": 996.33,
+   "end": 1001.29,
+   "speaker": null,
+   "text": "former colleague, Scott, to talk about that on one of the other series. But this idea about"
+  },
+  {
+   "start": 1001.29,
+   "end": 1006.99,
+   "speaker": null,
+   "text": "pros and cons, looking at one or the other, who wants to kind of set the framework for this"
+  },
+  {
+   "start": 1006.99,
+   "end": 1012.67,
+   "speaker": null,
+   "text": "particular topic? There is a tendency in CTAs to think of all assets are the same, all asset"
+  },
+  {
+   "start": 1012.67,
+   "end": 1017.37,
+   "speaker": null,
+   "text": "classes are the same, we're going to all put them in one big bucket and, you know, get on with it"
+  },
+  {
+   "start": 1017.37,
+   "end": 1024.39,
+   "speaker": null,
+   "text": "because mathematically these are all just prices on the screen. The real question is, are all asset"
+  },
+  {
+   "start": 1024.39,
+   "end": 1030.49,
+   "speaker": null,
+   "text": "class equivalent? And I think the most important place where they differ is not really about us,"
+  },
+  {
+   "start": 1030.49,
+   "end": 1034.81,
+   "speaker": null,
+   "text": "but about the utility they offer to allocators, right?"
+  },
+  {
+   "start": 1035.09,
+   "end": 1040.49,
+   "speaker": null,
+   "text": "We don't sell a CTA just as an absolute return, you know, pure alpha,"
+  },
+  {
+   "start": 1040.99,
+   "end": 1044.07,
+   "speaker": null,
+   "text": "but we also say, well, it offers convexity."
+  },
+  {
+   "start": 1044.53,
+   "end": 1045.61,
+   "speaker": null,
+   "text": "It offers crisis alpha."
+  },
+  {
+   "start": 1046.73,
+   "end": 1052.03,
+   "speaker": null,
+   "text": "And that relies on what the actual allocator holds right now, right?"
+  },
+  {
+   "start": 1052.39,
+   "end": 1054.19,
+   "speaker": null,
+   "text": "If I'm a bond portfolio holder,"
+  },
+  {
+   "start": 1054.75,
+   "end": 1059.01,
+   "speaker": null,
+   "text": "and I worry about bond convexity and crisis alpha for bonds,"
+  },
+  {
+   "start": 1059.01,
+   "end": 1067.09,
+   "speaker": null,
+   "text": "then what do i care about coffee you know coffee earnings or coffee convexity or cocoa right i"
+  },
+  {
+   "start": 1067.09,
+   "end": 1072.73,
+   "speaker": null,
+   "text": "don't really want a portfolio where only 25 of my portfolio is in fixed income so i think it's"
+  },
+  {
+   "start": 1072.73,
+   "end": 1079.65,
+   "speaker": null,
+   "text": "important to give allocators what they need i think it's really important to ask the question"
+  },
+  {
+   "start": 1079.65,
+   "end": 1088.01,
+   "speaker": null,
+   "text": "of how do we add value to to the investors and in the case of cta's i think we generally think"
+  },
+  {
+   "start": 1088.01,
+   "end": 1093.85,
+   "speaker": null,
+   "text": "about a hedge fund as just a standalone absolute returns. But when we think about the crisis alpha"
+  },
+  {
+   "start": 1093.85,
+   "end": 1099.55,
+   "speaker": null,
+   "text": "it offers, we need to think about it in terms of the asset classes that the investor actually holds."
+  },
+  {
+   "start": 1099.99,
+   "end": 1105.69,
+   "speaker": null,
+   "text": "And that's why we think this offers a better building blocks to the investor. But it's also"
+  },
+  {
+   "start": 1105.69,
+   "end": 1112.53,
+   "speaker": null,
+   "text": "actually important in terms of implementation. So I think that alludes to your earlier question,"
+  },
+  {
+   "start": 1112.53,
+   "end": 1116.33,
+   "speaker": null,
+   "text": "different asset classes actually are very different. And I think I'm going to refer to"
+  },
+  {
+   "start": 1116.33,
+   "end": 1122.47,
+   "speaker": null,
+   "text": "to Graham. Graham talked about it beautifully three weeks ago on TTU. You spoke about crypto,"
+  },
+  {
+   "start": 1123.05,
+   "end": 1131.43,
+   "speaker": null,
+   "text": "and you and Andre put out a very good paper about why cryptocurrencies actually trend very well,"
+  },
+  {
+   "start": 1131.43,
+   "end": 1138.25,
+   "speaker": null,
+   "text": "because there is no valuation. So I completely agree with that. This asset class has a situation"
+  },
+  {
+   "start": 1138.25,
+   "end": 1145.07,
+   "speaker": null,
+   "text": "where it actually trends very well, and also the dynamics of the way you do the risk control on it,"
+  },
+  {
+   "start": 1145.07,
+   "end": 1151.35,
+   "speaker": null,
+   "text": "the way you manage the position, actually needs to be different because it has an enormous right"
+  },
+  {
+   "start": 1151.35,
+   "end": 1158.47,
+   "speaker": null,
+   "text": "skill. And the way that we implement trend in different asset classes, we can take the generalist"
+  },
+  {
+   "start": 1158.47,
+   "end": 1164.33,
+   "speaker": null,
+   "text": "view, but then we will be leaving money on the table. We will just not be able to harvest the"
+  },
+  {
+   "start": 1164.33,
+   "end": 1171.97,
+   "speaker": null,
+   "text": "full alpha in a particular asset class. So I think it's important to put the effort in each asset"
+  },
+  {
+   "start": 1171.97,
+   "end": 1177.33,
+   "speaker": null,
+   "text": "class to implement it correctly and to just get this extra alpha because we know that the average"
+  },
+  {
+   "start": 1177.33,
+   "end": 1182.29,
+   "speaker": null,
+   "text": "market sharp alpha isn't particularly high in trend it's like you know 25 basis points if we"
+  },
+  {
+   "start": 1182.29,
+   "end": 1188.63,
+   "speaker": null,
+   "text": "can get it to 30 that really adds value to the investor so we try to do that giving to the"
+  },
+  {
+   "start": 1188.63,
+   "end": 1193.79,
+   "speaker": null,
+   "text": "investors what they need and also giving added value by being careful about the way we implement"
+  },
+  {
+   "start": 1193.79,
+   "end": 1200.05,
+   "speaker": null,
+   "text": "it so before i come to you graham maybe rob because i have a feeling you might see this"
+  },
+  {
+   "start": 1200.05,
+   "end": 1204.61,
+   "speaker": null,
+   "text": "slightly differently so i'm curious in your thoughts on this i mean i think the the yeah"
+  },
+  {
+   "start": 1204.61,
+   "end": 1209.09,
+   "speaker": null,
+   "text": "i was confounding a number of different things right so one is should should a cta for the"
+  },
+  {
+   "start": 1209.09,
+   "end": 1217.11,
+   "speaker": null,
+   "text": "sort of entity that decides what the correct weight is between bonds equities you know fx"
+  },
+  {
+   "start": 1217.11,
+   "end": 1222.55,
+   "speaker": null,
+   "text": "crypto whatever and i think it's valid to say if it's a standalone entity that you're buying as a"
+  },
+  {
+   "start": 1222.55,
+   "end": 1226.21,
+   "speaker": null,
+   "text": "standalone unit then yes the cta should should decide that because they can do the portfolio"
+  },
+  {
+   "start": 1226.21,
+   "end": 1229.01,
+   "speaker": null,
+   "text": "optimization they probably have a better understanding of how those different building"
+  },
+  {
+   "start": 1229.01,
+   "end": 1233.83,
+   "speaker": null,
+   "text": "blocks work together. But yes, if you're buying it for crisis alpha or tail hedging properties,"
+  },
+  {
+   "start": 1234.05,
+   "end": 1238.29,
+   "speaker": null,
+   "text": "then sure, it makes sense to give people the option to invest in the individual units. Fair"
+  },
+  {
+   "start": 1238.29,
+   "end": 1243.49,
+   "speaker": null,
+   "text": "enough. A second question then is whether different assets trend better than others."
+  },
+  {
+   "start": 1244.27,
+   "end": 1250.17,
+   "speaker": null,
+   "text": "I'm quite, as people bring in, I'm quite sceptical on that. I've never really seen a sort of strong"
+  },
+  {
+   "start": 1250.17,
+   "end": 1255.13,
+   "speaker": null,
+   "text": "statistically significant effect in performance between different asset classes. And frankly,"
+  },
+  {
+   "start": 1255.13,
+   "end": 1258.89,
+   "speaker": null,
+   "text": "i think crypto has not really been long around long enough to give us that kind of statistically"
+  },
+  {
+   "start": 1258.89,
+   "end": 1263.69,
+   "speaker": null,
+   "text": "significant difference for sure so so to be honest i'm quite skeptical on that i mean i can"
+  },
+  {
+   "start": 1263.69,
+   "end": 1268.59,
+   "speaker": null,
+   "text": "there are you know you do see differences in performance so i'm just glancing at sorry to"
+  },
+  {
+   "start": 1268.59,
+   "end": 1272.97,
+   "speaker": null,
+   "text": "plug it but the table from my latest book and i can see for example that you know equity trends"
+  },
+  {
+   "start": 1272.97,
+   "end": 1278.37,
+   "speaker": null,
+   "text": "is sort of well known doesn't do as well as say i don't know trend in in vix or trend in in fixed"
+  },
+  {
+   "start": 1278.37,
+   "end": 1284.53,
+   "speaker": null,
+   "text": "income and maybe there are good reasons for that um and maybe we know things like for example and"
+  },
+  {
+   "start": 1284.53,
+   "end": 1288.27,
+   "speaker": null,
+   "text": "you have my get onto this the fact that carries naturally higher in fixed income is an explanation"
+  },
+  {
+   "start": 1288.27,
+   "end": 1293.07,
+   "speaker": null,
+   "text": "of that potentially um but but um i'm a bit skeptical very skeptical about that and then"
+  },
+  {
+   "start": 1293.07,
+   "end": 1297.05,
+   "speaker": null,
+   "text": "the final thing is you know should you sort of trade crypto differently for example because"
+  },
+  {
+   "start": 1297.05,
+   "end": 1302.45,
+   "speaker": null,
+   "text": "it's got different you know say distributional properties well frankly i think that's the sort"
+  },
+  {
+   "start": 1302.45,
+   "end": 1306.53,
+   "speaker": null,
+   "text": "of thing you can deal with with a kind of universal risk moral that just takes higher moments into"
+  },
+  {
+   "start": 1306.53,
+   "end": 1310.49,
+   "speaker": null,
+   "text": "account so i don't think it's something you need to build a completely new hedge fund for just to"
+  },
+  {
+   "start": 1310.49,
+   "end": 1315.47,
+   "speaker": null,
+   "text": "trade crypto because you know crypto has got the different higher moments to say equities or fixed"
+  },
+  {
+   "start": 1315.47,
+   "end": 1320.17,
+   "speaker": null,
+   "text": "income so so I kind of agree with some of what you said but a lot of them I'm quite disagreeing"
+  },
+  {
+   "start": 1320.17,
+   "end": 1325.65,
+   "speaker": null,
+   "text": "quite strongly on frankly where do you sit on this Graham I I think Rob's asked all the right"
+  },
+  {
+   "start": 1325.65,
+   "end": 1331.73,
+   "speaker": null,
+   "text": "questions and I'm looking forward to hearing uh you have's response fair enough no that's very fair"
+  },
+  {
+   "start": 1331.73,
+   "end": 1338.33,
+   "speaker": null,
+   "text": "um so I I think what we find is that the implementation actually does need to be different"
+  },
+  {
+   "start": 1338.33,
+   "end": 1345.33,
+   "speaker": null,
+   "text": "in terms of let's let's take an example in terms of portfolio construction for example when we run"
+  },
+  {
+   "start": 1345.33,
+   "end": 1351.89,
+   "speaker": null,
+   "text": "the commodity portfolio then those assets are very naturally diversified they're very much"
+  },
+  {
+   "start": 1351.89,
+   "end": 1357.77,
+   "speaker": null,
+   "text": "uncorrelated and the way to achieve a diversification there it would be something"
+  },
+  {
+   "start": 1357.77,
+   "end": 1364.39,
+   "speaker": null,
+   "text": "like a one over n like an equal weight across the markets but then when we come to fixed income"
+  },
+  {
+   "start": 1364.39,
+   "end": 1370.97,
+   "speaker": null,
+   "text": "we have a much bigger issue because there's a very high loading on the Fed as a risk factor."
+  },
+  {
+   "start": 1371.13,
+   "end": 1374.91,
+   "speaker": null,
+   "text": "So in order to get to diversification, we need to do something a lot more clever."
+  },
+  {
+   "start": 1375.73,
+   "end": 1377.55,
+   "speaker": null,
+   "text": "And that's just one example."
+  },
+  {
+   "start": 1377.83,
+   "end": 1380.53,
+   "speaker": null,
+   "text": "But also in terms of risk management, this is not just about alpha."
+  },
+  {
+   "start": 1380.53,
+   "end": 1383.29,
+   "speaker": null,
+   "text": "This is also about the way you risk manage the portfolio."
+  },
+  {
+   "start": 1384.37,
+   "end": 1389.43,
+   "speaker": null,
+   "text": "In a normal CTA, you would just take one of the vol and be done with and be very happy with it."
+  },
+  {
+   "start": 1389.43,
+   "end": 1395.61,
+   "speaker": null,
+   "text": "but actually if you think about a fixed income portfolio it's got very strong left skew and"
+  },
+  {
+   "start": 1395.61,
+   "end": 1401.09,
+   "speaker": null,
+   "text": "you think about the way that you manage risk in a multi-strat because a multi-strat is essentially"
+  },
+  {
+   "start": 1401.09,
+   "end": 1408.23,
+   "speaker": null,
+   "text": "a collection of lots of pods which are negative skew and you have to have a much tighter risk"
+  },
+  {
+   "start": 1408.23,
+   "end": 1417.73,
+   "speaker": null,
+   "text": "control in to ensure diversification to make sure that you do not get hit when when things go south"
+  },
+  {
+   "start": 1417.73,
+   "end": 1425.01,
+   "speaker": null,
+   "text": "and that is something which is very important in the fixed income universe but is perhaps less"
+  },
+  {
+   "start": 1425.01,
+   "end": 1430.75,
+   "speaker": null,
+   "text": "important in a naturally diversified portfolio in commodities or maybe differently done differently"
+  },
+  {
+   "start": 1430.75,
+   "end": 1437.75,
+   "speaker": null,
+   "text": "in equities. I think I'm not arguing necessarily that the alpha of the underlying market is"
+  },
+  {
+   "start": 1437.75,
+   "end": 1440.93,
+   "speaker": null,
+   "text": "different although actually I think there is a difference there is a very strong difference"
+  },
+  {
+   "start": 1440.93,
+   "end": 1446.93,
+   "speaker": null,
+   "text": "between them. If you look at you know AHL and you ask them what what has been your biggest earner"
+  },
+  {
+   "start": 1446.93,
+   "end": 1453.03,
+   "speaker": null,
+   "text": "for the last 25 years, you know, about 70-75% of the P&L has come from fixed income. But even just"
+  },
+  {
+   "start": 1453.03,
+   "end": 1460.71,
+   "speaker": null,
+   "text": "implementation, just the risk management execution, needs to be tailored to the specific asset class."
+  },
+  {
+   "start": 1461.47,
+   "end": 1466.47,
+   "speaker": null,
+   "text": "And there you need the accountability of the person who's running it to actually do it properly."
+  },
+  {
+   "start": 1467.23,
+   "end": 1474.43,
+   "speaker": null,
+   "text": "Okay, so if you think of execution, fixed income is naturally, liquidity is very fragmented. You"
+  },
+  {
+   "start": 1474.43,
+   "end": 1479.95,
+   "speaker": null,
+   "text": "have multiple bonds for the same issuer whereas in equities you have just one one stock for the"
+  },
+  {
+   "start": 1479.95,
+   "end": 1486.93,
+   "speaker": null,
+   "text": "for a company and that makes a difference in terms of the way that you execute so in execution in"
+  },
+  {
+   "start": 1486.93,
+   "end": 1492.63,
+   "speaker": null,
+   "text": "risk management in portfolio construction in all of those situations you actually need a specific"
+  },
+  {
+   "start": 1492.63,
+   "end": 1500.03,
+   "speaker": null,
+   "text": "implementation even if your underlying rationale of trend of diversity are all the same across all"
+  },
+  {
+   "start": 1500.03,
+   "end": 1506.59,
+   "speaker": null,
+   "text": "asset classes. So let me just ask one thing, Rob, and then I'll let you jump in here. You mentioned"
+  },
+  {
+   "start": 1506.59,
+   "end": 1511.67,
+   "speaker": null,
+   "text": "this thing about that, you know, most CTAs have made most of their money in the last 25 years in"
+  },
+  {
+   "start": 1511.67,
+   "end": 1516.77,
+   "speaker": null,
+   "text": "fixed income. So I think that's pretty universal. But I think that that really is for two reasons."
+  },
+  {
+   "start": 1516.77,
+   "end": 1523.23,
+   "speaker": null,
+   "text": "One, fixed income is generally the largest sector in any CTA portfolio, just because it's super"
+  },
+  {
+   "start": 1523.23,
+   "end": 1529.87,
+   "speaker": null,
+   "text": "liquid and there are many instruments we can trade across the globe. And secondly, we've had a"
+  },
+  {
+   "start": 1529.87,
+   "end": 1536.63,
+   "speaker": null,
+   "text": "very nice environment overall trend in fixed income for the last 30, 40 years. If you look"
+  },
+  {
+   "start": 1536.63,
+   "end": 1541.65,
+   "speaker": null,
+   "text": "at fixed income returns for CTAs, and I'm speculating, but I'm kind of looking at what"
+  },
+  {
+   "start": 1541.65,
+   "end": 1548.71,
+   "speaker": null,
+   "text": "I can see from my vantage point, fixed income hasn't made a lot of money for the last couple"
+  },
+  {
+   "start": 1548.71,
+   "end": 1555.17,
+   "speaker": null,
+   "text": "of years. So I wonder if your data set is, and I shouldn't argue with someone who's got many more"
+  },
+  {
+   "start": 1555.17,
+   "end": 1560.91,
+   "speaker": null,
+   "text": "degrees than I have. But is it a little bit optimized to say, yeah, fixed income has been"
+  },
+  {
+   "start": 1560.91,
+   "end": 1568.19,
+   "speaker": null,
+   "text": "the best in the last 25 years, so we should focus on that? So I actually don't necessarily think"
+  },
+  {
+   "start": 1568.19,
+   "end": 1572.81,
+   "speaker": null,
+   "text": "this is just fixed income. And even with fixed income, it's not at all times. But I think it's"
+  },
+  {
+   "start": 1572.81,
+   "end": 1578.13,
+   "speaker": null,
+   "text": "also the argument that the reason why fixed income has performed well is because we've seen a secular"
+  },
+  {
+   "start": 1578.13,
+   "end": 1587.85,
+   "speaker": null,
+   "text": "trend in rates coming down um that kind of sort of expired around uh 2010 i would say right so"
+  },
+  {
+   "start": 1587.85,
+   "end": 1595.59,
+   "speaker": null,
+   "text": "sometime after gfc rates have really come all the way down um so that trend has stopped essentially"
+  },
+  {
+   "start": 1595.59,
+   "end": 1602.49,
+   "speaker": null,
+   "text": "and yet for the last since you know 2010 to 2025 so the last 15 years fixed income has been very"
+  },
+  {
+   "start": 1602.49,
+   "end": 1610.07,
+   "speaker": null,
+   "text": "consistent, not just in terms of consistency over time, so different periods in time, also different"
+  },
+  {
+   "start": 1610.07,
+   "end": 1616.23,
+   "speaker": null,
+   "text": "speeds. It's actually the most consistent across all asset classes. So I think it's nicer to look"
+  },
+  {
+   "start": 1616.23,
+   "end": 1621.99,
+   "speaker": null,
+   "text": "at FX and see where it isn't working and to understand the difference. Because when you look"
+  },
+  {
+   "start": 1621.99,
+   "end": 1629.61,
+   "speaker": null,
+   "text": "at FX, FX has not been such a good trend follower, especially in the DM universe, because you have"
+  },
+  {
+   "start": 1629.61,
+   "end": 1638.33,
+   "speaker": null,
+   "text": "see no interest rate gradient. The way I think about what causes trend is sustained imbalance,"
+  },
+  {
+   "start": 1639.43,
+   "end": 1645.45,
+   "speaker": null,
+   "text": "the sustainable imbalance in the asset class. So what I mean by that, if I think about"
+  },
+  {
+   "start": 1645.45,
+   "end": 1656.89,
+   "speaker": null,
+   "text": "crypto, this is in permanent state of imbalance. There isn't any situation where I say this is"
+  },
+  {
+   "start": 1656.89,
+   "end": 1662.31,
+   "speaker": null,
+   "text": "where the true value is, up 20%, down 50%, what's the true value? We don't know. And that allows"
+  },
+  {
+   "start": 1662.31,
+   "end": 1668.03,
+   "speaker": null,
+   "text": "big trends to form. When I think about fixed income, I think about interest rate gradient."
+  },
+  {
+   "start": 1668.19,
+   "end": 1672.19,
+   "speaker": null,
+   "text": "It's like a temperature gradient between two places, where I've got two players, like the"
+  },
+  {
+   "start": 1672.19,
+   "end": 1680.01,
+   "speaker": null,
+   "text": "two central banks, who are keeping like a metal bar in two different, two ends at two different"
+  },
+  {
+   "start": 1680.01,
+   "end": 1685.49,
+   "speaker": null,
+   "text": "temperatures. And that causes sustained and sustainable cash flows, essentially, from one"
+  },
+  {
+   "start": 1685.49,
+   "end": 1689.77,
+   "speaker": null,
+   "text": "side to the other and and those central banks don't mind that because one of them is worried"
+  },
+  {
+   "start": 1689.77,
+   "end": 1695.83,
+   "speaker": null,
+   "text": "about you know japan is worried about boosting the economy and adding liquidity and australia"
+  },
+  {
+   "start": 1695.83,
+   "end": 1701.49,
+   "speaker": null,
+   "text": "might be worried about inflation so they don't mind that carry trade and that allows for sustained"
+  },
+  {
+   "start": 1701.49,
+   "end": 1706.67,
+   "speaker": null,
+   "text": "flows and it allows for sort of positive autocorrelation and that's what we see in the data"
+  },
+  {
+   "start": 1706.67,
+   "end": 1715.41,
+   "speaker": null,
+   "text": "so we understand that we understand that quite well so in in fx when you see euro usd rate"
+  },
+  {
+   "start": 1715.41,
+   "end": 1720.65,
+   "speaker": null,
+   "text": "you see literally no trend trend doesn't really particularly work very well but when you see"
+  },
+  {
+   "start": 1720.65,
+   "end": 1727.31,
+   "speaker": null,
+   "text": "when you see em currencies where you see very strong carry you see actually very strong trend"
+  },
+  {
+   "start": 1727.31,
+   "end": 1733.93,
+   "speaker": null,
+   "text": "as well so it's not that as particular a particular asset class is always the better"
+  },
+  {
+   "start": 1733.93,
+   "end": 1740.61,
+   "speaker": null,
+   "text": "but there are certain uh imbalances in the economy and if we can if we can keep them sustained"
+  },
+  {
+   "start": 1740.61,
+   "end": 1745.31,
+   "speaker": null,
+   "text": "then that generates long-term trends which is what is very useful for trend followers"
+  },
+  {
+   "start": 1745.31,
+   "end": 1751.77,
+   "speaker": null,
+   "text": "i'm a bit skeptical about yas theory i'll be honest but it's it's a cute theory so i won't i"
+  },
+  {
+   "start": 1751.77,
+   "end": 1755.87,
+   "speaker": null,
+   "text": "won't i'll leave it let him let him have that i'm just kind of circling back to the points i made"
+  },
+  {
+   "start": 1755.87,
+   "end": 1760.55,
+   "speaker": null,
+   "text": "before i still think that i accept execution yeah but you know you wouldn't have the same person"
+  },
+  {
+   "start": 1760.55,
+   "end": 1765.33,
+   "speaker": null,
+   "text": "executing cash equities as you would have executing cash bonds in a ct anyway right so"
+  },
+  {
+   "start": 1765.33,
+   "end": 1770.63,
+   "speaker": null,
+   "text": "you know that's that i think that's a sort of reason to kind of go completely on a single"
+  },
+  {
+   "start": 1770.63,
+   "end": 1775.33,
+   "speaker": null,
+   "text": "asset class fund um and and again i still think that there are there's a lot of work you can do"
+  },
+  {
+   "start": 1775.33,
+   "end": 1779.39,
+   "speaker": null,
+   "text": "with generalizing your sort of portfolio optimization and risk models so they can cope"
+  },
+  {
+   "start": 1779.39,
+   "end": 1782.67,
+   "speaker": null,
+   "text": "with these characteristics of different asset classes and things like different levels of"
+  },
+  {
+   "start": 1782.67,
+   "end": 1788.01,
+   "speaker": null,
+   "text": "diversification without again needing to completely isolate it as a single asset class but anyway we"
+  },
+  {
+   "start": 1788.01,
+   "end": 1793.81,
+   "speaker": null,
+   "text": "should probably move on well i mean it's kind of related right because you have was talking about"
+  },
+  {
+   "start": 1793.81,
+   "end": 1798.53,
+   "speaker": null,
+   "text": "you know um emerging market currencies for example are different than developed market"
+  },
+  {
+   "start": 1798.53,
+   "end": 1803.37,
+   "speaker": null,
+   "text": "currencies and so on and so forth so it kind of comes to the next point which is you know liquidity"
+  },
+  {
+   "start": 1803.37,
+   "end": 1810.67,
+   "speaker": null,
+   "text": "uh and um and how that plays into different kind of alternative uh markets um and whether"
+  },
+  {
+   "start": 1810.67,
+   "end": 1817.69,
+   "speaker": null,
+   "text": "or not as some have argued that less liquid market more alternative markets sort of trend better"
+  },
+  {
+   "start": 1817.69,
+   "end": 1823.59,
+   "speaker": null,
+   "text": "um anyways a lot to hear i don't know who who of you um want to take the lead on that but but"
+  },
+  {
+   "start": 1823.59,
+   "end": 1832.13,
+   "speaker": null,
+   "text": "it's a it's certainly an important uh topic okay so i think liquidity is important in in in terms"
+  },
+  {
+   "start": 1832.13,
+   "end": 1838.87,
+   "speaker": null,
+   "text": "of capacity and in terms of our ability to achieve diversification in our portfolio okay"
+  },
+  {
+   "start": 1838.87,
+   "end": 1848.41,
+   "speaker": null,
+   "text": "I don't think necessarily liquidity is an explainer of performance per se, except possibly"
+  },
+  {
+   "start": 1848.41,
+   "end": 1849.15,
+   "speaker": null,
+   "text": "in commodities."
+  },
+  {
+   "start": 1849.99,
+   "end": 1852.17,
+   "speaker": null,
+   "text": "But then it's not the way that Rob measures it."
+  },
+  {
+   "start": 1852.63,
+   "end": 1858.35,
+   "speaker": null,
+   "text": "So Rob, if you don't know, Rob wrote a beautiful blog just recently looking at liquidity and"
+  },
+  {
+   "start": 1858.35,
+   "end": 1860.01,
+   "speaker": null,
+   "text": "seeing if it correlates with performance."
+  },
+  {
+   "start": 1860.81,
+   "end": 1861.65,
+   "speaker": null,
+   "text": "And he doesn't."
+  },
+  {
+   "start": 1862.35,
+   "end": 1866.17,
+   "speaker": null,
+   "text": "I pretty much agree with his conclusions there, but I think he's measuring the wrong"
+  },
+  {
+   "start": 1866.17,
+   "end": 1866.51,
+   "speaker": null,
+   "text": "liquidity."
+  },
+  {
+   "start": 1867.27,
+   "end": 1871.07,
+   "speaker": null,
+   "text": "So, for example, in the fixed income markets, the thing I think which is important is about"
+  },
+  {
+   "start": 1871.07,
+   "end": 1875.79,
+   "speaker": null,
+   "text": "that imbalance, and that imbalance is to do with central banks and nothing to do with"
+  },
+  {
+   "start": 1875.79,
+   "end": 1877.31,
+   "speaker": null,
+   "text": "the liquidity of the underlying market."
+  },
+  {
+   "start": 1878.63,
+   "end": 1886.33,
+   "speaker": null,
+   "text": "When I look at equities, I think the thing that really harms equity is valuation, and"
+  },
+  {
+   "start": 1886.33,
+   "end": 1891.45,
+   "speaker": null,
+   "text": "the fact that value traders inject negative autocorrelation, which makes it very difficult"
+  },
+  {
+   "start": 1891.45,
+   "end": 1894.13,
+   "speaker": null,
+   "text": "for trend followers to harvest trend in equity."
+  },
+  {
+   "start": 1894.13,
+   "end": 1900.87,
+   "speaker": null,
+   "text": "in commodities we actually think about imbalance in the way that we look at supply and demand"
+  },
+  {
+   "start": 1900.87,
+   "end": 1908.59,
+   "speaker": null,
+   "text": "imbalance we have it takes time for supply to meet demand so if energy requirements in the"
+  },
+  {
+   "start": 1908.59,
+   "end": 1914.35,
+   "speaker": null,
+   "text": "us because of ai grows five percent next year it will take time to build power plants and to get"
+  },
+  {
+   "start": 1914.35,
+   "end": 1920.61,
+   "speaker": null,
+   "text": "to upgrade the electricity grid and price needs to meet that demand but there i think it's very"
+  },
+  {
+   "start": 1920.61,
+   "end": 1927.25,
+   "speaker": null,
+   "text": "important to think about the liquidity in terms of what is the size of the physical market versus"
+  },
+  {
+   "start": 1927.25,
+   "end": 1935.01,
+   "speaker": null,
+   "text": "the size of the financial, the financial size. So it's looking about comparing sort of who are"
+  },
+  {
+   "start": 1935.01,
+   "end": 1940.59,
+   "speaker": null,
+   "text": "the edges, who are the ones who actually invest in building power plants versus the size of the"
+  },
+  {
+   "start": 1940.59,
+   "end": 1947.11,
+   "speaker": null,
+   "text": "financial market that we're trading. So there I think liquidity takes an important aspect of"
+  },
+  {
+   "start": 1947.11,
+   "end": 1952.21,
+   "speaker": null,
+   "text": "where the alpha is coming but generally we would like to think about liquidity as a way for us to"
+  },
+  {
+   "start": 1952.21,
+   "end": 1956.87,
+   "speaker": null,
+   "text": "manage diversity and it's a restriction for us in terms of being able to actually diversify the"
+  },
+  {
+   "start": 1956.87,
+   "end": 1963.47,
+   "speaker": null,
+   "text": "portfolio property and you just have to either accept that you cannot put a lot of risk into"
+  },
+  {
+   "start": 1963.47,
+   "end": 1971.89,
+   "speaker": null,
+   "text": "those small diversifying markets or restrict your own capacity to allow yourself to get the diversity"
+  },
+  {
+   "start": 1971.89,
+   "end": 1974.07,
+   "speaker": null,
+   "text": "and to access those small markets."
+  },
+  {
+   "start": 1974.91,
+   "end": 1979.13,
+   "speaker": null,
+   "text": "You have, do you think about the participants in markets?"
+  },
+  {
+   "start": 1979.27,
+   "end": 1981.25,
+   "speaker": null,
+   "text": "I mean, obviously liquidity, size of markets,"
+  },
+  {
+   "start": 1981.39,
+   "end": 1984.53,
+   "speaker": null,
+   "text": "but who are the players in that market?"
+  },
+  {
+   "start": 1984.63,
+   "end": 1985.51,
+   "speaker": null,
+   "text": "Does that make a difference,"
+  },
+  {
+   "start": 1985.67,
+   "end": 1989.25,
+   "speaker": null,
+   "text": "particularly on the fixed income or alternative market side?"
+  },
+  {
+   "start": 1990.45,
+   "end": 1993.01,
+   "speaker": null,
+   "text": "So certainly in terms of execution, right?"
+  },
+  {
+   "start": 1993.01,
+   "end": 1999.17,
+   "speaker": null,
+   "text": "So easily the way that you get better execution in fixed income"
+  },
+  {
+   "start": 1999.17,
+   "end": 2002.31,
+   "speaker": null,
+   "text": "is really understanding who is the one"
+  },
+  {
+   "start": 2002.31,
+   "end": 2004.09,
+   "speaker": null,
+   "text": "who is actually holding the inventory,"
+  },
+  {
+   "start": 2004.25,
+   "end": 2006.65,
+   "speaker": null,
+   "text": "who's the biggest players in that market."
+  },
+  {
+   "start": 2007.55,
+   "end": 2009.85,
+   "speaker": null,
+   "text": "If you just trade with the big banks,"
+  },
+  {
+   "start": 2009.95,
+   "end": 2012.29,
+   "speaker": null,
+   "text": "then you're just going to have a lot less liquidity."
+  },
+  {
+   "start": 2012.79,
+   "end": 2014.69,
+   "speaker": null,
+   "text": "And when the crisis comes, you have issues."
+  },
+  {
+   "start": 2014.69,
+   "end": 2018.01,
+   "speaker": null,
+   "text": "And I think that's work that both Rob and I did in AHL"
+  },
+  {
+   "start": 2018.01,
+   "end": 2020.19,
+   "speaker": null,
+   "text": "and we're doing elsewhere"
+  },
+  {
+   "start": 2020.19,
+   "end": 2022.97,
+   "speaker": null,
+   "text": "in terms of being able to access multiple brokers"
+  },
+  {
+   "start": 2022.97,
+   "end": 2024.63,
+   "speaker": null,
+   "text": "and also understanding,"
+  },
+  {
+   "start": 2024.77,
+   "end": 2027.89,
+   "speaker": null,
+   "text": "but also in terms of adapting your trading system"
+  },
+  {
+   "start": 2027.89,
+   "end": 2035.61,
+   "speaker": null,
+   "text": "to account for that. So, you know, SAFI was designed from the ground up to be able to,"
+  },
+  {
+   "start": 2036.31,
+   "end": 2041.95,
+   "speaker": null,
+   "text": "you know, not when you trade a 10-year Mexico bond, you need to be aware of, you're able to"
+  },
+  {
+   "start": 2041.95,
+   "end": 2046.75,
+   "speaker": null,
+   "text": "accept feel, which is partial feel because your counterparty doesn't have the inventory,"
+  },
+  {
+   "start": 2047.35,
+   "end": 2052.73,
+   "speaker": null,
+   "text": "or you are able to accept feel in a different bond. It's not just the 2033 maturity or the"
+  },
+  {
+   "start": 2052.73,
+   "end": 2061.37,
+   "speaker": null,
+   "text": "2034 maturity or the 2035 maturity so accessing liquidity in different um asset classes is"
+  },
+  {
+   "start": 2061.37,
+   "end": 2066.11,
+   "speaker": null,
+   "text": "different and in fixed income it's actually quite an acute problem when it comes to cash bonds"
+  },
+  {
+   "start": 2066.11,
+   "end": 2070.47,
+   "speaker": null,
+   "text": "i think trend of following is interesting right because i think when people think about liquidity"
+  },
+  {
+   "start": 2070.47,
+   "end": 2076.01,
+   "speaker": null,
+   "text": "and trading they're sort of thinking about things like spread trading or rv where you know you have"
+  },
+  {
+   "start": 2076.01,
+   "end": 2081.91,
+   "speaker": null,
+   "text": "the cycle where people rush into a market and spreads compress and the sort of you know people"
+  },
+  {
+   "start": 2081.91,
+   "end": 2087.05,
+   "speaker": null,
+   "text": "need to pump in leverage to get the same yield and and the sort of and then you know everyone's"
+  },
+  {
+   "start": 2087.05,
+   "end": 2093.19,
+   "speaker": null,
+   "text": "then rushing for the excess at exactly the same time um whereas you know trends less dramatic in"
+  },
+  {
+   "start": 2093.19,
+   "end": 2098.55,
+   "speaker": null,
+   "text": "that sense i mean you know we're not all we're not all trading in in that in a way that you know"
+  },
+  {
+   "start": 2098.55,
+   "end": 2102.59,
+   "speaker": null,
+   "text": "in a sense actually the more the market goes up the more opportunity there is for the market to"
+  },
+  {
+   "start": 2102.59,
+   "end": 2107.53,
+   "speaker": null,
+   "text": "go up more that's the way we're thinking right so there's not this direct you know direct inverse"
+  },
+  {
+   "start": 2107.53,
+   "end": 2111.57,
+   "speaker": null,
+   "text": "correlation between how much the mark you know how much money we've made from market so far and"
+  },
+  {
+   "start": 2111.57,
+   "end": 2115.67,
+   "speaker": null,
+   "text": "therefore how many people are piled into it and therefore you know that the returns going forward"
+  },
+  {
+   "start": 2115.67,
+   "end": 2122.45,
+   "speaker": null,
+   "text": "so i think the the kind of alpha liquidity story in in in a market where you're trading for momentum"
+  },
+  {
+   "start": 2122.45,
+   "end": 2128.33,
+   "speaker": null,
+   "text": "is probably different than it is in a market that you're trading sort of in a reversion uh and so"
+  },
+  {
+   "start": 2128.33,
+   "end": 2132.65,
+   "speaker": null,
+   "text": "perhaps something that is interesting is what the kind of proportion of players is in each of those"
+  },
+  {
+   "start": 2132.65,
+   "end": 2137.93,
+   "speaker": null,
+   "text": "markets so i would imagine in like single stock equities there's a lot more people doing you know"
+  },
+  {
+   "start": 2137.93,
+   "end": 2143.47,
+   "speaker": null,
+   "text": "statar type strategies and playing reversion trades um and same the same would be the case in"
+  },
+  {
+   "start": 2143.47,
+   "end": 2148.15,
+   "speaker": null,
+   "text": "you know fixed income sort of curve trades and things like that then there would be in say i"
+  },
+  {
+   "start": 2148.15,
+   "end": 2152.77,
+   "speaker": null,
+   "text": "don't know pick a random commodity market like gold or crude or something like that so so that"
+  },
+  {
+   "start": 2152.77,
+   "end": 2159.29,
+   "speaker": null,
+   "text": "that's probably an element that that confuses the picture slightly and and i think the way that"
+  },
+  {
+   "start": 2159.29,
+   "end": 2163.31,
+   "speaker": null,
+   "text": "that we think about liquidity should be very different from the way that a lot of people in"
+  },
+  {
+   "start": 2163.31,
+   "end": 2167.13,
+   "speaker": null,
+   "text": "the hedge fund are interested about liquidity because we're we're looking for different kinds"
+  },
+  {
+   "start": 2167.13,
+   "end": 2170.55,
+   "speaker": null,
+   "text": "of things i'm not sure if i'm articulating myself very well but there's a bit of nodding going on"
+  },
+  {
+   "start": 2170.55,
+   "end": 2175.41,
+   "speaker": null,
+   "text": "so it's making some sense i think no i would agree i mean certainly one of the things that"
+  },
+  {
+   "start": 2175.41,
+   "end": 2181.75,
+   "speaker": null,
+   "text": "we've noticed i think over the years is is liquidity is a term that's often misused you"
+  },
+  {
+   "start": 2181.75,
+   "end": 2186.89,
+   "speaker": null,
+   "text": "can talk about the size of the market and people will call that liquidity of the market but it's"
+  },
+  {
+   "start": 2186.89,
+   "end": 2192.45,
+   "speaker": null,
+   "text": "not necessarily the same thing you know that the way the the market is made up here the industry"
+  },
+  {
+   "start": 2192.45,
+   "end": 2197.79,
+   "speaker": null,
+   "text": "are the industry players dominating it what are the transaction costs like all these things can"
+  },
+  {
+   "start": 2197.79,
+   "end": 2203.87,
+   "speaker": null,
+   "text": "can can affect the way our market trades and performs and it's an important point it's not"
+  },
+  {
+   "start": 2203.87,
+   "end": 2209.35,
+   "speaker": null,
+   "text": "just a simple how liquid is the market point i mean even actually just in futures you know there"
+  },
+  {
+   "start": 2209.35,
+   "end": 2213.65,
+   "speaker": null,
+   "text": "are two measures of liquidity right there's volume and open interest and you can have markets with"
+  },
+  {
+   "start": 2213.65,
+   "end": 2219.11,
+   "speaker": null,
+   "text": "incredibly high volume i think korean stock indices for example and quite low open interest"
+  },
+  {
+   "start": 2219.11,
+   "end": 2223.61,
+   "speaker": null,
+   "text": "so and then you can have markets with huge open interest and quite low volume and that would be"
+  },
+  {
+   "start": 2223.61,
+   "end": 2229.59,
+   "speaker": null,
+   "text": "true of like interest rate futures markets tend to look like that so you know what's both markets"
+  },
+  {
+   "start": 2229.59,
+   "end": 2235.57,
+   "speaker": null,
+   "text": "can appear very liquid but actually their liquidity is is in very different ways and you know in one"
+  },
+  {
+   "start": 2235.57,
+   "end": 2239.45,
+   "speaker": null,
+   "text": "place you've got a huge stock in a small flow in the case you've got a massive flow in a small stock"
+  },
+  {
+   "start": 2239.45,
+   "end": 2243.69,
+   "speaker": null,
+   "text": "so you know that that's going to give you a very different indication of what the liquidity really"
+  },
+  {
+   "start": 2243.69,
+   "end": 2247.23,
+   "speaker": null,
+   "text": "is and it'll depend on whether you're in the sort of position building stage or whether you're in"
+  },
+  {
+   "start": 2247.23,
+   "end": 2254.61,
+   "speaker": null,
+   "text": "the liquidation stage of your of your trend which leads me to ask in thinking about liquidity so"
+  },
+  {
+   "start": 2254.61,
+   "end": 2260.61,
+   "speaker": null,
+   "text": "we've heard obviously in the very liquid futures markets even that can be difficult to sort of"
+  },
+  {
+   "start": 2260.61,
+   "end": 2265.77,
+   "speaker": null,
+   "text": "completely get a handle on but probably easier than in the alternative markets i mean if you"
+  },
+  {
+   "start": 2265.77,
+   "end": 2269.91,
+   "speaker": null,
+   "text": "deal with markets where you're relying on counterparties and all of that stuff you"
+  },
+  {
+   "start": 2269.91,
+   "end": 2275.13,
+   "speaker": null,
+   "text": "mentioned this thing about if something goes you know sharply in one way maybe there's very little"
+  },
+  {
+   "start": 2275.61,
+   "end": 2278.09,
+   "speaker": null,
+   "text": "So how do you even estimate liquidity?"
+  },
+  {
+   "start": 2278.15,
+   "end": 2283.45,
+   "speaker": null,
+   "text": "How do you even think about liquidity in markets that are like off-exchange and so on and so forth?"
+  },
+  {
+   "start": 2283.81,
+   "end": 2285.75,
+   "speaker": null,
+   "text": "And you don't have to give any secrets away here."
+  },
+  {
+   "start": 2285.81,
+   "end": 2288.53,
+   "speaker": null,
+   "text": "Just generally, how should people think about that?"
+  },
+  {
+   "start": 2289.39,
+   "end": 2294.23,
+   "speaker": null,
+   "text": "So we do have some surveys which give you overall liquidity."
+  },
+  {
+   "start": 2294.51,
+   "end": 2299.65,
+   "speaker": null,
+   "text": "And I think things after GFC have become a lot better in terms of reporting of transactions."
+  },
+  {
+   "start": 2300.51,
+   "end": 2302.27,
+   "speaker": null,
+   "text": "So that's available these days."
+  },
+  {
+   "start": 2302.27,
+   "end": 2314.09,
+   "speaker": null,
+   "text": "So certainly when you started in the early 2010, you had very little indication and you really relied on your brokers to give you an idea about what the liquidity in the market."
+  },
+  {
+   "start": 2314.47,
+   "end": 2321.75,
+   "speaker": null,
+   "text": "It's a lot better now because most of the transaction report, you know, in the good old days, interest rate swaps were bilateral."
+  },
+  {
+   "start": 2322.37,
+   "end": 2328.57,
+   "speaker": null,
+   "text": "Now we just, a lot of those clear on an exchange."
+  },
+  {
+   "start": 2328.57,
+   "end": 2335.93,
+   "speaker": null,
+   "text": "So, there's been a long road to actually get more visibility on liquidity in the market."
+  },
+  {
+   "start": 2335.93,
+   "end": 2339.85,
+   "speaker": null,
+   "text": "But I think we find the relationship with our brokers is still extremely valuable in"
+  },
+  {
+   "start": 2339.85,
+   "end": 2342.65,
+   "speaker": null,
+   "text": "terms of understanding what's going on."
+  },
+  {
+   "start": 2342.65,
+   "end": 2349.21,
+   "speaker": null,
+   "text": "In terms of actually managing crisis and when things go wrong, I think the trick is really"
+  },
+  {
+   "start": 2349.21,
+   "end": 2354.07,
+   "speaker": null,
+   "text": "to have a properly diversified portfolio before the crisis happens."
+  },
+  {
+   "start": 2354.07,
+   "end": 2362.45,
+   "speaker": null,
+   "text": "I think a lot of the time, if you're in the very liquid futures CTA, your mindset is, well, if there is a high volatility, I'm just going to close the position."
+  },
+  {
+   "start": 2362.97,
+   "end": 2367.25,
+   "speaker": null,
+   "text": "I'm just going to trade, you know, volatility is going to spike, I'm going to go down, the signal is going to be."
+  },
+  {
+   "start": 2367.83,
+   "end": 2375.83,
+   "speaker": null,
+   "text": "The problem that you have is that on day one, you're just stuck with the position and you have to manage that risk."
+  },
+  {
+   "start": 2375.83,
+   "end": 2382.31,
+   "speaker": null,
+   "text": "um so really when you construct a portfolio you just have to be a lot more mindful about risk"
+  },
+  {
+   "start": 2382.31,
+   "end": 2387.59,
+   "speaker": null,
+   "text": "management than you are in perhaps a market where you think you can get out of it very quickly"
+  },
+  {
+   "start": 2387.59,
+   "end": 2400.49,
+   "speaker": null,
+   "text": "i want to transition to the next topic just being mindful of of time already um you know we we've"
+  },
+  {
+   "start": 2400.49,
+   "end": 2406.65,
+   "speaker": null,
+   "text": "discussed it uh certainly uh graham and rob uh over the uh over the years but uh maybe it could"
+  },
+  {
+   "start": 2406.65,
+   "end": 2412.73,
+   "speaker": null,
+   "text": "be very interesting to hear your thoughts initially you have on on this topic and and that is why ctas"
+  },
+  {
+   "start": 2412.73,
+   "end": 2420.35,
+   "speaker": null,
+   "text": "are kind of uh maybe not represented uh as well as we would all love uh in uh in portfolios and"
+  },
+  {
+   "start": 2420.35,
+   "end": 2427.15,
+   "speaker": null,
+   "text": "and why you think that might be if and and curious to know whether you have a a different uh thesis"
+  },
+  {
+   "start": 2427.15,
+   "end": 2434.51,
+   "speaker": null,
+   "text": "than than what we've discussed over the years so in many ways uh if you are sitting here"
+  },
+  {
+   "start": 2434.51,
+   "end": 2440.29,
+   "speaker": null,
+   "text": "mathematically and you do the maths about improving sharp um then the name of the then"
+  },
+  {
+   "start": 2440.29,
+   "end": 2446.57,
+   "speaker": null,
+   "text": "we are completely underrepresented right and i think graham wrote a beautiful paper a very short"
+  },
+  {
+   "start": 2446.57,
+   "end": 2453.45,
+   "speaker": null,
+   "text": "paper about what is the right allocation if you want to add to a 4060 but i completely get it i"
+  },
+  {
+   "start": 2453.45,
+   "end": 2459.65,
+   "speaker": null,
+   "text": "completely get it and i actually think that ctas are very difficult to allocate to um and the reason"
+  },
+  {
+   "start": 2459.65,
+   "end": 2466.07,
+   "speaker": null,
+   "text": "is because we are neither fish nor fowl. And the point is that if I'm looking for convexity to my"
+  },
+  {
+   "start": 2466.07,
+   "end": 2476.23,
+   "speaker": null,
+   "text": "underlying portfolio, then CTAs are a very crude, fuzzy way to get convexity, right? Because it is"
+  },
+  {
+   "start": 2476.23,
+   "end": 2482.19,
+   "speaker": null,
+   "text": "really not tailored to my underlying portfolio. I think it would be much better to have, say,"
+  },
+  {
+   "start": 2482.19,
+   "end": 2494.11,
+   "speaker": null,
+   "text": "an ETF which is replicating a put on the treasury, that will be a much better tool for an allocator"
+  },
+  {
+   "start": 2494.11,
+   "end": 2501.13,
+   "speaker": null,
+   "text": "to get that convexity into his book. And CTAs, and if you try to convince your investment"
+  },
+  {
+   "start": 2501.13,
+   "end": 2507.25,
+   "speaker": null,
+   "text": "committee that you want to buy CTAs because of convexity and crisis alpha, and then a crisis"
+  },
+  {
+   "start": 2507.25,
+   "end": 2513.29,
+   "speaker": null,
+   "text": "happens and we don't actually deliver because some other asset classes behaved differently"
+  },
+  {
+   "start": 2513.29,
+   "end": 2517.63,
+   "speaker": null,
+   "text": "and then you look like an idiot in front of the investment committee that's it it's game over"
+  },
+  {
+   "start": 2517.63,
+   "end": 2526.55,
+   "speaker": null,
+   "text": "um so it's really not a very it's not a very precise way to provide crisis alpha and conversely"
+  },
+  {
+   "start": 2526.55,
+   "end": 2531.99,
+   "speaker": null,
+   "text": "it's also very not very good in terms of sitting inside an absolute return packet"
+  },
+  {
+   "start": 2531.99,
+   "end": 2538.61,
+   "speaker": null,
+   "text": "because you will be that kid in class that nobody really nobody wants to talk to because your sharp"
+  },
+  {
+   "start": 2538.61,
+   "end": 2545.17,
+   "speaker": null,
+   "text": "is simply not good enough right if you are if you're sitting in an absolute return then we are"
+  },
+  {
+   "start": 2545.17,
+   "end": 2552.63,
+   "speaker": null,
+   "text": "looking for returns and if your sharp is 0.7 and the other kids in the in in the class have a sharp"
+  },
+  {
+   "start": 2552.63,
+   "end": 2559.27,
+   "speaker": null,
+   "text": "of 1.5 and of course the entire you know if you put together private credit and private equity"
+  },
+  {
+   "start": 2559.27,
+   "end": 2564.43,
+   "speaker": null,
+   "text": "and multi-strat and long-short equity, and that thing has a sharp of two, and you're sitting on"
+  },
+  {
+   "start": 2564.43,
+   "end": 2571.17,
+   "speaker": null,
+   "text": "a sharp of 0.7, then adding risk, adding a CTA is actually very detrimental in terms of dollar"
+  },
+  {
+   "start": 2571.17,
+   "end": 2578.11,
+   "speaker": null,
+   "text": "terms. Now, it will be great from a sharp point of view. And if you could leverage, then that will"
+  },
+  {
+   "start": 2578.11,
+   "end": 2583.95,
+   "speaker": null,
+   "text": "add value. But most allocators just don't have that way of leveraging. They are just stuck in"
+  },
+  {
+   "start": 2583.95,
+   "end": 2590.41,
+   "speaker": null,
+   "text": "terms of you know what they have and also you know you put this this point servant strategy in"
+  },
+  {
+   "start": 2590.41,
+   "end": 2596.79,
+   "speaker": null,
+   "text": "and every other year you have very difficult conversation about like why is this guy the"
+  },
+  {
+   "start": 2596.79,
+   "end": 2604.07,
+   "speaker": null,
+   "text": "lowest performing um sort of member of the class why is he still in the class so i completely get"
+  },
+  {
+   "start": 2604.07,
+   "end": 2608.73,
+   "speaker": null,
+   "text": "why we're not getting allocated um frankly it's very difficult for us to live in the absolute"
+  },
+  {
+   "start": 2608.73,
+   "end": 2618.03,
+   "speaker": null,
+   "text": "return and we need to get our shop up to sort of 1.2 1.3 um to sort of be be in the same class as"
+  },
+  {
+   "start": 2618.03,
+   "end": 2624.85,
+   "speaker": null,
+   "text": "the rest of the um as the rest of absolute return providers or do something better and much more"
+  },
+  {
+   "start": 2624.85,
+   "end": 2634.25,
+   "speaker": null,
+   "text": "tailored on the um convexity and crisis alpha graham can you help you out with this yeah look i"
+  },
+  {
+   "start": 2634.25,
+   "end": 2640.37,
+   "speaker": null,
+   "text": "think the learned former colleague has given a great answer and it's it's it's it's quite"
+  },
+  {
+   "start": 2640.37,
+   "end": 2646.05,
+   "speaker": null,
+   "text": "technical when it comes to that and larger investors get it larger investors tend to have"
+  },
+  {
+   "start": 2646.05,
+   "end": 2651.97,
+   "speaker": null,
+   "text": "an allocation to trend following thick and thin and then there's an element of family offices"
+  },
+  {
+   "start": 2651.97,
+   "end": 2660.13,
+   "speaker": null,
+   "text": "where this definitely comes into play for example um i guess my bugbear with a question is even at"
+  },
+  {
+   "start": 2660.13,
+   "end": 2666.35,
+   "speaker": null,
+   "text": "the you know the wealth end of the spectrum and i just think back to i think it was a couple of"
+  },
+  {
+   "start": 2666.35,
+   "end": 2671.05,
+   "speaker": null,
+   "text": "weeks ago there was an article in the financial times about how should investors deal with"
+  },
+  {
+   "start": 2671.05,
+   "end": 2675.67,
+   "speaker": null,
+   "text": "volatility there's volatility in the horizon how should investors deal with it i was shocked"
+  },
+  {
+   "start": 2675.67,
+   "end": 2682.49,
+   "speaker": null,
+   "text": "that trend following wasn't even mentioned so and that's that to me i mean that's if i had one"
+  },
+  {
+   "start": 2682.49,
+   "end": 2689.35,
+   "speaker": null,
+   "text": "crusade that would be it is to get trend following more established in real people's portfolios"
+  },
+  {
+   "start": 2690.13,
+   "end": 2691.13,
+   "speaker": null,
+   "text": "I mean, don't get me wrong."
+  },
+  {
+   "start": 2691.25,
+   "end": 2692.79,
+   "speaker": null,
+   "text": "I think it's a mistake"
+  },
+  {
+   "start": 2692.79,
+   "end": 2694.81,
+   "speaker": null,
+   "text": "and they should allocate more to trend following."
+  },
+  {
+   "start": 2695.37,
+   "end": 2697.01,
+   "speaker": null,
+   "text": "But I think we should think about"
+  },
+  {
+   "start": 2697.01,
+   "end": 2699.89,
+   "speaker": null,
+   "text": "essentially providing a better solution"
+  },
+  {
+   "start": 2699.89,
+   "end": 2702.31,
+   "speaker": null,
+   "text": "that will make it easier for them to allocate to."
+  },
+  {
+   "start": 2703.15,
+   "end": 2704.31,
+   "speaker": null,
+   "text": "And that's important."
+  },
+  {
+   "start": 2704.31,
+   "end": 2706.65,
+   "speaker": null,
+   "text": "In terms of, let's say, higher volatility,"
+  },
+  {
+   "start": 2707.63,
+   "end": 2710.23,
+   "speaker": null,
+   "text": "in terms of being able to give them"
+  },
+  {
+   "start": 2710.23,
+   "end": 2711.81,
+   "speaker": null,
+   "text": "better capital efficiency, right?"
+  },
+  {
+   "start": 2712.27,
+   "end": 2714.13,
+   "speaker": null,
+   "text": "I mean, in fairness, I remember, you know,"
+  },
+  {
+   "start": 2714.17,
+   "end": 2715.59,
+   "speaker": null,
+   "text": "back in the day, and I'm sure it's still the case,"
+  },
+  {
+   "start": 2715.69,
+   "end": 2717.59,
+   "speaker": null,
+   "text": "AHL was offering high vol share classes"
+  },
+  {
+   "start": 2717.59,
+   "end": 2720.37,
+   "speaker": null,
+   "text": "to, you know, institutional investors"
+  },
+  {
+   "start": 2720.37,
+   "end": 2721.81,
+   "speaker": null,
+   "text": "who understood the product"
+  },
+  {
+   "start": 2721.81,
+   "end": 2722.65,
+   "speaker": null,
+   "text": "and that's what they wanted."
+  },
+  {
+   "start": 2723.29,
+   "end": 2724.61,
+   "speaker": null,
+   "text": "The problem is, I guess,"
+  },
+  {
+   "start": 2724.67,
+   "end": 2726.87,
+   "speaker": null,
+   "text": "not that many people necessarily understand"
+  },
+  {
+   "start": 2726.87,
+   "end": 2728.97,
+   "speaker": null,
+   "text": "that high vol is a good thing, you know,"
+  },
+  {
+   "start": 2729.01,
+   "end": 2731.31,
+   "speaker": null,
+   "text": "and actually the really horrible funds"
+  },
+  {
+   "start": 2731.31,
+   "end": 2732.43,
+   "speaker": null,
+   "text": "are often the ones with low vol"
+  },
+  {
+   "start": 2732.43,
+   "end": 2734.51,
+   "speaker": null,
+   "text": "and relatively high fees as a proportion of vol."
+  },
+  {
+   "start": 2735.25,
+   "end": 2736.59,
+   "speaker": null,
+   "text": "We've all been banging our head against the wall"
+  },
+  {
+   "start": 2736.59,
+   "end": 2737.75,
+   "speaker": null,
+   "text": "for a very long time on this."
+  },
+  {
+   "start": 2738.45,
+   "end": 2739.89,
+   "speaker": null,
+   "text": "And we, you know, we often say things,"
+  },
+  {
+   "start": 2739.99,
+   "end": 2741.11,
+   "speaker": null,
+   "text": "oh, we need more education."
+  },
+  {
+   "start": 2741.65,
+   "end": 2743.17,
+   "speaker": null,
+   "text": "I like Yoav saying, well, actually,"
+  },
+  {
+   "start": 2743.47,
+   "end": 2745.41,
+   "speaker": null,
+   "text": "we just have to live with it and change the product."
+  },
+  {
+   "start": 2745.51,
+   "end": 2746.29,
+   "speaker": null,
+   "text": "Maybe that's the case."
+  },
+  {
+   "start": 2746.29,
+   "end": 2751.01,
+   "speaker": null,
+   "text": "um i mean i i it does worry me slightly because i guess one thing you could obviously do to make"
+  },
+  {
+   "start": 2751.01,
+   "end": 2755.37,
+   "speaker": null,
+   "text": "something kind of more tail protecty would be to speed it up and give it more positive skew"
+  },
+  {
+   "start": 2755.37,
+   "end": 2760.29,
+   "speaker": null,
+   "text": "um and and then that would be probably at the cost of alpha because you'll be moving out of"
+  },
+  {
+   "start": 2760.29,
+   "end": 2764.37,
+   "speaker": null,
+   "text": "the sort of area where trend following works really well um and you'd make it look a bit"
+  },
+  {
+   "start": 2764.37,
+   "end": 2768.87,
+   "speaker": null,
+   "text": "more it'd be basically it would become more like a tail protect product except it's sort of using"
+  },
+  {
+   "start": 2768.87,
+   "end": 2773.71,
+   "speaker": null,
+   "text": "options in implied vol it's using realize vol and using futures as a kind of synthetic option so"
+  },
+  {
+   "start": 2773.71,
+   "end": 2778.09,
+   "speaker": null,
+   "text": "um you know that that's maybe a valid thing to do but it's very very different from the kind of"
+  },
+  {
+   "start": 2778.09,
+   "end": 2784.55,
+   "speaker": null,
+   "text": "product that i personally think that this industry should be about yeah i mean cta is is an amazing"
+  },
+  {
+   "start": 2784.55,
+   "end": 2788.93,
+   "speaker": null,
+   "text": "trend following is an amazing strategy it's one of the only strategies which has you know the"
+  },
+  {
+   "start": 2788.93,
+   "end": 2796.23,
+   "speaker": null,
+   "text": "positive skew and it's not actually harvesting liquidity premium um so it should really be"
+  },
+  {
+   "start": 2796.23,
+   "end": 2802.67,
+   "speaker": null,
+   "text": "allocated a lot more than it is but we just need to make it easier for them yeah you know i'm kind"
+  },
+  {
+   "start": 2802.67,
+   "end": 2804.39,
+   "speaker": null,
+   "text": "I'm sitting here listening to the three of you"
+  },
+  {
+   "start": 2804.39,
+   "end": 2807.65,
+   "speaker": null,
+   "text": "and I'm feeling I'm not quite fully in agreement,"
+  },
+  {
+   "start": 2807.97,
+   "end": 2809.91,
+   "speaker": null,
+   "text": "which is a little bit odd."
+  },
+  {
+   "start": 2810.35,
+   "end": 2813.11,
+   "speaker": null,
+   "text": "When I hear that maybe we should give people more vol"
+  },
+  {
+   "start": 2813.11,
+   "end": 2814.53,
+   "speaker": null,
+   "text": "and that's going to solve the crisis,"
+  },
+  {
+   "start": 2814.63,
+   "end": 2815.79,
+   "speaker": null,
+   "text": "I'm thinking, no, no, no, no."
+  },
+  {
+   "start": 2815.87,
+   "end": 2817.13,
+   "speaker": null,
+   "text": "I mean, I remember the times"
+  },
+  {
+   "start": 2817.13,
+   "end": 2818.85,
+   "speaker": null,
+   "text": "when we had more vol in our industry"
+  },
+  {
+   "start": 2818.85,
+   "end": 2822.05,
+   "speaker": null,
+   "text": "and that actually didn't make it institutional at all."
+  },
+  {
+   "start": 2822.85,
+   "end": 2826.07,
+   "speaker": null,
+   "text": "The institutions probably were the cause"
+  },
+  {
+   "start": 2826.07,
+   "end": 2828.97,
+   "speaker": null,
+   "text": "of overall deleveraging of products"
+  },
+  {
+   "start": 2828.97,
+   "end": 2832.09,
+   "speaker": null,
+   "text": "once they started investing in around year 2000."
+  },
+  {
+   "start": 2832.09,
+   "end": 2837.35,
+   "speaker": null,
+   "text": "So that, to me, suggests at least that managers are being told not to go crazy on vol."
+  },
+  {
+   "start": 2837.69,
+   "end": 2845.33,
+   "speaker": null,
+   "text": "And the fact nowadays, most managers have probably two levels of vol that they offer of the same strategy."
+  },
+  {
+   "start": 2845.51,
+   "end": 2847.71,
+   "speaker": null,
+   "text": "So, I mean, investors can get whatever they prefer."
+  },
+  {
+   "start": 2847.93,
+   "end": 2853.05,
+   "speaker": null,
+   "text": "And in all my conversations, whenever I suggest, you know, would you prefer a higher vol strategy?"
+  },
+  {
+   "start": 2853.21,
+   "end": 2856.47,
+   "speaker": null,
+   "text": "They'll say, yeah, it'll be great, but we're just going to give you a smaller allocation."
+  },
+  {
+   "start": 2856.71,
+   "end": 2859.79,
+   "speaker": null,
+   "text": "So I don't think that's going to move the needle net-in-net for our industry."
+  },
+  {
+   "start": 2860.33,
+   "end": 2862.21,
+   "speaker": null,
+   "text": "The other thing that I'm a little bit worried about,"
+  },
+  {
+   "start": 2862.29,
+   "end": 2864.05,
+   "speaker": null,
+   "text": "which is always something that I've mentioned"
+  },
+  {
+   "start": 2864.05,
+   "end": 2866.63,
+   "speaker": null,
+   "text": "despite the fact that I really like the person"
+  },
+  {
+   "start": 2866.63,
+   "end": 2870.27,
+   "speaker": null,
+   "text": "who came up with the coin, the crisis alpha,"
+  },
+  {
+   "start": 2870.61,
+   "end": 2874.67,
+   "speaker": null,
+   "text": "namely Katie, and that is I don't know"
+  },
+  {
+   "start": 2874.67,
+   "end": 2877.15,
+   "speaker": null,
+   "text": "that we can actually claim that we are crisis alpha"
+  },
+  {
+   "start": 2877.15,
+   "end": 2879.13,
+   "speaker": null,
+   "text": "in the sense that we are not designing,"
+  },
+  {
+   "start": 2879.31,
+   "end": 2882.47,
+   "speaker": null,
+   "text": "well, some may be, of course, but generally speaking,"
+  },
+  {
+   "start": 2882.55,
+   "end": 2885.53,
+   "speaker": null,
+   "text": "I don't think we as managers are designing our products"
+  },
+  {
+   "start": 2885.53,
+   "end": 2888.85,
+   "speaker": null,
+   "text": "to make money specifically when there is an equity crisis."
+  },
+  {
+   "start": 2889.19,
+   "end": 2891.15,
+   "speaker": null,
+   "text": "I mean, as far as I can tell."
+  },
+  {
+   "start": 2891.63,
+   "end": 2894.81,
+   "speaker": null,
+   "text": "Now, the fact that we have delivered good returns during those crises,"
+  },
+  {
+   "start": 2894.81,
+   "end": 2895.91,
+   "speaker": null,
+   "text": "that's a different thing."
+  },
+  {
+   "start": 2895.91,
+   "end": 2898.25,
+   "speaker": null,
+   "text": "And that speaks to the strategy overall"
+  },
+  {
+   "start": 2898.25,
+   "end": 2900.11,
+   "speaker": null,
+   "text": "and the diversification in the portfolio."
+  },
+  {
+   "start": 2900.77,
+   "end": 2902.75,
+   "speaker": null,
+   "text": "But I don't think we should, personally,"
+  },
+  {
+   "start": 2902.83,
+   "end": 2906.19,
+   "speaker": null,
+   "text": "I don't think we should sell ourselves as a crisis alpha strategy"
+  },
+  {
+   "start": 2906.19,
+   "end": 2907.95,
+   "speaker": null,
+   "text": "because I think we are much more than that."
+  },
+  {
+   "start": 2908.67,
+   "end": 2912.61,
+   "speaker": null,
+   "text": "And to me, it comes back to this delivering this uncorrelated return stream,"
+  },
+  {
+   "start": 2912.73,
+   "end": 2914.71,
+   "speaker": null,
+   "text": "which I think is so much more valuable"
+  },
+  {
+   "start": 2914.71,
+   "end": 2917.71,
+   "speaker": null,
+   "text": "if people understand what uncorrelation really is."
+  },
+  {
+   "start": 2918.85,
+   "end": 2922.81,
+   "speaker": null,
+   "text": "Anyways, sorry to jump into your session here."
+  },
+  {
+   "start": 2923.23,
+   "end": 2925.85,
+   "speaker": null,
+   "text": "Education to me is still incredibly important."
+  },
+  {
+   "start": 2926.31,
+   "end": 2930.65,
+   "speaker": null,
+   "text": "Helping people understand how we perform the way we perform."
+  },
+  {
+   "start": 2930.91,
+   "end": 2932.39,
+   "speaker": null,
+   "text": "It's not just about equities."
+  },
+  {
+   "start": 2932.73,
+   "end": 2934.97,
+   "speaker": null,
+   "text": "That would be the one thing I think that's been missing."
+  },
+  {
+   "start": 2935.87,
+   "end": 2938.47,
+   "speaker": null,
+   "text": "And I think, you know, just to make it current,"
+  },
+  {
+   "start": 2938.87,
+   "end": 2941.11,
+   "speaker": null,
+   "text": "I mean, what's going on right now in the world"
+  },
+  {
+   "start": 2941.11,
+   "end": 2946.61,
+   "speaker": null,
+   "text": "and maybe the amount of fixed income we need to be issuing to pay for those changes."
+  },
+  {
+   "start": 2946.61,
+   "end": 2953.35,
+   "speaker": null,
+   "text": "I mean, maybe people need to start thinking about trend following in the context of a fixed income portfolio, not just an equity portfolio."
+  },
+  {
+   "start": 2953.79,
+   "end": 2956.67,
+   "speaker": null,
+   "text": "But that's just my own view here."
+  },
+  {
+   "start": 2957.03,
+   "end": 2963.15,
+   "speaker": null,
+   "text": "Now, we've already touched on this next topic that you brought along, and that's execution."
+  },
+  {
+   "start": 2964.31,
+   "end": 2968.55,
+   "speaker": null,
+   "text": "You've talked about, you're specifically about you need to implement things differently."
+  },
+  {
+   "start": 2969.09,
+   "end": 2974.03,
+   "speaker": null,
+   "text": "I don't know if any of you want to expand on this topic, but I see it on the list of things you wanted to bring up."
+  },
+  {
+   "start": 2974.23,
+   "end": 2975.31,
+   "speaker": null,
+   "text": "Graham, do you want to?"
+  },
+  {
+   "start": 2975.31,
+   "end": 2979.15,
+   "speaker": null,
+   "text": "I'll kick off on that because when we were having our pre-"
+  },
+  {
+   "start": 2979.15,
+   "end": 2979.81,
+   "speaker": null,
+   "text": "Your coffee."
+  },
+  {
+   "start": 2980.09,
+   "end": 2983.95,
+   "speaker": null,
+   "text": "Our coffee session, no beer was involved at that point."
+  },
+  {
+   "start": 2985.15,
+   "end": 2990.49,
+   "speaker": null,
+   "text": "My comment on the subject was it wasn't typically an area I wanted to go to, execution."
+  },
+  {
+   "start": 2990.49,
+   "end": 2996.23,
+   "speaker": null,
+   "text": "It's the easiest thing for any manager to say, hey, we've got top-notch execution."
+  },
+  {
+   "start": 2996.91,
+   "end": 2999.45,
+   "speaker": null,
+   "text": "And then that sparked a nice, healthy debate."
+  },
+  {
+   "start": 2999.59,
+   "end": 3000.67,
+   "speaker": null,
+   "text": "And that's where this came from."
+  },
+  {
+   "start": 3000.79,
+   "end": 3004.73,
+   "speaker": null,
+   "text": "And it's probably good for me to hand over to you at this point."
+  },
+  {
+   "start": 3005.31,
+   "end": 3030.65,
+   "speaker": null,
+   "text": "Yeah, I published a blog about execution. I spoke about it in two conferences as well. It's actually an area where I think there's, it's basically a mistrick. So on the one hand, if you ask most CTAs, what's your cost? And you do the cost analysis, and it will come back to saying, oh, it costs us maybe five basis points of Sharpe per year."
+  },
+  {
+   "start": 3031.15,
+   "end": 3033.15,
+   "speaker": null,
+   "text": "So that's really not a great area"
+  },
+  {
+   "start": 3033.15,
+   "end": 3035.13,
+   "speaker": null,
+   "text": "where we want to spend a lot of effort, frankly."
+  },
+  {
+   "start": 3035.29,
+   "end": 3036.71,
+   "speaker": null,
+   "text": "We just want to streamline execution."
+  },
+  {
+   "start": 3036.91,
+   "end": 3039.81,
+   "speaker": null,
+   "text": "We want to make sure that it doesn't grow out of,"
+  },
+  {
+   "start": 3039.93,
+   "end": 3041.87,
+   "speaker": null,
+   "text": "you know, we don't do any mess up."
+  },
+  {
+   "start": 3041.99,
+   "end": 3043.63,
+   "speaker": null,
+   "text": "We don't forget to roll the contract"
+  },
+  {
+   "start": 3043.63,
+   "end": 3044.37,
+   "speaker": null,
+   "text": "or something like that."
+  },
+  {
+   "start": 3045.41,
+   "end": 3046.79,
+   "speaker": null,
+   "text": "So it's actually very much,"
+  },
+  {
+   "start": 3046.85,
+   "end": 3050.11,
+   "speaker": null,
+   "text": "we think about it as a production line"
+  },
+  {
+   "start": 3050.11,
+   "end": 3051.53,
+   "speaker": null,
+   "text": "where we receive an order,"
+  },
+  {
+   "start": 3051.71,
+   "end": 3052.45,
+   "speaker": null,
+   "text": "we execute an order,"
+  },
+  {
+   "start": 3052.57,
+   "end": 3053.55,
+   "speaker": null,
+   "text": "we move on to the next order."
+  },
+  {
+   "start": 3054.15,
+   "end": 3055.87,
+   "speaker": null,
+   "text": "And we bear the cost"
+  },
+  {
+   "start": 3055.87,
+   "end": 3057.49,
+   "speaker": null,
+   "text": "because the cost is only five basis points"
+  },
+  {
+   "start": 3057.49,
+   "end": 3059.03,
+   "speaker": null,
+   "text": "and we're happy to move."
+  },
+  {
+   "start": 3059.03,
+   "end": 3064.83,
+   "speaker": null,
+   "text": "And in that respect, execution doesn't really matter to most CTAs, okay?"
+  },
+  {
+   "start": 3065.41,
+   "end": 3070.35,
+   "speaker": null,
+   "text": "Now, certainly as you move to the more illiquid or slightly more expensive markets,"
+  },
+  {
+   "start": 3070.49,
+   "end": 3072.55,
+   "speaker": null,
+   "text": "that is becoming a lot more important."
+  },
+  {
+   "start": 3072.55,
+   "end": 3083.89,
+   "speaker": null,
+   "text": "So if my raw sharp is X, and now it costs me 30 or 40 basis points of sharp per year"
+  },
+  {
+   "start": 3083.89,
+   "end": 3086.81,
+   "speaker": null,
+   "text": "to execute, then it's actually important."
+  },
+  {
+   "start": 3086.81,
+   "end": 3093.79,
+   "speaker": null,
+   "text": "and we start thinking about can we actually save an execution and then you realize that the way"
+  },
+  {
+   "start": 3093.79,
+   "end": 3101.39,
+   "speaker": null,
+   "text": "that most ctas execute basically gives no opportunity to actually improve your alpha"
+  },
+  {
+   "start": 3101.39,
+   "end": 3108.39,
+   "speaker": null,
+   "text": "not to reduce the cost but to improve your alpha by looking at short-term execution and"
+  },
+  {
+   "start": 3108.39,
+   "end": 3116.75,
+   "speaker": null,
+   "text": "um i think the issue is that people don't realize that um the execution in ctas don't actually"
+  },
+  {
+   "start": 3116.75,
+   "end": 3123.31,
+   "speaker": null,
+   "text": "lose money by delaying. Execution lose money by crossing the spreads, by actually taking liquidity"
+  },
+  {
+   "start": 3123.31,
+   "end": 3130.39,
+   "speaker": null,
+   "text": "from the market. And that's where that five basis point comes for, for the liquid CTAs and 30 basis"
+  },
+  {
+   "start": 3130.39,
+   "end": 3136.99,
+   "speaker": null,
+   "text": "points for the less liquid CTAs. And if you lag your strategy, suppose you say, okay, I'm going"
+  },
+  {
+   "start": 3136.99,
+   "end": 3143.31,
+   "speaker": null,
+   "text": "to lag my signals by a day. You find that actually your alpha doesn't decay that much. You will maybe"
+  },
+  {
+   "start": 3143.31,
+   "end": 3151.79,
+   "speaker": null,
+   "text": "lose one or two basis points okay so there is a great opportunity here to say well actually we're"
+  },
+  {
+   "start": 3151.79,
+   "end": 3157.41,
+   "speaker": null,
+   "text": "going to give the execution desk more time to avoid crossing the spread crossing the spread is"
+  },
+  {
+   "start": 3157.41,
+   "end": 3163.29,
+   "speaker": null,
+   "text": "a Tobin tax that you pay and the moment you trade and you take the liquidity that's when you pay it"
+  },
+  {
+   "start": 3163.29,
+   "end": 3169.83,
+   "speaker": null,
+   "text": "and that's where your main costs come from so it's actually in when you do the analysis it's a lot"
+  },
+  {
+   "start": 3169.83,
+   "end": 3177.75,
+   "speaker": null,
+   "text": "better to say to the trading desk okay maybe you can take three four days to execute do partial"
+  },
+  {
+   "start": 3177.75,
+   "end": 3183.51,
+   "speaker": null,
+   "text": "execution just be patient wait for the market to come to you the tricky here is not that i'm"
+  },
+  {
+   "start": 3183.51,
+   "end": 3189.55,
+   "speaker": null,
+   "text": "having a even a particularly good trading strategy in the short term is just avoiding crossing that"
+  },
+  {
+   "start": 3189.55,
+   "end": 3195.47,
+   "speaker": null,
+   "text": "spread taking the liquidity from the market can make a very meaningful impact on the pnl and if"
+  },
+  {
+   "start": 3195.47,
+   "end": 3201.07,
+   "speaker": null,
+   "text": "ask if you want to find out which CTA actually cares about execution you should really ask them"
+  },
+  {
+   "start": 3201.63,
+   "end": 3207.87,
+   "speaker": null,
+   "text": "you know do you pay performance fee to your execution desk right and very few because most"
+  },
+  {
+   "start": 3207.87,
+   "end": 3214.27,
+   "speaker": null,
+   "text": "people most CTAs will will treat their execution desk as execution monkeys as a on the production"
+  },
+  {
+   "start": 3214.27,
+   "end": 3220.83,
+   "speaker": null,
+   "text": "line okay whereas what you find is that if you do give the desk more time to execute"
+  },
+  {
+   "start": 3220.83,
+   "end": 3228.93,
+   "speaker": null,
+   "text": "you will actually get a performance upkeep it's actually very interesting what what the dynamics"
+  },
+  {
+   "start": 3228.93,
+   "end": 3235.83,
+   "speaker": null,
+   "text": "is um you have to be aware that it slows down your trading strategy but the funny thing is that"
+  },
+  {
+   "start": 3235.83,
+   "end": 3240.99,
+   "speaker": null,
+   "text": "most ctas do it anyway most ctas will have a signal which is a raw signal the raw alpha"
+  },
+  {
+   "start": 3240.99,
+   "end": 3247.17,
+   "speaker": null,
+   "text": "and then they will say well the market can only take this specific market is very expensive so"
+  },
+  {
+   "start": 3247.17,
+   "end": 3253.99,
+   "speaker": null,
+   "text": "we will slow down the signal, but then they will insist that the execution desk trades it within"
+  },
+  {
+   "start": 3253.99,
+   "end": 3259.47,
+   "speaker": null,
+   "text": "half an hour or maybe, you know, half a day. So what you have is a very funny situation. You will"
+  },
+  {
+   "start": 3259.47,
+   "end": 3265.87,
+   "speaker": null,
+   "text": "take a signal and you will sit on it for five days because you're buffering it and then insist"
+  },
+  {
+   "start": 3265.87,
+   "end": 3271.35,
+   "speaker": null,
+   "text": "that the execution desk executes it within half a day. And it makes something to me a lot more"
+  },
+  {
+   "start": 3271.35,
+   "end": 3277.63,
+   "speaker": null,
+   "text": "sense is to say well why don't we give the execution desk the raw signal and then say but"
+  },
+  {
+   "start": 3277.63,
+   "end": 3285.41,
+   "speaker": null,
+   "text": "make sure that you trade slowly and be patient about it and avoid paying this Tobin tax and we"
+  },
+  {
+   "start": 3285.41,
+   "end": 3291.37,
+   "speaker": null,
+   "text": "find that that actually saves a lot in terms of costs so it's it's not about um I think this"
+  },
+  {
+   "start": 3291.37,
+   "end": 3297.35,
+   "speaker": null,
+   "text": "industry certainly in the liquid end of the market doesn't pay a lot but I think there's a missed"
+  },
+  {
+   "start": 3297.35,
+   "end": 3304.95,
+   "speaker": null,
+   "text": "trick here. So just for me to fully understand, so you think this is mostly important when it"
+  },
+  {
+   "start": 3304.95,
+   "end": 3310.75,
+   "speaker": null,
+   "text": "comes to sort of the more illiquid markets, right? So you don't have to wait five days to execute a"
+  },
+  {
+   "start": 3310.75,
+   "end": 3317.07,
+   "speaker": null,
+   "text": "German Bund future. I think that you will be able to save more by waiting for the execution of a"
+  },
+  {
+   "start": 3317.07,
+   "end": 3324.33,
+   "speaker": null,
+   "text": "five-year Bund future than you will by losing alpha. So what you will find is that the trading"
+  },
+  {
+   "start": 3324.33,
+   "end": 3334.93,
+   "speaker": null,
+   "text": "desk um the cost of waiting um sorry the benefit of waiting far outweighs the loss of alpha even"
+  },
+  {
+   "start": 3334.93,
+   "end": 3339.61,
+   "speaker": null,
+   "text": "for those markets i mean also the the other thing is size right so i i just quickly did a back of"
+  },
+  {
+   "start": 3339.61,
+   "end": 3343.21,
+   "speaker": null,
+   "text": "the envelope calculation and my my training costs are only four basis points of sharp"
+  },
+  {
+   "start": 3343.21,
+   "end": 3349.65,
+   "speaker": null,
+   "text": "go me um a half of that's commission which for an institution is negligible right so only"
+  },
+  {
+   "start": 3349.65,
+   "end": 3354.35,
+   "speaker": null,
+   "text": "only two basis points of that is bid ask so i could only save two basis points of shot by"
+  },
+  {
+   "start": 3354.35,
+   "end": 3360.57,
+   "speaker": null,
+   "text": "by putting any effort to my execution which you know is probably not worth doing um i guess"
+  },
+  {
+   "start": 3360.57,
+   "end": 3366.05,
+   "speaker": null,
+   "text": "i i do like the idea and i agree with you that i mean i do remember think certainly back when i"
+  },
+  {
+   "start": 3366.05,
+   "end": 3370.41,
+   "speaker": null,
+   "text": "started at shell and we we did make improvements and maybe graham can comment on how things have"
+  },
+  {
+   "start": 3370.41,
+   "end": 3374.23,
+   "speaker": null,
+   "text": "changed since then if he's allowed to but no he's not allowed to which is fair enough but but"
+  },
+  {
+   "start": 3374.23,
+   "end": 3378.27,
+   "speaker": null,
+   "text": "certainly um you know the way that it used to be done a long this is so this is now a very long"
+  },
+  {
+   "start": 3378.27,
+   "end": 3382.27,
+   "speaker": null,
+   "text": "time ago this is when i started at hl so this is certainly not how things are done anymore but"
+  },
+  {
+   "start": 3382.27,
+   "end": 3387.23,
+   "speaker": null,
+   "text": "but basically that the trading desk would be given a window of an hour and told right the order has"
+  },
+  {
+   "start": 3387.23,
+   "end": 3391.87,
+   "speaker": null,
+   "text": "to be executed in an hour and then now there'll be another order coming um and uh you know that"
+  },
+  {
+   "start": 3391.87,
+   "end": 3398.11,
+   "speaker": null,
+   "text": "yes they had to very much get the order done um by the end of that that sort of period um and um"
+  },
+  {
+   "start": 3398.11,
+   "end": 3401.79,
+   "speaker": null,
+   "text": "i think we we did move a little bit more in the direction of what you ever says although"
+  },
+  {
+   "start": 3401.79,
+   "end": 3406.83,
+   "speaker": null,
+   "text": "um i'm pretty sure we weren't that they were not allowing those orders to go beyond the end of the"
+  },
+  {
+   "start": 3406.83,
+   "end": 3414.91,
+   "speaker": null,
+   "text": "day um so it's i think it it certainly there's a lot more value in doing it with the weird kind"
+  },
+  {
+   "start": 3414.91,
+   "end": 3418.65,
+   "speaker": null,
+   "text": "of otc bond than there is of the bubble because yeah you might save a couple of basis points"
+  },
+  {
+   "start": 3418.65,
+   "end": 3423.09,
+   "speaker": null,
+   "text": "maximum it's not really worth doing um the other thing is to think about what you're effectively"
+  },
+  {
+   "start": 3423.09,
+   "end": 3428.11,
+   "speaker": null,
+   "text": "doing then is essentially your hedge fund has become a cta plus a high like like a trading"
+  },
+  {
+   "start": 3428.11,
+   "end": 3434.27,
+   "speaker": null,
+   "text": "desk with a horizon of a few hours so you've you've kind of bolted on a um a sort of a separate"
+  },
+  {
+   "start": 3434.27,
+   "end": 3438.65,
+   "speaker": null,
+   "text": "alpha strategy which has got a horizon of a few hours perhaps or a few days"
+  },
+  {
+   "start": 3438.65,
+   "end": 3443.89,
+   "speaker": null,
+   "text": "um that's great if you have the the skills and the technology to actually make money at that"
+  },
+  {
+   "start": 3443.89,
+   "end": 3448.21,
+   "speaker": null,
+   "text": "frequency so if you've got traders who actually are you know able to do that and if they're"
+  },
+  {
+   "start": 3448.21,
+   "end": 3453.31,
+   "speaker": null,
+   "text": "experienced traders in an ot market then yes almost certainly they can um but but you know"
+  },
+  {
+   "start": 3453.31,
+   "end": 3458.17,
+   "speaker": null,
+   "text": "that's not necessarily given that that you'd be able to just magic up this extra extra alpha"
+  },
+  {
+   "start": 3458.17,
+   "end": 3463.55,
+   "speaker": null,
+   "text": "necessarily i mean for me personally if i was trading a weird otc market and i was paying 30"
+  },
+  {
+   "start": 3463.55,
+   "end": 3468.39,
+   "speaker": null,
+   "text": "basis points are sharp in costs i do one of two things that either slow down the signal even more"
+  },
+  {
+   "start": 3468.39,
+   "end": 3474.81,
+   "speaker": null,
+   "text": "or i'd stop trading it i you know i wouldn't to me that's that 30 basis is probably way too big"
+  },
+  {
+   "start": 3474.81,
+   "end": 3480.09,
+   "speaker": null,
+   "text": "a bridge to to to sort of get over just by improving my execution or allowing my execution"
+  },
+  {
+   "start": 3480.09,
+   "end": 3486.77,
+   "speaker": null,
+   "text": "traders a bit more leeway in execution yeah makes sense i want to i want to cap this topic and then"
+  },
+  {
+   "start": 3486.77,
+   "end": 3493.01,
+   "speaker": null,
+   "text": "move on to the next one just in in the interest of of time it's somewhat related you you put down"
+  },
+  {
+   "start": 3493.01,
+   "end": 3494.67,
+   "speaker": null,
+   "text": "research technology"
+  },
+  {
+   "start": 3494.67,
+   "end": 3497.19,
+   "speaker": null,
+   "text": "and so on and so forth. Love to hear your thoughts"
+  },
+  {
+   "start": 3497.19,
+   "end": 3499.09,
+   "speaker": null,
+   "text": "about it. But actually, it's also"
+  },
+  {
+   "start": 3499.09,
+   "end": 3501.01,
+   "speaker": null,
+   "text": "somewhat related actually to"
+  },
+  {
+   "start": 3501.01,
+   "end": 3503.11,
+   "speaker": null,
+   "text": "execution because when I did"
+  },
+  {
+   "start": 3503.11,
+   "end": 3504.99,
+   "speaker": null,
+   "text": "with Alan our big"
+  },
+  {
+   "start": 3504.99,
+   "end": 3507.13,
+   "speaker": null,
+   "text": "series where we interviewed all the"
+  },
+  {
+   "start": 3507.13,
+   "end": 3508.59,
+   "speaker": null,
+   "text": "CTAs and the"
+  },
+  {
+   "start": 3508.59,
+   "end": 3511.11,
+   "speaker": null,
+   "text": "CTA index and we talked about"
+  },
+  {
+   "start": 3511.11,
+   "end": 3513.09,
+   "speaker": null,
+   "text": "research, a lot of the big"
+  },
+  {
+   "start": 3513.09,
+   "end": 3515.23,
+   "speaker": null,
+   "text": "firms actually said"
+  },
+  {
+   "start": 3515.23,
+   "end": 3517.21,
+   "speaker": null,
+   "text": "yeah, we probably spend 35 to"
+  },
+  {
+   "start": 3517.21,
+   "end": 3519.19,
+   "speaker": null,
+   "text": "40% of all our research just on"
+  },
+  {
+   "start": 3519.19,
+   "end": 3520.89,
+   "speaker": null,
+   "text": "execution. So,"
+  },
+  {
+   "start": 3520.89,
+   "end": 3527.37,
+   "speaker": null,
+   "text": "i mean it is uh it is interesting um anyways research and technology and systematic trading"
+  },
+  {
+   "start": 3527.37,
+   "end": 3534.15,
+   "speaker": null,
+   "text": "who wants to um kick this one off i think out of the us three i'm actually the most technologically"
+  },
+  {
+   "start": 3534.15,
+   "end": 3541.23,
+   "speaker": null,
+   "text": "oriented i remember going to the ahl tech team meetings they would give uh every week there"
+  },
+  {
+   "start": 3541.23,
+   "end": 3549.23,
+   "speaker": null,
+   "text": "would be a talk given by some of the techies and uh i was pretty much the only one from the sort"
+  },
+  {
+   "start": 3549.23,
+   "end": 3554.51,
+   "speaker": null,
+   "text": "the research team who actually joined uh they hated me because my views were always like you're"
+  },
+  {
+   "start": 3554.51,
+   "end": 3560.03,
+   "speaker": null,
+   "text": "doing things wrong here your api is different you should do that you should do this i think"
+  },
+  {
+   "start": 3560.03,
+   "end": 3569.79,
+   "speaker": null,
+   "text": "technology can be a really great enabler in a cta in terms of being able to um being to"
+  },
+  {
+   "start": 3569.79,
+   "end": 3577.47,
+   "speaker": null,
+   "text": "being able to facilitate the thoughts that the researchers have and making it sort of making it"
+  },
+  {
+   "start": 3577.47,
+   "end": 3583.55,
+   "speaker": null,
+   "text": "happen quickly and efficiently and cleanly and i think a lot of the time the technologists would"
+  },
+  {
+   "start": 3583.55,
+   "end": 3588.93,
+   "speaker": null,
+   "text": "also even notice issues that you haven't noticed because these guys are clever guys these are not"
+  },
+  {
+   "start": 3588.93,
+   "end": 3598.19,
+   "speaker": null,
+   "text": "just code monkeys there are people with phds and people with market experience and i think technology"
+  },
+  {
+   "start": 3598.19,
+   "end": 3603.81,
+   "speaker": null,
+   "text": "when it is really married to the research"
+  },
+  {
+   "start": 3603.81,
+   "end": 3605.61,
+   "speaker": null,
+   "text": "when you work side by side"
+  },
+  {
+   "start": 3605.61,
+   "end": 3610.39,
+   "speaker": null,
+   "text": "is really a great boost to what we do."
+  },
+  {
+   "start": 3611.11,
+   "end": 3612.87,
+   "speaker": null,
+   "text": "Can you perhaps comment on"
+  },
+  {
+   "start": 3612.87,
+   "end": 3614.53,
+   "speaker": null,
+   "text": "I mean I think you said at the beginning"
+  },
+  {
+   "start": 3614.53,
+   "end": 3617.53,
+   "speaker": null,
+   "text": "that you were a great fan of open sourcing"
+  },
+  {
+   "start": 3617.53,
+   "end": 3619.13,
+   "speaker": null,
+   "text": "you know I guess"
+  },
+  {
+   "start": 3619.13,
+   "end": 3621.73,
+   "speaker": null,
+   "text": "there's potential conflict to"
+  },
+  {
+   "start": 3621.73,
+   "end": 3624.41,
+   "speaker": null,
+   "text": "an industry which is famous for its"
+  },
+  {
+   "start": 3624.41,
+   "end": 3626.05,
+   "speaker": null,
+   "text": "secrecy after its IP"
+  },
+  {
+   "start": 3626.05,
+   "end": 3627.85,
+   "speaker": null,
+   "text": "and its secrecy with at the same time"
+  },
+  {
+   "start": 3627.85,
+   "end": 3633.73,
+   "speaker": null,
+   "text": "embracing open source absolutely it's certainly you know my observation there's been a great way"
+  },
+  {
+   "start": 3633.73,
+   "end": 3639.15,
+   "speaker": null,
+   "text": "of attracting so the best technologists yeah let me give let me give heads up to gary colia"
+  },
+  {
+   "start": 3639.15,
+   "end": 3646.67,
+   "speaker": null,
+   "text": "um who started the open source in ahl and i told him like you know you're nuts right we're taking"
+  },
+  {
+   "start": 3646.67,
+   "end": 3655.39,
+   "speaker": null,
+   "text": "our you're taking our code and you're putting it out there and um and i was wrong um and it's not"
+  },
+  {
+   "start": 3655.39,
+   "end": 3662.85,
+   "speaker": null,
+   "text": "only um it not only improved the way that we code but it also improved the quality of candidates"
+  },
+  {
+   "start": 3662.85,
+   "end": 3669.65,
+   "speaker": null,
+   "text": "that were attracted to ahl um the ability to you know convince people to this is what we're doing"
+  },
+  {
+   "start": 3669.65,
+   "end": 3676.99,
+   "speaker": null,
+   "text": "this is really exciting this is really great code um really fires up people um and i think really"
+  },
+  {
+   "start": 3676.99,
+   "end": 3682.51,
+   "speaker": null,
+   "text": "improved the quality of the technology and sometimes an open source project like arctic db"
+  },
+  {
+   "start": 3682.51,
+   "end": 3686.75,
+   "speaker": null,
+   "text": "spins a life of its own."
+  },
+  {
+   "start": 3686.75,
+   "end": 3690.03,
+   "speaker": null,
+   "text": "And then we have James Monroe and the team in AHL,"
+  },
+  {
+   "start": 3690.13,
+   "end": 3692.49,
+   "speaker": null,
+   "text": "which are running essentially almost a separate business,"
+  },
+  {
+   "start": 3693.07,
+   "end": 3694.87,
+   "speaker": null,
+   "text": "coming out of that technology,"
+  },
+  {
+   "start": 3695.01,
+   "end": 3700.23,
+   "speaker": null,
+   "text": "which was originally used to speed up our access of data in research,"
+  },
+  {
+   "start": 3700.75,
+   "end": 3702.33,
+   "speaker": null,
+   "text": "but has grown way out of it."
+  },
+  {
+   "start": 3702.43,
+   "end": 3704.49,
+   "speaker": null,
+   "text": "Now it's being used by Bloomberg, by B-Quant."
+  },
+  {
+   "start": 3706.09,
+   "end": 3707.65,
+   "speaker": null,
+   "text": "It's a great piece of technology."
+  },
+  {
+   "start": 3709.05,
+   "end": 3710.79,
+   "speaker": null,
+   "text": "There could be some improvements, by the way,"
+  },
+  {
+   "start": 3710.79,
+   "end": 3719.49,
+   "speaker": null,
+   "text": "um but um i have these discussions with james and and and the team there directly um but i think i"
+  },
+  {
+   "start": 3719.49,
+   "end": 3727.93,
+   "speaker": null,
+   "text": "think uh open source is good uh in fact the we open source a lot of the basic um foundation layer"
+  },
+  {
+   "start": 3727.93,
+   "end": 3735.29,
+   "speaker": null,
+   "text": "of our um of what we do so um that is that is that is actually the way that you attract talent"
+  },
+  {
+   "start": 3735.29,
+   "end": 3738.89,
+   "speaker": null,
+   "text": "in a very competitive industry in technology."
+  },
+  {
+   "start": 3740.11,
+   "end": 3741.47,
+   "speaker": null,
+   "text": "So I've written sort of two versions"
+  },
+  {
+   "start": 3741.47,
+   "end": 3743.01,
+   "speaker": null,
+   "text": "of the trading system I use myself."
+  },
+  {
+   "start": 3743.31,
+   "end": 3745.63,
+   "speaker": null,
+   "text": "The second one I had decided to open source"
+  },
+  {
+   "start": 3745.63,
+   "end": 3748.21,
+   "speaker": null,
+   "text": "and it's definitely the case that the discipline of knowing"
+  },
+  {
+   "start": 3748.21,
+   "end": 3750.43,
+   "speaker": null,
+   "text": "that lots of other people are going to look at your code"
+  },
+  {
+   "start": 3750.43,
+   "end": 3754.01,
+   "speaker": null,
+   "text": "and makes you more likely to write good quality code"
+  },
+  {
+   "start": 3754.01,
+   "end": 3756.01,
+   "speaker": null,
+   "text": "and test and document it properly."
+  },
+  {
+   "start": 3756.23,
+   "end": 3758.11,
+   "speaker": null,
+   "text": "So that's a plus one for me on that."
+  },
+  {
+   "start": 3760.17,
+   "end": 3764.17,
+   "speaker": null,
+   "text": "Right, so the last two points I'm going to try to combine"
+  },
+  {
+   "start": 3764.17,
+   "end": 3765.75,
+   "speaker": null,
+   "text": "and then I have a third one."
+  },
+  {
+   "start": 3765.75,
+   "end": 3772.01,
+   "speaker": null,
+   "text": "And I wanted to quickly ask you about more for sort of my own interest here."
+  },
+  {
+   "start": 3772.49,
+   "end": 3779.45,
+   "speaker": null,
+   "text": "So, you know, obviously it's been very focused on the fact that you all worked together at AHL"
+  },
+  {
+   "start": 3779.45,
+   "end": 3783.03,
+   "speaker": null,
+   "text": "and kind of the evolution you've seen through those eyes."
+  },
+  {
+   "start": 3783.57,
+   "end": 3788.47,
+   "speaker": null,
+   "text": "So I'm interested in any kind of final thoughts that you have on that."
+  },
+  {
+   "start": 3788.67,
+   "end": 3791.33,
+   "speaker": null,
+   "text": "If there's a memorable story, that's fine as well."
+  },
+  {
+   "start": 3791.33,
+   "end": 3799.61,
+   "speaker": null,
+   "text": "but then i'm also very curious as to who came up with this heading my love for you is like a"
+  },
+  {
+   "start": 3799.61,
+   "end": 3807.05,
+   "speaker": null,
+   "text": "magnitude six earthquake your sharp ratio makes me tremble inside so i should explain that this"
+  },
+  {
+   "start": 3807.05,
+   "end": 3812.87,
+   "speaker": null,
+   "text": "is a bit of an in-joke because we were talking about um chat gpt and llms and so on and so forth"
+  },
+  {
+   "start": 3812.87,
+   "end": 3817.25,
+   "speaker": null,
+   "text": "and i think it was graham said oh rob all you need to do is record we recall the conversation"
+  },
+  {
+   "start": 3817.25,
+   "end": 3821.89,
+   "speaker": null,
+   "text": "and then just put it into chat gpt and it will try with a transcript for you for us and i said oh"
+  },
+  {
+   "start": 3821.89,
+   "end": 3827.23,
+   "speaker": null,
+   "text": "i'd never do anything like that but so what i thought i'd do is i'd um put that at the end as"
+  },
+  {
+   "start": 3827.23,
+   "end": 3831.59,
+   "speaker": null,
+   "text": "a sort of easter egg sort of to make them think that maybe i had got chat gpt to do it because"
+  },
+  {
+   "start": 3831.59,
+   "end": 3838.09,
+   "speaker": null,
+   "text": "of course that's the sort of nonsense that you'd get if you were used used an lm so uh yeah and i"
+  },
+  {
+   "start": 3838.09,
+   "end": 3843.23,
+   "speaker": null,
+   "text": "and i would say to that is i know my wife never listens to these things so i'm perfectly safe"
+  },
+  {
+   "start": 3843.23,
+   "end": 3850.17,
+   "speaker": null,
+   "text": "but chat gpt and llms are magnificent for writing valentine's poems you can tell it whatever you"
+  },
+  {
+   "start": 3850.17,
+   "end": 3856.39,
+   "speaker": null,
+   "text": "want you know it'll make a a quant or a cta even sound romantic i advise everybody to give it a go"
+  },
+  {
+   "start": 3856.39,
+   "end": 3860.87,
+   "speaker": null,
+   "text": "and that's that's why that where that came from graham's comment that he he used chat gpt to"
+  },
+  {
+   "start": 3860.87,
+   "end": 3866.15,
+   "speaker": null,
+   "text": "write valentine's day cards so fantastic good stuff but i know i know you're not going to"
+  },
+  {
+   "start": 3866.15,
+   "end": 3869.69,
+   "speaker": null,
+   "text": "believe that we weren't drinking when this happened honestly we were all completely sober"
+  },
+  {
+   "start": 3869.69,
+   "end": 3872.25,
+   "speaker": null,
+   "text": "Well, I mean, it could be Irish coffee you were drinking."
+  },
+  {
+   "start": 3872.37,
+   "end": 3874.51,
+   "speaker": null,
+   "text": "You just said coffee, but you never know."
+  },
+  {
+   "start": 3875.85,
+   "end": 3878.97,
+   "speaker": null,
+   "text": "Anyways, any final thoughts that you have"
+  },
+  {
+   "start": 3878.97,
+   "end": 3882.19,
+   "speaker": null,
+   "text": "before I ask the final question, which is not on your list?"
+  },
+  {
+   "start": 3882.59,
+   "end": 3886.35,
+   "speaker": null,
+   "text": "Anything that you want to kind of leave the audience with"
+  },
+  {
+   "start": 3886.35,
+   "end": 3890.95,
+   "speaker": null,
+   "text": "in terms of your journeys and so on and so forth?"
+  },
+  {
+   "start": 3891.91,
+   "end": 3894.43,
+   "speaker": null,
+   "text": "I would just say it's a very small community."
+  },
+  {
+   "start": 3894.61,
+   "end": 3896.73,
+   "speaker": null,
+   "text": "I think it's just fantastic that, you know,"
+  },
+  {
+   "start": 3896.73,
+   "end": 3898.73,
+   "speaker": null,
+   "text": "certainly the three of us, now the four of us,"
+  },
+  {
+   "start": 3898.73,
+   "end": 3900.11,
+   "speaker": null,
+   "text": "keep up on a regular basis"
+  },
+  {
+   "start": 3900.11,
+   "end": 3901.17,
+   "speaker": null,
+   "text": "while we make it continue."
+  },
+  {
+   "start": 3902.21,
+   "end": 3903.39,
+   "speaker": null,
+   "text": "Yeah, absolutely."
+  },
+  {
+   "start": 3903.91,
+   "end": 3905.33,
+   "speaker": null,
+   "text": "All right, well, let me throw it in"
+  },
+  {
+   "start": 3905.33,
+   "end": 3906.13,
+   "speaker": null,
+   "text": "then the last question."
+  },
+  {
+   "start": 3906.41,
+   "end": 3908.27,
+   "speaker": null,
+   "text": "So I think we've obviously been going through"
+  },
+  {
+   "start": 3908.27,
+   "end": 3910.97,
+   "speaker": null,
+   "text": "the whole sort of a lot of evolution"
+  },
+  {
+   "start": 3910.97,
+   "end": 3913.69,
+   "speaker": null,
+   "text": "in terms of trend following systematic strategies."
+  },
+  {
+   "start": 3914.21,
+   "end": 3915.89,
+   "speaker": null,
+   "text": "We've also been curious a little bit about"
+  },
+  {
+   "start": 3915.89,
+   "end": 3918.39,
+   "speaker": null,
+   "text": "why is it under allocated after all these years,"
+  },
+  {
+   "start": 3918.47,
+   "end": 3919.75,
+   "speaker": null,
+   "text": "all the evidence we have."
+  },
+  {
+   "start": 3920.17,
+   "end": 3922.29,
+   "speaker": null,
+   "text": "So let me just ask you one final thought"
+  },
+  {
+   "start": 3922.29,
+   "end": 3926.17,
+   "speaker": null,
+   "text": "and that is Fidelity and BlackRock"
+  },
+  {
+   "start": 3926.17,
+   "end": 3930.59,
+   "speaker": null,
+   "text": "are now announcing that they are moving into our space."
+  },
+  {
+   "start": 3930.83,
+   "end": 3932.95,
+   "speaker": null,
+   "text": "They're launching trend-following products."
+  },
+  {
+   "start": 3934.25,
+   "end": 3936.33,
+   "speaker": null,
+   "text": "Do you think this is the stamp of approval"
+  },
+  {
+   "start": 3936.33,
+   "end": 3939.51,
+   "speaker": null,
+   "text": "for trend-following that we've been waiting for for five decades?"
+  },
+  {
+   "start": 3939.87,
+   "end": 3943.75,
+   "speaker": null,
+   "text": "Is this what it takes firms with that size,"
+  },
+  {
+   "start": 3944.41,
+   "end": 3949.13,
+   "speaker": null,
+   "text": "the ability to plot it into model portfolios, etc.?"
+  },
+  {
+   "start": 3949.13,
+   "end": 3951.09,
+   "speaker": null,
+   "text": "Is this a turning point?"
+  },
+  {
+   "start": 3951.27,
+   "end": 3952.53,
+   "speaker": null,
+   "text": "I mean, obviously, pure speculation,"
+  },
+  {
+   "start": 3952.85,
+   "end": 3954.47,
+   "speaker": null,
+   "text": "but do you think this could be a turning point?"
+  },
+  {
+   "start": 3954.47,
+   "end": 3959.51,
+   "speaker": null,
+   "text": "it's kind of depressing when it's like two years after they got into crypto right so we're less"
+  },
+  {
+   "start": 3959.51,
+   "end": 3966.71,
+   "speaker": null,
+   "text": "respectable than crypto it doesn't really affect our life um so the way we think about ctas i think"
+  },
+  {
+   "start": 3966.71,
+   "end": 3973.27,
+   "speaker": null,
+   "text": "it's similar to you in terms of it adds alpha and we're in the business of providing alpha and"
+  },
+  {
+   "start": 3973.27,
+   "end": 3980.39,
+   "speaker": null,
+   "text": "creating a very high sharp um offering for the clients i i think that it actually will be very"
+  },
+  {
+   "start": 3980.39,
+   "end": 3987.01,
+   "speaker": null,
+   "text": "difficult for incumbents to really offer in that capacity with the capacity of BlackRock"
+  },
+  {
+   "start": 3987.01,
+   "end": 3994.23,
+   "speaker": null,
+   "text": "and Fidelity and the AUM that they are targeting to really and I mean it will be great to get"
+  },
+  {
+   "start": 3994.23,
+   "end": 3999.95,
+   "speaker": null,
+   "text": "allocation to CTA industry as a whole but I think it will be very difficult to create a properly"
+  },
+  {
+   "start": 3999.95,
+   "end": 4008.01,
+   "speaker": null,
+   "text": "diversified product at the AUM that they will be targeting. So I actually am a little bit afraid"
+  },
+  {
+   "start": 4008.01,
+   "end": 4010.05,
+   "speaker": null,
+   "text": "that we will be essentially"
+  },
+  {
+   "start": 4010.05,
+   "end": 4012.13,
+   "speaker": null,
+   "text": "getting more people"
+  },
+  {
+   "start": 4012.13,
+   "end": 4014.37,
+   "speaker": null,
+   "text": "saying, oh, CTAs is a sharp 0.5"
+  },
+  {
+   "start": 4014.37,
+   "end": 4015.97,
+   "speaker": null,
+   "text": "strategy. And that"
+  },
+  {
+   "start": 4015.97,
+   "end": 4017.43,
+   "speaker": null,
+   "text": "to me is actually a danger."
+  },
+  {
+   "start": 4018.17,
+   "end": 4020.17,
+   "speaker": null,
+   "text": "I think CTA is a wonderful strategy."
+  },
+  {
+   "start": 4020.95,
+   "end": 4021.93,
+   "speaker": null,
+   "text": "It has, you know,"
+  },
+  {
+   "start": 4021.99,
+   "end": 4023.77,
+   "speaker": null,
+   "text": "positive skew, positive alpha."
+  },
+  {
+   "start": 4024.23,
+   "end": 4025.99,
+   "speaker": null,
+   "text": "We can create beautiful portfolios"
+  },
+  {
+   "start": 4025.99,
+   "end": 4027.87,
+   "speaker": null,
+   "text": "and I'm kind of afraid"
+  },
+  {
+   "start": 4027.87,
+   "end": 4028.83,
+   "speaker": null,
+   "text": "actually of that happening."
+  },
+  {
+   "start": 4029.65,
+   "end": 4031.97,
+   "speaker": null,
+   "text": "Very interesting, yeah. Any thoughts on your side,"
+  },
+  {
+   "start": 4032.09,
+   "end": 4032.29,
+   "speaker": null,
+   "text": "Graeme?"
+  },
+  {
+   "start": 4033.83,
+   "end": 4035.13,
+   "speaker": null,
+   "text": "Again, you know, if I'm,"
+  },
+  {
+   "start": 4035.79,
+   "end": 4037.99,
+   "speaker": null,
+   "text": "my perspective, if the more people have,"
+  },
+  {
+   "start": 4038.01,
+   "end": 4040.55,
+   "speaker": null,
+   "text": "these strategies within their portfolios,"
+  },
+  {
+   "start": 4040.83,
+   "end": 4041.17,
+   "speaker": null,
+   "text": "the better."
+  },
+  {
+   "start": 4042.75,
+   "end": 4043.27,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 4043.73,
+   "end": 4046.13,
+   "speaker": null,
+   "text": "Well, let's see about that."
+  },
+  {
+   "start": 4046.45,
+   "end": 4047.97,
+   "speaker": null,
+   "text": "In any event, we'll know"
+  },
+  {
+   "start": 4047.97,
+   "end": 4050.57,
+   "speaker": null,
+   "text": "in five, ten years' time."
+  },
+  {
+   "start": 4050.81,
+   "end": 4052.71,
+   "speaker": null,
+   "text": "We'll all be working for BlackRock."
+  },
+  {
+   "start": 4053.07,
+   "end": 4054.05,
+   "speaker": null,
+   "text": "Right, exactly."
+  },
+  {
+   "start": 4054.07,
+   "end": 4054.47,
+   "speaker": null,
+   "text": "Or Fidelity."
+  },
+  {
+   "start": 4054.73,
+   "end": 4056.27,
+   "speaker": null,
+   "text": "We'll still be sitting here"
+  },
+  {
+   "start": 4056.27,
+   "end": 4058.05,
+   "speaker": null,
+   "text": "talking about the wonderful things"
+  },
+  {
+   "start": 4058.05,
+   "end": 4059.49,
+   "speaker": null,
+   "text": "we can about systematic trading."
+  },
+  {
+   "start": 4059.77,
+   "end": 4060.69,
+   "speaker": null,
+   "text": "Anyways, gentlemen,"
+  },
+  {
+   "start": 4060.87,
+   "end": 4062.13,
+   "speaker": null,
+   "text": "this was fantastic."
+  },
+  {
+   "start": 4062.33,
+   "end": 4063.43,
+   "speaker": null,
+   "text": "This was fun."
+  },
+  {
+   "start": 4063.59,
+   "end": 4064.41,
+   "speaker": null,
+   "text": "It was fascinating."
+  },
+  {
+   "start": 4064.87,
+   "end": 4066.27,
+   "speaker": null,
+   "text": "Great to hear your perspectives."
+  },
+  {
+   "start": 4066.63,
+   "end": 4067.77,
+   "speaker": null,
+   "text": "So, Rob Graham,"
+  },
+  {
+   "start": 4067.77,
+   "end": 4071.35,
+   "speaker": null,
+   "text": "Jov, really appreciate you coming on and sharing these ideas"
+  },
+  {
+   "start": 4071.35,
+   "end": 4074.63,
+   "speaker": null,
+   "text": "and some context for our industry."
+  },
+  {
+   "start": 4075.23,
+   "end": 4076.25,
+   "speaker": null,
+   "text": "And I enjoyed it."
+  },
+  {
+   "start": 4076.41,
+   "end": 4081.59,
+   "speaker": null,
+   "text": "I'm pretty sure all the audience as well listening to us today enjoyed it."
+  },
+  {
+   "start": 4081.83,
+   "end": 4084.83,
+   "speaker": null,
+   "text": "And if you want to show your appreciation for the three gentlemen here,"
+  },
+  {
+   "start": 4085.53,
+   "end": 4090.65,
+   "speaker": null,
+   "text": "go and leave a top-notch rating and review on your favorite podcast platform"
+  },
+  {
+   "start": 4090.65,
+   "end": 4095.31,
+   "speaker": null,
+   "text": "because it certainly is a nice way to show your appreciation"
+  },
+  {
+   "start": 4095.31,
+   "end": 4098.85,
+   "speaker": null,
+   "text": "for the work that they put into putting this episode together."
+  },
+  {
+   "start": 4099.09,
+   "end": 4100.95,
+   "speaker": null,
+   "text": "So from Rob, Graham, Jorv and me,"
+  },
+  {
+   "start": 4101.21,
+   "end": 4102.33,
+   "speaker": null,
+   "text": "thanks so much for listening."
+  },
+  {
+   "start": 4102.73,
+   "end": 4104.09,
+   "speaker": null,
+   "text": "We look forward to being back with you"
+  },
+  {
+   "start": 4104.09,
+   "end": 4106.33,
+   "speaker": null,
+   "text": "on the next episode of Top Traders Unblocked"
+  },
+  {
+   "start": 4106.33,
+   "end": 4109.23,
+   "speaker": null,
+   "text": "as we continue our journey into the CTA industry."
+  },
+  {
+   "start": 4109.87,
+   "end": 4111.21,
+   "speaker": null,
+   "text": "And in the meantime, of course,"
+  },
+  {
+   "start": 4111.25,
+   "end": 4113.25,
+   "speaker": null,
+   "text": "you should go and check out the show notes for this episode"
+  },
+  {
+   "start": 4113.25,
+   "end": 4116.07,
+   "speaker": null,
+   "text": "and all the other resources you can find on our website."
+  },
+  {
+   "start": 4116.23,
+   "end": 4118.47,
+   "speaker": null,
+   "text": "And maybe I should, because I always forget,"
+  },
+  {
+   "start": 4118.85,
+   "end": 4121.03,
+   "speaker": null,
+   "text": "there is a new version of The Ultimate Guide"
+  },
+  {
+   "start": 4121.03,
+   "end": 4123.67,
+   "speaker": null,
+   "text": "to the Best Financial Books on my website right now."
+  },
+  {
+   "start": 4123.67,
+   "end": 4128.99,
+   "speaker": null,
+   "text": "It is now more than 500 books that you can get your hands on in that guide."
+  },
+  {
+   "start": 4129.11,
+   "end": 4130.09,
+   "speaker": null,
+   "text": "So go check that out."
+  },
+  {
+   "start": 4130.67,
+   "end": 4134.89,
+   "speaker": null,
+   "text": "And in any event, take care of yourself and take care of each other."
+  },
+  {
+   "start": 4136.13,
+   "end": 4138.65,
+   "speaker": null,
+   "text": "Thanks for listening to Top Traders Unplugged."
+  },
+  {
+   "start": 4138.79,
+   "end": 4141.61,
+   "speaker": null,
+   "text": "If you feel you learned something of value from today's episode,"
+  },
+  {
+   "start": 4141.93,
+   "end": 4146.15,
+   "speaker": null,
+   "text": "the best way to stay updated is to go on over to iTunes and subscribe to the show"
+  },
+  {
+   "start": 4146.15,
+   "end": 4149.61,
+   "speaker": null,
+   "text": "so that you'll be sure to get all the new episodes as they're released."
+  },
+  {
+   "start": 4150.01,
+   "end": 4152.03,
+   "speaker": null,
+   "text": "We have some amazing guests lined up for you."
+  },
+  {
+   "start": 4152.03,
+   "end": 4156.77,
+   "speaker": null,
+   "text": "And to ensure our show continues to grow, please leave us an honest rating and review in iTunes."
+  },
+  {
+   "start": 4157.15,
+   "end": 4160.49,
+   "speaker": null,
+   "text": "It only takes a minute, and it's the best way to show us you love the podcast."
+  },
+  {
+   "start": 4161.07,
+   "end": 4163.35,
+   "speaker": null,
+   "text": "We'll see you next time on Top Traders Unplugged."
+  }
+ ]
+}

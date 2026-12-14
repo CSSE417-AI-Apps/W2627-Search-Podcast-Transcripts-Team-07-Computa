@@ -1,0 +1,3468 @@
+{
+ "filename": "82d7956176811fdd",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: 237: Mary Childs – Biggest ‘n Baddest, Billionaire Bond Trader: Bill Gross"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: Mary Childs—a financial journalist and co-host of NPR’s Planet Money—is author of The Bond King; a biography about industry titan, billionaire bond trader Bill Gross."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Bill co-founded Pacific Investment Management Co (Pimco) in 1974, where he would become the worlds’ largest bond trader and revolutionise the market. Heading up the firms’ Total Return fund, Bill served as managing director/chief investment officer, until a shock departure in 2014."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "While Bill’s widely considered a market legend, beyond the surface, I had little understanding about his rise to fame and fortune; the primary reason I was motivated to invite Mary on the podcast, as she spent countless hours researching and conducting interviews to produce her book."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "In this episode, Mary walks through the life ‘n times of Bill and some of the standout trades that helped to put Pimco on the map—including a highly controversial position in Freddie Mac and Fannie Mae during the financial crisis of 2008. Learn more about your ad choices."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Visit megaphone.fm/adchoices"
+  },
+  {
+   "start": 0.98,
+   "end": 3.26,
+   "speaker": null,
+   "text": "This episode is brought to you by Google Chrome."
+  },
+  {
+   "start": 3.48,
+   "end": 6.48,
+   "speaker": null,
+   "text": "You think you know a browser, but Gemini and Chrome, that's new."
+  },
+  {
+   "start": 6.76,
+   "end": 8.7,
+   "speaker": null,
+   "text": "It can help you with practically anything on the web,"
+  },
+  {
+   "start": 8.98,
+   "end": 12.38,
+   "speaker": null,
+   "text": "like restoring a vintage motorcycle from a 50-page restoration block,"
+  },
+  {
+   "start": 12.48,
+   "end": 15.44,
+   "speaker": null,
+   "text": "or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 15.88,
+   "end": 17.22,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 17.5,
+   "end": 19.26,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 19.62,
+   "end": 20.94,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 21.24,
+   "end": 24.56,
+   "speaker": null,
+   "text": "Check responses set up required, compatibility and availability varies 18+."
+  },
+  {
+   "start": 24.56,
+   "end": 28.52,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed."
+  },
+  {
+   "start": 28.8,
+   "end": 30.7,
+   "speaker": null,
+   "text": "You're ready to level up your business,"
+  },
+  {
+   "start": 30.7,
+   "end": 36.36,
+   "speaker": null,
+   "text": "but the pressure to find the right person to make that happen is intense. Indeed Sponsored Jobs can"
+  },
+  {
+   "start": 36.36,
+   "end": 41.78,
+   "speaker": null,
+   "text": "help carry the load. It boosts your job post to help it reach quality talent fast. Cut through"
+  },
+  {
+   "start": 41.78,
+   "end": 48.14,
+   "speaker": null,
+   "text": "the chaos with Indeed Sponsored Jobs. Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 48.56,
+   "end": 53.54,
+   "speaker": null,
+   "text": "Terms and conditions apply. Hiring now? Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 58.87,
+   "end": 63.69,
+   "speaker": null,
+   "text": "Markets, speculation, and risk. This is the Chat with Traders podcast,"
+  },
+  {
+   "start": 63.69,
+   "end": 72.53,
+   "speaker": null,
+   "text": "hosted by Aaron Fifield. Hey, folks. Thank you for joining me here on episode 237."
+  },
+  {
+   "start": 73.35,
+   "end": 80.03,
+   "speaker": null,
+   "text": "Today, I'm speaking with Mary Childs, a financial journalist and co-host of NPR's"
+  },
+  {
+   "start": 80.03,
+   "end": 87.75,
+   "speaker": null,
+   "text": "Planet Money podcast, and better yet, an author. Mary is the author of The Bond King,"
+  },
+  {
+   "start": 87.75,
+   "end": 94.97,
+   "speaker": null,
+   "text": "a biography about industry titan, billionaire bond trader, PIMCO co-founder, Bill Gross."
+  },
+  {
+   "start": 95.97,
+   "end": 101.41,
+   "speaker": null,
+   "text": "Bill was once the biggest bond trader in the world and widely considered a legend who,"
+  },
+  {
+   "start": 101.69,
+   "end": 109.07,
+   "speaker": null,
+   "text": "in many respects, revolutionized the bond market. However, me personally, I knew very little about"
+  },
+  {
+   "start": 109.07,
+   "end": 114.65,
+   "speaker": null,
+   "text": "his story. I'm sure that's probably the case for many others too, which is the reason why I was"
+  },
+  {
+   "start": 114.65,
+   "end": 120.55,
+   "speaker": null,
+   "text": "keen to get Mary on the podcast as she spent countless hours researching and conducting"
+  },
+  {
+   "start": 120.55,
+   "end": 126.85,
+   "speaker": null,
+   "text": "interviews to produce her book. During this episode, we go through the life and times of Bill"
+  },
+  {
+   "start": 126.85,
+   "end": 133.21,
+   "speaker": null,
+   "text": "and Mary highlights some of the standout trades that put PIMCO on the map, including a highly"
+  },
+  {
+   "start": 133.21,
+   "end": 141.37,
+   "speaker": null,
+   "text": "controversial Freddie Mac and Fannie Mae trade during the 2008 financial crisis. Last thing,"
+  },
+  {
+   "start": 141.37,
+   "end": 145.89,
+   "speaker": null,
+   "text": "if you would like to get your hands on Mary's book and read about the events we discuss here"
+  },
+  {
+   "start": 145.89,
+   "end": 154.77,
+   "speaker": null,
+   "text": "in much greater detail, go to chatwithtraders.com slash Mary. This link will redirect you straight"
+  },
+  {
+   "start": 154.77,
+   "end": 165.17,
+   "speaker": null,
+   "text": "to The Bond King on Amazon. Now let's get to it. Here is my guest, Mary Childs. You know,"
+  },
+  {
+   "start": 165.21,
+   "end": 170.77,
+   "speaker": null,
+   "text": "I have such a great admiration for writers like yourself who go to the effort to just,"
+  },
+  {
+   "start": 170.77,
+   "end": 176.45,
+   "speaker": null,
+   "text": "you know put a piece of work like this together because the amount of leg work involved in it"
+  },
+  {
+   "start": 176.45,
+   "end": 183.95,
+   "speaker": null,
+   "text": "just seems so extreme it must be a relief to have got it done yes it was an extreme amount of work"
+  },
+  {
+   "start": 183.95,
+   "end": 189.55,
+   "speaker": null,
+   "text": "and it is a huge relief it's funny because I get feedback from friends who are reading it and like"
+  },
+  {
+   "start": 189.55,
+   "end": 193.79,
+   "speaker": null,
+   "text": "they're like holy smokes this must have been a lot of research like it reads like it was a lot"
+  },
+  {
+   "start": 193.79,
+   "end": 197.89,
+   "speaker": null,
+   "text": "of research and I'm like is that a good I mean it was but I feel like you're supposed to breeze"
+  },
+  {
+   "start": 197.89,
+   "end": 204.61,
+   "speaker": null,
+   "text": "through it and not be like wow heavy lift you know it was funny that point right at the end"
+  },
+  {
+   "start": 204.61,
+   "end": 210.07,
+   "speaker": null,
+   "text": "you said something about you know it was taking a while to get the book out and a rumor begun to"
+  },
+  {
+   "start": 210.07,
+   "end": 216.37,
+   "speaker": null,
+   "text": "circulate about how you'd possibly been paid off something like the sum of 10 million dollars not"
+  },
+  {
+   "start": 216.37,
+   "end": 225.41,
+   "speaker": null,
+   "text": "to publish it false rumor i got paid zero dollars to take that long to not publish it what a shame"
+  },
+  {
+   "start": 225.41,
+   "end": 230.91,
+   "speaker": null,
+   "text": "What a shame. I'm a real missed opportunity there. Right. And so you talked to, I believe,"
+  },
+  {
+   "start": 231.55,
+   "end": 237.21,
+   "speaker": null,
+   "text": "over 200 people, well over 200 people. Did that include the man Bill himself?"
+  },
+  {
+   "start": 238.07,
+   "end": 243.51,
+   "speaker": null,
+   "text": "It did. So typically I can't comment on who I spoke to for research. If they told me stuff"
+  },
+  {
+   "start": 243.51,
+   "end": 248.53,
+   "speaker": null,
+   "text": "on background, I can't say, oh, I talked to so-and-so. But if I talked to them on the record"
+  },
+  {
+   "start": 248.53,
+   "end": 252.95,
+   "speaker": null,
+   "text": "with their name attached, I can say that. And Bill Gross is among those who did speak to me on"
+  },
+  {
+   "start": 252.95,
+   "end": 257.83,
+   "speaker": null,
+   "text": "the record um and you can kind of tell in the manuscript because and i think this is consistent"
+  },
+  {
+   "start": 257.83,
+   "end": 263.05,
+   "speaker": null,
+   "text": "throughout um if it's not then that's just like a copy editing error on my part but it'll say"
+  },
+  {
+   "start": 263.05,
+   "end": 269.33,
+   "speaker": null,
+   "text": "says in present tense if he said it to me in the live conversation versus said if it was published"
+  },
+  {
+   "start": 269.33,
+   "end": 275.59,
+   "speaker": null,
+   "text": "elsewhere that's really cool because often in these types of scenarios like i know i um interviewed"
+  },
+  {
+   "start": 275.59,
+   "end": 282.45,
+   "speaker": null,
+   "text": "the author who did the book on jim simons great yeah and the one on uh yeah nav the the flash crash"
+  },
+  {
+   "start": 282.45,
+   "end": 287.73,
+   "speaker": null,
+   "text": "trader. And I don't think those guys really got to speak too much to the actual kind of subjects"
+  },
+  {
+   "start": 287.73,
+   "end": 293.73,
+   "speaker": null,
+   "text": "of the book. So it's nice that Bill was open with you. Yeah, it is. And that's one thing that made"
+  },
+  {
+   "start": 293.73,
+   "end": 297.83,
+   "speaker": null,
+   "text": "him such a compelling, what kind of appealed to me about this story, not necessarily knowing"
+  },
+  {
+   "start": 297.83,
+   "end": 302.95,
+   "speaker": null,
+   "text": "if Bill would talk to me, you know, that's always a bit of a luck of the draw, but he has been in"
+  },
+  {
+   "start": 302.95,
+   "end": 308.09,
+   "speaker": null,
+   "text": "the media for so long and talking so much about how he thinks and what he does and kind of thinking"
+  },
+  {
+   "start": 308.09,
+   "end": 313.67,
+   "speaker": null,
+   "text": "in a really interesting and open way about his life, you know, and that gave me so much material"
+  },
+  {
+   "start": 313.67,
+   "end": 317.47,
+   "speaker": null,
+   "text": "to work with, even if he didn't talk to me. You know, this is something which kind of"
+  },
+  {
+   "start": 317.47,
+   "end": 322.35,
+   "speaker": null,
+   "text": "surprised me from the book and something I was completely unaware of is just how much of a"
+  },
+  {
+   "start": 322.35,
+   "end": 328.43,
+   "speaker": null,
+   "text": "desire Bill actually had for, to be famous. I thought that was kind of weird. Like I don't"
+  },
+  {
+   "start": 328.43,
+   "end": 334.35,
+   "speaker": null,
+   "text": "really know any other traders who have a motivation to be famous. Yeah. I mean,"
+  },
+  {
+   "start": 334.35,
+   "end": 350.49,
+   "speaker": null,
+   "text": "Jeffrey Gundlach has a bit of a similar or at least like parallel in its way story where he was watching Lifestyles of the Rich and Famous while like eating, you know, takeout or something, you know, eating his meal on like some cardboard boxes in his apartment."
+  },
+  {
+   "start": 350.49,
+   "end": 352.71,
+   "speaker": null,
+   "text": "And he was like, wait, what am I doing?"
+  },
+  {
+   "start": 352.85,
+   "end": 355.51,
+   "speaker": null,
+   "text": "What can I do that will get me this rich?"
+  },
+  {
+   "start": 356.13,
+   "end": 362.29,
+   "speaker": null,
+   "text": "And it's not the same because I think his motivation was not fame, is not fame, but it has been a byproduct of his success."
+  },
+  {
+   "start": 362.29,
+   "end": 367.85,
+   "speaker": null,
+   "text": "so there's a little bit of a commonality between them in that way but yeah bill's pretty pretty"
+  },
+  {
+   "start": 367.85,
+   "end": 372.77,
+   "speaker": null,
+   "text": "special i don't think there are that you know if you want to be famous most people don't go into"
+  },
+  {
+   "start": 372.77,
+   "end": 377.69,
+   "speaker": null,
+   "text": "investment management yeah they'd go to hollywood or something like that yeah just straight to tiktok"
+  },
+  {
+   "start": 377.69,
+   "end": 386.49,
+   "speaker": null,
+   "text": "yeah yeah of course the modern day hollywood exactly so tell me why do the people need a"
+  },
+  {
+   "start": 386.49,
+   "end": 391.25,
+   "speaker": null,
+   "text": "book on bill gross like why did you figure he would be such an interesting character to profile"
+  },
+  {
+   "start": 391.25,
+   "end": 407.57,
+   "speaker": null,
+   "text": "It became, unfortunately, more relevant than I anticipated with the kind of end of the interest rate paradigm, you know. So I think, you know, the market's low-key crashing. I didn't intend for that to happen, but it does sort of underscore the relevance of this book."
+  },
+  {
+   "start": 408.35,
+   "end": 418.47,
+   "speaker": null,
+   "text": "You know, Bill himself is, as I've said, fascinating and open and reflective and just kind of a labyrinth of, I don't know, human psychology and just interesting stuff."
+  },
+  {
+   "start": 418.67,
+   "end": 422.91,
+   "speaker": null,
+   "text": "But he also helped to create the modern bond market."
+  },
+  {
+   "start": 423.33,
+   "end": 430.11,
+   "speaker": null,
+   "text": "And it's remarkable that a lot of these kind of living legends are just like milling about in our world and we can just like go ask them questions."
+  },
+  {
+   "start": 430.61,
+   "end": 434.71,
+   "speaker": null,
+   "text": "That was one thing that was kind of miraculous when I was reporting this book."
+  },
+  {
+   "start": 434.71,
+   "end": 440.19,
+   "speaker": null,
+   "text": "I got to talk to some real legends and people who were like, you know, way back that names that we"
+  },
+  {
+   "start": 440.19,
+   "end": 445.31,
+   "speaker": null,
+   "text": "don't know today that that really helped to create the world we live in. And that was really special"
+  },
+  {
+   "start": 445.31,
+   "end": 450.13,
+   "speaker": null,
+   "text": "and amazing. But but Bill is, you know, this engaging person with this very dramatic story."
+  },
+  {
+   "start": 451.07,
+   "end": 457.41,
+   "speaker": null,
+   "text": "And his history tells the history of the bond market of basically, I would say, modern American"
+  },
+  {
+   "start": 457.41,
+   "end": 464.03,
+   "speaker": null,
+   "text": "finance. So to me, it's like, OK, you can get on this like spectacular roller coaster that's like"
+  },
+  {
+   "start": 464.03,
+   "end": 469.37,
+   "speaker": null,
+   "text": "deeply interesting and accessible from a human perspective but by the time you get off the ride"
+  },
+  {
+   "start": 469.37,
+   "end": 474.35,
+   "speaker": null,
+   "text": "you've learned about the bond market like you know what's going on now you can say interest rates and"
+  },
+  {
+   "start": 474.35,
+   "end": 477.85,
+   "speaker": null,
+   "text": "know what you mean you can talk about yields and price you know what i mean to some extent i don't"
+  },
+  {
+   "start": 477.85,
+   "end": 481.33,
+   "speaker": null,
+   "text": "think that's like universally true that everyone comes out completely fluent and is like no longer"
+  },
+  {
+   "start": 481.33,
+   "end": 484.37,
+   "speaker": null,
+   "text": "going to invest with blackrock and they're going to day trade now like i don't think that's the"
+  },
+  {
+   "start": 484.37,
+   "end": 489.63,
+   "speaker": null,
+   "text": "outcome but you at least feel you know if you're starting at zero you'll exit with some fluency"
+  },
+  {
+   "start": 489.63,
+   "end": 493.87,
+   "speaker": null,
+   "text": "right and if you're starting with any degree of trading background you'll be like wow i really"
+  },
+  {
+   "start": 493.87,
+   "end": 498.35,
+   "speaker": null,
+   "text": "feel like, you know, that's my hope. I really feel like I understand Pimco's origins, what their edge"
+  },
+  {
+   "start": 498.35,
+   "end": 502.69,
+   "speaker": null,
+   "text": "was, what they brought to the table, all this stuff, and kind of walk away with a more robust"
+  },
+  {
+   "start": 502.69,
+   "end": 507.05,
+   "speaker": null,
+   "text": "understanding of the context and historical situation. And I think that was what was"
+  },
+  {
+   "start": 507.05,
+   "end": 512.47,
+   "speaker": null,
+   "text": "compelling to me because it's so rare that you get, you know, a human story like this,"
+  },
+  {
+   "start": 512.51,
+   "end": 518.21,
+   "speaker": null,
+   "text": "an interesting, compelling story like this, but also get that kind of didactic element as well."
+  },
+  {
+   "start": 518.21,
+   "end": 525.87,
+   "speaker": null,
+   "text": "it's usually one or the other I feel like yeah and as bill is the bond king I just think it"
+  },
+  {
+   "start": 525.87,
+   "end": 530.73,
+   "speaker": null,
+   "text": "might be helpful for our discussion here if we just spend like a very brief moment"
+  },
+  {
+   "start": 530.73,
+   "end": 538.35,
+   "speaker": null,
+   "text": "now just to talk about you know the actual bond market because to the retail world bonds are kind"
+  },
+  {
+   "start": 538.35,
+   "end": 545.11,
+   "speaker": null,
+   "text": "of the harder to access there is sort of a bit more behind the scenes right it's it's very much"
+  },
+  {
+   "start": 545.11,
+   "end": 550.19,
+   "speaker": null,
+   "text": "an institutional kind of game but you know one of the things you actually highlight at the start of"
+  },
+  {
+   "start": 550.19,
+   "end": 556.11,
+   "speaker": null,
+   "text": "the book is that the bond market is actually much bigger than the stock market but it's kind of"
+  },
+  {
+   "start": 556.11,
+   "end": 562.43,
+   "speaker": null,
+   "text": "weird because less people know about it or you know understand it we just don't talk about it"
+  },
+  {
+   "start": 562.43,
+   "end": 569.59,
+   "speaker": null,
+   "text": "in the same way yeah exactly so what is the bond market and you know what type of bonds was bill"
+  },
+  {
+   "start": 569.59,
+   "end": 575.13,
+   "speaker": null,
+   "text": "and PIMCO involved in trading? Yeah. So the bond market is just the world in which, you know,"
+  },
+  {
+   "start": 575.21,
+   "end": 580.87,
+   "speaker": null,
+   "text": "governments and corporations can borrow large sums of money from investors, usually institutional"
+  },
+  {
+   "start": 580.87,
+   "end": 586.77,
+   "speaker": null,
+   "text": "investors like PIMCO, BlackRock, you know, enormous asset managers that have large amounts of money"
+  },
+  {
+   "start": 586.77,
+   "end": 591.47,
+   "speaker": null,
+   "text": "that they want and need to deploy. And companies borrow for various reasons. They'll, you know,"
+  },
+  {
+   "start": 591.47,
+   "end": 595.51,
+   "speaker": null,
+   "text": "want to do a project, they want to finance themselves for whatever reason. And, you know,"
+  },
+  {
+   "start": 595.51,
+   "end": 601.87,
+   "speaker": null,
+   "text": "they agree on a term and a price, you know, a yield, what the interest rate will be over that"
+  },
+  {
+   "start": 601.87,
+   "end": 608.73,
+   "speaker": null,
+   "text": "term. And that's kind of it. It's just the mortgage market for, you know, big kids. And I"
+  },
+  {
+   "start": 608.73,
+   "end": 612.89,
+   "speaker": null,
+   "text": "think the thing that makes that, you know, you highlighted the inaccessibility or the kind of"
+  },
+  {
+   "start": 612.89,
+   "end": 617.83,
+   "speaker": null,
+   "text": "reduced access. And I think that's a large reason why we talk about it so much less. It's just like"
+  },
+  {
+   "start": 617.83,
+   "end": 622.29,
+   "speaker": null,
+   "text": "so removed in a way from our daily lives. And if I wanted to play in that market, I kind of just"
+  },
+  {
+   "start": 622.29,
+   "end": 630.79,
+   "speaker": null,
+   "text": "couldn't. But I think it is more influential in my view. This is where you can end up kind of"
+  },
+  {
+   "start": 630.79,
+   "end": 636.37,
+   "speaker": null,
+   "text": "handing the keys of the company over because the distressed investors that came in and reshuffled"
+  },
+  {
+   "start": 636.37,
+   "end": 642.33,
+   "speaker": null,
+   "text": "things are suddenly running the company now. Or this is where you hear about James Carville in"
+  },
+  {
+   "start": 642.33,
+   "end": 647.73,
+   "speaker": null,
+   "text": "the Clinton administration talking about how when he comes back after he dies, he wants to be the"
+  },
+  {
+   "start": 647.73,
+   "end": 651.55,
+   "speaker": null,
+   "text": "bond market because nobody's scared of anything like they're scared of the bond market."
+  },
+  {
+   "start": 652.19,
+   "end": 652.99,
+   "speaker": null,
+   "text": "And like, that's real."
+  },
+  {
+   "start": 653.13,
+   "end": 656.73,
+   "speaker": null,
+   "text": "You know, this idea of the bond vigilante has changed a lot over the years, and I think"
+  },
+  {
+   "start": 656.73,
+   "end": 658.53,
+   "speaker": null,
+   "text": "it kind of lost some of its potency in the U.S."
+  },
+  {
+   "start": 658.53,
+   "end": 663.29,
+   "speaker": null,
+   "text": "But this is a real, you know, there's a lot of actual power in being a lender."
+  },
+  {
+   "start": 663.81,
+   "end": 668.15,
+   "speaker": null,
+   "text": "And you saw this expressed really acutely in the American financial crisis, you know,"
+  },
+  {
+   "start": 668.15,
+   "end": 669.41,
+   "speaker": null,
+   "text": "in the interaction between the U.S."
+  },
+  {
+   "start": 669.47,
+   "end": 675.47,
+   "speaker": null,
+   "text": "government and the, you know, the institutions like PIMCO and BlackRock and these relationships"
+  },
+  {
+   "start": 675.47,
+   "end": 683.69,
+   "speaker": null,
+   "text": "between that I think we largely didn't examine. And largely, you know, I think every society kind"
+  },
+  {
+   "start": 683.69,
+   "end": 687.99,
+   "speaker": null,
+   "text": "of has to make its kind of agreement between the government and the private industry and how much"
+  },
+  {
+   "start": 687.99,
+   "end": 693.43,
+   "speaker": null,
+   "text": "they're going to interact with credit markets and what they think is okay. And I think that that is"
+  },
+  {
+   "start": 693.43,
+   "end": 698.17,
+   "speaker": null,
+   "text": "so poorly understood in our society. I think there's this like kind of, there is this knee"
+  },
+  {
+   "start": 698.17,
+   "end": 703.21,
+   "speaker": null,
+   "text": "jerk, like maybe this is all bad and how do we, you know, avoid it entirely, which I think might"
+  },
+  {
+   "start": 703.21,
+   "end": 708.31,
+   "speaker": null,
+   "text": "be impossible um there's kind of the occupy wall street sense of it but there is this overarching"
+  },
+  {
+   "start": 708.31,
+   "end": 713.71,
+   "speaker": null,
+   "text": "like it's just it's not as complicated as they advertise you know what i mean like i think there's"
+  },
+  {
+   "start": 713.71,
+   "end": 718.45,
+   "speaker": null,
+   "text": "a professional moating that happens where there's like oh don't don't look over here it's it's just"
+  },
+  {
+   "start": 718.45,
+   "end": 722.89,
+   "speaker": null,
+   "text": "above your head you don't need to fret about this boring complicated bond world do you know what i"
+  },
+  {
+   "start": 722.89,
+   "end": 728.21,
+   "speaker": null,
+   "text": "mean like that's the branding and like that's so unhelpful that does not allow us to be kind of"
+  },
+  {
+   "start": 728.21,
+   "end": 732.09,
+   "speaker": null,
+   "text": "active participants in our world and i think that it's so important that we cross that moat"
+  },
+  {
+   "start": 732.09,
+   "end": 739.49,
+   "speaker": null,
+   "text": "and engage in these conversations and learn. And even if I can't invest directly in the enormous"
+  },
+  {
+   "start": 739.49,
+   "end": 746.13,
+   "speaker": null,
+   "text": "bond issues like PIMCO can, I should know what's going on. I should be aware of the powerful"
+  },
+  {
+   "start": 746.13,
+   "end": 755.67,
+   "speaker": null,
+   "text": "actors shaping the world. To some extent, there's kind of a notion that bonds are perhaps"
+  },
+  {
+   "start": 755.67,
+   "end": 762.59,
+   "speaker": null,
+   "text": "a bit boring, a safer, less risky product. Do you believe that to be the case?"
+  },
+  {
+   "start": 762.89,
+   "end": 763.45,
+   "speaker": null,
+   "text": "No, it's a lie."
+  },
+  {
+   "start": 765.13,
+   "end": 765.83,
+   "speaker": null,
+   "text": "How so?"
+  },
+  {
+   "start": 766.07,
+   "end": 770.75,
+   "speaker": null,
+   "text": "They're lying to you. I mean, you know, you get to charge higher fees if something's"
+  },
+  {
+   "start": 770.75,
+   "end": 774.37,
+   "speaker": null,
+   "text": "perceived as complicated. And everyone's like, oh, bonds are so complicated. You know,"
+  },
+  {
+   "start": 774.37,
+   "end": 778.75,
+   "speaker": null,
+   "text": "there's bond math, which like, what's, it's just math. Like, I don't understand. Like,"
+  },
+  {
+   "start": 778.79,
+   "end": 783.13,
+   "speaker": null,
+   "text": "what do you, it's not magical. You know, it doesn't like act weird. It's just bond math."
+  },
+  {
+   "start": 783.13,
+   "end": 790.81,
+   "speaker": null,
+   "text": "It's just math. And the boring thing really super gets to me because like there are trillions of dollars invested in this world."
+  },
+  {
+   "start": 790.81,
+   "end": 795.85,
+   "speaker": null,
+   "text": "And like not to say that money itself is inherently interesting, but I don't know."
+  },
+  {
+   "start": 795.85,
+   "end": 810.03,
+   "speaker": null,
+   "text": "I think it matters. Like you can, you know, there's a comic on the web that, you know, is talking about how if you get involved, if you like get too much expertise in anything, you can think that anything is interesting."
+  },
+  {
+   "start": 810.03,
+   "end": 815.03,
+   "speaker": null,
+   "text": "and the example that they give is pictures of Joe Biden eating a sandwich and you become so in the"
+  },
+  {
+   "start": 815.03,
+   "end": 818.19,
+   "speaker": null,
+   "text": "weeds of it. You're like, oh, you know, it's not a picture of Joe Biden in a sandwich if it doesn't"
+  },
+  {
+   "start": 818.19,
+   "end": 821.43,
+   "speaker": null,
+   "text": "have mayonnaise, you know, and like, that's an opinion that you can have if you know too much"
+  },
+  {
+   "start": 821.43,
+   "end": 826.33,
+   "speaker": null,
+   "text": "about Joe Biden eating a sandwich. Like, so, so there's a world in which you could hear me saying"
+  },
+  {
+   "start": 826.33,
+   "end": 829.59,
+   "speaker": null,
+   "text": "this and you're like, girl, you covered bonds for a decade. You're just living in Borg and you think"
+  },
+  {
+   "start": 829.59,
+   "end": 836.87,
+   "speaker": null,
+   "text": "it, but no, like this is, you know, we use financial engineering to express influence and"
+  },
+  {
+   "start": 836.87,
+   "end": 843.81,
+   "speaker": null,
+   "text": "power and to express what we value in our society and like it's it's a tool to kind of exert that"
+  },
+  {
+   "start": 843.81,
+   "end": 849.65,
+   "speaker": null,
+   "text": "power and influence and control and it it enumerates kind of our our morals and what we"
+  },
+  {
+   "start": 849.65,
+   "end": 854.37,
+   "speaker": null,
+   "text": "what we want to you know who we want to include and who we want to exclude like everything that"
+  },
+  {
+   "start": 854.37,
+   "end": 859.33,
+   "speaker": null,
+   "text": "you can love and hate about humanity is expressed in the bond market too and in increasingly fun"
+  },
+  {
+   "start": 859.33,
+   "end": 865.77,
+   "speaker": null,
+   "text": "and kind of zany ways so you know to anyone who thinks that bonds are boring like a read my book"
+  },
+  {
+   "start": 865.77,
+   "end": 873.41,
+   "speaker": null,
+   "text": "uh i'm pretty sure it's not boring and be you know google jeffrey gunlock and see like think about"
+  },
+  {
+   "start": 873.41,
+   "end": 878.39,
+   "speaker": null,
+   "text": "like let me tell you about credit default swap like engineer defaults and like there's just so"
+  },
+  {
+   "start": 878.39,
+   "end": 883.29,
+   "speaker": null,
+   "text": "much to dig your teeth into because we're a creative species and we come up with a bunch"
+  },
+  {
+   "start": 883.29,
+   "end": 889.95,
+   "speaker": null,
+   "text": "of bananas stuff all the time and the consequences are enormous yeah well it's okay because i think"
+  },
+  {
+   "start": 889.95,
+   "end": 894.03,
+   "speaker": null,
+   "text": "um the majority of people listening to this podcast will share your passion preaching to the"
+  },
+  {
+   "start": 894.03,
+   "end": 901.31,
+   "speaker": null,
+   "text": "choir yeah sorry everyone yeah carry on so one of the things we very briefly touched on there was"
+  },
+  {
+   "start": 901.31,
+   "end": 906.93,
+   "speaker": null,
+   "text": "kind of there's almost a higher barrier to entry into the bond market you know bill in the very"
+  },
+  {
+   "start": 906.93,
+   "end": 914.85,
+   "speaker": null,
+   "text": "early days he was just a regular joe blow how did he break into the bond market how did he get his"
+  },
+  {
+   "start": 914.85,
+   "end": 922.61,
+   "speaker": null,
+   "text": "start i love his like hero origin story because it's so mundane he was just a business school"
+  },
+  {
+   "start": 922.61,
+   "end": 927.09,
+   "speaker": null,
+   "text": "graduate who graduated into a recession and there just weren't that many jobs. And he was like"
+  },
+  {
+   "start": 927.09,
+   "end": 932.81,
+   "speaker": null,
+   "text": "poking around and his mom saw a listing in the newspaper for credit analyst at PAC Mutual. And"
+  },
+  {
+   "start": 932.81,
+   "end": 937.99,
+   "speaker": null,
+   "text": "she was like, hey, you should apply to this. And which is just like, it doesn't get better than"
+  },
+  {
+   "start": 937.99,
+   "end": 943.89,
+   "speaker": null,
+   "text": "that. Right. And he actually wanted to be in stocks, ironically. And, you know, for the first"
+  },
+  {
+   "start": 943.89,
+   "end": 947.61,
+   "speaker": null,
+   "text": "couple of years of his career was like, oh, how do I get to the stocks department? Like, this is"
+  },
+  {
+   "start": 947.61,
+   "end": 955.91,
+   "speaker": null,
+   "text": "boring and then you know the the kind of opportunity opened up the the stars aligned"
+  },
+  {
+   "start": 955.91,
+   "end": 961.57,
+   "speaker": null,
+   "text": "and the opportunity to start trading bonds which was a revolutionary concept at the time"
+  },
+  {
+   "start": 961.57,
+   "end": 968.77,
+   "speaker": null,
+   "text": "just started to happen like that that opportunity began to exist really and Bill was at the kind"
+  },
+  {
+   "start": 968.77,
+   "end": 974.15,
+   "speaker": null,
+   "text": "of vanguard of that and helped to bring about that revolution so he made bonds not boring"
+  },
+  {
+   "start": 974.15,
+   "end": 981.65,
+   "speaker": null,
+   "text": "arguably and yeah just proved to be really really good at it established a really great track record"
+  },
+  {
+   "start": 981.65,
+   "end": 986.67,
+   "speaker": null,
+   "text": "found some robust persistent market inefficiencies that he could kind of ride forever"
+  },
+  {
+   "start": 986.67,
+   "end": 994.91,
+   "speaker": null,
+   "text": "and the rest is history in my book can you speak to that part a little more about how"
+  },
+  {
+   "start": 994.91,
+   "end": 1004.57,
+   "speaker": null,
+   "text": "bonds weren't so much quote unquote traded prior to kind of that 1970s era. Like when Bill started"
+  },
+  {
+   "start": 1004.57,
+   "end": 1010.95,
+   "speaker": null,
+   "text": "to get involved in this market, like how did he help to, you know, revolutionize it to some extent?"
+  },
+  {
+   "start": 1011.63,
+   "end": 1016.79,
+   "speaker": null,
+   "text": "Yeah, it is kind of a really wild thought that, you know, today to think about the bonds were"
+  },
+  {
+   "start": 1016.79,
+   "end": 1021.41,
+   "speaker": null,
+   "text": "not traded, but they really weren't, you know, a company would borrow, they would, you know,"
+  },
+  {
+   "start": 1021.41,
+   "end": 1027.55,
+   "speaker": null,
+   "text": "give you a little certificate that said, thanks so much for the dollars. I promised to pay it back"
+  },
+  {
+   "start": 1027.55,
+   "end": 1031.69,
+   "speaker": null,
+   "text": "and here are little coupons literally attached at the bottom of the paper that you would tear off"
+  },
+  {
+   "start": 1031.69,
+   "end": 1037.13,
+   "speaker": null,
+   "text": "and mail in for an interest payment. And you'd say, okay, great. Thanks so much for doing business"
+  },
+  {
+   "start": 1037.13,
+   "end": 1041.39,
+   "speaker": null,
+   "text": "with me. You put it in the vault and you tear off those little coupons and you mail them and you get"
+  },
+  {
+   "start": 1041.39,
+   "end": 1046.75,
+   "speaker": null,
+   "text": "your interest payment and that's that. And it was very stable and it wasn't confusing. It was just"
+  },
+  {
+   "start": 1046.75,
+   "end": 1051.43,
+   "speaker": null,
+   "text": "enumerated. And then that's what happened. And when Bill Gross came along, inflation was really"
+  },
+  {
+   "start": 1051.43,
+   "end": 1056.01,
+   "speaker": null,
+   "text": "high. And so that proposition was increasingly looking kind of bleh, right? You know, why would"
+  },
+  {
+   "start": 1056.01,
+   "end": 1059.57,
+   "speaker": null,
+   "text": "you want to accept yesterday's fixed income payment? You know, this stream that you agreed"
+  },
+  {
+   "start": 1059.57,
+   "end": 1064.35,
+   "speaker": null,
+   "text": "to yesterday that suddenly, you know, with inflation really high and rising starts to look"
+  },
+  {
+   "start": 1064.35,
+   "end": 1069.93,
+   "speaker": null,
+   "text": "really like a bad deal. So Bill Gross was like, why don't I trade these bonds? Why don't I sell"
+  },
+  {
+   "start": 1069.93,
+   "end": 1073.55,
+   "speaker": null,
+   "text": "that bond that we bought yesterday that suddenly looks worse and buy a new bond that we like"
+  },
+  {
+   "start": 1073.55,
+   "end": 1077.45,
+   "speaker": null,
+   "text": "better. And, you know, this can also apply to like changes in credit worthiness or like the"
+  },
+  {
+   "start": 1077.45,
+   "end": 1081.95,
+   "speaker": null,
+   "text": "outlook for a company. Maybe suddenly I don't like that company anymore and I want to sell that bond"
+  },
+  {
+   "start": 1081.95,
+   "end": 1085.81,
+   "speaker": null,
+   "text": "and, you know, buy a new issue or buy, you know, a different bond of a company that I think is"
+  },
+  {
+   "start": 1085.81,
+   "end": 1090.77,
+   "speaker": null,
+   "text": "going to do better. So this idea, you know, it's it's it was present and alive in the equities"
+  },
+  {
+   "start": 1090.77,
+   "end": 1097.17,
+   "speaker": null,
+   "text": "market and in other places, certainly. But it just wasn't really a thing in bonds. And obviously,"
+  },
+  {
+   "start": 1097.33,
+   "end": 1100.43,
+   "speaker": null,
+   "text": "you know, Bill couldn't possibly have brought about this revolution by himself, given that if"
+  },
+  {
+   "start": 1100.43,
+   "end": 1105.29,
+   "speaker": null,
+   "text": "you want to trade, you have to trade with someone. So there were a couple people across the country"
+  },
+  {
+   "start": 1105.29,
+   "end": 1108.71,
+   "speaker": null,
+   "text": "and there's this one guy in Southern California, Howard Rakoff, who's a dear friend of Bill's,"
+  },
+  {
+   "start": 1108.77,
+   "end": 1113.69,
+   "speaker": null,
+   "text": "who I think of as kind of patient zero. Like he was the guy evangelizing about bonds across the"
+  },
+  {
+   "start": 1113.69,
+   "end": 1120.49,
+   "speaker": null,
+   "text": "country and helped to really kind of seed the participants in this market. So, you know,"
+  },
+  {
+   "start": 1120.57,
+   "end": 1126.25,
+   "speaker": null,
+   "text": "once there were people to trade with, Bill started to be able to prove that this was a good idea by"
+  },
+  {
+   "start": 1126.25,
+   "end": 1130.03,
+   "speaker": null,
+   "text": "putting up good numbers. And this took a while, right? Like I think it didn't, it wasn't initially"
+  },
+  {
+   "start": 1130.03,
+   "end": 1134.59,
+   "speaker": null,
+   "text": "right off the bat, like, wow, he made, you know, 30% or whatever. I think the first couple of years"
+  },
+  {
+   "start": 1134.59,
+   "end": 1139.27,
+   "speaker": null,
+   "text": "were rocky. You know, the parent company was this very buttoned up insurance company. And they were"
+  },
+  {
+   "start": 1139.27,
+   "end": 1143.65,
+   "speaker": null,
+   "text": "like, he was operating as a shell company, basically, with a little model portfolio within"
+  },
+  {
+   "start": 1143.65,
+   "end": 1151.15,
+   "speaker": null,
+   "text": "this life insurance company, which is like, not, you know, not known to be a radical, like,"
+  },
+  {
+   "start": 1151.61,
+   "end": 1158.75,
+   "speaker": null,
+   "text": "incubator of innovation, necessarily. So it was a bit of an outlier that they were able to do this."
+  },
+  {
+   "start": 1158.75,
+   "end": 1162.83,
+   "speaker": null,
+   "text": "And the company kept being like, OK, like, we're going to let you keep going."
+  },
+  {
+   "start": 1162.97,
+   "end": 1166.09,
+   "speaker": null,
+   "text": "But can you go ahead and make this make business sense any minute?"
+  },
+  {
+   "start": 1166.17,
+   "end": 1167.55,
+   "speaker": null,
+   "text": "We might have to shut you down."
+  },
+  {
+   "start": 1167.69,
+   "end": 1170.75,
+   "speaker": null,
+   "text": "And so it was kind of always on the edge right there about to not work."
+  },
+  {
+   "start": 1171.23,
+   "end": 1173.81,
+   "speaker": null,
+   "text": "And eventually they proved the value of it."
+  },
+  {
+   "start": 1174.03,
+   "end": 1180.71,
+   "speaker": null,
+   "text": "And they, you know, eventually over the decades started this kind of gradual process of spinning out into their own thing."
+  },
+  {
+   "start": 1181.23,
+   "end": 1181.51,
+   "speaker": null,
+   "text": "OK."
+  },
+  {
+   "start": 1183.39,
+   "end": 1185.55,
+   "speaker": null,
+   "text": "This episode is brought to you by Google Chrome."
+  },
+  {
+   "start": 1185.55,
+   "end": 1188.77,
+   "speaker": null,
+   "text": "You think you know a browser, but Gemini and Chrome, that's new."
+  },
+  {
+   "start": 1189.05,
+   "end": 1190.99,
+   "speaker": null,
+   "text": "It can help you with practically anything on the web,"
+  },
+  {
+   "start": 1191.21,
+   "end": 1194.67,
+   "speaker": null,
+   "text": "like restoring a vintage motorcycle from a 50-page restoration block,"
+  },
+  {
+   "start": 1194.79,
+   "end": 1197.73,
+   "speaker": null,
+   "text": "or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 1198.17,
+   "end": 1199.53,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 1199.79,
+   "end": 1201.55,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 1201.91,
+   "end": 1203.23,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 1203.55,
+   "end": 1206.85,
+   "speaker": null,
+   "text": "Check responses set up required, compatibility and availability varies 18+."
+  },
+  {
+   "start": 1206.85,
+   "end": 1210.76,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed."
+  },
+  {
+   "start": 1211.26,
+   "end": 1213.0,
+   "speaker": null,
+   "text": "You're ready to level up your business,"
+  },
+  {
+   "start": 1213.0,
+   "end": 1218.66,
+   "speaker": null,
+   "text": "but the pressure to find the right person to make that happen is intense. Indeed Sponsored Jobs can"
+  },
+  {
+   "start": 1218.66,
+   "end": 1224.08,
+   "speaker": null,
+   "text": "help carry the load. It boosts your job post to help it reach quality talent fast. Cut through"
+  },
+  {
+   "start": 1224.08,
+   "end": 1230.44,
+   "speaker": null,
+   "text": "the chaos with Indeed Sponsored Jobs. Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 1230.86,
+   "end": 1235.82,
+   "speaker": null,
+   "text": "Terms and conditions apply. Hiring now? Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 1238.12,
+   "end": 1243.0,
+   "speaker": null,
+   "text": "I'd love to spend some time talking about some of the trades. Obviously,"
+  },
+  {
+   "start": 1243.0,
+   "end": 1248.56,
+   "speaker": null,
+   "text": "what we just discussed here is kind of the foundations for what would become PIMCO."
+  },
+  {
+   "start": 1249.44,
+   "end": 1256.04,
+   "speaker": null,
+   "text": "Actually, let me just ask you before we go on to some of the trades. What was PIMCO when it started?"
+  },
+  {
+   "start": 1256.14,
+   "end": 1261.82,
+   "speaker": null,
+   "text": "Obviously, PIMCO is still around today, but I imagine perhaps what it was in those early days"
+  },
+  {
+   "start": 1261.82,
+   "end": 1269.26,
+   "speaker": null,
+   "text": "is a bit different to what it's become today. Yeah. I mean, in a number of ways. I think in"
+  },
+  {
+   "start": 1269.26,
+   "end": 1277.94,
+   "speaker": null,
+   "text": "the early days they were very focused on innovation and being early to new products and it's not so"
+  },
+  {
+   "start": 1277.94,
+   "end": 1282.44,
+   "speaker": null,
+   "text": "much that they don't do that anymore i can't really speak to the like innovative side of"
+  },
+  {
+   "start": 1282.44,
+   "end": 1287.98,
+   "speaker": null,
+   "text": "but that's not like what they're known for or what they put forward or you know what i get when i talk"
+  },
+  {
+   "start": 1287.98,
+   "end": 1293.7,
+   "speaker": null,
+   "text": "to people there um i think back in the day it was very scrappy and they've long kind of prided"
+  },
+  {
+   "start": 1293.7,
+   "end": 1299.34,
+   "speaker": null,
+   "text": "themselves on, you know, a very slim profile, like they're only, they like to cite, you know,"
+  },
+  {
+   "start": 1299.4,
+   "end": 1305.16,
+   "speaker": null,
+   "text": "assets per capita, that they just have a really, really small staff relative to the money that"
+  },
+  {
+   "start": 1305.16,
+   "end": 1308.42,
+   "speaker": null,
+   "text": "they manage. And that's basically been true all the time. I mean, for a while, it was like Bill"
+  },
+  {
+   "start": 1308.42,
+   "end": 1313.8,
+   "speaker": null,
+   "text": "Gross and Chris Dialonis and Jim Muzzy and Bill Podlick, and that was like it. And what they did"
+  },
+  {
+   "start": 1313.8,
+   "end": 1320.66,
+   "speaker": null,
+   "text": "was, you know, they found a way to convince clients, first of all, to invest, to allow them"
+  },
+  {
+   "start": 1320.66,
+   "end": 1325.6,
+   "speaker": null,
+   "text": "to use derivatives. And this was pretty, you know, out there when they started out. This was"
+  },
+  {
+   "start": 1325.6,
+   "end": 1331.48,
+   "speaker": null,
+   "text": "not what every mutual fund manager was doing at the time. And in doing so, they really gave"
+  },
+  {
+   "start": 1331.48,
+   "end": 1338.54,
+   "speaker": null,
+   "text": "themselves this kind of extra ability. And their fluency with and kind of comfort with derivatives"
+  },
+  {
+   "start": 1338.54,
+   "end": 1344.78,
+   "speaker": null,
+   "text": "ended up being a big part of their outperformance. And when I say big part, I mean, it's like"
+  },
+  {
+   "start": 1344.78,
+   "end": 1349.84,
+   "speaker": null,
+   "text": "basis points per quarter, basis points per year. But in fixed income, like that's the way to win,"
+  },
+  {
+   "start": 1349.84,
+   "end": 1353.76,
+   "speaker": null,
+   "text": "right it's not we're not talking we're not going to be talking about like 15 a year on that but"
+  },
+  {
+   "start": 1353.76,
+   "end": 1361.2,
+   "speaker": null,
+   "text": "like those basis points add up and then over time if you have this like more reliable um you know"
+  },
+  {
+   "start": 1361.2,
+   "end": 1365.36,
+   "speaker": null,
+   "text": "there's this approach to trading that bill gross called structural alpha that involved kind of"
+  },
+  {
+   "start": 1365.36,
+   "end": 1372.64,
+   "speaker": null,
+   "text": "leaning on it's not loopholes but it's like the ways the contracts are built that just allow him"
+  },
+  {
+   "start": 1372.64,
+   "end": 1378.68,
+   "speaker": null,
+   "text": "to find extra pockets of time where everybody else is just like okay i have my contract it's"
+  },
+  {
+   "start": 1378.68,
+   "end": 1382.72,
+   "speaker": null,
+   "text": "squared away. I'm done. And Bill's like, oh, this contract isn't going to require me to have cash"
+  },
+  {
+   "start": 1382.72,
+   "end": 1386.58,
+   "speaker": null,
+   "text": "for this product until the, you know, the strike date, the end, the maturity date. So I have time"
+  },
+  {
+   "start": 1386.58,
+   "end": 1391.6,
+   "speaker": null,
+   "text": "to invest that, you know, money sitting around my, you know, I can invest that in short dated"
+  },
+  {
+   "start": 1391.6,
+   "end": 1397.24,
+   "speaker": null,
+   "text": "floating corporate notes and get a little bit extra yield. And very few other people I think"
+  },
+  {
+   "start": 1397.24,
+   "end": 1402.46,
+   "speaker": null,
+   "text": "were interested in doing that. And in that way, Bill Gross was able to get those extra basis"
+  },
+  {
+   "start": 1402.46,
+   "end": 1411.92,
+   "speaker": null,
+   "text": "points and outperform i love that term structural alpha i know right yeah on that can you speak to"
+  },
+  {
+   "start": 1411.92,
+   "end": 1419.38,
+   "speaker": null,
+   "text": "any examples of you know any examples of that like i know you note in the book um some of the"
+  },
+  {
+   "start": 1419.38,
+   "end": 1425.26,
+   "speaker": null,
+   "text": "standout trades they made uh particularly kind of in those first maybe kind of 20 years or so"
+  },
+  {
+   "start": 1425.26,
+   "end": 1432.06,
+   "speaker": null,
+   "text": "is is there any particular trade that you'd like to share that you know was a clever kind of"
+  },
+  {
+   "start": 1432.06,
+   "end": 1438.56,
+   "speaker": null,
+   "text": "exploit or they noticed something that was mispriced or they uncovered an edge kind of"
+  },
+  {
+   "start": 1438.56,
+   "end": 1442.84,
+   "speaker": null,
+   "text": "where others hadn't looked or, you know, in a product that others didn't understand?"
+  },
+  {
+   "start": 1444.38,
+   "end": 1454.38,
+   "speaker": null,
+   "text": "Yes. So I think my favorite would be the Ginnie Mae Futures, the CDRs in 1983, 84. And this was"
+  },
+  {
+   "start": 1454.38,
+   "end": 1459.1,
+   "speaker": null,
+   "text": "a contract that was basically newish. It was invented and kind of rolled out in the late"
+  },
+  {
+   "start": 1459.1,
+   "end": 1466.34,
+   "speaker": null,
+   "text": "70s and PIMCO basically figured out that there were too many options within the contract that"
+  },
+  {
+   "start": 1466.34,
+   "end": 1470.86,
+   "speaker": null,
+   "text": "there were kind of there were it was new it was like not totally we were also kind of feeling"
+  },
+  {
+   "start": 1470.86,
+   "end": 1477.32,
+   "speaker": null,
+   "text": "our way through what options were and could be and how they would act and this product just really"
+  },
+  {
+   "start": 1477.32,
+   "end": 1481.72,
+   "speaker": null,
+   "text": "hadn't been tested like rates hadn't started to fall ever for this product you know what I mean"
+  },
+  {
+   "start": 1481.72,
+   "end": 1487.66,
+   "speaker": null,
+   "text": "so there was this like sense that it had all these different levers within the contract in order to"
+  },
+  {
+   "start": 1487.66,
+   "end": 1491.3,
+   "speaker": null,
+   "text": "make it attractive for people to trade it, but people were trading it without really examining"
+  },
+  {
+   "start": 1491.3,
+   "end": 1494.82,
+   "speaker": null,
+   "text": "what those levers would mean to different environments. And PIMCO thought about it,"
+  },
+  {
+   "start": 1495.22,
+   "end": 1499.02,
+   "speaker": null,
+   "text": "looked at the contract and they're like, wait, are you kidding me? Like, there's way too much here."
+  },
+  {
+   "start": 1499.16,
+   "end": 1504.54,
+   "speaker": null,
+   "text": "Like, this is great. And no one else seemed to have figured it out. And if they had figured it"
+  },
+  {
+   "start": 1504.54,
+   "end": 1509.62,
+   "speaker": null,
+   "text": "out, they didn't have the wherewithal or the ability to exploit it. And PIMCO did. So it's"
+  },
+  {
+   "start": 1509.62,
+   "end": 1515.88,
+   "speaker": null,
+   "text": "a really convoluted chapter, but it really feels like when I was reporting it out, I was like,"
+  },
+  {
+   "start": 1515.88,
+   "end": 1520.64,
+   "speaker": null,
+   "text": "this feels like you know a bank heist movie there's a scene where they're like in chicago"
+  },
+  {
+   "start": 1520.64,
+   "end": 1525.22,
+   "speaker": null,
+   "text": "driving to different banks with armed security guards picking up duffel bags like when does that"
+  },
+  {
+   "start": 1525.22,
+   "end": 1533.04,
+   "speaker": null,
+   "text": "happen so it's it's pretty fun and i think it it lays out sort of nicely the complicated but um"
+  },
+  {
+   "start": 1533.04,
+   "end": 1539.24,
+   "speaker": null,
+   "text": "you know available like this opportunity was just sitting there and pimko just did it you know like"
+  },
+  {
+   "start": 1539.24,
+   "end": 1543.78,
+   "speaker": null,
+   "text": "sometimes the the opportunity is just being the person that's willing to do it and i think pimko"
+  },
+  {
+   "start": 1543.78,
+   "end": 1548.14,
+   "speaker": null,
+   "text": "was was definitely good at that was definitely you know more than a lot of other institutions"
+  },
+  {
+   "start": 1548.14,
+   "end": 1555.2,
+   "speaker": null,
+   "text": "more than most institutions willing to kind of go out on a limb and maybe there's reputational risk"
+  },
+  {
+   "start": 1555.2,
+   "end": 1561.32,
+   "speaker": null,
+   "text": "maybe there's regulatory risk but you know if the trade's worth it it's worth it and in this case"
+  },
+  {
+   "start": 1561.32,
+   "end": 1566.36,
+   "speaker": null,
+   "text": "it it did really end up being worth it for clients and reputationally ended up being a big benefit"
+  },
+  {
+   "start": 1566.36,
+   "end": 1571.6,
+   "speaker": null,
+   "text": "to PIMCO because it established them as like incredibly scary smart like they're going to"
+  },
+  {
+   "start": 1571.6,
+   "end": 1575.78,
+   "speaker": null,
+   "text": "rip your face up and you're not going to know it for two weeks. And I think that really helped"
+  },
+  {
+   "start": 1575.78,
+   "end": 1579.38,
+   "speaker": null,
+   "text": "kind of get there, you know, establish that, that reputation for them on the street."
+  },
+  {
+   "start": 1580.1,
+   "end": 1582.32,
+   "speaker": null,
+   "text": "Yeah. What was their reputation in the industry?"
+  },
+  {
+   "start": 1583.64,
+   "end": 1588.6,
+   "speaker": null,
+   "text": "I mean, back in the day, it was kind of like, who are these guys on the West coast to some extent?"
+  },
+  {
+   "start": 1589.66,
+   "end": 1593.2,
+   "speaker": null,
+   "text": "You know, I talked to a consultant who was one of, who, you know, encouraged one of their very"
+  },
+  {
+   "start": 1593.2,
+   "end": 1598.66,
+   "speaker": null,
+   "text": "early clients. And it was definitely like, who are these young whippersnappers, you know, like"
+  },
+  {
+   "start": 1598.66,
+   "end": 1605.66,
+   "speaker": null,
+   "text": "these upstarts in california of all places and i think which is like you know ben a point of pride"
+  },
+  {
+   "start": 1605.66,
+   "end": 1609.46,
+   "speaker": null,
+   "text": "of theirs that you know pimgo moves wall street west is like a thing they say about themselves"
+  },
+  {
+   "start": 1609.46,
+   "end": 1616.16,
+   "speaker": null,
+   "text": "and it it evolved you know i think this this trade was pretty early in in their corporate history so"
+  },
+  {
+   "start": 1616.16,
+   "end": 1622.04,
+   "speaker": null,
+   "text": "it was actually a huge deal you know people kind of are like it wasn't the biggest trade in the"
+  },
+  {
+   "start": 1622.04,
+   "end": 1627.78,
+   "speaker": null,
+   "text": "universe by you know profit um and i think they would have gone bigger if they could have they"
+  },
+  {
+   "start": 1627.78,
+   "end": 1633.36,
+   "speaker": null,
+   "text": "would have put just every single thing they could have into it but it helped you know every broker"
+  },
+  {
+   "start": 1633.36,
+   "end": 1638.04,
+   "speaker": null,
+   "text": "of a certain age if you talk to a broker who was alive then and trading they're like oh yeah no"
+  },
+  {
+   "start": 1638.04,
+   "end": 1642.66,
+   "speaker": null,
+   "text": "like that was a big deal so I think before it was kind of like these you know mysterious"
+  },
+  {
+   "start": 1642.66,
+   "end": 1647.6,
+   "speaker": null,
+   "text": "kind of whippersnappers in California that that people didn't really know a lot about or paid that"
+  },
+  {
+   "start": 1647.6,
+   "end": 1652.4,
+   "speaker": null,
+   "text": "great of attention to the Ginnie Mae trade helped to put them on the map and then after that Bill"
+  },
+  {
+   "start": 1652.4,
+   "end": 1656.94,
+   "speaker": null,
+   "text": "Gross started to go on Wall Street Week the PBS show every Friday night that literally literally"
+  },
+  {
+   "start": 1656.94,
+   "end": 1662.32,
+   "speaker": null,
+   "text": "everyone in the industry watched. And that I think really helped him to become this kind of"
+  },
+  {
+   "start": 1662.32,
+   "end": 1669.28,
+   "speaker": null,
+   "text": "more mainstream finance face of the bond market. Okay. I think I may have misread this bit wrong,"
+  },
+  {
+   "start": 1669.36,
+   "end": 1675.86,
+   "speaker": null,
+   "text": "but I think there was a bit in the book when I was flicking through and it said something to"
+  },
+  {
+   "start": 1675.86,
+   "end": 1681.02,
+   "speaker": null,
+   "text": "the extent that traders kind of knew when they were joining PIMCO that they may find it difficult"
+  },
+  {
+   "start": 1681.02,
+   "end": 1688.64,
+   "speaker": null,
+   "text": "to get a job anywhere else afterwards. Yeah. Why was that the case? I presume this plays into"
+  },
+  {
+   "start": 1688.64,
+   "end": 1694.76,
+   "speaker": null,
+   "text": "the reputation still. It does. It does. And this is sort of an interesting, like a lot of people"
+  },
+  {
+   "start": 1694.76,
+   "end": 1700.48,
+   "speaker": null,
+   "text": "in credit know this and then people in kind of the larger retail mutual fund investing world"
+  },
+  {
+   "start": 1700.48,
+   "end": 1707.3,
+   "speaker": null,
+   "text": "are much less aware of this. So I think that kind of image dissonance or, you know, disparate that"
+  },
+  {
+   "start": 1707.3,
+   "end": 1711.52,
+   "speaker": null,
+   "text": "that gap in perception is kind of an interesting one to me. But, you know, if you're trading"
+  },
+  {
+   "start": 1711.52,
+   "end": 1715.98,
+   "speaker": null,
+   "text": "against PIMCO as a Wall Street bank, as like, you know, their sales coverage, it's not a fun"
+  },
+  {
+   "start": 1715.98,
+   "end": 1721.72,
+   "speaker": null,
+   "text": "experience. They, you know, the whole thing, the point at PIMCO was Wall Street's going to take our"
+  },
+  {
+   "start": 1721.72,
+   "end": 1726.48,
+   "speaker": null,
+   "text": "money and that money belongs to clients. That's client money. And you do everything in your power"
+  },
+  {
+   "start": 1726.48,
+   "end": 1731.36,
+   "speaker": null,
+   "text": "and then a little bit more to make sure that they aren't making money off of us. And this goes all"
+  },
+  {
+   "start": 1731.36,
+   "end": 1735.76,
+   "speaker": null,
+   "text": "the way back in PIMCO's history. This was a Bill Grossism from, you know, way before and Chris"
+  },
+  {
+   "start": 1735.76,
+   "end": 1742.22,
+   "speaker": null,
+   "text": "and, you know, this was just like embedded in the DNA of the firm. So the problem with that is if"
+  },
+  {
+   "start": 1742.22,
+   "end": 1747.06,
+   "speaker": null,
+   "text": "I'm the sales cover, if I'm the trader at PIMCO and I'm trying to interact with my sales coverage"
+  },
+  {
+   "start": 1747.06,
+   "end": 1752.18,
+   "speaker": null,
+   "text": "on Wall Street and I'm being as hardcore as I can and I'm yelling at them and I'm trying to get that"
+  },
+  {
+   "start": 1752.18,
+   "end": 1757.74,
+   "speaker": null,
+   "text": "extra basis point basically off their commission, you know, off the bid ask, then they're going to"
+  },
+  {
+   "start": 1757.74,
+   "end": 1763.94,
+   "speaker": null,
+   "text": "hate me. Like there's a way to act in trading and this is not really it. Like PIMCO didn't really"
+  },
+  {
+   "start": 1763.94,
+   "end": 1767.54,
+   "speaker": null,
+   "text": "do all the fun dinners that everybody does. They're not in New York. They're not going to"
+  },
+  {
+   "start": 1767.54,
+   "end": 1773.4,
+   "speaker": null,
+   "text": "the shows together. They're not in the flow in that way. Some of them were, and to some extent,"
+  },
+  {
+   "start": 1773.52,
+   "end": 1777.8,
+   "speaker": null,
+   "text": "this is per person. It'll be a little different depending on who you're talking to. But writ"
+  },
+  {
+   "start": 1777.8,
+   "end": 1782.4,
+   "speaker": null,
+   "text": "large, the kind of cultural thing was like, oh, we are not friends with Wall Street. They're our"
+  },
+  {
+   "start": 1782.4,
+   "end": 1788.1,
+   "speaker": null,
+   "text": "enemy, basically. And then the problem arises that if you have been working at PIMCO for however"
+  },
+  {
+   "start": 1788.1,
+   "end": 1793.64,
+   "speaker": null,
+   "text": "many years and you've been scorched earthing your sales coverage and they hate you, if you want to"
+  },
+  {
+   "start": 1793.64,
+   "end": 1797.3,
+   "speaker": null,
+   "text": "try to get another job. So, okay, you go do your interviews. They love you. They think you're"
+  },
+  {
+   "start": 1797.3,
+   "end": 1803.04,
+   "speaker": null,
+   "text": "amazing. You're so smart. They call around to basically get a reference check. And they call"
+  },
+  {
+   "start": 1803.04,
+   "end": 1806.0,
+   "speaker": null,
+   "text": "your Wall Street sales coverage. And they're like, hey, what do you think of this guy?"
+  },
+  {
+   "start": 1807.0,
+   "end": 1813.58,
+   "speaker": null,
+   "text": "That sales coverage is like, oh, my God, I hate him. And I think that you kind of know that going"
+  },
+  {
+   "start": 1813.58,
+   "end": 1818.44,
+   "speaker": null,
+   "text": "into the job to some extent. If you know PIMCO and you have been in kind of the flow of information"
+  },
+  {
+   "start": 1818.44,
+   "end": 1821.0,
+   "speaker": null,
+   "text": "and you know people who work at the banks,"
+  },
+  {
+   "start": 1821.16,
+   "end": 1823.78,
+   "speaker": null,
+   "text": "you may very well be aware of this"
+  },
+  {
+   "start": 1823.78,
+   "end": 1825.62,
+   "speaker": null,
+   "text": "and the pay is supposed to offset that."
+  },
+  {
+   "start": 1826.0,
+   "end": 1827.7,
+   "speaker": null,
+   "text": "But that doesn't really kick in until the high end."
+  },
+  {
+   "start": 1828.22,
+   "end": 1831.72,
+   "speaker": null,
+   "text": "And I think it can still catch people by surprise."
+  },
+  {
+   "start": 1831.82,
+   "end": 1833.34,
+   "speaker": null,
+   "text": "I think it caught some people by surprise."
+  },
+  {
+   "start": 1833.7,
+   "end": 1836.86,
+   "speaker": null,
+   "text": "And that kind of is, you know,"
+  },
+  {
+   "start": 1836.94,
+   "end": 1838.48,
+   "speaker": null,
+   "text": "you've tried to build this career,"
+  },
+  {
+   "start": 1838.76,
+   "end": 1840.68,
+   "speaker": null,
+   "text": "but it turns out that your years at PIMCO"
+  },
+  {
+   "start": 1840.68,
+   "end": 1843.12,
+   "speaker": null,
+   "text": "only served to diminish your cumulative power"
+  },
+  {
+   "start": 1843.12,
+   "end": 1845.96,
+   "speaker": null,
+   "text": "because the only power you can exert in the market"
+  },
+  {
+   "start": 1845.96,
+   "end": 1848.08,
+   "speaker": null,
+   "text": "is by virtue of being an agent of PIMCO."
+  },
+  {
+   "start": 1848.44,
+   "end": 1852.66,
+   "speaker": null,
+   "text": "you can't take it with you. Yeah. As you kind of very briefly touched on there,"
+  },
+  {
+   "start": 1852.74,
+   "end": 1858.12,
+   "speaker": null,
+   "text": "the outside salaries were to help with that, I guess, which is another interesting point in the"
+  },
+  {
+   "start": 1858.12,
+   "end": 1864.02,
+   "speaker": null,
+   "text": "book. We wouldn't be doing this episode justice if we didn't talk about PIMCO's role in the"
+  },
+  {
+   "start": 1864.02,
+   "end": 1873.16,
+   "speaker": null,
+   "text": "financial crisis of 2008. Just to begin with there, Bill did foresee this quite well. And"
+  },
+  {
+   "start": 1873.16,
+   "end": 1880.0,
+   "speaker": null,
+   "text": "of, it seems that he kind of was a little bit too early on it, but regardless, how did PIMCO"
+  },
+  {
+   "start": 1880.0,
+   "end": 1883.72,
+   "speaker": null,
+   "text": "position themselves to capitalize from the financial crisis?"
+  },
+  {
+   "start": 1885.1,
+   "end": 1893.58,
+   "speaker": null,
+   "text": "Yeah, they did, I think, a really good job of risk managing into it and out of it. And I think"
+  },
+  {
+   "start": 1893.58,
+   "end": 1898.1,
+   "speaker": null,
+   "text": "that this is what structurally sets them apart from a lot of the names that we know from the"
+  },
+  {
+   "start": 1898.1,
+   "end": 1905.54,
+   "speaker": null,
+   "text": "great financial crisis and its victors, they really didn't do a big short, right? They didn't"
+  },
+  {
+   "start": 1905.54,
+   "end": 1913.56,
+   "speaker": null,
+   "text": "try to put on some incredibly time-sensitive options trade. They just ramped down risk"
+  },
+  {
+   "start": 1913.56,
+   "end": 1917.76,
+   "speaker": null,
+   "text": "and kind of sat it out, sat out all these new issues coming to market that were, you know,"
+  },
+  {
+   "start": 1918.02,
+   "end": 1922.08,
+   "speaker": null,
+   "text": "they try to avoid the triple C-rated junk debt that's a lot riskier, that's going to do really"
+  },
+  {
+   "start": 1922.08,
+   "end": 1927.32,
+   "speaker": null,
+   "text": "poorly in a recession. And because, as you say, they were early, that meant that they kind of"
+  },
+  {
+   "start": 1927.32,
+   "end": 1931.42,
+   "speaker": null,
+   "text": "sat there and watched everyone else continuing to party for a while. And they're just like,"
+  },
+  {
+   "start": 1931.48,
+   "end": 1935.72,
+   "speaker": null,
+   "text": "oh, like that's painful. So everyone else is still outperforming. They're underperforming."
+  },
+  {
+   "start": 1935.78,
+   "end": 1939.18,
+   "speaker": null,
+   "text": "They're just like waiting for this thing to happen. And timing the market is a really"
+  },
+  {
+   "start": 1939.18,
+   "end": 1945.1,
+   "speaker": null,
+   "text": "miserable exercise. And they basically had this painful period. And then finally,"
+  },
+  {
+   "start": 1945.44,
+   "end": 1949.32,
+   "speaker": null,
+   "text": "when the crisis did arrive, when things started to come through, you know, BNP froze their funds"
+  },
+  {
+   "start": 1949.32,
+   "end": 1953.66,
+   "speaker": null,
+   "text": "and it started, they were like a little gleeful. I think Bill's notes at the time were like,"
+  },
+  {
+   "start": 1953.66,
+   "end": 1960.28,
+   "speaker": null,
+   "text": "you were fooled Mr. S&P and Moody you know very like finally it's here told you yeah exactly"
+  },
+  {
+   "start": 1960.28,
+   "end": 1964.12,
+   "speaker": null,
+   "text": "exactly the moment has finally come to pass a little bit of I don't know if it's grave dancing"
+  },
+  {
+   "start": 1964.12,
+   "end": 1970.46,
+   "speaker": null,
+   "text": "but so they were able to avoid a lot of the losses that everyone else incurred and as a result they"
+  },
+  {
+   "start": 1970.46,
+   "end": 1976.82,
+   "speaker": null,
+   "text": "had a lot more agility and ability to scoop things up when everyone else was freaking out and kind of"
+  },
+  {
+   "start": 1976.82,
+   "end": 1981.34,
+   "speaker": null,
+   "text": "fire sailing what they had they were just trying to get rid of the most liquid or really the anything"
+  },
+  {
+   "start": 1981.34,
+   "end": 1985.7,
+   "speaker": null,
+   "text": "that they could get rid of. And PIMCO was sitting there, not in pain, not freaking out and able to"
+  },
+  {
+   "start": 1985.7,
+   "end": 1991.94,
+   "speaker": null,
+   "text": "buy those things up at a discount. So you see that, um, that kind of manifest over a couple"
+  },
+  {
+   "start": 1991.94,
+   "end": 1996.82,
+   "speaker": null,
+   "text": "of years. You know, you look at the PIMCO income fund, for example, it did great in the aftermath"
+  },
+  {
+   "start": 1996.82,
+   "end": 2000.9,
+   "speaker": null,
+   "text": "of the recession as well, which I think is instructive because it's not like they had one"
+  },
+  {
+   "start": 2000.9,
+   "end": 2006.86,
+   "speaker": null,
+   "text": "quarter of like an enormous, huge $1 billion profit. You know what I mean? It's more that it"
+  },
+  {
+   "start": 2006.86,
+   "end": 2014.16,
+   "speaker": null,
+   "text": "was like they structurally took advantage of the downturn capitalized on it and were able to kind"
+  },
+  {
+   "start": 2014.16,
+   "end": 2018.16,
+   "speaker": null,
+   "text": "of ride that for a while so it's from a risk management perspective it's like more of an"
+  },
+  {
+   "start": 2018.16,
+   "end": 2026.36,
+   "speaker": null,
+   "text": "informed risk it's more of a um like a i don't know less scary risk um and more stable and"
+  },
+  {
+   "start": 2026.36,
+   "end": 2034.24,
+   "speaker": null,
+   "text": "how did they become involved with the u.s government pinco almost had like an influence"
+  },
+  {
+   "start": 2034.24,
+   "end": 2040.9,
+   "speaker": null,
+   "text": "over the US government. And I think more specifically, when it came to, was it Freddie"
+  },
+  {
+   "start": 2040.9,
+   "end": 2047.46,
+   "speaker": null,
+   "text": "Mac and Fannie Mae? Can you speak about that controversy? So, yeah. So, they basically,"
+  },
+  {
+   "start": 2047.6,
+   "end": 2054.82,
+   "speaker": null,
+   "text": "these are the quasi-governmental institutions that backed mortgages, either directly or indirectly."
+  },
+  {
+   "start": 2055.72,
+   "end": 2060.0,
+   "speaker": null,
+   "text": "And, you know, mortgages were kind of the epicenter of this crisis. Not kind of,"
+  },
+  {
+   "start": 2060.04,
+   "end": 2063.18,
+   "speaker": null,
+   "text": "they were very much the epicenter. And the whole crisis was oriented around, you know,"
+  },
+  {
+   "start": 2063.18,
+   "end": 2068.66,
+   "speaker": null,
+   "text": "people had borrowed too much money and we had, you know, liar loans and, you know, robo-signed"
+  },
+  {
+   "start": 2068.66,
+   "end": 2073.62,
+   "speaker": null,
+   "text": "mortgage documents. People had bought all these homes and banks had kind of encouraged the"
+  },
+  {
+   "start": 2073.62,
+   "end": 2079.08,
+   "speaker": null,
+   "text": "buying and repackaged the debt into collateralized debt obligations and a lot of other structures"
+  },
+  {
+   "start": 2079.08,
+   "end": 2086.2,
+   "speaker": null,
+   "text": "that we know a lot more about today. But basically, you know, the quasi-governmental"
+  },
+  {
+   "start": 2086.2,
+   "end": 2091.48,
+   "speaker": null,
+   "text": "institutions, the kind of, you know, they were called government-sponsored and it was sort of"
+  },
+  {
+   "start": 2091.48,
+   "end": 2096.34,
+   "speaker": null,
+   "text": "unclear how sponsored they were. It was not the government had never really articulated it. And"
+  },
+  {
+   "start": 2096.34,
+   "end": 2100.8,
+   "speaker": null,
+   "text": "it was like sort of this halfway point that that we just really didn't examine or talk that much"
+  },
+  {
+   "start": 2100.8,
+   "end": 2104.32,
+   "speaker": null,
+   "text": "about. And in the crisis, it became acutely relevant whether or not the U.S. government"
+  },
+  {
+   "start": 2104.32,
+   "end": 2108.72,
+   "speaker": null,
+   "text": "was going to actually back these mortgages. So it's like you can't really have it both ways"
+  },
+  {
+   "start": 2108.72,
+   "end": 2114.84,
+   "speaker": null,
+   "text": "anymore. You have to pick. And PIMCO made the very, very, very big bet that the government"
+  },
+  {
+   "start": 2114.84,
+   "end": 2119.42,
+   "speaker": null,
+   "text": "would back the mortgages, would basically say, OK, Fannie and Freddie are government"
+  },
+  {
+   "start": 2119.42,
+   "end": 2123.62,
+   "speaker": null,
+   "text": "institutions. Like, they're no longer questionably sponsored. They're no longer quasi-sponsored."
+  },
+  {
+   "start": 2123.72,
+   "end": 2127.6,
+   "speaker": null,
+   "text": "They're no longer in this kind of liminal space between sponsorship and not. The government"
+  },
+  {
+   "start": 2127.6,
+   "end": 2131.88,
+   "speaker": null,
+   "text": "basically ended up articulating it and saying, okay, we are just going to take them into"
+  },
+  {
+   "start": 2131.88,
+   "end": 2137.28,
+   "speaker": null,
+   "text": "conservatorship. These are government institutions and backing those mortgages. And the bottom line"
+  },
+  {
+   "start": 2137.28,
+   "end": 2141.96,
+   "speaker": null,
+   "text": "of that was, you know, instead of the mortgages being in the private sector and being kind of"
+  },
+  {
+   "start": 2141.96,
+   "end": 2148.78,
+   "speaker": null,
+   "text": "in free fall and nobody wanting to take the loss, and, you know, these were pools of mortgages that"
+  },
+  {
+   "start": 2148.78,
+   "end": 2153.18,
+   "speaker": null,
+   "text": "were full of things that were defaulting. You know, people couldn't make their payments. And"
+  },
+  {
+   "start": 2153.18,
+   "end": 2159.58,
+   "speaker": null,
+   "text": "the go, had the government not done that, had the government not stepped in and articulated that"
+  },
+  {
+   "start": 2159.58,
+   "end": 2165.82,
+   "speaker": null,
+   "text": "support, would have been just increased spiral. You know, the situation at the time was just kind"
+  },
+  {
+   "start": 2165.82,
+   "end": 2172.32,
+   "speaker": null,
+   "text": "of chaos and a total, like, zapping of trust and confidence in the system and in the ability of"
+  },
+  {
+   "start": 2172.32,
+   "end": 2177.72,
+   "speaker": null,
+   "text": "people to pay and just no idea where the bottom was. And as PIMCO wrote at the time, what was"
+  },
+  {
+   "start": 2177.72,
+   "end": 2183.08,
+   "speaker": null,
+   "text": "needed was someone with unlimited capital, basically, with the ability to print money,"
+  },
+  {
+   "start": 2183.64,
+   "end": 2189.5,
+   "speaker": null,
+   "text": "with, you know, someone to step in to say, OK, don't worry, I've got this. And that ended up"
+  },
+  {
+   "start": 2189.5,
+   "end": 2194.82,
+   "speaker": null,
+   "text": "being, in kind of a bunch of different ways, the U.S. government and, you know, coming in as not"
+  },
+  {
+   "start": 2194.82,
+   "end": 2199.9,
+   "speaker": null,
+   "text": "just the lender of last resort, but also backing these mortgages. And the day that that news came"
+  },
+  {
+   "start": 2199.9,
+   "end": 2206.46,
+   "speaker": null,
+   "text": "out, it, you know, that was the best day on record for PIMCO's flagship total return fund."
+  },
+  {
+   "start": 2206.46,
+   "end": 2226.1,
+   "speaker": null,
+   "text": "And I mean, that's no coincidence, right? Bill Gross had been an enormous investor in this space for years. The U.S. government was well aware of PIMCO and its, you know, kind of positioning, not saying that they were like, you know, looking at its portfolio. But I think that PIMCO had been very strongly in the press and in the media talking about this and saying that the U.S. government needed to do exactly this."
+  },
+  {
+   "start": 2226.1,
+   "end": 2232.72,
+   "speaker": null,
+   "text": "so I can't speak to the mindset of you know of the actors in the U.S. government at this time"
+  },
+  {
+   "start": 2232.72,
+   "end": 2238.18,
+   "speaker": null,
+   "text": "as to whether or not they were you know hype about doing this like oh like if there was some"
+  },
+  {
+   "start": 2238.18,
+   "end": 2243.44,
+   "speaker": null,
+   "text": "reticence of of you know I can't believe we have to do exactly what PIMCO wants um no one no one"
+  },
+  {
+   "start": 2243.44,
+   "end": 2249.38,
+   "speaker": null,
+   "text": "told me that but I can only imagine um so they you know there was this this weird thing where"
+  },
+  {
+   "start": 2249.38,
+   "end": 2254.82,
+   "speaker": null,
+   "text": "PIMCO was like hey do you mind doing this and then the government just did it I actually got"
+  },
+  {
+   "start": 2254.82,
+   "end": 2259.96,
+   "speaker": null,
+   "text": "in my notes here, and this sort of sums it up perfectly, is I'm not sure if this was just a"
+  },
+  {
+   "start": 2259.96,
+   "end": 2264.62,
+   "speaker": null,
+   "text": "line you wrote in the book or if it was a quote from someone who you spoke with, but grind your"
+  },
+  {
+   "start": 2264.62,
+   "end": 2269.98,
+   "speaker": null,
+   "text": "view into everyone else's consciousness, get people on board, force the market to turn. I guess that"
+  },
+  {
+   "start": 2269.98,
+   "end": 2274.92,
+   "speaker": null,
+   "text": "kind of sums up what you just described there. Yeah. Those are my words. I wrote that."
+  },
+  {
+   "start": 2275.7,
+   "end": 2279.74,
+   "speaker": null,
+   "text": "Okay. Well, let's just skip forward a bit. I know we're missing a lot of the story,"
+  },
+  {
+   "start": 2279.74,
+   "end": 2285.84,
+   "speaker": null,
+   "text": "but that's why you've written the book. Speak to me about when Bill's public image began to"
+  },
+  {
+   "start": 2285.84,
+   "end": 2291.86,
+   "speaker": null,
+   "text": "shift. You kind of described in the book as losing his crown, but what sort of started to"
+  },
+  {
+   "start": 2291.86,
+   "end": 2297.34,
+   "speaker": null,
+   "text": "change the way that he was perceived by the public and why did it matter?"
+  },
+  {
+   "start": 2298.34,
+   "end": 2304.32,
+   "speaker": null,
+   "text": "Yeah, it's a great question and there are so many potential answers. I would say the media image"
+  },
+  {
+   "start": 2304.32,
+   "end": 2311.38,
+   "speaker": null,
+   "text": "began to change really in February 2014. So in January 2014, Mohamed El-Eri and the CEO leaves,"
+  },
+  {
+   "start": 2311.64,
+   "end": 2317.08,
+   "speaker": null,
+   "text": "and it's pretty unexpected. It hadn't been broadcast as they normally do with management"
+  },
+  {
+   "start": 2317.08,
+   "end": 2321.7,
+   "speaker": null,
+   "text": "changes, massive management changes at big corporations. And the Wall Street Journal"
+  },
+  {
+   "start": 2321.7,
+   "end": 2325.48,
+   "speaker": null,
+   "text": "reported Greg Zuckerman, who we talked about a minute ago, and Kirsten Gryan started to poke"
+  },
+  {
+   "start": 2325.48,
+   "end": 2328.86,
+   "speaker": null,
+   "text": "around on this. And they were like, this is not the full story, like something happened."
+  },
+  {
+   "start": 2328.86,
+   "end": 2333.82,
+   "speaker": null,
+   "text": "And they published this big story in February that says, you know, turmoil at the top. And"
+  },
+  {
+   "start": 2333.82,
+   "end": 2338.86,
+   "speaker": null,
+   "text": "enumerates all these different instances in which Bill Gross and Muhammad al-Irene had friction."
+  },
+  {
+   "start": 2339.36,
+   "end": 2342.56,
+   "speaker": null,
+   "text": "You know, publicly in meetings had kind of gotten at each other's throats a bit."
+  },
+  {
+   "start": 2342.8,
+   "end": 2346.9,
+   "speaker": null,
+   "text": "And it kind of also ticks through a bunch of other moments where Bill Gross was kind of a jerk."
+  },
+  {
+   "start": 2347.66,
+   "end": 2349.88,
+   "speaker": null,
+   "text": "And, you know, he was hard on people in this way."
+  },
+  {
+   "start": 2349.96,
+   "end": 2352.92,
+   "speaker": null,
+   "text": "He demanded that, you know, there was no talking on the trade floor."
+  },
+  {
+   "start": 2353.02,
+   "end": 2354.06,
+   "speaker": null,
+   "text": "No one make eye contact."
+  },
+  {
+   "start": 2354.06,
+   "end": 2356.9,
+   "speaker": null,
+   "text": "He was just pushy in this way, intense in that way."
+  },
+  {
+   "start": 2357.44,
+   "end": 2362.5,
+   "speaker": null,
+   "text": "And this was a really shocking article to a lot of people because, again, like Bill Gross was this celebrity,"
+  },
+  {
+   "start": 2362.5,
+   "end": 2369.72,
+   "speaker": null,
+   "text": "but his kind of day-to-day intensity and the intensity of the work culture at PIMCO wasn't"
+  },
+  {
+   "start": 2369.72,
+   "end": 2373.98,
+   "speaker": null,
+   "text": "known outside of those kind of credit market circles. So yeah, if you're Wall Street coverage"
+  },
+  {
+   "start": 2373.98,
+   "end": 2379.4,
+   "speaker": null,
+   "text": "and you talk to your person at PIMCO every day, you're going to know. But the broader retail,"
+  },
+  {
+   "start": 2379.82,
+   "end": 2385.2,
+   "speaker": null,
+   "text": "you know, finance-watching world wasn't aware and thought that Bill Gross was this like folksy,"
+  },
+  {
+   "start": 2385.26,
+   "end": 2390.54,
+   "speaker": null,
+   "text": "adorable, eccentric, like interesting guy, which he is, but there was this other side."
+  },
+  {
+   "start": 2390.54,
+   "end": 2409.72,
+   "speaker": null,
+   "text": "And I think that both had the effect of like disrupting his image and also kind of got to be in his bonnet where he had loved that image and had cultivated it for decades and had tended to it. And that was, you know, as we discussed, fame was his great motivating factor. And it's what he wanted out of this whole thing."
+  },
+  {
+   "start": 2409.72,
+   "end": 2421.1,
+   "speaker": null,
+   "text": "So the fact that that image changed and was not what he had wanted it to be was suddenly negative, I think, was really destabilizing for him, in addition to Mohamed El-Erin's departure itself being destabilizing."
+  },
+  {
+   "start": 2421.4,
+   "end": 2429.48,
+   "speaker": null,
+   "text": "So he's trying to regain control and trying to kind of reassert the narrative, reassert, you know, whatever influence he can over his perception."
+  },
+  {
+   "start": 2429.8,
+   "end": 2435.92,
+   "speaker": null,
+   "text": "And basically every attempt to do that, every attempt to regain control just goes awry."
+  },
+  {
+   "start": 2435.92,
+   "end": 2441.26,
+   "speaker": null,
+   "text": "so there's an instance in the summer where he makes this like very bananas call to jen oblon"
+  },
+  {
+   "start": 2441.26,
+   "end": 2447.48,
+   "speaker": null,
+   "text": "then at reuters and i mean i remember reading the trans i remember reading her article and being"
+  },
+  {
+   "start": 2447.48,
+   "end": 2455.04,
+   "speaker": null,
+   "text": "like oh my god what like it was just that out of bounds just so not the normal course of what we"
+  },
+  {
+   "start": 2455.04,
+   "end": 2460.2,
+   "speaker": null,
+   "text": "report on what we see from you know professional money managers or ceos or cios or any of these"
+  },
+  {
+   "start": 2460.2,
+   "end": 2467.0,
+   "speaker": null,
+   "text": "people you know so and then i think the other big moment was the morning star conference in 2014"
+  },
+  {
+   "start": 2467.0,
+   "end": 2473.88,
+   "speaker": null,
+   "text": "wherein he gave this like totally bizarre speech um that i view in retrospect actually i think you"
+  },
+  {
+   "start": 2473.88,
+   "end": 2477.34,
+   "speaker": null,
+   "text": "know in almost immediate retrospect i was like oh that was a cry for help more or less he was like"
+  },
+  {
+   "start": 2477.34,
+   "end": 2484.44,
+   "speaker": null,
+   "text": "weirdly sending up a bit of a flare and being like things at pimco are not okay like trying to"
+  },
+  {
+   "start": 2484.44,
+   "end": 2490.46,
+   "speaker": null,
+   "text": "somehow, you know, say, I'm your guy. I'm the guy, you know, you've loved for all these decades."
+  },
+  {
+   "start": 2490.82,
+   "end": 2499.14,
+   "speaker": null,
+   "text": "And Pimco's great. Everything's fine. But it was so odd and a bit jumbled and confusing. And people"
+  },
+  {
+   "start": 2499.14,
+   "end": 2503.5,
+   "speaker": null,
+   "text": "were just like, what's going on with this guy, actually? You know, it's one thing to have a"
+  },
+  {
+   "start": 2503.5,
+   "end": 2508.42,
+   "speaker": null,
+   "text": "journal article about you being kind of mean. And it's really another to give a speech that just"
+  },
+  {
+   "start": 2508.42,
+   "end": 2513.46,
+   "speaker": null,
+   "text": "like wildly disorients a crowd that is like optimally primed to hear your message and love"
+  },
+  {
+   "start": 2513.46,
+   "end": 2519.66,
+   "speaker": null,
+   "text": "you forever. You know what I mean? So those would be the big ones that I would say, the journal and"
+  },
+  {
+   "start": 2519.66,
+   "end": 2526.06,
+   "speaker": null,
+   "text": "then the Morningstar conference. And so what year did he actually wind up leaving? 2014 September."
+  },
+  {
+   "start": 2526.56,
+   "end": 2532.14,
+   "speaker": null,
+   "text": "Oh, okay. And what did, I know this departure, even though his public image has begun to shift"
+  },
+  {
+   "start": 2532.14,
+   "end": 2538.2,
+   "speaker": null,
+   "text": "a little bit, his departure from PIMCO was still largely a shock. Absolutely shocking. Yeah."
+  },
+  {
+   "start": 2538.2,
+   "end": 2542.66,
+   "speaker": null,
+   "text": "What did it mean for the broader market? Did it have a larger impact?"
+  },
+  {
+   "start": 2543.26,
+   "end": 2559.28,
+   "speaker": null,
+   "text": "Oh, yeah. It's one of those things that's kind of funny in retrospect, but I cannot overstate how big this was. People thought that it was going to crash the market because he was just such an enormous investor at such an enormous firm."
+  },
+  {
+   "start": 2559.28,
+   "end": 2564.3,
+   "speaker": null,
+   "text": "like he himself controlled the flow of like billions of not like definitely billions of"
+  },
+  {
+   "start": 2564.3,
+   "end": 2571.62,
+   "speaker": null,
+   "text": "dollars and like like a lot of billions of dollars like just him so and he had his favorite markets"
+  },
+  {
+   "start": 2571.62,
+   "end": 2576.1,
+   "speaker": null,
+   "text": "like everyone knew that like this guy likes tips he likes brazil he like everyone could enumerate"
+  },
+  {
+   "start": 2576.1,
+   "end": 2579.62,
+   "speaker": null,
+   "text": "the things that they know that he likes and the markets that you know depending on who you talk"
+  },
+  {
+   "start": 2579.62,
+   "end": 2585.18,
+   "speaker": null,
+   "text": "to especially in emerging markets where pimco was so outsized you can really draw a line of like"
+  },
+  {
+   "start": 2585.18,
+   "end": 2588.96,
+   "speaker": null,
+   "text": "okay, what does this mean for this market? Like if this enormous buyer just evaporates,"
+  },
+  {
+   "start": 2589.06,
+   "end": 2593.44,
+   "speaker": null,
+   "text": "what if no one else at PIMCO has the same love for Brazil that Bill Gross did? What does that"
+  },
+  {
+   "start": 2593.44,
+   "end": 2597.48,
+   "speaker": null,
+   "text": "mean? Like, is there going to be something? So all of these thoughts, you know, the entire market"
+  },
+  {
+   "start": 2597.48,
+   "end": 2602.86,
+   "speaker": null,
+   "text": "was like looking through the published holdings of PIMCO total return of its ETF, like just trying"
+  },
+  {
+   "start": 2602.86,
+   "end": 2607.62,
+   "speaker": null,
+   "text": "to figure out how they were positioned and trying to lean on those positions. And regulators were"
+  },
+  {
+   "start": 2607.62,
+   "end": 2613.44,
+   "speaker": null,
+   "text": "concerned. Like it was people expected billions and billions and billions of dollars to leave"
+  },
+  {
+   "start": 2613.44,
+   "end": 2618.6,
+   "speaker": null,
+   "text": "Pimco immediately and probably follow Bill Gross to wherever he went next, which was Janice."
+  },
+  {
+   "start": 2619.58,
+   "end": 2624.28,
+   "speaker": null,
+   "text": "And I think that, you know, again, in retrospect, like that so didn't happen that it's like,"
+  },
+  {
+   "start": 2624.36,
+   "end": 2628.38,
+   "speaker": null,
+   "text": "it feels, there's a little bit of revisionist history that you could do where you're like,"
+  },
+  {
+   "start": 2628.44,
+   "end": 2633.32,
+   "speaker": null,
+   "text": "I mean, it wasn't that big. It was enormous. Like it's, I covered it at the time and it was like,"
+  },
+  {
+   "start": 2633.42,
+   "end": 2640.6,
+   "speaker": null,
+   "text": "just, you know, 10 alarm fire on my beat of just absolute intensity and like whack-a-mole with"
+  },
+  {
+   "start": 2640.6,
+   "end": 2644.6,
+   "speaker": null,
+   "text": "these enormous stories for, for months, just trying to, as people tried to like figure out"
+  },
+  {
+   "start": 2644.6,
+   "end": 2649.3,
+   "speaker": null,
+   "text": "what would happen and, and if this was going to be the kind of seismic shock that destabilized"
+  },
+  {
+   "start": 2649.3,
+   "end": 2657.12,
+   "speaker": null,
+   "text": "the market. So was there a mass exodus of funds from PIMCO when he left? Yes, there were massive"
+  },
+  {
+   "start": 2657.12,
+   "end": 2661.98,
+   "speaker": null,
+   "text": "outflows. PIMCO total return shrank. I don't have the numbers in front of me, but it was, it was,"
+  },
+  {
+   "start": 2662.12,
+   "end": 2665.6,
+   "speaker": null,
+   "text": "you know, there had been outflows for a while, just as people, the taper tantrum had kind of"
+  },
+  {
+   "start": 2665.6,
+   "end": 2671.22,
+   "speaker": null,
+   "text": "taken a hit for bond markets in general, for especially total return style bond investing."
+  },
+  {
+   "start": 2671.74,
+   "end": 2677.3,
+   "speaker": null,
+   "text": "But that, you know, and that had started in, what, May 2013. So, you know, there was this"
+  },
+  {
+   "start": 2677.3,
+   "end": 2682.42,
+   "speaker": null,
+   "text": "kind of longer term trajectory. But at this point, that had eased for other bond funds. And it was"
+  },
+  {
+   "start": 2682.42,
+   "end": 2687.92,
+   "speaker": null,
+   "text": "really just total return at PIMCO taking this enormous hit and clients just pulling money"
+  },
+  {
+   "start": 2687.92,
+   "end": 2694.28,
+   "speaker": null,
+   "text": "month after month after month. And it did not follow bill. Largely, it went to TCW,"
+  },
+  {
+   "start": 2694.28,
+   "end": 2700.52,
+   "speaker": null,
+   "text": "double line and a bunch of like BlackRock, you know, you know, passive index funds."
+  },
+  {
+   "start": 2701.14,
+   "end": 2707.52,
+   "speaker": null,
+   "text": "Right. Yeah, that's fascinating. Just in summary, Mary, I'd like to ask you this question. Like,"
+  },
+  {
+   "start": 2707.7,
+   "end": 2714.1,
+   "speaker": null,
+   "text": "how did PIMCO become so massive? Like, what did they do so well and get so right?"
+  },
+  {
+   "start": 2714.5,
+   "end": 2721.06,
+   "speaker": null,
+   "text": "They were early is like an easy answer to that. They were very much there when the lights went on."
+  },
+  {
+   "start": 2721.06,
+   "end": 2725.66,
+   "speaker": null,
+   "text": "And I think that is an enormous part of their success."
+  },
+  {
+   "start": 2726.1,
+   "end": 2742.22,
+   "speaker": null,
+   "text": "It's also, you know, they were intensely interested in the details and in, you know, I gave my little speech about how contracts express what we value and how and, you know, maybe Pimco wouldn't agree with me exactly on that."
+  },
+  {
+   "start": 2742.22,
+   "end": 2748.94,
+   "speaker": null,
+   "text": "but they love details they love complexity and they love kind of the way you can fiddle with"
+  },
+  {
+   "start": 2748.94,
+   "end": 2755.94,
+   "speaker": null,
+   "text": "those things and manifest your own cool trades and i think that creativity and like embrace of"
+  },
+  {
+   "start": 2755.94,
+   "end": 2763.6,
+   "speaker": null,
+   "text": "products and new um you know new stuff every time something new comes to market they were very"
+  },
+  {
+   "start": 2763.6,
+   "end": 2769.12,
+   "speaker": null,
+   "text": "fast to adopt it and very enthusiastic and i think that that was a lot of you know their"
+  },
+  {
+   "start": 2769.12,
+   "end": 2774.42,
+   "speaker": null,
+   "text": "their edge was just being a, not just sticking to what they had been doing, but always kind of"
+  },
+  {
+   "start": 2774.42,
+   "end": 2778.44,
+   "speaker": null,
+   "text": "looking for that next thing. And, and, you know, if there's a new world to conquer going to it."
+  },
+  {
+   "start": 2778.76,
+   "end": 2783.68,
+   "speaker": null,
+   "text": "So that's a lot of it. And I think that they were good. They were good at being,"
+  },
+  {
+   "start": 2783.94,
+   "end": 2789.88,
+   "speaker": null,
+   "text": "I would say bullies. Um, I know not everyone agrees with me on that terminology, but I think"
+  },
+  {
+   "start": 2789.88,
+   "end": 2794.08,
+   "speaker": null,
+   "text": "that the aggression that they demonstrated that was very unpopular on wall street, I think it did"
+  },
+  {
+   "start": 2794.08,
+   "end": 2799.24,
+   "speaker": null,
+   "text": "work like i think that they did manage to establish themselves as this like very fierce"
+  },
+  {
+   "start": 2799.24,
+   "end": 2804.84,
+   "speaker": null,
+   "text": "and ferocious trading partner but you did end up needing them in part because relative to the"
+  },
+  {
+   "start": 2804.84,
+   "end": 2809.84,
+   "speaker": null,
+   "text": "bond market they were bigger again from the get-go just being having having been early and"
+  },
+  {
+   "start": 2809.84,
+   "end": 2814.52,
+   "speaker": null,
+   "text": "having been successful early um so they were able to kind of throw their weight around which you"
+  },
+  {
+   "start": 2814.52,
+   "end": 2819.54,
+   "speaker": null,
+   "text": "know people i think in in you know equity trading stock trading talk about you know agility and"
+  },
+  {
+   "start": 2819.54,
+   "end": 2824.64,
+   "speaker": null,
+   "text": "being nimble and think about size as like a detractor, as something that might hinder you."
+  },
+  {
+   "start": 2824.94,
+   "end": 2829.04,
+   "speaker": null,
+   "text": "And I think that doesn't really apply in bond markets where, especially in a rising bond"
+  },
+  {
+   "start": 2829.04,
+   "end": 2833.88,
+   "speaker": null,
+   "text": "environment, if you just buy the market, you'll do well, but also you can get the best new issue"
+  },
+  {
+   "start": 2833.88,
+   "end": 2838.68,
+   "speaker": null,
+   "text": "allocation. And that's extremely powerful. And I think contributive to a lot of outperformance."
+  },
+  {
+   "start": 2839.18,
+   "end": 2843.4,
+   "speaker": null,
+   "text": "So I think the edge changed over time. Yeah. I really love that answer."
+  },
+  {
+   "start": 2843.84,
+   "end": 2844.72,
+   "speaker": null,
+   "text": "Oh, thank you. Good."
+  },
+  {
+   "start": 2844.72,
+   "end": 2853.02,
+   "speaker": null,
+   "text": "last question here what was one of the more surprising or lesser known things about bill"
+  },
+  {
+   "start": 2853.02,
+   "end": 2859.44,
+   "speaker": null,
+   "text": "that you uncovered while writing the book that's hard because he's such an open book that so much"
+  },
+  {
+   "start": 2859.44,
+   "end": 2864.0,
+   "speaker": null,
+   "text": "it depends on and also i'm like what is known about bill like i know so much and the people"
+  },
+  {
+   "start": 2864.0,
+   "end": 2869.38,
+   "speaker": null,
+   "text": "i talk to know so much that it's like a like existentially confounding question for me"
+  },
+  {
+   "start": 2869.38,
+   "end": 2876.88,
+   "speaker": null,
+   "text": "sorry um but i think like i don't know i think his um this is weird but maybe his humanity"
+  },
+  {
+   "start": 2876.88,
+   "end": 2883.2,
+   "speaker": null,
+   "text": "like i think there was this degree of confusion when someone gets that powerful and successful"
+  },
+  {
+   "start": 2883.2,
+   "end": 2887.8,
+   "speaker": null,
+   "text": "and rich and they're legendary and they're at the top of their company and they've been there for"
+  },
+  {
+   "start": 2887.8,
+   "end": 2894.66,
+   "speaker": null,
+   "text": "like we forget that those people are people and i think fame contributes to that money contribute"
+  },
+  {
+   "start": 2894.66,
+   "end": 2899.38,
+   "speaker": null,
+   "text": "all of these things feed this kind of chasm between us and them. You know, whoever the us is,"
+  },
+  {
+   "start": 2899.44,
+   "end": 2903.46,
+   "speaker": null,
+   "text": "maybe I'm thinking of a PIMCO employee, like a more junior person or just a person watching him"
+  },
+  {
+   "start": 2903.46,
+   "end": 2909.52,
+   "speaker": null,
+   "text": "on CNBC or whoever. I think that there's, you're like, oh, this guy has something figured out."
+  },
+  {
+   "start": 2910.24,
+   "end": 2917.76,
+   "speaker": null,
+   "text": "And the reality was that Bill is shy and introverted and insecure and, you know,"
+  },
+  {
+   "start": 2918.38,
+   "end": 2924.22,
+   "speaker": null,
+   "text": "competitive to a really staggering extent and not to his, you know, not always to his own benefit."
+  },
+  {
+   "start": 2924.66,
+   "end": 2947.22,
+   "speaker": null,
+   "text": "And I think that that looks, you know, if you're standing on this side of that canyon, you're like, wow, Bill Gross, he has it all together. He's a billionaire. He's this, he's that. He's such a great trader, blah, blah. And then you also have a slight instinct to throw a stone because you think that he's this like, you know, great person on a pedestal. But like from Bill's experience, like he doesn't want to make eye contact with these people. Who are all of these people staring at him, you know?"
+  },
+  {
+   "start": 2947.22,
+   "end": 2952.8,
+   "speaker": null,
+   "text": "and yeah he's been successful to date but that doesn't mean he'll be successful today or tomorrow"
+  },
+  {
+   "start": 2952.8,
+   "end": 2958.36,
+   "speaker": null,
+   "text": "or the next day and so this like insecurity and also his kind of particular eccentricities that"
+  },
+  {
+   "start": 2958.36,
+   "end": 2964.28,
+   "speaker": null,
+   "text": "i think a lot of which can be attributed to or explained by his late in life diagnosis as being"
+  },
+  {
+   "start": 2964.28,
+   "end": 2971.22,
+   "speaker": null,
+   "text": "on the spectrum as having asperger's syndrome those things like show like like when you're"
+  },
+  {
+   "start": 2971.22,
+   "end": 2975.68,
+   "speaker": null,
+   "text": "trying to read that as a normal person you're not like oh this you know eccentric billionaire"
+  },
+  {
+   "start": 2975.68,
+   "end": 2981.04,
+   "speaker": null,
+   "text": "legendary founder guy is simply shy and insecure. You're reading his behavior in a really different"
+  },
+  {
+   "start": 2981.04,
+   "end": 2985.82,
+   "speaker": null,
+   "text": "way from what he thinks he's doing. And I think that difference accounts for a lot of the friction"
+  },
+  {
+   "start": 2985.82,
+   "end": 2991.06,
+   "speaker": null,
+   "text": "that he ran into in 2014. And I think, I don't know, it's just been interesting to hear from"
+  },
+  {
+   "start": 2991.06,
+   "end": 2995.48,
+   "speaker": null,
+   "text": "people who are like, wow, I thought this guy was a real jerk, but I read your book and I feel like"
+  },
+  {
+   "start": 2995.48,
+   "end": 3000.68,
+   "speaker": null,
+   "text": "I really feel for him. I really, I don't know, like, seems like he got a tough deal, you know?"
+  },
+  {
+   "start": 3000.94,
+   "end": 3004.72,
+   "speaker": null,
+   "text": "So that's been interesting. And I think as a writer, that's kind of what you want"
+  },
+  {
+   "start": 3004.72,
+   "end": 3010.34,
+   "speaker": null,
+   "text": "to accomplish like humanizing someone or at least making you know it's not an interesting story if"
+  },
+  {
+   "start": 3010.34,
+   "end": 3014.74,
+   "speaker": null,
+   "text": "he's a caricature right if he's just a cartoon running around like bludgeoning people like we"
+  },
+  {
+   "start": 3014.74,
+   "end": 3020.84,
+   "speaker": null,
+   "text": "I could just watch you know Looney Tunes but I don't know that that's been a fun thing to hear"
+  },
+  {
+   "start": 3020.84,
+   "end": 3026.02,
+   "speaker": null,
+   "text": "that people really feel like they understand this like nuanced and interesting person more and"
+  },
+  {
+   "start": 3026.02,
+   "end": 3031.44,
+   "speaker": null,
+   "text": "better even after decades of being in the media yeah yeah absolutely all right folks listening"
+  },
+  {
+   "start": 3031.44,
+   "end": 3037.52,
+   "speaker": null,
+   "text": "to this podcast if you'd like to get mary's book the bond king you can go to chatwithtraders.com"
+  },
+  {
+   "start": 3037.52,
+   "end": 3047.1,
+   "speaker": null,
+   "text": "slash mary m-a-r-y and that will redirect you straight to the bond king on amazon uh mary thank"
+  },
+  {
+   "start": 3047.1,
+   "end": 3052.0,
+   "speaker": null,
+   "text": "you very much for coming on the podcast if someone wants to follow along with you know kind of your"
+  },
+  {
+   "start": 3052.0,
+   "end": 3058.5,
+   "speaker": null,
+   "text": "everyday reporting or just um you online and sort of keep in touch with what you're up to uh where"
+  },
+  {
+   "start": 3058.5,
+   "end": 3063.38,
+   "speaker": null,
+   "text": "is the best place to go you're on twitter or anything like that i am indeed on twitter"
+  },
+  {
+   "start": 3063.38,
+   "end": 3071.98,
+   "speaker": null,
+   "text": "regrettably i am at mdc um i'm on instagram at mary in america and i have a sub stack that i"
+  },
+  {
+   "start": 3071.98,
+   "end": 3079.02,
+   "speaker": null,
+   "text": "update at least annually uh it's off the run dot sub stack.com okay and it's probably also worth"
+  },
+  {
+   "start": 3079.02,
+   "end": 3085.46,
+   "speaker": null,
+   "text": "mentioning that you host um the npr planet money podcast yes planet money npr is twice weekly"
+  },
+  {
+   "start": 3085.46,
+   "end": 3091.52,
+   "speaker": null,
+   "text": "economics podcast. It's really good. Very good. Well, I will dig up all links to what you just"
+  },
+  {
+   "start": 3091.52,
+   "end": 3096.68,
+   "speaker": null,
+   "text": "mentioned there and pop them in the show notes. Thank you. Again, Mary, I really appreciate you"
+  },
+  {
+   "start": 3096.68,
+   "end": 3100.74,
+   "speaker": null,
+   "text": "coming on. It's been awesome to chat with you. And once again, congratulations on the book."
+  },
+  {
+   "start": 3101.36,
+   "end": 3104.3,
+   "speaker": null,
+   "text": "Thank you so much. It's been a real honor to be on here. It's been a really fun chat."
+  },
+  {
+   "start": 3106.92,
+   "end": 3111.82,
+   "speaker": null,
+   "text": "You've reached the end of this episode of Chat with Traders, but rest assured there are more"
+  },
+  {
+   "start": 3111.82,
+   "end": 3118.96,
+   "speaker": null,
+   "text": "episodes loaded with real market insight and zero hype on the way soon so to stay updated with each"
+  },
+  {
+   "start": 3118.96,
+   "end": 3124.1,
+   "speaker": null,
+   "text": "great new release subscribe to the podcast and itunes and we'd love it if you'd leave a rating"
+  },
+  {
+   "start": 3124.1,
+   "end": 3168.64,
+   "speaker": null,
+   "text": "and review we'll catch you next time on chat with traders for 24th you still have one gift left to"
+  },
+  {
+   "start": 3168.64,
+   "end": 3174.76,
+   "speaker": null,
+   "text": "buy but you're a sam's club member you don't panic you pick up curbside top-notch gifts right to your"
+  },
+  {
+   "start": 3174.76,
+   "end": 3180.14,
+   "speaker": null,
+   "text": "trunk. Come join us. Sam's Club. On eligible items, see samsclub.com slash terms and conditions for"
+  },
+  {
+   "start": 3180.14,
+   "end": 3180.64,
+   "speaker": null,
+   "text": "full terms."
+  }
+ ]
+}

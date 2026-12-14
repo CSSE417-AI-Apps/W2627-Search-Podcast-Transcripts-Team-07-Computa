@@ -1,0 +1,3828 @@
+{
+ "filename": "e28e1cd2cd957ecd",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: 193: Greg Newman – Dynamics and Themes Impacting the Global Oil Market"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: Returning guest, Greg Newman, is a founding partner and the CEO of Onyx Commodities—a London-based proprietary trading firm, prominent in market making of oil derivatives. This episode focuses on recent events pertaining to the global oil market."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "More specifically, Greg talks through; key themes impacting prices, supply and demand dynamics, why Crude and Brent futures alone aren’t entirely a true reflection of the oil market, how lower prices affect producers and corporates, etc."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Given the subject matter, this episode won’t be for everyone—it’s very specific to oil. But if the energy sector interests you, believe me, Greg’s an incredible wealth of knowledge. Episode recorded: 2nd April 2020. Learn more about your ad choices. Visit megaphone.fm/adchoices"
+  },
+  {
+   "start": 1.37,
+   "end": 2.33,
+   "speaker": null,
+   "text": "We're going to London."
+  },
+  {
+   "start": 2.71,
+   "end": 6.73,
+   "speaker": null,
+   "text": "The Hulu original series, Only Murders in London, is crossing the pond."
+  },
+  {
+   "start": 7.59,
+   "end": 9.81,
+   "speaker": null,
+   "text": "Welcome to London. Try not to get murdered."
+  },
+  {
+   "start": 10.09,
+   "end": 11.85,
+   "speaker": null,
+   "text": "Where do we even start over here?"
+  },
+  {
+   "start": 11.97,
+   "end": 13.73,
+   "speaker": null,
+   "text": "The killer has home court advantage."
+  },
+  {
+   "start": 14.07,
+   "end": 15.45,
+   "speaker": null,
+   "text": "It's the case of the century."
+  },
+  {
+   "start": 15.69,
+   "end": 16.97,
+   "speaker": null,
+   "text": "A royal murder?"
+  },
+  {
+   "start": 17.19,
+   "end": 19.03,
+   "speaker": null,
+   "text": "The killer is ready to make a move."
+  },
+  {
+   "start": 19.71,
+   "end": 20.69,
+   "speaker": null,
+   "text": "It's spooky."
+  },
+  {
+   "start": 21.27,
+   "end": 24.35,
+   "speaker": null,
+   "text": "The Hulu original series, Only Murders in London."
+  },
+  {
+   "start": 24.73,
+   "end": 28.19,
+   "speaker": null,
+   "text": "Now streaming on Hulu and Hulu on Disney Plus for bundle subscribers."
+  },
+  {
+   "start": 28.65,
+   "end": 29.31,
+   "speaker": null,
+   "text": "Terms apply."
+  },
+  {
+   "start": 29.31,
+   "end": 59.36,
+   "speaker": null,
+   "text": "The holidays come in fast. So does Lowe's. Introducing Lowe's Rush Delivery. Shop holiday decor, gifts, and more online or in the app, and we'll get it to your door in two hours or less. Only $5 for members. Lowe's. We help. You save. Select areas only. Subject to size and weight restrictions, availability, and more terms at Lowe's.com slash shipping terms. Order by 4 p.m. Fees vary."
+  },
+  {
+   "start": 59.36,
+   "end": 69.46,
+   "speaker": null,
+   "text": "Markets, speculation, and risk. This is the Chat with Traders podcast, hosted by Aaron"
+  },
+  {
+   "start": 69.46,
+   "end": 78.5,
+   "speaker": null,
+   "text": "Fifield. Welcome everyone. This is Chat with Traders episode 193. I'm your host Aaron Fifield"
+  },
+  {
+   "start": 78.5,
+   "end": 85.46,
+   "speaker": null,
+   "text": "and with me is Greg Newman, who previously featured on the podcast in 2018 and was recently"
+  },
+  {
+   "start": 85.46,
+   "end": 92.28,
+   "speaker": null,
+   "text": "included in the best of risk management compilation episode two. Greg's a founding partner and"
+  },
+  {
+   "start": 92.28,
+   "end": 98.04,
+   "speaker": null,
+   "text": "the CEO of Onyx Commodities, a London-based proprietary trading firm that's prominent"
+  },
+  {
+   "start": 98.04,
+   "end": 103.86,
+   "speaker": null,
+   "text": "in market-making of oil derivatives. Now, in line with the last couple of episodes that have"
+  },
+  {
+   "start": 103.86,
+   "end": 110.46,
+   "speaker": null,
+   "text": "focused on recent events, this episode covers what's been happening in oil. More specifically,"
+  },
+  {
+   "start": 110.84,
+   "end": 117.06,
+   "speaker": null,
+   "text": "Greg goes through key events and themes driving oil prices, including the virus impact,"
+  },
+  {
+   "start": 117.06,
+   "end": 123.52,
+   "speaker": null,
+   "text": "supply and demand dynamics, why the crude and Brent futures alone aren't entirely a true"
+  },
+  {
+   "start": 123.52,
+   "end": 130.56,
+   "speaker": null,
+   "text": "reflection of the oil market, how lower prices affect producers, corporates and other large"
+  },
+  {
+   "start": 130.56,
+   "end": 136.88,
+   "speaker": null,
+   "text": "purchases of oil, etc. So given the subject matter, I know this episode won't be for everyone."
+  },
+  {
+   "start": 136.88,
+   "end": 143.2,
+   "speaker": null,
+   "text": "It is very specific to oil. But if the energy sector does interest you, then Greg is an"
+  },
+  {
+   "start": 143.2,
+   "end": 148.78,
+   "speaker": null,
+   "text": "incredible wealth of knowledge. All links mentioned, including a link to our first interview,"
+  },
+  {
+   "start": 149.18,
+   "end": 157.9,
+   "speaker": null,
+   "text": "episode 159, are listed in the show notes at chatwithtraders.com slash 193. Lastly,"
+  },
+  {
+   "start": 158.06,
+   "end": 163.9,
+   "speaker": null,
+   "text": "this episode was recorded 2nd of April 2020, and I apologize for the sound. It's a little"
+  },
+  {
+   "start": 163.9,
+   "end": 171.14,
+   "speaker": null,
+   "text": "scratchy in some parts, but overall, not too bad. Ladies and gents, please welcome Greg Newman."
+  },
+  {
+   "start": 171.14,
+   "end": 177.99,
+   "speaker": null,
+   "text": "I wanted to reach out to you because I know there's been a lot happening in oil as well"
+  },
+  {
+   "start": 177.99,
+   "end": 184.03,
+   "speaker": null,
+   "text": "so I'm interested to hear about sort of some of the themes which are driving oil prices some of"
+  },
+  {
+   "start": 184.03,
+   "end": 190.17,
+   "speaker": null,
+   "text": "the dynamics that you're observing and of course how your firm's been trading around it so I think"
+  },
+  {
+   "start": 190.17,
+   "end": 196.33,
+   "speaker": null,
+   "text": "probably a good starting point for this would be if we go back to the beginning of March"
+  },
+  {
+   "start": 196.33,
+   "end": 206.15,
+   "speaker": null,
+   "text": "uh there was that yeah there was a major event where oil gapped down something around 30 percent"
+  },
+  {
+   "start": 206.15,
+   "end": 214.41,
+   "speaker": null,
+   "text": "over the weekend when it came back online sunday evening as a firm how did you manage trading"
+  },
+  {
+   "start": 214.41,
+   "end": 220.79,
+   "speaker": null,
+   "text": "the evening oil gap down so much do you know what if i could take it back a bit because uh"
+  },
+  {
+   "start": 220.79,
+   "end": 222.47,
+   "speaker": null,
+   "text": "Oil has been very, very interesting."
+  },
+  {
+   "start": 222.47,
+   "end": 227.37,
+   "speaker": null,
+   "text": "But we came into 2020 and actually there's a lot going on."
+  },
+  {
+   "start": 227.43,
+   "end": 230.87,
+   "speaker": null,
+   "text": "It's been a very interesting market in oil, particularly in the last year."
+  },
+  {
+   "start": 231.49,
+   "end": 237.93,
+   "speaker": null,
+   "text": "Going back, we had the Saudi Arabia attacks, the threat of a war with Iran, OPEC decisions."
+  },
+  {
+   "start": 238.73,
+   "end": 241.93,
+   "speaker": null,
+   "text": "And then actually a really big one was the International Maritime Organization."
+  },
+  {
+   "start": 242.51,
+   "end": 246.19,
+   "speaker": null,
+   "text": "They enforced a specification change in shipping fuel."
+  },
+  {
+   "start": 246.57,
+   "end": 249.59,
+   "speaker": null,
+   "text": "They lowered the sulfur cap that you could have in the oil."
+  },
+  {
+   "start": 249.59,
+   "end": 255.87,
+   "speaker": null,
+   "text": "and it had really uh interesting kind of impacts on the market not i don't think anyone really"
+  },
+  {
+   "start": 255.87,
+   "end": 261.21,
+   "speaker": null,
+   "text": "expected it to have the impact it had we suddenly had this fuel that was pricing you know an end"
+  },
+  {
+   "start": 261.21,
+   "end": 265.75,
+   "speaker": null,
+   "text": "user product that was pricing way above anything else and it was changing the way people were"
+  },
+  {
+   "start": 265.75,
+   "end": 269.91,
+   "speaker": null,
+   "text": "buying certain crudes and certain different behaviors and actually the way you looked at"
+  },
+  {
+   "start": 269.91,
+   "end": 274.37,
+   "speaker": null,
+   "text": "the market was suddenly very very different so it's a really interesting time but ultimately"
+  },
+  {
+   "start": 274.37,
+   "end": 280.27,
+   "speaker": null,
+   "text": "you know coming into 2020 we the trade houses and the majors and these guys you know big"
+  },
+  {
+   "start": 280.27,
+   "end": 286.01,
+   "speaker": null,
+   "text": "derivative purchasing power in the market guys do a lot of trades they've done very very well"
+  },
+  {
+   "start": 286.01,
+   "end": 290.37,
+   "speaker": null,
+   "text": "and i think there was an element of coming into this year with a lot of confidence and there was"
+  },
+  {
+   "start": 290.37,
+   "end": 298.29,
+   "speaker": null,
+   "text": "talk more of oversupply in the crude market even in early 2020 and certainly at onyx we we have"
+  },
+  {
+   "start": 298.29,
+   "end": 303.17,
+   "speaker": null,
+   "text": "that kind of view longer term so you were starting to see the signs but you did have this kind of"
+  },
+  {
+   "start": 303.17,
+   "end": 308.45,
+   "speaker": null,
+   "text": "these dynamics at play that are making things interesting but i think when the coronavirus"
+  },
+  {
+   "start": 308.45,
+   "end": 313.81,
+   "speaker": null,
+   "text": "started to be taken more seriously because you know we did hear it being talked as early as"
+  },
+  {
+   "start": 313.81,
+   "end": 319.97,
+   "speaker": null,
+   "text": "december and then january it was on the focus for the oil market because um in china the chinese are"
+  },
+  {
+   "start": 319.97,
+   "end": 324.35,
+   "speaker": null,
+   "text": "a huge buyer of oil and oil products and it's really important to keep an eye on what china"
+  },
+  {
+   "start": 324.35,
+   "end": 330.39,
+   "speaker": null,
+   "text": "the chinese are are doing and because they were very impacted uh and the eastern market in general"
+  },
+  {
+   "start": 330.39,
+   "end": 334.45,
+   "speaker": null,
+   "text": "was starting to get impact early on in the year you were starting to see the signs of corona on"
+  },
+  {
+   "start": 334.45,
+   "end": 341.19,
+   "speaker": null,
+   "text": "the oil market um uh in the early early parts of the year but i think like anyone else like anyone"
+  },
+  {
+   "start": 341.19,
+   "end": 346.67,
+   "speaker": null,
+   "text": "sitting at home or looking at things this year immediately it was it was didn't seem like a"
+  },
+  {
+   "start": 346.67,
+   "end": 350.59,
+   "speaker": null,
+   "text": "global pandemic at the time it didn't seem there wasn't any certainty that this was going to become"
+  },
+  {
+   "start": 350.59,
+   "end": 355.77,
+   "speaker": null,
+   "text": "what it's become and of course what naturally happens is that filters through into your"
+  },
+  {
+   "start": 355.77,
+   "end": 359.99,
+   "speaker": null,
+   "text": "psychology for your decision making if you're a trader and i think these guys that came in a lot"
+  },
+  {
+   "start": 359.99,
+   "end": 365.63,
+   "speaker": null,
+   "text": "of them quite confident on the long side uh in general uh done very well last year i think they"
+  },
+  {
+   "start": 365.63,
+   "end": 370.05,
+   "speaker": null,
+   "text": "were it's an element of denial an element of this is probably not going to last and it steadily"
+  },
+  {
+   "start": 370.05,
+   "end": 375.91,
+   "speaker": null,
+   "text": "became you know worse and worse but then yes this pricing war situation happened which has become"
+  },
+  {
+   "start": 375.91,
+   "end": 383.65,
+   "speaker": null,
+   "text": "really talked about across the world bang in the middle of this we had um the opec opec plus meaning"
+  },
+  {
+   "start": 383.65,
+   "end": 391.75,
+   "speaker": null,
+   "text": "Russia and the OPEC conglomerate. And ultimately, there were discussions about what they were going"
+  },
+  {
+   "start": 391.75,
+   "end": 396.69,
+   "speaker": null,
+   "text": "to do about the coronavirus, a clear demand slump when they wanted to cut production even more."
+  },
+  {
+   "start": 397.39,
+   "end": 401.65,
+   "speaker": null,
+   "text": "But the thing is, is that these guys have been cutting production for quite a long time. That"
+  },
+  {
+   "start": 401.65,
+   "end": 406.15,
+   "speaker": null,
+   "text": "was only ever meant to be a temporary thing. I think only 18 months initially. And they've been"
+  },
+  {
+   "start": 406.15,
+   "end": 410.21,
+   "speaker": null,
+   "text": "rolling these cuts every six months again and again and again. And Russia were never really"
+  },
+  {
+   "start": 410.21,
+   "end": 415.23,
+   "speaker": null,
+   "text": "that keen about this you know they did it reluctantly from from what they were saying and"
+  },
+  {
+   "start": 415.23,
+   "end": 420.67,
+   "speaker": null,
+   "text": "what was being read um so i think it was just a matter of look we don't want to cut even more i"
+  },
+  {
+   "start": 420.67,
+   "end": 424.99,
+   "speaker": null,
+   "text": "thought yes we can roll these cuts but to cut even more it's just not something they're prepared to"
+  },
+  {
+   "start": 424.99,
+   "end": 432.99,
+   "speaker": null,
+   "text": "do and saudi arabia in particular saw this as well you know we need to either be protecting the"
+  },
+  {
+   "start": 432.99,
+   "end": 438.43,
+   "speaker": null,
+   "text": "oil price protecting the supply that's going in the market or getting market share and so they"
+  },
+  {
+   "start": 438.43,
+   "end": 442.03,
+   "speaker": null,
+   "text": "came out and said right if you if we're not going to comply then we're not going to let anyone else"
+  },
+  {
+   "start": 442.03,
+   "end": 447.45,
+   "speaker": null,
+   "text": "produce more than us so we're going to produce as much as we can and then go for market share so"
+  },
+  {
+   "start": 447.45,
+   "end": 453.21,
+   "speaker": null,
+   "text": "that's what's happened but the really interesting thing i think yes in combination uh you had the"
+  },
+  {
+   "start": 453.21,
+   "end": 459.23,
+   "speaker": null,
+   "text": "demand destruction from coronavirus but then combined with the pricing war you know it was"
+  },
+  {
+   "start": 459.23,
+   "end": 463.31,
+   "speaker": null,
+   "text": "really clear that the market needed to go lower and i think anyone really with oil market"
+  },
+  {
+   "start": 463.31,
+   "end": 467.31,
+   "speaker": null,
+   "text": "looking at the oil market you didn't need to have a huge amount of industry knowledge to know that"
+  },
+  {
+   "start": 467.31,
+   "end": 472.21,
+   "speaker": null,
+   "text": "this was going to be really impactful on the downside. So it was the fact that it was released"
+  },
+  {
+   "start": 472.21,
+   "end": 476.67,
+   "speaker": null,
+   "text": "on the weekend that was very, very interesting. Because if you go back to last year with the"
+  },
+  {
+   "start": 476.67,
+   "end": 482.21,
+   "speaker": null,
+   "text": "Saudi Arabia attacks from allegedly Iranian missiles, that took off 10 million barrels"
+  },
+  {
+   "start": 482.21,
+   "end": 487.09,
+   "speaker": null,
+   "text": "of production, just straight off the market, real oil not being able to be delivered."
+  },
+  {
+   "start": 487.75,
+   "end": 493.21,
+   "speaker": null,
+   "text": "And that, again, is very binary up. It's very binary, a bullish thing for the market. And it"
+  },
+  {
+   "start": 493.21,
+   "end": 497.99,
+   "speaker": null,
+   "text": "happened over the weekend so usually what happens in markets and it's very common across all markets"
+  },
+  {
+   "start": 497.99,
+   "end": 503.41,
+   "speaker": null,
+   "text": "that are financially traded you have a situation where something happens and then you need to react"
+  },
+  {
+   "start": 503.41,
+   "end": 508.71,
+   "speaker": null,
+   "text": "so you need to do something if you have risk on either you want to trade it to to try and uh"
+  },
+  {
+   "start": 508.71,
+   "end": 512.97,
+   "speaker": null,
+   "text": "through a strategy or you want to get out of your current risk but either way there's going to be"
+  },
+  {
+   "start": 512.97,
+   "end": 518.57,
+   "speaker": null,
+   "text": "a herd type panic type situation and the common phrase i'm sure a lot of people have heard is"
+  },
+  {
+   "start": 518.57,
+   "end": 522.65,
+   "speaker": null,
+   "text": "buy the rumor sell the fact and what that essentially means is you know when it's happening"
+  },
+  {
+   "start": 522.65,
+   "end": 529.51,
+   "speaker": null,
+   "text": "right now and you don't know what's going on there's a good kind of strategy to profit from"
+  },
+  {
+   "start": 529.51,
+   "end": 535.15,
+   "speaker": null,
+   "text": "the kind of hysteria and contagion of fear to you know buy into it and ride it up and then once the"
+  },
+  {
+   "start": 535.15,
+   "end": 539.21,
+   "speaker": null,
+   "text": "news actually comes out be aggressive in in getting out and it could be the reverse way it doesn't"
+  },
+  {
+   "start": 539.21,
+   "end": 544.19,
+   "speaker": null,
+   "text": "have to always be up and down but it could be down and up but either way that's usually what"
+  },
+  {
+   "start": 544.19,
+   "end": 547.53,
+   "speaker": null,
+   "text": "happens when this information is fed through during during the day and when the markets are"
+  },
+  {
+   "start": 547.53,
+   "end": 553.41,
+   "speaker": null,
+   "text": "open. But the markets in the oil markets, the derivatives in oil aren't traded over the"
+  },
+  {
+   "start": 553.41,
+   "end": 561.71,
+   "speaker": null,
+   "text": "weekend. So you had a situation last year that on a Saturday, these missiles hit. And then"
+  },
+  {
+   "start": 561.71,
+   "end": 567.89,
+   "speaker": null,
+   "text": "everyone had time to actually consolidate and think, what does this actually mean for oil?"
+  },
+  {
+   "start": 567.99,
+   "end": 572.31,
+   "speaker": null,
+   "text": "And no matter where you spun it, it was not a rumour situation. It was genuine production"
+  },
+  {
+   "start": 572.31,
+   "end": 576.53,
+   "speaker": null,
+   "text": "offline. And there's going to be a genuine impact to oil. So when you came in on the Sunday evening,"
+  },
+  {
+   "start": 576.53,
+   "end": 581.51,
+   "speaker": null,
+   "text": "when the markets opens, it's 10 p.m. UK time, it's going to be so obvious that the market's"
+  },
+  {
+   "start": 581.51,
+   "end": 587.99,
+   "speaker": null,
+   "text": "going to go up. So what happens and the why dynamics now come into play is that when the"
+  },
+  {
+   "start": 587.99,
+   "end": 593.67,
+   "speaker": null,
+   "text": "exchange opens, they match all the orders that have been put on as pre-orders. So you can go"
+  },
+  {
+   "start": 593.67,
+   "end": 597.87,
+   "speaker": null,
+   "text": "and say, I want to buy oil. You can say at market, right? You might even put your price in. I want to"
+  },
+  {
+   "start": 597.87,
+   "end": 603.81,
+   "speaker": null,
+   "text": "buy up to this level. And then you have the other side, which is the sell orders and the exchange"
+  },
+  {
+   "start": 603.81,
+   "end": 609.01,
+   "speaker": null,
+   "text": "will just match them and the market will open to where these orders are satisfied themselves but"
+  },
+  {
+   "start": 609.01,
+   "end": 614.27,
+   "speaker": null,
+   "text": "on that time you had you know mostly buying of course because it was so it was so clear what"
+  },
+  {
+   "start": 614.27,
+   "end": 618.41,
+   "speaker": null,
+   "text": "was going to happen and anyone who was long wasn't going to sell them they were going to wait because"
+  },
+  {
+   "start": 618.41,
+   "end": 623.19,
+   "speaker": null,
+   "text": "why would you not it's so clear what's going to happen so the market just gapped up ten dollars"
+  },
+  {
+   "start": 623.19,
+   "end": 629.41,
+   "speaker": null,
+   "text": "and that's a huge thing to do ten dollar just in a microsecond and then from there you have panic"
+  },
+  {
+   "start": 629.41,
+   "end": 630.87,
+   "speaker": null,
+   "text": "and all that kind of thing."
+  },
+  {
+   "start": 630.95,
+   "end": 633.01,
+   "speaker": null,
+   "text": "And then it took some time to settle down."
+  },
+  {
+   "start": 633.13,
+   "end": 636.13,
+   "speaker": null,
+   "text": "So I think there's an element of strategy there."
+  },
+  {
+   "start": 636.25,
+   "end": 638.69,
+   "speaker": null,
+   "text": "I think you can never prove these things, of course."
+  },
+  {
+   "start": 638.79,
+   "end": 641.43,
+   "speaker": null,
+   "text": "But in my mind, it was a very strategic thing to do"
+  },
+  {
+   "start": 641.43,
+   "end": 644.79,
+   "speaker": null,
+   "text": "to release this news on the weekends."
+  },
+  {
+   "start": 645.03,
+   "end": 646.25,
+   "speaker": null,
+   "text": "So you already had a demand slump."
+  },
+  {
+   "start": 646.33,
+   "end": 648.99,
+   "speaker": null,
+   "text": "You already had quite a long market, as I was saying before."
+  },
+  {
+   "start": 649.57,
+   "end": 651.59,
+   "speaker": null,
+   "text": "So you went into this weekend, the market long,"
+  },
+  {
+   "start": 652.07,
+   "end": 654.63,
+   "speaker": null,
+   "text": "demand starting to peter out from Corona,"
+  },
+  {
+   "start": 654.63,
+   "end": 656.95,
+   "speaker": null,
+   "text": "and then releasing all this supply on the market,"
+  },
+  {
+   "start": 657.05,
+   "end": 658.01,
+   "speaker": null,
+   "text": "all the news that you're going to release"
+  },
+  {
+   "start": 658.01,
+   "end": 658.85,
+   "speaker": null,
+   "text": "on the supply on the market."
+  },
+  {
+   "start": 659.41,
+   "end": 666.89,
+   "speaker": null,
+   "text": "The sell orders on the weekends just flooded the exchange and we gapped down, as you said, 30 percent in a split second."
+  },
+  {
+   "start": 667.61,
+   "end": 670.67,
+   "speaker": null,
+   "text": "And why was that so important this time?"
+  },
+  {
+   "start": 670.67,
+   "end": 676.09,
+   "speaker": null,
+   "text": "Well, as I said, I believe the market was generally very long or at least quite long."
+  },
+  {
+   "start": 676.91,
+   "end": 681.31,
+   "speaker": null,
+   "text": "And so, again, if you have this happening during the day, you have time to get out of it."
+  },
+  {
+   "start": 681.37,
+   "end": 684.79,
+   "speaker": null,
+   "text": "You can even get short if you if you're quick enough and you're efficient enough."
+  },
+  {
+   "start": 685.11,
+   "end": 688.35,
+   "speaker": null,
+   "text": "Quite hard to do if you're a big player. But this time it just gapped down."
+  },
+  {
+   "start": 688.35,
+   "end": 694.03,
+   "speaker": null,
+   "text": "so yes the outright price gapped down 30 but so did all the differentials all the time spreads"
+  },
+  {
+   "start": 694.03,
+   "end": 700.37,
+   "speaker": null,
+   "text": "all the components of oil and the oil derivative ecosystem would just gap down and there was no"
+  },
+  {
+   "start": 700.37,
+   "end": 705.03,
+   "speaker": null,
+   "text": "room for anyone to trade out of it you were either short and participating in the move down"
+  },
+  {
+   "start": 705.03,
+   "end": 709.79,
+   "speaker": null,
+   "text": "or you were long and getting hurt and then what do you do when you come in on monday morning"
+  },
+  {
+   "start": 709.79,
+   "end": 714.31,
+   "speaker": null,
+   "text": "so right we're down a lot of money or our positions against us but the market's moved"
+  },
+  {
+   "start": 714.31,
+   "end": 719.13,
+   "speaker": null,
+   "text": "down so much it's not an obvious thing to then sell again so you know i mean so it was very"
+  },
+  {
+   "start": 719.13,
+   "end": 724.17,
+   "speaker": null,
+   "text": "difficult time and it hasn't closed it hasn't sorry it hasn't um evened out the market activity"
+  },
+  {
+   "start": 724.17,
+   "end": 728.87,
+   "speaker": null,
+   "text": "has been crazy the price action has been crazy ever since uh because you've got to look at it"
+  },
+  {
+   "start": 728.87,
+   "end": 732.67,
+   "speaker": null,
+   "text": "from a trader's perspective you know it's actually still early on in the year we've got to make we've"
+  },
+  {
+   "start": 732.67,
+   "end": 738.21,
+   "speaker": null,
+   "text": "got to we've got to uh get our revenues for the year if we're down we want a chance to fight back"
+  },
+  {
+   "start": 738.21,
+   "end": 743.87,
+   "speaker": null,
+   "text": "so what do we do from here so there's a lot of a lot of things going on there's people trying to"
+  },
+  {
+   "start": 743.87,
+   "end": 751.75,
+   "speaker": null,
+   "text": "capture the difference between the prompt price and the forward prices by cash and carry. So what"
+  },
+  {
+   "start": 751.75,
+   "end": 758.17,
+   "speaker": null,
+   "text": "is that? It's buying a ship and filling up the ship with oil right now, storing it out in the"
+  },
+  {
+   "start": 758.17,
+   "end": 762.63,
+   "speaker": null,
+   "text": "ocean and waiting for the prices to recover. There's people doing that. So there's derivative"
+  },
+  {
+   "start": 762.63,
+   "end": 769.25,
+   "speaker": null,
+   "text": "flow from that. There's derivative flow from speculators getting short. There's buyers who"
+  },
+  {
+   "start": 769.25,
+   "end": 776.09,
+   "speaker": null,
+   "text": "are end users who want to profit or want to at least capture the low prices to allow their"
+  },
+  {
+   "start": 776.09,
+   "end": 780.95,
+   "speaker": null,
+   "text": "businesses to run. So there's a huge amount going on, a huge amount of volatility. And it's really,"
+  },
+  {
+   "start": 780.95,
+   "end": 788.47,
+   "speaker": null,
+   "text": "very interesting. But for us, the initial worry was not the price action itself, because we are"
+  },
+  {
+   "start": 788.47,
+   "end": 794.91,
+   "speaker": null,
+   "text": "trading the granular swaps and differentials. And as I said, the ecosystem around oil that's"
+  },
+  {
+   "start": 794.91,
+   "end": 799.91,
+   "speaker": null,
+   "text": "more related to the physical and the flows and geographical locations, all these things going on."
+  },
+  {
+   "start": 800.35,
+   "end": 807.05,
+   "speaker": null,
+   "text": "That's where we're trading. And that's the swap market in general. And that has been really good"
+  },
+  {
+   "start": 807.05,
+   "end": 811.85,
+   "speaker": null,
+   "text": "market conditions. We like volatility. We're there to provide liquidity. We're market makers. So"
+  },
+  {
+   "start": 811.85,
+   "end": 816.55,
+   "speaker": null,
+   "text": "someone wants a price. People are very willing to do it and not negotiate because it's a fast"
+  },
+  {
+   "start": 816.55,
+   "end": 821.15,
+   "speaker": null,
+   "text": "moving market. So a lot of the work is being done for us in that respect. But our initial concern"
+  },
+  {
+   "start": 821.15,
+   "end": 827.11,
+   "speaker": null,
+   "text": "was well god this is really serious on the global economy side of things and operationally are the"
+  },
+  {
+   "start": 827.11,
+   "end": 831.77,
+   "speaker": null,
+   "text": "exchanges going to be okay is the clearing bank going to be okay how's the financial system"
+  },
+  {
+   "start": 831.77,
+   "end": 839.39,
+   "speaker": null,
+   "text": "globally going to react to this um and so hats off to to the regulators at the end of the day"
+  },
+  {
+   "start": 839.39,
+   "end": 844.17,
+   "speaker": null,
+   "text": "because i think the banks are a lot more prepared this time compared with oa crisis or certainly the"
+  },
+  {
+   "start": 844.17,
+   "end": 849.87,
+   "speaker": null,
+   "text": "oa crisis but since then there have been issues and it's been very hard for banks to get dollar"
+  },
+  {
+   "start": 849.87,
+   "end": 855.05,
+   "speaker": null,
+   "text": "of liquidity and i'd actually love to listen to that podcast that you said you had um with that"
+  },
+  {
+   "start": 855.05,
+   "end": 861.11,
+   "speaker": null,
+   "text": "trader on on the kind of fed movements etc but that was our initial concern that the functionality"
+  },
+  {
+   "start": 861.11,
+   "end": 865.03,
+   "speaker": null,
+   "text": "of the market the trading access would would go down but actually the exchanges have had loads"
+  },
+  {
+   "start": 865.03,
+   "end": 869.67,
+   "speaker": null,
+   "text": "of contingency they're all okay the clearing banks are okay and actually everything's operating as"
+  },
+  {
+   "start": 869.67,
+   "end": 874.33,
+   "speaker": null,
+   "text": "normal so it's more about getting operationally sorted from our point of view and as we're talking"
+  },
+  {
+   "start": 874.33,
+   "end": 879.23,
+   "speaker": null,
+   "text": "about before and it's um just been a matter of our tech team and operations team making sure"
+  },
+  {
+   "start": 879.23,
+   "end": 881.49,
+   "speaker": null,
+   "text": "there's trading stations for everyone at home"
+  },
+  {
+   "start": 881.49,
+   "end": 882.67,
+   "speaker": null,
+   "text": "and the internet connection is good,"
+  },
+  {
+   "start": 882.73,
+   "end": 883.61,
+   "speaker": null,
+   "text": "the remote server is good"
+  },
+  {
+   "start": 883.61,
+   "end": 885.33,
+   "speaker": null,
+   "text": "and they've been absolute heroes for us"
+  },
+  {
+   "start": 885.33,
+   "end": 887.55,
+   "speaker": null,
+   "text": "and they've really allowed us to be in the game"
+  },
+  {
+   "start": 887.55,
+   "end": 891.43,
+   "speaker": null,
+   "text": "and profit from all this violent price action"
+  },
+  {
+   "start": 891.43,
+   "end": 892.43,
+   "speaker": null,
+   "text": "and market conditions."
+  },
+  {
+   "start": 893.35,
+   "end": 895.19,
+   "speaker": null,
+   "text": "So yes, that's been good for us."
+  },
+  {
+   "start": 895.25,
+   "end": 896.21,
+   "speaker": null,
+   "text": "I think generally speaking,"
+  },
+  {
+   "start": 896.41,
+   "end": 898.79,
+   "speaker": null,
+   "text": "the market will continue to function,"
+  },
+  {
+   "start": 899.45,
+   "end": 900.75,
+   "speaker": null,
+   "text": "which as I say,"
+  },
+  {
+   "start": 900.81,
+   "end": 902.91,
+   "speaker": null,
+   "text": "hats off to regulators and banks and exchanges"
+  },
+  {
+   "start": 902.91,
+   "end": 905.97,
+   "speaker": null,
+   "text": "all kind of prepared to this to some degree."
+  },
+  {
+   "start": 905.97,
+   "end": 915.05,
+   "speaker": null,
+   "text": "so what what exposure did you have going into the weekend i know i understand you're a market maker"
+  },
+  {
+   "start": 915.05,
+   "end": 921.31,
+   "speaker": null,
+   "text": "and i understand that you're also trading not only the futures derivatives but you're trading"
+  },
+  {
+   "start": 921.31,
+   "end": 927.63,
+   "speaker": null,
+   "text": "the swaps which are more closely tied to the actual physical etc what sort of exposure did"
+  },
+  {
+   "start": 927.63,
+   "end": 935.91,
+   "speaker": null,
+   "text": "you have regardless going into the weekend so what we'll inevitably have is residual risk left"
+  },
+  {
+   "start": 935.91,
+   "end": 940.09,
+   "speaker": null,
+   "text": "over from taking the market flows across all the products and across all the crudes"
+  },
+  {
+   "start": 940.09,
+   "end": 945.45,
+   "speaker": null,
+   "text": "there's many many different differentials in each region so there's you know products can vary based"
+  },
+  {
+   "start": 945.45,
+   "end": 952.15,
+   "speaker": null,
+   "text": "on specification based on region uh based on product and what happens if you if we're trading"
+  },
+  {
+   "start": 952.15,
+   "end": 957.81,
+   "speaker": null,
+   "text": "all those together as a company you can never really get flat so what we're left over with is"
+  },
+  {
+   "start": 957.81,
+   "end": 964.13,
+   "speaker": null,
+   "text": "a lot of time spreads a lot of cross product differentials and what we call boxed up risk"
+  },
+  {
+   "start": 964.13,
+   "end": 972.79,
+   "speaker": null,
+   "text": "you know so essentially trying to keep our delta as close to zero as possible and so what we're"
+  },
+  {
+   "start": 972.79,
+   "end": 978.05,
+   "speaker": null,
+   "text": "exposed to is just just the difference between the prompt prices and the forward prices and as"
+  },
+  {
+   "start": 978.05,
+   "end": 983.29,
+   "speaker": null,
+   "text": "as I say, across product prices. And that tends to move less and tends to be more manageable and"
+  },
+  {
+   "start": 983.29,
+   "end": 988.05,
+   "speaker": null,
+   "text": "tends to be more flow driven. So, we might even actually hold that risk purposely to preposition"
+  },
+  {
+   "start": 988.05,
+   "end": 994.43,
+   "speaker": null,
+   "text": "for the next time zone. So, if it's in Singapore, for instance, there's Eastern flows"
+  },
+  {
+   "start": 994.43,
+   "end": 1000.45,
+   "speaker": null,
+   "text": "in the Singapore-based market and they behave very differently and have different requirements"
+  },
+  {
+   "start": 1000.45,
+   "end": 1005.21,
+   "speaker": null,
+   "text": "to the European. So, if you know that and you trade the US market, for instance, in the evening,"
+  },
+  {
+   "start": 1005.21,
+   "end": 1010.03,
+   "speaker": null,
+   "text": "you can position yourself into flows or into contracts that will assist you in market making"
+  },
+  {
+   "start": 1010.03,
+   "end": 1015.83,
+   "speaker": null,
+   "text": "the next morning. And so that would be the majority of the risk we had going in. And to"
+  },
+  {
+   "start": 1015.83,
+   "end": 1021.07,
+   "speaker": null,
+   "text": "some degree, there's some speculative positions also. If you're going to preempt where liquidity"
+  },
+  {
+   "start": 1021.07,
+   "end": 1026.05,
+   "speaker": null,
+   "text": "is going to be required, there is an element of speculation to that. So coming in, we certainly"
+  },
+  {
+   "start": 1026.05,
+   "end": 1032.03,
+   "speaker": null,
+   "text": "had that kind of risk on the books. But ultimately, it's a very low proportion relative to our"
+  },
+  {
+   "start": 1032.03,
+   "end": 1037.93,
+   "speaker": null,
+   "text": "intraday trading. And so it's managed in such a way that even in huge moves, we're not expecting"
+  },
+  {
+   "start": 1037.93,
+   "end": 1047.05,
+   "speaker": null,
+   "text": "to draw down considerably. And actually, we want to be trading and able to react to these situations"
+  },
+  {
+   "start": 1047.05,
+   "end": 1051.23,
+   "speaker": null,
+   "text": "because this is when the market needs liquidity most. And this is where there's really our"
+  },
+  {
+   "start": 1051.23,
+   "end": 1057.11,
+   "speaker": null,
+   "text": "function and service providing to the market comes into fruition. This is really where we're"
+  },
+  {
+   "start": 1057.11,
+   "end": 1063.03,
+   "speaker": null,
+   "text": "wanted and needed by the market. So as long as we can go in clean enough in our books and not too"
+  },
+  {
+   "start": 1063.03,
+   "end": 1068.25,
+   "speaker": null,
+   "text": "much damage on a drawdown basis, we're there to function. And it's just been very, very, very"
+  },
+  {
+   "start": 1068.25,
+   "end": 1076.35,
+   "speaker": null,
+   "text": "busy. Does it make it difficult for you to make a market during events like this? Because as you"
+  },
+  {
+   "start": 1076.35,
+   "end": 1083.75,
+   "speaker": null,
+   "text": "described earlier, it's like this was very clearly a sell sign. Everyone was trying to sell."
+  },
+  {
+   "start": 1084.35,
+   "end": 1086.93,
+   "speaker": null,
+   "text": "I mean, is it hard for you to make a market in that condition"
+  },
+  {
+   "start": 1086.93,
+   "end": 1089.11,
+   "speaker": null,
+   "text": "where a lot of the flow is very one-sided?"
+  },
+  {
+   "start": 1089.87,
+   "end": 1091.85,
+   "speaker": null,
+   "text": "I understand that might be a bit of a naive question,"
+  },
+  {
+   "start": 1092.01,
+   "end": 1093.75,
+   "speaker": null,
+   "text": "but I'm interested to hear your answer."
+  },
+  {
+   "start": 1094.57,
+   "end": 1094.85,
+   "speaker": null,
+   "text": "Sure."
+  },
+  {
+   "start": 1095.17,
+   "end": 1098.19,
+   "speaker": null,
+   "text": "So again, it comes back to the outright price or not."
+  },
+  {
+   "start": 1098.39,
+   "end": 1101.75,
+   "speaker": null,
+   "text": "So it was very clear from an outright price perspective"
+  },
+  {
+   "start": 1101.75,
+   "end": 1103.87,
+   "speaker": null,
+   "text": "and outright differentials."
+  },
+  {
+   "start": 1103.99,
+   "end": 1107.19,
+   "speaker": null,
+   "text": "If you've got a market that accrued differential"
+  },
+  {
+   "start": 1107.19,
+   "end": 1111.07,
+   "speaker": null,
+   "text": "or a product differential, it has its different dynamics."
+  },
+  {
+   "start": 1111.29,
+   "end": 1113.71,
+   "speaker": null,
+   "text": "It's actually more straightforward for accrued differential."
+  },
+  {
+   "start": 1113.75,
+   "end": 1117.09,
+   "speaker": null,
+   "text": "because you know that the crude market is being oversupplied."
+  },
+  {
+   "start": 1117.59,
+   "end": 1120.01,
+   "speaker": null,
+   "text": "The refiners don't want the crude because they can't make any money."
+  },
+  {
+   "start": 1120.17,
+   "end": 1121.01,
+   "speaker": null,
+   "text": "There's demand destruction."
+  },
+  {
+   "start": 1121.61,
+   "end": 1124.63,
+   "speaker": null,
+   "text": "So you'd sell the outright price if you wanted to trade the outright price,"
+  },
+  {
+   "start": 1124.67,
+   "end": 1128.57,
+   "speaker": null,
+   "text": "and you might sell the swap differential to the outright price as well."
+  },
+  {
+   "start": 1129.09,
+   "end": 1132.43,
+   "speaker": null,
+   "text": "But on the flip side, when you have a product differential,"
+  },
+  {
+   "start": 1133.05,
+   "end": 1135.67,
+   "speaker": null,
+   "text": "or to be fair, a certain type of crude differential as well,"
+  },
+  {
+   "start": 1136.21,
+   "end": 1137.75,
+   "speaker": null,
+   "text": "it's a relative value thing."
+  },
+  {
+   "start": 1137.75,
+   "end": 1141.53,
+   "speaker": null,
+   "text": "It's not going to move like for like with the outright price."
+  },
+  {
+   "start": 1141.53,
+   "end": 1154.13,
+   "speaker": null,
+   "text": "So actually, there's scenarios where, for instance, if I look at, say, the residual fuel oil market, which is the bunker fuel or now is used into the blending pool and sometimes to run into refiners directly."
+  },
+  {
+   "start": 1154.27,
+   "end": 1157.71,
+   "speaker": null,
+   "text": "So you've got this market which actually is decorrelated."
+  },
+  {
+   "start": 1157.99,
+   "end": 1161.77,
+   "speaker": null,
+   "text": "It's inversely correlated, sorry, to Brent futures."
+  },
+  {
+   "start": 1161.89,
+   "end": 1163.13,
+   "speaker": null,
+   "text": "So Brent futures go down."
+  },
+  {
+   "start": 1163.45,
+   "end": 1165.11,
+   "speaker": null,
+   "text": "The differential goes up."
+  },
+  {
+   "start": 1165.61,
+   "end": 1168.03,
+   "speaker": null,
+   "text": "And there's a number of reasons for that."
+  },
+  {
+   "start": 1168.45,
+   "end": 1171.13,
+   "speaker": null,
+   "text": "The first one just being that's just market dynamics."
+  },
+  {
+   "start": 1171.13,
+   "end": 1175.43,
+   "speaker": null,
+   "text": "If enough people buy into that style, then it does tend to be what happens."
+  },
+  {
+   "start": 1175.57,
+   "end": 1183.05,
+   "speaker": null,
+   "text": "And when that correlation breaks down, then that's a sign that something's changing, that kind of thing."
+  },
+  {
+   "start": 1183.51,
+   "end": 1188.85,
+   "speaker": null,
+   "text": "But ultimately, it comes down to, or it could come down to, an end user needs to buy, for instance."
+  },
+  {
+   "start": 1188.95,
+   "end": 1190.57,
+   "speaker": null,
+   "text": "They want to buy a product, a derivative."
+  },
+  {
+   "start": 1191.19,
+   "end": 1191.97,
+   "speaker": null,
+   "text": "Let's say an airline."
+  },
+  {
+   "start": 1192.11,
+   "end": 1192.93,
+   "speaker": null,
+   "text": "They want to buy jet."
+  },
+  {
+   "start": 1193.43,
+   "end": 1196.33,
+   "speaker": null,
+   "text": "So they're going to buy the jet fuel outright price."
+  },
+  {
+   "start": 1196.47,
+   "end": 1199.95,
+   "speaker": null,
+   "text": "And they're not so worried about the jet differential to the Brent futures."
+  },
+  {
+   "start": 1199.95,
+   "end": 1213.57,
+   "speaker": null,
+   "text": "They just want to buy the jet. So if they're in there buying and there's a lot of flow buying there, but there's a huge amount of flow selling from the Brent futures, then you will naturally see that jet fuel differential to Brent future widen and actually go up, not down."
+  },
+  {
+   "start": 1214.13,
+   "end": 1223.29,
+   "speaker": null,
+   "text": "So that's an example of how it's in the swaps and diffs and time spreads. It's not linear. It's not completely correlated to the outright price moves."
+  },
+  {
+   "start": 1223.29,
+   "end": 1233.05,
+   "speaker": null,
+   "text": "And if you take that one step further, if I again use jet fuel as an example, the difference between jet in Europe and Singapore will not be correlated to Brent Futures at all as well."
+  },
+  {
+   "start": 1233.13,
+   "end": 1241.53,
+   "speaker": null,
+   "text": "It will be more dependent on the shipping costs because it's pricing in the differential or pricing in the economics of moving jet fuel from one region to another."
+  },
+  {
+   "start": 1241.53,
+   "end": 1246.75,
+   "speaker": null,
+   "text": "and you can go again and again the difference between a jet specification in one area to"
+  },
+  {
+   "start": 1246.75,
+   "end": 1252.15,
+   "speaker": null,
+   "text": "another in northwest europe to mediterranean it just it gets more and more granular the more you"
+  },
+  {
+   "start": 1252.15,
+   "end": 1257.27,
+   "speaker": null,
+   "text": "look at the products and the different types of crudes so that's where we're sitting and again"
+  },
+  {
+   "start": 1257.27,
+   "end": 1262.55,
+   "speaker": null,
+   "text": "that's just the products themselves but actually the time structures so if we're trading in the"
+  },
+  {
+   "start": 1262.55,
+   "end": 1267.21,
+   "speaker": null,
+   "text": "forward curve we're trading you know as far as two years out it's going to be very different"
+  },
+  {
+   "start": 1267.21,
+   "end": 1269.81,
+   "speaker": null,
+   "text": "or not correlated at least to Brent Futures."
+  },
+  {
+   "start": 1269.93,
+   "end": 1271.19,
+   "speaker": null,
+   "text": "There's going to be different people"
+  },
+  {
+   "start": 1271.19,
+   "end": 1272.25,
+   "speaker": null,
+   "text": "doing different things."
+  },
+  {
+   "start": 1272.59,
+   "end": 1274.09,
+   "speaker": null,
+   "text": "There might be people buying the time spreads"
+  },
+  {
+   "start": 1274.09,
+   "end": 1275.95,
+   "speaker": null,
+   "text": "because they need to lock in this cash and carry,"
+  },
+  {
+   "start": 1276.07,
+   "end": 1278.11,
+   "speaker": null,
+   "text": "this storage play I told you about."
+  },
+  {
+   "start": 1279.05,
+   "end": 1280.73,
+   "speaker": null,
+   "text": "There might be an end user,"
+  },
+  {
+   "start": 1280.89,
+   "end": 1281.67,
+   "speaker": null,
+   "text": "there might be a utility"
+  },
+  {
+   "start": 1281.67,
+   "end": 1283.51,
+   "speaker": null,
+   "text": "who wants to buy in a very specific area"
+  },
+  {
+   "start": 1283.51,
+   "end": 1285.75,
+   "speaker": null,
+   "text": "and all the flows will move around"
+  },
+  {
+   "start": 1285.75,
+   "end": 1286.71,
+   "speaker": null,
+   "text": "depending on that."
+  },
+  {
+   "start": 1286.91,
+   "end": 1288.85,
+   "speaker": null,
+   "text": "Ultimately, everything is linked"
+  },
+  {
+   "start": 1288.85,
+   "end": 1291.29,
+   "speaker": null,
+   "text": "and therein lies the skill of a market maker."
+  },
+  {
+   "start": 1291.41,
+   "end": 1293.75,
+   "speaker": null,
+   "text": "They're trying to bring flows from different areas"
+  },
+  {
+   "start": 1293.75,
+   "end": 1295.45,
+   "speaker": null,
+   "text": "from different products"
+  },
+  {
+   "start": 1295.45,
+   "end": 1301.77,
+   "speaker": null,
+   "text": "to provide liquidity in different areas but if you avoid the outright price there's still a huge"
+  },
+  {
+   "start": 1301.77,
+   "end": 1308.15,
+   "speaker": null,
+   "text": "amount to do and as i say not correlated with the with the price of oil uh outright on an outright"
+  },
+  {
+   "start": 1308.15,
+   "end": 1312.77,
+   "speaker": null,
+   "text": "basis at all does that answer your question it does yeah i understand how you're spreading your"
+  },
+  {
+   "start": 1312.77,
+   "end": 1319.57,
+   "speaker": null,
+   "text": "risk across uh different uh contract expiries and different products etc i mean that's that's it in"
+  },
+  {
+   "start": 1319.57,
+   "end": 1326.25,
+   "speaker": null,
+   "text": "a nutshell yeah well it is but it's also the fact that it's not about just okay yes the oil price"
+  },
+  {
+   "start": 1326.25,
+   "end": 1332.01,
+   "speaker": null,
+   "text": "is going to go down and generally the prices for all oil and oil product is going to go down but"
+  },
+  {
+   "start": 1332.01,
+   "end": 1337.11,
+   "speaker": null,
+   "text": "the differentials within that and the different time regions they're not going to move on that"
+  },
+  {
+   "start": 1337.11,
+   "end": 1342.15,
+   "speaker": null,
+   "text": "basis you see what i mean yeah yeah that that's that's the crux of it and that's why i said a lot"
+  },
+  {
+   "start": 1342.15,
+   "end": 1347.29,
+   "speaker": null,
+   "text": "of there's a lot of need for people to lock in these these differentials you might you might be"
+  },
+  {
+   "start": 1347.29,
+   "end": 1353.55,
+   "speaker": null,
+   "text": "a buyer of uh jet fuel or say fuel oil in europe and you want to bring it to singapore and you're"
+  },
+  {
+   "start": 1353.55,
+   "end": 1359.29,
+   "speaker": null,
+   "text": "always doing that therefore you need to buy the difference between the two contracts uh and so"
+  },
+  {
+   "start": 1359.29,
+   "end": 1365.53,
+   "speaker": null,
+   "text": "there's loads of these different types of trades and strategies and hedging to be done so there's"
+  },
+  {
+   "start": 1365.53,
+   "end": 1369.21,
+   "speaker": null,
+   "text": "all these different types of price movements that aren't correlated to the oil price that that's"
+  },
+  {
+   "start": 1369.21,
+   "end": 1374.01,
+   "speaker": null,
+   "text": "essentially what i'm trying to say okay i might just ask you to explain the terminology for the"
+  },
+  {
+   "start": 1374.01,
+   "end": 1381.75,
+   "speaker": null,
+   "text": "word uh differentials i think there might be a few people who get caught up on that okay so a"
+  },
+  {
+   "start": 1381.75,
+   "end": 1389.05,
+   "speaker": null,
+   "text": "differential what i mean there is is again focusing on the swaps so everything needs a benchmark or"
+  },
+  {
+   "start": 1389.05,
+   "end": 1395.29,
+   "speaker": null,
+   "text": "everything is traded relative to a benchmark so you have the brent futures as an example and then"
+  },
+  {
+   "start": 1395.29,
+   "end": 1400.87,
+   "speaker": null,
+   "text": "you can then determine the brent swaps from the brent futures and the brent swaps you will trade"
+  },
+  {
+   "start": 1400.87,
+   "end": 1407.91,
+   "speaker": null,
+   "text": "differentials to that so so a uh for example let's say uh dated brent so dated brent is the north sea"
+  },
+  {
+   "start": 1407.91,
+   "end": 1414.11,
+   "speaker": null,
+   "text": "is representative of the north sea crude oil market and that will uh have a price and that"
+  },
+  {
+   "start": 1414.11,
+   "end": 1420.73,
+   "speaker": null,
+   "text": "price difference between the actual underlying north sea oil versus the brent swap is is what"
+  },
+  {
+   "start": 1420.73,
+   "end": 1426.71,
+   "speaker": null,
+   "text": "we call a differential and then you can do that with many many products so for instance you could"
+  },
+  {
+   "start": 1426.71,
+   "end": 1430.19,
+   "speaker": null,
+   "text": "say yeah as i said the jet fuel in northwest europe that will be a differential to brent swap"
+  },
+  {
+   "start": 1430.19,
+   "end": 1436.93,
+   "speaker": null,
+   "text": "as well you could have a differential to jet fuel to gas oil and what it essentially means is the"
+  },
+  {
+   "start": 1436.93,
+   "end": 1445.81,
+   "speaker": null,
+   "text": "stable interactions that the physical guys use and the derivative players use to trade to trade"
+  },
+  {
+   "start": 1445.81,
+   "end": 1450.33,
+   "speaker": null,
+   "text": "around so there'll be liquidity in these key diffs and that's where you need to focus to get your"
+  },
+  {
+   "start": 1450.33,
+   "end": 1455.93,
+   "speaker": null,
+   "text": "liquidity so for an example if you're if you're a mediterranean jet fuel buyer you'll actually"
+  },
+  {
+   "start": 1455.93,
+   "end": 1461.49,
+   "speaker": null,
+   "text": "focus on the jet Northwest Europe differential to Brent swap, because that's what liquidity is."
+  },
+  {
+   "start": 1461.63,
+   "end": 1465.73,
+   "speaker": null,
+   "text": "And then you'll then manage your Mediterranean versus Northwest Europe exposure. So it's all"
+  },
+  {
+   "start": 1465.73,
+   "end": 1470.93,
+   "speaker": null,
+   "text": "about essentially the contracts that link the contracts. That's what a differential is. It"
+  },
+  {
+   "start": 1470.93,
+   "end": 1475.83,
+   "speaker": null,
+   "text": "gets very granular, but that's the way we describe it. And the differentials reflect"
+  },
+  {
+   "start": 1475.83,
+   "end": 1483.01,
+   "speaker": null,
+   "text": "what's going on in the regions. So for instance, again, that dated Brent example, if Brent swaps"
+  },
+  {
+   "start": 1483.01,
+   "end": 1486.91,
+   "speaker": null,
+   "text": "are a function of the brent futures and a lot's going on in the brent futures a lot of speculation"
+  },
+  {
+   "start": 1486.91,
+   "end": 1493.91,
+   "speaker": null,
+   "text": "etc but then the dated brent differential to that will be more reflective of the underlying physical"
+  },
+  {
+   "start": 1493.91,
+   "end": 1500.91,
+   "speaker": null,
+   "text": "so if it's very weak it's showing you that the prices for the benchmark are too high for the"
+  },
+  {
+   "start": 1500.91,
+   "end": 1505.77,
+   "speaker": null,
+   "text": "physical physical players to actually commit to they're only willing to commit to a lower price"
+  },
+  {
+   "start": 1505.77,
+   "end": 1512.01,
+   "speaker": null,
+   "text": "so that's essentially telling you the information that it's weak uh in the in the market and"
+  },
+  {
+   "start": 1512.01,
+   "end": 1516.73,
+   "speaker": null,
+   "text": "that is how we generally look at markets even if we want to know what's happening with the"
+  },
+  {
+   "start": 1516.73,
+   "end": 1520.89,
+   "speaker": null,
+   "text": "outright market we want to know what are the differentials doing because that's the real"
+  },
+  {
+   "start": 1520.89,
+   "end": 1526.71,
+   "speaker": null,
+   "text": "signals of what the physical market is doing uh and actually it's it's very very relevant"
+  },
+  {
+   "start": 1526.71,
+   "end": 1533.21,
+   "speaker": null,
+   "text": "that kind of um analysis right now so remember last year we talked about um trading what you're"
+  },
+  {
+   "start": 1533.21,
+   "end": 1537.67,
+   "speaker": null,
+   "text": "trading remember that and what that essentially meant what i was trying to say there was be"
+  },
+  {
+   "start": 1537.67,
+   "end": 1544.95,
+   "speaker": null,
+   "text": "careful about your expression or your view and how you're expressing it. So right now is very"
+  },
+  {
+   "start": 1544.95,
+   "end": 1552.43,
+   "speaker": null,
+   "text": "interesting because Brent futures, as an example, have been very weak since the move down on that"
+  },
+  {
+   "start": 1552.43,
+   "end": 1557.45,
+   "speaker": null,
+   "text": "weekend a few weeks ago that we talked about. But actually, since then, it's been very difficult to"
+  },
+  {
+   "start": 1557.45,
+   "end": 1563.25,
+   "speaker": null,
+   "text": "break below $25 per barrel. And that doesn't really make much sense in a supply and demand"
+  },
+  {
+   "start": 1563.25,
+   "end": 1568.89,
+   "speaker": null,
+   "text": "basis. But this is the key thing. The futures aren't a reflection of supply and demand. They're"
+  },
+  {
+   "start": 1568.89,
+   "end": 1574.81,
+   "speaker": null,
+   "text": "just one price. The physical oil prices, i.e. the differentials, the physical oil prices that are"
+  },
+  {
+   "start": 1574.81,
+   "end": 1579.85,
+   "speaker": null,
+   "text": "traded at differentials and benchmark are all very, very, very weak. And they're reflecting"
+  },
+  {
+   "start": 1579.85,
+   "end": 1583.75,
+   "speaker": null,
+   "text": "the true price of physical oil and they can continue to move down. But the Brent futures"
+  },
+  {
+   "start": 1583.75,
+   "end": 1589.13,
+   "speaker": null,
+   "text": "market can stay where it is because it's only one derivative. And I think this is generally not"
+  },
+  {
+   "start": 1589.13,
+   "end": 1595.33,
+   "speaker": null,
+   "text": "really understood too well, which is that if in order for Brent Futures to reflect supply and"
+  },
+  {
+   "start": 1595.33,
+   "end": 1600.45,
+   "speaker": null,
+   "text": "demand, it would need to perfectly mimic the physical market. So what that means in an overarching"
+  },
+  {
+   "start": 1600.45,
+   "end": 1607.77,
+   "speaker": null,
+   "text": "sense is the only way for Brent Futures to reflect supply and demand dynamics of global crude"
+  },
+  {
+   "start": 1607.77,
+   "end": 1614.07,
+   "speaker": null,
+   "text": "production would be if every single producer of crude oil sold the Brent Future as a way to hedge"
+  },
+  {
+   "start": 1614.07,
+   "end": 1620.23,
+   "speaker": null,
+   "text": "their production. And conversely, only if all the consumers hedge 100% of their consumption"
+  },
+  {
+   "start": 1620.23,
+   "end": 1625.67,
+   "speaker": null,
+   "text": "with Brent Futures. And then any difference between the two would then indicate a supply"
+  },
+  {
+   "start": 1625.67,
+   "end": 1630.83,
+   "speaker": null,
+   "text": "and demand difference. But of course, we know that doesn't happen. One, the global producers"
+  },
+  {
+   "start": 1630.83,
+   "end": 1635.23,
+   "speaker": null,
+   "text": "of crude and consumers of crude, they don't 100% hedge. I mean, that's for sure. There's"
+  },
+  {
+   "start": 1635.23,
+   "end": 1639.25,
+   "speaker": null,
+   "text": "a lot of governments that's just too big. They don't even bother hedging. So that's the first"
+  },
+  {
+   "start": 1639.25,
+   "end": 1646.67,
+   "speaker": null,
+   "text": "thing second thing is that those who are hedging they're not going to use brent futures exclusively"
+  },
+  {
+   "start": 1646.67,
+   "end": 1650.97,
+   "speaker": null,
+   "text": "in fact very rarely are they going to use just the out the brent futures because it's not reflective"
+  },
+  {
+   "start": 1650.97,
+   "end": 1657.07,
+   "speaker": null,
+   "text": "of their actual physical they'll buy a swap or sell a swap um in their particular region so they"
+  },
+  {
+   "start": 1657.07,
+   "end": 1662.85,
+   "speaker": null,
+   "text": "might do data brent if they're north sea or european crude they might do dubai uh swaps if"
+  },
+  {
+   "start": 1662.85,
+   "end": 1667.13,
+   "speaker": null,
+   "text": "they're middle eastern because it's much more reflective so there's no way that you could"
+  },
+  {
+   "start": 1667.13,
+   "end": 1671.11,
+   "speaker": null,
+   "text": "justify that Brent futures are reflective of supply demand basis, just purely on a hedging"
+  },
+  {
+   "start": 1671.11,
+   "end": 1675.11,
+   "speaker": null,
+   "text": "point of view, because they don't balance out. But on top of that, the volumes that trade in"
+  },
+  {
+   "start": 1675.11,
+   "end": 1680.89,
+   "speaker": null,
+   "text": "the Brent futures market are many, many times the underlying global crude production. So"
+  },
+  {
+   "start": 1680.89,
+   "end": 1686.85,
+   "speaker": null,
+   "text": "actually, what makes up the majority of the market is speculation and buying and selling"
+  },
+  {
+   "start": 1686.85,
+   "end": 1693.35,
+   "speaker": null,
+   "text": "derivative power from trade houses, majors, hedge funds, macro players, foreign exchange traders."
+  },
+  {
+   "start": 1693.35,
+   "end": 1696.49,
+   "speaker": null,
+   "text": "So that's what moves the Brent Futures market in particular."
+  },
+  {
+   "start": 1697.01,
+   "end": 1704.49,
+   "speaker": null,
+   "text": "So it's quite confusing for people when they say, well, why is Brent Futures still doing this when markets are so weak and all the physical prices are so weak?"
+  },
+  {
+   "start": 1704.79,
+   "end": 1709.69,
+   "speaker": null,
+   "text": "And yes, the first clue that the market is weak is that all these differentials that we're talking about are very low."
+  },
+  {
+   "start": 1710.03,
+   "end": 1716.27,
+   "speaker": null,
+   "text": "But it's not a great reflection to say or it's not a great way to express your bearish view by selling Brent Futures at the moment."
+  },
+  {
+   "start": 1716.27,
+   "end": 1728.47,
+   "speaker": null,
+   "text": "Why? Because everyone who is participating since that weekend, it's been such a clear thing that it's a sell, that you've got a situation where the market is heavily saturated short."
+  },
+  {
+   "start": 1728.85,
+   "end": 1733.49,
+   "speaker": null,
+   "text": "And if the market is heavily saturated short, then there's no one really left to sell in decent volume."
+  },
+  {
+   "start": 1734.15,
+   "end": 1736.81,
+   "speaker": null,
+   "text": "And so all you're left with are opportunistic buyers."
+  },
+  {
+   "start": 1736.95,
+   "end": 1742.75,
+   "speaker": null,
+   "text": "So end users who want to buy to capture the low prices like airlines and shippers, etc."
+  },
+  {
+   "start": 1742.75,
+   "end": 1747.47,
+   "speaker": null,
+   "text": "or you might have guys who want to short cover their short positions and the way to know and"
+  },
+  {
+   "start": 1747.47,
+   "end": 1751.77,
+   "speaker": null,
+   "text": "get signals that this is going on is to see the reaction to headlines and physical information"
+  },
+  {
+   "start": 1751.77,
+   "end": 1757.75,
+   "speaker": null,
+   "text": "so for an example just uh yesterday we had the department of energy and the u.s release their"
+  },
+  {
+   "start": 1757.75,
+   "end": 1762.87,
+   "speaker": null,
+   "text": "statistics for their crude stocks and it was expected at four million barrels and you could"
+  },
+  {
+   "start": 1762.87,
+   "end": 1766.09,
+   "speaker": null,
+   "text": "argue that these things are never really that accurate but ultimately i would you would say"
+  },
+  {
+   "start": 1766.09,
+   "end": 1770.81,
+   "speaker": null,
+   "text": "that the the realms of possibility should be one or two million barrels around that number"
+  },
+  {
+   "start": 1770.81,
+   "end": 1775.19,
+   "speaker": null,
+   "text": "It actually came in at 13 or more than 13 million barrels stock built."
+  },
+  {
+   "start": 1775.81,
+   "end": 1778.35,
+   "speaker": null,
+   "text": "And that is incredibly bearish or more bearish information."
+  },
+  {
+   "start": 1778.65,
+   "end": 1783.69,
+   "speaker": null,
+   "text": "And the market went down 25 cents and then recovered by the end of the day and actually went up on the end of the day."
+  },
+  {
+   "start": 1784.11,
+   "end": 1787.71,
+   "speaker": null,
+   "text": "And that's not really surprising if you know that the market is very short already."
+  },
+  {
+   "start": 1788.87,
+   "end": 1791.53,
+   "speaker": null,
+   "text": "B, this physical information is probably already priced in."
+  },
+  {
+   "start": 1792.29,
+   "end": 1798.37,
+   "speaker": null,
+   "text": "And so it makes it very difficult, very frustrating for those trying to reflect a bearish view of oil with different futures price."
+  },
+  {
+   "start": 1798.37,
+   "end": 1809.53,
+   "speaker": null,
+   "text": "However, if you trade with a differential like we're talking about or a time spread, there's actually a very high chance that this is going to trade with supply and demand fundamentals."
+  },
+  {
+   "start": 1809.93,
+   "end": 1823.79,
+   "speaker": null,
+   "text": "And the reason being is because the swaps that ultimately price out and are valued to physical oil, a real proportion of physical oil, depending on what the swap contract specifications are, you can't fight the supply and demand."
+  },
+  {
+   "start": 1823.79,
+   "end": 1826.83,
+   "speaker": null,
+   "text": "It will price where the physical prices are trading."
+  },
+  {
+   "start": 1827.43,
+   "end": 1833.51,
+   "speaker": null,
+   "text": "And so no matter how much you buy, if you wanted to push up the market, it doesn't matter because it's going to settle to where the physical is."
+  },
+  {
+   "start": 1834.17,
+   "end": 1838.43,
+   "speaker": null,
+   "text": "And that makes it a lot less able to be to be pushed around by speculation."
+  },
+  {
+   "start": 1839.25,
+   "end": 1847.29,
+   "speaker": null,
+   "text": "And, you know, you hear guys on CNBC and generally people talk about the macro market saying the oil market is manipulated and this and that."
+  },
+  {
+   "start": 1847.33,
+   "end": 1851.81,
+   "speaker": null,
+   "text": "But what they mean is the oil market doesn't move like for like for what's going on in oil."
+  },
+  {
+   "start": 1851.81,
+   "end": 1867.53,
+   "speaker": null,
+   "text": "But as financial traders, and this is the same for any market, you need to understand market psychology as much, if not more than the underlying supply and demand, because you've got to know the participants who are trading and the traders that are able to influence the price by their buying and selling volume."
+  },
+  {
+   "start": 1867.67,
+   "end": 1871.29,
+   "speaker": null,
+   "text": "What are they doing? And it's completely clear that everyone's short."
+  },
+  {
+   "start": 1871.29,
+   "end": 1878.63,
+   "speaker": null,
+   "text": "So I think it's quite worrying for I think traders should be careful speculating on the outright price right now."
+  },
+  {
+   "start": 1878.63,
+   "end": 1885.87,
+   "speaker": null,
+   "text": "They should be doing it with an expression that really does marry what they're trying to express versus what they're expressing."
+  },
+  {
+   "start": 1886.03,
+   "end": 1890.57,
+   "speaker": null,
+   "text": "So this trade what you're trading thing I talked about last time, it's still very, very, very important."
+  },
+  {
+   "start": 1891.57,
+   "end": 1895.05,
+   "speaker": null,
+   "text": "And another example is the U.S. crude. You can trade on a retail basis."
+  },
+  {
+   "start": 1895.29,
+   "end": 1898.37,
+   "speaker": null,
+   "text": "A lot of people can get access to the WTI, the U.S. crude futures."
+  },
+  {
+   "start": 1899.13,
+   "end": 1905.91,
+   "speaker": null,
+   "text": "But that's even more dynamics at play because you have U.S. flows."
+  },
+  {
+   "start": 1905.91,
+   "end": 1910.03,
+   "speaker": null,
+   "text": "Yes, but actually it's reflecting the oil of Cushing."
+  },
+  {
+   "start": 1910.47,
+   "end": 1919.65,
+   "speaker": null,
+   "text": "So actually Oklahoma, which is 500 miles away from the waterborne or able to export that oil to the open market through ships."
+  },
+  {
+   "start": 1919.87,
+   "end": 1926.19,
+   "speaker": null,
+   "text": "So you've got all these pipeline dynamics to be aware of and those hedging their pipeline dynamics arbitrages."
+  },
+  {
+   "start": 1926.39,
+   "end": 1931.09,
+   "speaker": null,
+   "text": "And there's just so much going on that you need to be aware of all the factors and know what you're expressing."
+  },
+  {
+   "start": 1931.09,
+   "end": 1945.21,
+   "speaker": null,
+   "text": "If you sell WTI futures, you need to be aware or buy WTI futures, you need to be aware of not just who's participating and why, but where it's the underlying basis and the dynamics, the physical dynamics at play, et cetera, et cetera."
+  },
+  {
+   "start": 1945.33,
+   "end": 1947.25,
+   "speaker": null,
+   "text": "So it's just to reiterate that point, really."
+  },
+  {
+   "start": 1947.29,
+   "end": 1951.83,
+   "speaker": null,
+   "text": "But it all comes together with this, what you originally asked, which is what differential actually is."
+  },
+  {
+   "start": 1952.33,
+   "end": 1958.31,
+   "speaker": null,
+   "text": "And it's essentially the reality of the physical oil market, the prices that need to benchmark against something."
+  },
+  {
+   "start": 1958.31,
+   "end": 1975.31,
+   "speaker": null,
+   "text": "Because it's not useful to say if you're in West Africa or somewhere not close to oil hubs like Data Brent or like Cushing and WTI, it's very difficult for you to say, let's agree on an outright oil price."
+  },
+  {
+   "start": 1975.81,
+   "end": 1977.23,
+   "speaker": null,
+   "text": "Because where are you going to come up with that number?"
+  },
+  {
+   "start": 1977.23,
+   "end": 1983.55,
+   "speaker": null,
+   "text": "But it's much more straightforward to reference a benchmark price like WTI Futures, like Bread Futures."
+  },
+  {
+   "start": 1984.05,
+   "end": 1993.71,
+   "speaker": null,
+   "text": "And then you will then determine value of your oil depending on the difference in the regions and how you value that difference in the regions and how you difference the value of the specifications."
+  },
+  {
+   "start": 1993.71,
+   "end": 1997.29,
+   "speaker": null,
+   "text": "So the West African example, there's a West African crude producer."
+  },
+  {
+   "start": 1997.93,
+   "end": 2002.69,
+   "speaker": null,
+   "text": "They will look at what the data bread market is doing, what the bread futures market is doing."
+  },
+  {
+   "start": 2002.69,
+   "end": 2009.83,
+   "speaker": null,
+   "text": "And they say, well, we think our oil is slightly different to that market, and we're going to value that at plus $1 because we think it's a better quality."
+  },
+  {
+   "start": 2010.33,
+   "end": 2017.17,
+   "speaker": null,
+   "text": "We also know that it takes a fair amount of time to bring the oil over, freight costs, et cetera."
+  },
+  {
+   "start": 2017.25,
+   "end": 2019.07,
+   "speaker": null,
+   "text": "So we're going to incorporate that into the price as well."
+  },
+  {
+   "start": 2019.37,
+   "end": 2023.75,
+   "speaker": null,
+   "text": "And it's much easier to negotiate the price based as a benchmark than it is an outright basis."
+  },
+  {
+   "start": 2023.85,
+   "end": 2026.23,
+   "speaker": null,
+   "text": "So that's why they're so popular and used so much."
+  },
+  {
+   "start": 2026.23,
+   "end": 2033.61,
+   "speaker": null,
+   "text": "But consequently, because they're the ones, these differentials are actually the reflective of the prices that have been negotiated in the physical market."
+  },
+  {
+   "start": 2033.83,
+   "end": 2037.47,
+   "speaker": null,
+   "text": "It's therefore much more reflective of what's really going on in the underlying physical."
+  },
+  {
+   "start": 2037.83,
+   "end": 2046.63,
+   "speaker": null,
+   "text": "And I actually talked about it this morning, did a post on LinkedIn about how, yes, a lot of people are talking about how the US oil prices are very low."
+  },
+  {
+   "start": 2046.71,
+   "end": 2049.71,
+   "speaker": null,
+   "text": "The actual physical oil prices for shale, et cetera, are very low."
+  },
+  {
+   "start": 2050.27,
+   "end": 2052.37,
+   "speaker": null,
+   "text": "And therefore, there's going to be production cuts."
+  },
+  {
+   "start": 2052.37,
+   "end": 2059.07,
+   "speaker": null,
+   "text": "um okay that's but that's a very that's you know quite my off pick view that's that's just that's"
+  },
+  {
+   "start": 2059.07,
+   "end": 2064.43,
+   "speaker": null,
+   "text": "anyone can kind of see that but then what's next well if you've hedged and you've hedged correctly"
+  },
+  {
+   "start": 2064.43,
+   "end": 2068.81,
+   "speaker": null,
+   "text": "i.e with the actual swap that's reflective of your physical then that's the whole point of hedging"
+  },
+  {
+   "start": 2068.81,
+   "end": 2075.03,
+   "speaker": null,
+   "text": "you can keep operating because uh you've locked in the cash flows right you've sold what your"
+  },
+  {
+   "start": 2075.03,
+   "end": 2081.03,
+   "speaker": null,
+   "text": "your forward production and yes you're producing and and uh making a lot less money than you were"
+  },
+  {
+   "start": 2081.03,
+   "end": 2085.21,
+   "speaker": null,
+   "text": "your physical but that's been offset by your derivative hedge so that keeps them in the game"
+  },
+  {
+   "start": 2085.21,
+   "end": 2089.89,
+   "speaker": null,
+   "text": "for longer and there's those kind of dynamics at play so you need to say okay how do I actually"
+  },
+  {
+   "start": 2089.89,
+   "end": 2095.77,
+   "speaker": null,
+   "text": "get evidence for that these producers in the US are slowing down and again the swaps market will"
+  },
+  {
+   "start": 2095.77,
+   "end": 2100.29,
+   "speaker": null,
+   "text": "tell you that so the LinkedIn post this morning was essentially saying or at the last two days"
+  },
+  {
+   "start": 2100.29,
+   "end": 2106.15,
+   "speaker": null,
+   "text": "we've seen the US grade we call it US grade domestic crude market so it's the differentials"
+  },
+  {
+   "start": 2106.15,
+   "end": 2111.39,
+   "speaker": null,
+   "text": "in the US market to WTI futures and those differentials and they you know they're the"
+  },
+  {
+   "start": 2111.39,
+   "end": 2118.75,
+   "speaker": null,
+   "text": "Gulf Coast different specifications of the Gulf Coast in Houston in Cushing in the Midlands and"
+  },
+  {
+   "start": 2118.75,
+   "end": 2122.69,
+   "speaker": null,
+   "text": "so you look at all these differentials and they're all correlated at the moment they're all"
+  },
+  {
+   "start": 2122.69,
+   "end": 2128.89,
+   "speaker": null,
+   "text": "strengthening and that is a great signal that you don't need to know who's doing what you just know"
+  },
+  {
+   "start": 2128.89,
+   "end": 2135.09,
+   "speaker": null,
+   "text": "there's a lot of flow pointing upwards which suggests and the evidence suggests that there is"
+  },
+  {
+   "start": 2135.09,
+   "end": 2139.27,
+   "speaker": null,
+   "text": "there is genuinely production cuts. And because it's trade in the future, because these differentials,"
+  },
+  {
+   "start": 2139.27,
+   "end": 2144.91,
+   "speaker": null,
+   "text": "a lot of them are traders forward looking, it's actually reflective of decisions being made."
+  },
+  {
+   "start": 2145.33,
+   "end": 2150.79,
+   "speaker": null,
+   "text": "So traders are clearly anticipating that the US oil production is going to go down and therefore"
+  },
+  {
+   "start": 2150.79,
+   "end": 2155.49,
+   "speaker": null,
+   "text": "the prices should recover. So they're reflecting that in say one or two or three months forward"
+  },
+  {
+   "start": 2155.49,
+   "end": 2161.41,
+   "speaker": null,
+   "text": "in the swaps market because they're preempting it. So you don't need to know which specific"
+  },
+  {
+   "start": 2161.41,
+   "end": 2166.07,
+   "speaker": null,
+   "text": "traders doing that to know that if everyone's doing it, there's clearly something going on"
+  },
+  {
+   "start": 2166.07,
+   "end": 2169.35,
+   "speaker": null,
+   "text": "that I don't know, which makes sense because I'm not a physical player. I don't have share"
+  },
+  {
+   "start": 2169.35,
+   "end": 2174.47,
+   "speaker": null,
+   "text": "level production. But I'm seeing this market react that way. That is the evidence you need"
+  },
+  {
+   "start": 2174.47,
+   "end": 2178.95,
+   "speaker": null,
+   "text": "to know that, yes, production really is slowing right now in the US. And there's a case to be"
+  },
+  {
+   "start": 2178.95,
+   "end": 2184.81,
+   "speaker": null,
+   "text": "said that perhaps something's going on even deeper, that there could be agreements being"
+  },
+  {
+   "start": 2184.81,
+   "end": 2189.35,
+   "speaker": null,
+   "text": "taking place. You just don't know. But what you can do is marry what's actually happening in the"
+  },
+  {
+   "start": 2189.35,
+   "end": 2194.31,
+   "speaker": null,
+   "text": "physical market through the information swaps and then start to express it how you want does that"
+  },
+  {
+   "start": 2194.31,
+   "end": 2199.27,
+   "speaker": null,
+   "text": "make sense and that's why differentials are so important we're back baby we're going to london"
+  },
+  {
+   "start": 2199.27,
+   "end": 2206.03,
+   "speaker": null,
+   "text": "the hulu original series only murders in london is crossing the pond welcome to london try not to"
+  },
+  {
+   "start": 2206.03,
+   "end": 2211.61,
+   "speaker": null,
+   "text": "get murdered where do we even start over here the killer has home court advantage it's the case of"
+  },
+  {
+   "start": 2211.61,
+   "end": 2219.27,
+   "speaker": null,
+   "text": "the century a royal murder the killer is ready to make a move it's spooky the hulu original"
+  },
+  {
+   "start": 2219.27,
+   "end": 2224.97,
+   "speaker": null,
+   "text": "series only murders in london now streaming on hulu and hulu on disney plus for bundle subscribers"
+  },
+  {
+   "start": 2224.97,
+   "end": 2236.03,
+   "speaker": null,
+   "text": "terms apply the holidays come in fast so does lowe's introducing lowe's rush delivery shop"
+  },
+  {
+   "start": 2236.03,
+   "end": 2242.35,
+   "speaker": null,
+   "text": "holiday decor gifts and more online or in the app and we'll get it to your door in two hours or less"
+  },
+  {
+   "start": 2242.35,
+   "end": 2250.07,
+   "speaker": null,
+   "text": "only five dollars for members lowe's we help you save select areas only subject to size and weight"
+  },
+  {
+   "start": 2250.07,
+   "end": 2255.21,
+   "speaker": null,
+   "text": "restrictions availability and more terms at lowes.com slash shipping terms order by 4 p.m"
+  },
+  {
+   "start": 2255.21,
+   "end": 2263.05,
+   "speaker": null,
+   "text": "fees vary there you've been speaking about the actual oil producers themselves i'd be interested"
+  },
+  {
+   "start": 2263.05,
+   "end": 2271.39,
+   "speaker": null,
+   "text": "to know or hear you talk about what impacts the drop in the price of oil how that's impacted"
+  },
+  {
+   "start": 2271.39,
+   "end": 2278.87,
+   "speaker": null,
+   "text": "other industries for example maybe airliners and other companies which are major purchases of oil"
+  },
+  {
+   "start": 2278.87,
+   "end": 2285.27,
+   "speaker": null,
+   "text": "so with companies it's actually typically what we call them corporates you know they're not"
+  },
+  {
+   "start": 2285.27,
+   "end": 2291.35,
+   "speaker": null,
+   "text": "oil traders they just have uh requirements to purchase oil and oil products to run their"
+  },
+  {
+   "start": 2291.35,
+   "end": 2295.65,
+   "speaker": null,
+   "text": "business as you say for instance an airline and typically when you get the price of oil lower"
+  },
+  {
+   "start": 2295.65,
+   "end": 2301.77,
+   "speaker": null,
+   "text": "it's it's great for them it's it's a windfall you know that they're able to uh either just buy"
+  },
+  {
+   "start": 2301.77,
+   "end": 2307.43,
+   "speaker": null,
+   "text": "cheaper jet fuel uh right now in the prompt or they're able to then look at the swaps market"
+  },
+  {
+   "start": 2307.43,
+   "end": 2313.39,
+   "speaker": null,
+   "text": "the forward market and say right here's the levels that we're going to be able to buy jet fuel in the"
+  },
+  {
+   "start": 2313.39,
+   "end": 2319.65,
+   "speaker": null,
+   "text": "future if we hedge right now let's do it and that allows us to plan you know in the in one two three"
+  },
+  {
+   "start": 2319.65,
+   "end": 2322.87,
+   "speaker": null,
+   "text": "years forward and it's great so they're going to know their economics and they're ultimately going"
+  },
+  {
+   "start": 2322.87,
+   "end": 2327.97,
+   "speaker": null,
+   "text": "to make a lot more money if they've got lower lower costs the problem is this time is that"
+  },
+  {
+   "start": 2327.97,
+   "end": 2332.87,
+   "speaker": null,
+   "text": "it's also coupled with a demand destruction from the coronavirus and planes being grounded and"
+  },
+  {
+   "start": 2332.87,
+   "end": 2339.27,
+   "speaker": null,
+   "text": "airlines going bust and it's a shame because the way it typically works is you have a hedge"
+  },
+  {
+   "start": 2339.27,
+   "end": 2344.61,
+   "speaker": null,
+   "text": "um so if you haven't hedged then the airlines will be able to buy cheaper jet fuel but also"
+  },
+  {
+   "start": 2344.61,
+   "end": 2349.27,
+   "speaker": null,
+   "text": "if they have hedged uh in the past then they'll actually be losing money on that hedge which"
+  },
+  {
+   "start": 2349.27,
+   "end": 2356.25,
+   "speaker": null,
+   "text": "should be offset or should be mimicked with the uh physical jet fuel they're buying which is then"
+  },
+  {
+   "start": 2356.25,
+   "end": 2360.29,
+   "speaker": null,
+   "text": "cheaper so they're losing money on the hedge but buying cheaper physical oil so net on net they're"
+  },
+  {
+   "start": 2360.29,
+   "end": 2364.35,
+   "speaker": null,
+   "text": "they're just kind of flat depending on how much they've had. That's typically what happens. But"
+  },
+  {
+   "start": 2364.35,
+   "end": 2369.63,
+   "speaker": null,
+   "text": "this time, they aren't getting the ticket sales. There's not been an increase in ticket sales and"
+  },
+  {
+   "start": 2369.63,
+   "end": 2374.45,
+   "speaker": null,
+   "text": "there's just been a complete demand destruction. So not only are they losing money on their hedge"
+  },
+  {
+   "start": 2374.45,
+   "end": 2381.45,
+   "speaker": null,
+   "text": "and have a negative mark to market on that, they also don't have any ticket sales to then justify"
+  },
+  {
+   "start": 2381.45,
+   "end": 2386.19,
+   "speaker": null,
+   "text": "buying physical jet fuel at a lower price. So they're just losing money on lack of ticket sales"
+  },
+  {
+   "start": 2386.19,
+   "end": 2389.47,
+   "speaker": null,
+   "text": "and they're losing money on the negative mark to market on the hedges."
+  },
+  {
+   "start": 2389.47,
+   "end": 2393.55,
+   "speaker": null,
+   "text": "And the reason why that's so important is because, you know,"
+  },
+  {
+   "start": 2393.57,
+   "end": 2397.53,
+   "speaker": null,
+   "text": "they might be able to withstand the negative cash flow,"
+  },
+  {
+   "start": 2397.63,
+   "end": 2400.97,
+   "speaker": null,
+   "text": "but it's the fact that they need to actually fund that cash."
+  },
+  {
+   "start": 2401.09,
+   "end": 2404.65,
+   "speaker": null,
+   "text": "In these extreme scenarios, banks aren't willing to leave the credit lines open"
+  },
+  {
+   "start": 2404.65,
+   "end": 2405.93,
+   "speaker": null,
+   "text": "without some kind of funds."
+  },
+  {
+   "start": 2406.31,
+   "end": 2408.85,
+   "speaker": null,
+   "text": "So they now are needing to transfer real cash over,"
+  },
+  {
+   "start": 2408.97,
+   "end": 2412.59,
+   "speaker": null,
+   "text": "which is very much needed right now to stay solvent."
+  },
+  {
+   "start": 2412.59,
+   "end": 2417.45,
+   "speaker": null,
+   "text": "they're needing to as per agreement transfer this cash over to the banks for the credit lines"
+  },
+  {
+   "start": 2417.45,
+   "end": 2425.01,
+   "speaker": null,
+   "text": "or the exchanges depending on how they've traded and they're losing twice and bleeding their cash"
+  },
+  {
+   "start": 2425.01,
+   "end": 2429.31,
+   "speaker": null,
+   "text": "they're not able to profit from the low prices and they're losing money on their on their hedges"
+  },
+  {
+   "start": 2429.31,
+   "end": 2436.19,
+   "speaker": null,
+   "text": "so it's a very very difficult time for airlines at the moment that said if they can consolidate"
+  },
+  {
+   "start": 2436.19,
+   "end": 2444.69,
+   "speaker": null,
+   "text": "They unwind their hedges, bleed the cash, so stop the bleed in the cash flow and kind of minimize operations and consolidate."
+  },
+  {
+   "start": 2445.11,
+   "end": 2450.39,
+   "speaker": null,
+   "text": "They can actually look forward. And if you think you're going to be flying in the future, which you would expect,"
+  },
+  {
+   "start": 2450.83,
+   "end": 2454.83,
+   "speaker": null,
+   "text": "you know, as we talked about just before, maybe six months is what means quoted for things back to normal."
+  },
+  {
+   "start": 2454.83,
+   "end": 2461.75,
+   "speaker": null,
+   "text": "Whatever it ends up being, you've got to have some kind of opinion on what you're going to be able to do in the next year, two, three years."
+  },
+  {
+   "start": 2461.75,
+   "end": 2474.23,
+   "speaker": null,
+   "text": "And with oil prices this low, it's still a good idea, a very good idea for oil end users like jet like airlines who need to buy jet fuel to forward hedge right now and lock in these prices at this low level."
+  },
+  {
+   "start": 2474.23,
+   "end": 2480.13,
+   "speaker": null,
+   "text": "Because if they do that, as and when we come out of this situation, you might get a big recovery in oil."
+  },
+  {
+   "start": 2480.27,
+   "end": 2482.39,
+   "speaker": null,
+   "text": "There might be an agreement made with OPEC at that time."
+  },
+  {
+   "start": 2483.23,
+   "end": 2493.55,
+   "speaker": null,
+   "text": "And you would have been able to lock in these historically very low prices, which, you know, are very appealing on a historical basis relative to your costs."
+  },
+  {
+   "start": 2494.21,
+   "end": 2500.29,
+   "speaker": null,
+   "text": "The price of oil fluctuates hugely, and it can be the difference between doing well in an airline or doing badly."
+  },
+  {
+   "start": 2500.29,
+   "end": 2509.77,
+   "speaker": null,
+   "text": "So I would still, we have a consultancy arm now in Onyx, and we're definitely pushing for airlines to consider this and at least try and hedge something in the forward production."
+  },
+  {
+   "start": 2509.95,
+   "end": 2516.75,
+   "speaker": null,
+   "text": "Albeit, yes, not right now, because we don't, there's so much uncertainty, but you would expect in the next year or two to be able to get going again."
+  },
+  {
+   "start": 2516.81,
+   "end": 2519.05,
+   "speaker": null,
+   "text": "And the prices are still low for the next year or two."
+  },
+  {
+   "start": 2519.63,
+   "end": 2520.79,
+   "speaker": null,
+   "text": "And that's what's going on."
+  },
+  {
+   "start": 2520.79,
+   "end": 2525.79,
+   "speaker": null,
+   "text": "And that's the same for shipping companies, you know, road freight, anyone buying any oil product."
+  },
+  {
+   "start": 2526.51,
+   "end": 2527.81,
+   "speaker": null,
+   "text": "It's exactly the same."
+  },
+  {
+   "start": 2527.81,
+   "end": 2543.29,
+   "speaker": null,
+   "text": "But again, on the flip side, the producers, so those wanting to trade equities in US oil companies, it's actually really important in these times to look at their hedging."
+  },
+  {
+   "start": 2543.29,
+   "end": 2560.17,
+   "speaker": null,
+   "text": "And I think the public companies, they'll make that public. So you can know the percentage of their production that they forward hedge. And a lot of these shale oil producers, they actually only get lent money from banks if they have committed to a hedging program to lock in their forward oil prices."
+  },
+  {
+   "start": 2560.17,
+   "end": 2570.13,
+   "speaker": null,
+   "text": "So if you look at that and you can see that they're quite well hedged and they've got some decent cash flow, then they're well positioned to at least sustain for a short period while this goes on."
+  },
+  {
+   "start": 2570.45,
+   "end": 2577.39,
+   "speaker": null,
+   "text": "And if and when as and when price recovers do, sorry, price oil prices do recover, they'll be in a strong position to maintain solvency."
+  },
+  {
+   "start": 2577.53,
+   "end": 2585.67,
+   "speaker": null,
+   "text": "So the ones you want to look at, the ones that didn't hedge, if you're if you're looking at companies that are going to continue to go lower, you'd want to look at the companies that didn't hedge, have no protection on these low prices."
+  },
+  {
+   "start": 2586.47,
+   "end": 2588.31,
+   "speaker": null,
+   "text": "And of course, a lot of debt, et cetera."
+  },
+  {
+   "start": 2588.31,
+   "end": 2594.55,
+   "speaker": null,
+   "text": "The other thing I'd say on the company basis is the refiners, those actually refining the oil."
+  },
+  {
+   "start": 2595.35,
+   "end": 2607.95,
+   "speaker": null,
+   "text": "Again, typically, refiners will do quite well in low oil price environments because it generally and historically has been – sorry, in the last five or so years, the sell-offs have been led by an oversupply of crude."
+  },
+  {
+   "start": 2608.51,
+   "end": 2614.99,
+   "speaker": null,
+   "text": "And if it's an oversupply of crude rather than a demand destruction, then that means you can buy crude cheap prices."
+  },
+  {
+   "start": 2614.99,
+   "end": 2628.85,
+   "speaker": null,
+   "text": "And if you're strategic about it and you have access to the world's different oils, then you can increase your refinery margin, the amount you're selling your refined products for versus the amount that you're buying the crude for."
+  },
+  {
+   "start": 2629.21,
+   "end": 2636.85,
+   "speaker": null,
+   "text": "And generally, that's quite good for refiners. But as I say, this time, it's actually been led by both a supply increase and a demand decrease."
+  },
+  {
+   "start": 2636.85,
+   "end": 2657.83,
+   "speaker": null,
+   "text": "So if you're going to look forward, you need to be tracking these refinery margins. So if we do get a return of demand, we still have crude oversupply at the moment. So in order to figure out how the oil market is going to move forward, what I expect to see is you will know when the demand is returning in the oil market by the refinery margin."
+  },
+  {
+   "start": 2657.83,
+   "end": 2663.89,
+   "speaker": null,
+   "text": "So you'll see that refiners are starting to generate profits. And then when that's the case, then there'll be more demand for certain crews."
+  },
+  {
+   "start": 2664.07,
+   "end": 2675.53,
+   "speaker": null,
+   "text": "And then you can start to piece things together that way. And certainly if you're looking at a company who is just a refiner on equity basis, then once the demand returns, they're actually going to do very, very well."
+  },
+  {
+   "start": 2675.53,
+   "end": 2682.03,
+   "speaker": null,
+   "text": "in 2014 when we had the big sell-off last time and 2015 they had an absolutely amazing year"
+  },
+  {
+   "start": 2682.03,
+   "end": 2687.99,
+   "speaker": null,
+   "text": "refiners the the refinery margin despite the old market on a crude supply basis being very low"
+  },
+  {
+   "start": 2687.99,
+   "end": 2693.09,
+   "speaker": null,
+   "text": "they did very well in terms of capturing the value in between so that's something to look out for"
+  },
+  {
+   "start": 2693.09,
+   "end": 2699.07,
+   "speaker": null,
+   "text": "and i know again it's coming back to how do you access that uh if you don't have all the swap"
+  },
+  {
+   "start": 2699.07,
+   "end": 2703.05,
+   "speaker": null,
+   "text": "market information well that's what we're trying to do at onyx we're trying to provide more"
+  },
+  {
+   "start": 2703.05,
+   "end": 2709.77,
+   "speaker": null,
+   "text": "transparency what we're hoping to release in the next uh two to three weeks is uh the oil sorry"
+  },
+  {
+   "start": 2709.77,
+   "end": 2718.99,
+   "speaker": null,
+   "text": "the onyx price hub um whereby we're going to provide live prices for refinery margins for"
+  },
+  {
+   "start": 2718.99,
+   "end": 2724.13,
+   "speaker": null,
+   "text": "jet fuel uh and these differentials we're talking about so people can get more transparency and"
+  },
+  {
+   "start": 2724.13,
+   "end": 2728.01,
+   "speaker": null,
+   "text": "clarity into what's actually going on in the oil market i think it'd be very useful particularly"
+  },
+  {
+   "start": 2728.01,
+   "end": 2731.33,
+   "speaker": null,
+   "text": "those who don't typically have access because it's a very difficult thing and sophisticated"
+  },
+  {
+   "start": 2731.33,
+   "end": 2735.91,
+   "speaker": null,
+   "text": "thing to have access to at the moment. So that could be really interesting. But what I would"
+  },
+  {
+   "start": 2735.91,
+   "end": 2743.83,
+   "speaker": null,
+   "text": "advise anyone speculating on oil futures in particular is to track the refinery margins"
+  },
+  {
+   "start": 2743.83,
+   "end": 2749.75,
+   "speaker": null,
+   "text": "and the differentials as best you can. But as I say, I hope to have that website up and I'll"
+  },
+  {
+   "start": 2749.75,
+   "end": 2754.27,
+   "speaker": null,
+   "text": "give you the details so you can release them if it's easier. Yeah, for sure. I'll make sure"
+  },
+  {
+   "start": 2754.27,
+   "end": 2758.95,
+   "speaker": null,
+   "text": "there's a link to that in the show notes. And by the time this episode comes out, there's a good"
+  },
+  {
+   "start": 2758.95,
+   "end": 2764.07,
+   "speaker": null,
+   "text": "chance that if it's two to three weeks that'll be available now for anyone who's listening"
+  },
+  {
+   "start": 2764.07,
+   "end": 2771.01,
+   "speaker": null,
+   "text": "another way to uh track that would be our through our linkedin we have a our onyx group uh we have"
+  },
+  {
+   "start": 2771.01,
+   "end": 2775.71,
+   "speaker": null,
+   "text": "our trading our onyx qualities and onyx capital advisors are advising on we're releasing information"
+  },
+  {
+   "start": 2775.71,
+   "end": 2779.41,
+   "speaker": null,
+   "text": "all the time so if you track that on linkedin there will definitely be information once that's"
+  },
+  {
+   "start": 2779.41,
+   "end": 2785.25,
+   "speaker": null,
+   "text": "released of how to access those prices okay cool cool greg i was going to ask you just to wrap"
+  },
+  {
+   "start": 2785.25,
+   "end": 2792.81,
+   "speaker": null,
+   "text": "things up here what are the key fundamentals which we would need to come into play to drive"
+  },
+  {
+   "start": 2792.81,
+   "end": 2799.89,
+   "speaker": null,
+   "text": "oil prices higher again and to recover i think you mostly answered that already uh towards the"
+  },
+  {
+   "start": 2799.89,
+   "end": 2806.11,
+   "speaker": null,
+   "text": "end of that last question but i might just ask you again just to take us out here yeah sure so"
+  },
+  {
+   "start": 2806.11,
+   "end": 2813.59,
+   "speaker": null,
+   "text": "in the first thing to to note is that uh the futures prices again um and even the swaps to"
+  },
+  {
+   "start": 2813.59,
+   "end": 2817.57,
+   "speaker": null,
+   "text": "some degree they're trading on forward physical prices so there's always an element of thinking"
+  },
+  {
+   "start": 2817.57,
+   "end": 2823.55,
+   "speaker": null,
+   "text": "even if what i'm trading is related closely to physical the traders who are trading those"
+  },
+  {
+   "start": 2823.55,
+   "end": 2831.27,
+   "speaker": null,
+   "text": "contracts they still have to have a interpretation of or or an opinion on what that physical oil in"
+  },
+  {
+   "start": 2831.27,
+   "end": 2835.89,
+   "speaker": null,
+   "text": "the future is going to do even if it's only one to two months forward so that's why things can"
+  },
+  {
+   "start": 2835.89,
+   "end": 2840.33,
+   "speaker": null,
+   "text": "change very abruptly because you might not know exactly what's going to happen but you might have"
+  },
+  {
+   "start": 2840.33,
+   "end": 2846.53,
+   "speaker": null,
+   "text": "of fear as a physical trader that things are going to turn around. And it can happen really"
+  },
+  {
+   "start": 2846.53,
+   "end": 2850.11,
+   "speaker": null,
+   "text": "very, very quickly within the space of a few days. So you might want to protect yourself or you might"
+  },
+  {
+   "start": 2850.11,
+   "end": 2854.81,
+   "speaker": null,
+   "text": "want to preempt what's going on. And knowing that everyone's short, if you know there's going to be"
+  },
+  {
+   "start": 2854.81,
+   "end": 2859.13,
+   "speaker": null,
+   "text": "a deal made or some kind of change to the physical market, then you're going to react very quickly to"
+  },
+  {
+   "start": 2859.13,
+   "end": 2866.87,
+   "speaker": null,
+   "text": "it. So what we're going to need to see is either a deal made in the OPEC and Russia, and actually"
+  },
+  {
+   "start": 2866.87,
+   "end": 2872.21,
+   "speaker": null,
+   "text": "the US are allegedly getting involved in those discussions now we need to see a deal made there"
+  },
+  {
+   "start": 2872.21,
+   "end": 2878.91,
+   "speaker": null,
+   "text": "because that will give confidence and speculators on the forward price we need to see essentially"
+  },
+  {
+   "start": 2878.91,
+   "end": 2883.63,
+   "speaker": null,
+   "text": "some confidence returning for for speculative buyers I think I think that's really important"
+  },
+  {
+   "start": 2883.63,
+   "end": 2888.71,
+   "speaker": null,
+   "text": "because as I say the speculative market drives Brent futures so much because there could still"
+  },
+  {
+   "start": 2888.71,
+   "end": 2892.73,
+   "speaker": null,
+   "text": "be a situation that even though we do get a retracement in the old in the Brent futures"
+  },
+  {
+   "start": 2892.73,
+   "end": 2897.81,
+   "speaker": null,
+   "text": "prices. The differentials may stay weak because just because a deal is being made or just because"
+  },
+  {
+   "start": 2897.81,
+   "end": 2902.57,
+   "speaker": null,
+   "text": "there's been something happens in discussions doesn't change the fact that the market is heavily"
+  },
+  {
+   "start": 2902.57,
+   "end": 2907.29,
+   "speaker": null,
+   "text": "oversupplied and we're completely full globally of storage. It doesn't change that. So what you"
+  },
+  {
+   "start": 2907.29,
+   "end": 2911.45,
+   "speaker": null,
+   "text": "might get is everyone looking forward will be trading the outright price and they will"
+  },
+  {
+   "start": 2911.45,
+   "end": 2915.81,
+   "speaker": null,
+   "text": "speculatively buy that and that will drive prices higher. But then the differentials will still"
+  },
+  {
+   "start": 2915.81,
+   "end": 2920.27,
+   "speaker": null,
+   "text": "remain low. And you need to be careful because the market may get overexcited and overextend"
+  },
+  {
+   "start": 2920.27,
+   "end": 2923.93,
+   "speaker": null,
+   "text": "on the long side, whereas the physical market is still lagging. And again, you can get that signal"
+  },
+  {
+   "start": 2923.93,
+   "end": 2928.53,
+   "speaker": null,
+   "text": "from the time spreads and the differentials. And so, then you would see probably retracement or"
+  },
+  {
+   "start": 2928.53,
+   "end": 2932.79,
+   "speaker": null,
+   "text": "at least some volatility at that point. But to get a true underlying physical recovery,"
+  },
+  {
+   "start": 2933.59,
+   "end": 2939.51,
+   "speaker": null,
+   "text": "I'd say if and when a deal is made to taper this kind of considerable oversupply and crude,"
+  },
+  {
+   "start": 2939.97,
+   "end": 2948.87,
+   "speaker": null,
+   "text": "that will then allow at least some storage to slowly be unwound. And when the market's full"
+  },
+  {
+   "start": 2948.87,
+   "end": 2952.99,
+   "speaker": null,
+   "text": "of storage and full of supply, at some point it gets to the point"
+  },
+  {
+   "start": 2952.99,
+   "end": 2956.89,
+   "speaker": null,
+   "text": "where no one's left to buy physical oil. So if"
+  },
+  {
+   "start": 2956.89,
+   "end": 2960.89,
+   "speaker": null,
+   "text": "you stop this real attempt to just pile the market full of oil"
+  },
+  {
+   "start": 2960.89,
+   "end": 2964.87,
+   "speaker": null,
+   "text": "then that will at least slow that happening and may start to release some"
+  },
+  {
+   "start": 2964.87,
+   "end": 2968.99,
+   "speaker": null,
+   "text": "oil out of storage. But as I said, once the demand returns, which you'll see in the refinery"
+  },
+  {
+   "start": 2968.99,
+   "end": 2972.81,
+   "speaker": null,
+   "text": "margins, that will be when the demand destruction that we've had"
+  },
+  {
+   "start": 2972.81,
+   "end": 2976.75,
+   "speaker": null,
+   "text": "which is some, I think Traffic Guru said recently, they reckon it's 30 million barrels"
+  },
+  {
+   "start": 2976.75,
+   "end": 2980.57,
+   "speaker": null,
+   "text": "I was in March. VTOL said 20 million about a few weeks ago."
+  },
+  {
+   "start": 2980.81,
+   "end": 2983.57,
+   "speaker": null,
+   "text": "Either way, you're going to get that returning to the market."
+  },
+  {
+   "start": 2984.07,
+   "end": 2987.59,
+   "speaker": null,
+   "text": "So you're going to get, and again, you'll see that in the refinery margin turning positive."
+  },
+  {
+   "start": 2987.71,
+   "end": 2989.47,
+   "speaker": null,
+   "text": "It's negative at the moment, so the refiners can make money."
+  },
+  {
+   "start": 2989.57,
+   "end": 2990.87,
+   "speaker": null,
+   "text": "So they're going to go out and buy the crude."
+  },
+  {
+   "start": 2991.27,
+   "end": 2996.41,
+   "speaker": null,
+   "text": "So you'll have a deal made which stops there being oversupply or serious oversupply."
+  },
+  {
+   "start": 2996.89,
+   "end": 2999.63,
+   "speaker": null,
+   "text": "And you have refiners willing to buy more of the crude."
+  },
+  {
+   "start": 3000.21,
+   "end": 3002.71,
+   "speaker": null,
+   "text": "And that should start to tip the market in balance."
+  },
+  {
+   "start": 3002.71,
+   "end": 3011.59,
+   "speaker": null,
+   "text": "And the first thing, sorry, the most important thing I will always say is you can't look at it like, OK, so this is what the state of the oil market is right now."
+  },
+  {
+   "start": 3011.91,
+   "end": 3016.75,
+   "speaker": null,
+   "text": "Therefore, I'm going to trade it. It's always forward looking. What do people think is going to happen in the next two to three months?"
+  },
+  {
+   "start": 3017.23,
+   "end": 3021.81,
+   "speaker": null,
+   "text": "If you're thinking like that, it will then make sense when the market moves ahead of you."
+  },
+  {
+   "start": 3021.87,
+   "end": 3026.43,
+   "speaker": null,
+   "text": "So you might say, well, yes, I'm aware that refining margins are strong. A deal has been made."
+  },
+  {
+   "start": 3026.47,
+   "end": 3031.51,
+   "speaker": null,
+   "text": "But the physical market is still really weak. Yes, but everyone's preempting the prices in the future."
+  },
+  {
+   "start": 3031.51,
+   "end": 3033.43,
+   "speaker": null,
+   "text": "And that's what's going to drive a futures market."
+  },
+  {
+   "start": 3033.63,
+   "end": 3035.11,
+   "speaker": null,
+   "text": "It's a lot on speculation."
+  },
+  {
+   "start": 3035.29,
+   "end": 3036.41,
+   "speaker": null,
+   "text": "So you've got to be really careful."
+  },
+  {
+   "start": 3036.53,
+   "end": 3039.45,
+   "speaker": null,
+   "text": "It goes back again to how you express your view."
+  },
+  {
+   "start": 3039.53,
+   "end": 3041.05,
+   "speaker": null,
+   "text": "If you want to express it in a certain way,"
+  },
+  {
+   "start": 3041.55,
+   "end": 3044.73,
+   "speaker": null,
+   "text": "and you need to choose the right contract and choose the right expression,"
+  },
+  {
+   "start": 3045.15,
+   "end": 3047.21,
+   "speaker": null,
+   "text": "which you can do with oil."
+  },
+  {
+   "start": 3047.37,
+   "end": 3049.51,
+   "speaker": null,
+   "text": "So I think in a nutshell, that's what needs to happen."
+  },
+  {
+   "start": 3049.77,
+   "end": 3053.75,
+   "speaker": null,
+   "text": "Confidence returning, deals being made, and real refinery margin increases."
+  },
+  {
+   "start": 3054.75,
+   "end": 3054.79,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 3055.67,
+   "end": 3057.83,
+   "speaker": null,
+   "text": "Well, Greg, it's been awesome to catch up with you."
+  },
+  {
+   "start": 3058.21,
+   "end": 3059.93,
+   "speaker": null,
+   "text": "Man, you're just an absolute wealth of knowledge"
+  },
+  {
+   "start": 3059.93,
+   "end": 3062.39,
+   "speaker": null,
+   "text": "when it comes to all things oil and energy."
+  },
+  {
+   "start": 3062.63,
+   "end": 3065.77,
+   "speaker": null,
+   "text": "So I appreciate you coming on again and sharing it with us"
+  },
+  {
+   "start": 3065.77,
+   "end": 3068.07,
+   "speaker": null,
+   "text": "and going into such great detail on these subjects."
+  },
+  {
+   "start": 3068.57,
+   "end": 3069.91,
+   "speaker": null,
+   "text": "I think it's going to help a lot of people"
+  },
+  {
+   "start": 3069.91,
+   "end": 3072.97,
+   "speaker": null,
+   "text": "who have an interest in this sector for sure."
+  },
+  {
+   "start": 3073.85,
+   "end": 3074.17,
+   "speaker": null,
+   "text": "Absolutely."
+  },
+  {
+   "start": 3074.31,
+   "end": 3075.83,
+   "speaker": null,
+   "text": "No, happy to come back anytime."
+  },
+  {
+   "start": 3076.07,
+   "end": 3076.47,
+   "speaker": null,
+   "text": "It's great."
+  },
+  {
+   "start": 3077.05,
+   "end": 3081.97,
+   "speaker": null,
+   "text": "And if someone does want to find out more about yourself or Onyx,"
+  },
+  {
+   "start": 3082.45,
+   "end": 3084.61,
+   "speaker": null,
+   "text": "where is the best place to go right now?"
+  },
+  {
+   "start": 3084.87,
+   "end": 3087.85,
+   "speaker": null,
+   "text": "I think we're utilising LinkedIn quite a bit right now."
+  },
+  {
+   "start": 3087.85,
+   "end": 3092.15,
+   "speaker": null,
+   "text": "We've got our advisory team active on it daily and myself as well."
+  },
+  {
+   "start": 3092.23,
+   "end": 3094.83,
+   "speaker": null,
+   "text": "I'm releasing videos and my thoughts on market dynamics."
+  },
+  {
+   "start": 3095.59,
+   "end": 3104.31,
+   "speaker": null,
+   "text": "So if you just Greg Newman on LinkedIn or follow one of our companies that the Onyx Capital Group, Onyx Commodities, Onyx Capital Advisory, there's lots going on there."
+  },
+  {
+   "start": 3104.73,
+   "end": 3115.05,
+   "speaker": null,
+   "text": "We're releasing our opinions, what's going on, but also, as I said, links to the price hub that we want to provide transparency and things like that."
+  },
+  {
+   "start": 3115.05,
+   "end": 3121.23,
+   "speaker": null,
+   "text": "we're really trying to provide a platform for all derivatives to increase the accuracy relative to"
+  },
+  {
+   "start": 3121.23,
+   "end": 3125.69,
+   "speaker": null,
+   "text": "physical increase the transparency for guys to know more about what's going on and ultimately"
+  },
+  {
+   "start": 3125.69,
+   "end": 3129.87,
+   "speaker": null,
+   "text": "liquidity that's what we do so we're trying to grow that out and you'll see more and more of"
+  },
+  {
+   "start": 3129.87,
+   "end": 3134.21,
+   "speaker": null,
+   "text": "that as we go forward and as i say linkedin is the best way we have a website as well but i think"
+  },
+  {
+   "start": 3134.21,
+   "end": 3138.99,
+   "speaker": null,
+   "text": "linkedin is probably easier for everyone these days okay and i will also mention you do have a"
+  },
+  {
+   "start": 3138.99,
+   "end": 3144.15,
+   "speaker": null,
+   "text": "podcast or onyx has a podcast and i think you started it last year and there's been a couple"
+  },
+  {
+   "start": 3144.15,
+   "end": 3149.81,
+   "speaker": null,
+   "text": "episodes come out this year is that something you're still actively doing definitely i mean"
+  },
+  {
+   "start": 3149.81,
+   "end": 3154.73,
+   "speaker": null,
+   "text": "it's been very very busy and ultimately we don't have any dedicated the people that do it are you"
+  },
+  {
+   "start": 3154.73,
+   "end": 3159.15,
+   "speaker": null,
+   "text": "know the people that work day in day out so we do try to to get it when we can obviously time's"
+  },
+  {
+   "start": 3159.15,
+   "end": 3163.77,
+   "speaker": null,
+   "text": "being very busy it's been difficult to release one recently but certainly uh we will be continuing"
+  },
+  {
+   "start": 3163.77,
+   "end": 3168.61,
+   "speaker": null,
+   "text": "to do that absolutely and what we're really enjoying with that is yes our opinion on how"
+  },
+  {
+   "start": 3168.61,
+   "end": 3173.53,
+   "speaker": null,
+   "text": "things move and what goes on our philosophies in the market etc but also actually what it's like"
+  },
+  {
+   "start": 3173.53,
+   "end": 3179.29,
+   "speaker": null,
+   "text": "to be a trader or what it's like to be anything on it so we even had an hr our head of hr was"
+  },
+  {
+   "start": 3179.29,
+   "end": 3185.09,
+   "speaker": null,
+   "text": "talking um not so long ago about how how it is to work on x there and uh so yeah there should be"
+  },
+  {
+   "start": 3185.09,
+   "end": 3189.71,
+   "speaker": null,
+   "text": "lots on that podcast for everyone anyone interested in in a career in finance in general"
+  },
+  {
+   "start": 3189.71,
+   "end": 3195.01,
+   "speaker": null,
+   "text": "which could be quite interesting yeah and it's available pretty much on all podcasting platforms"
+  },
+  {
+   "start": 3195.01,
+   "end": 3202.65,
+   "speaker": null,
+   "text": "spotify and apple okay well they're the two main ones yeah excellent all right greg let's leave it"
+  },
+  {
+   "start": 3202.65,
+   "end": 3205.41,
+   "speaker": null,
+   "text": "there. And we'll catch up again soon. Thank you very much."
+  },
+  {
+   "start": 3206.03,
+   "end": 3206.75,
+   "speaker": null,
+   "text": "Great. Thanks, Sam."
+  },
+  {
+   "start": 3208.53,
+   "end": 3212.81,
+   "speaker": null,
+   "text": "You've reached the end of this episode of Chat with Traders. But rest assured,"
+  },
+  {
+   "start": 3213.01,
+   "end": 3219.87,
+   "speaker": null,
+   "text": "there are more episodes loaded with real market insight and zero hype on the way soon. So to stay"
+  },
+  {
+   "start": 3219.87,
+   "end": 3225.17,
+   "speaker": null,
+   "text": "updated with each great new release, subscribe to the podcast on iTunes. And we'd love it if"
+  },
+  {
+   "start": 3225.17,
+   "end": 3229.55,
+   "speaker": null,
+   "text": "you'd leave a rating and review. We'll catch you next time on Chat with Traders."
+  },
+  {
+   "start": 3230.29,
+   "end": 3270.06,
+   "speaker": null,
+   "text": "To London."
+  },
+  {
+   "start": 3270.4,
+   "end": 3274.44,
+   "speaker": null,
+   "text": "The Hulu Original Series, Only Murders in London, is crossing the pond."
+  },
+  {
+   "start": 3275.28,
+   "end": 3276.28,
+   "speaker": null,
+   "text": "Welcome to London."
+  },
+  {
+   "start": 3276.48,
+   "end": 3277.52,
+   "speaker": null,
+   "text": "Try not to get murdered."
+  },
+  {
+   "start": 3277.8,
+   "end": 3279.56,
+   "speaker": null,
+   "text": "Where do we even start over here?"
+  },
+  {
+   "start": 3279.68,
+   "end": 3281.44,
+   "speaker": null,
+   "text": "The killer has home court advantage."
+  },
+  {
+   "start": 3281.86,
+   "end": 3283.2,
+   "speaker": null,
+   "text": "It's the case of the century."
+  },
+  {
+   "start": 3283.42,
+   "end": 3284.68,
+   "speaker": null,
+   "text": "A royal murder?"
+  },
+  {
+   "start": 3284.9,
+   "end": 3286.74,
+   "speaker": null,
+   "text": "The killer is ready to make a move."
+  },
+  {
+   "start": 3287.42,
+   "end": 3288.4,
+   "speaker": null,
+   "text": "It's spooky."
+  },
+  {
+   "start": 3289.32,
+   "end": 3292.06,
+   "speaker": null,
+   "text": "The Hulu Original Series, Only Murders in London."
+  },
+  {
+   "start": 3292.44,
+   "end": 3294.9,
+   "speaker": null,
+   "text": "Now streaming on Hulu and Hulu on Disney+."
+  },
+  {
+   "start": 3294.9,
+   "end": 3295.9,
+   "speaker": null,
+   "text": "For bundle subscribers."
+  },
+  {
+   "start": 3295.9,
+   "end": 3297.02,
+   "speaker": null,
+   "text": "Terms apply."
+  }
+ ]
+}

@@ -1,0 +1,4230 @@
+{
+ "filename": "f806189009ff963a",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: 241: Jimmy Jude – The Rough ‘n Tumble Life of a Merc Jerk"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: This episode consists of an extremely raw and unfiltered interview with veteran derivatives trader and self-proclaimed Merc Jerk, Jimmy Jude. As we rewind to the early 90’s, Jimmy relives the rough 'n tumble of CME’s Eurodollar options pit."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Telling of power struggles, immense risk taking, and wisdoms gained from his peers. Jimmy also recounts some of the more notable—and chaotic—events he’s witnessed, such as; being front row to an $8-billion blow up in Nat Gas, when trading on the NYMEX floor."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Then to finish, I ask Jimmy a few things about his way of trading nowadays; working structures on the VIX curve and E-mini futures. Learn more about your ad choices. Visit megaphone.fm/adchoices"
+  },
+  {
+   "start": 0.98,
+   "end": 3.26,
+   "speaker": null,
+   "text": "This episode is brought to you by Google Chrome."
+  },
+  {
+   "start": 3.5,
+   "end": 6.48,
+   "speaker": null,
+   "text": "You think you know a browser, but Gemini and Chrome, that's new."
+  },
+  {
+   "start": 6.76,
+   "end": 8.7,
+   "speaker": null,
+   "text": "It can help you with practically anything on the web,"
+  },
+  {
+   "start": 8.98,
+   "end": 12.38,
+   "speaker": null,
+   "text": "like restoring a vintage motorcycle from a 50-page restoration block,"
+  },
+  {
+   "start": 12.48,
+   "end": 15.44,
+   "speaker": null,
+   "text": "or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 15.88,
+   "end": 17.22,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 17.5,
+   "end": 19.26,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 19.62,
+   "end": 20.94,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 21.24,
+   "end": 24.56,
+   "speaker": null,
+   "text": "Check responses set up required, compatibility and availability varies 18+."
+  },
+  {
+   "start": 24.56,
+   "end": 28.44,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed."
+  },
+  {
+   "start": 28.8,
+   "end": 30.7,
+   "speaker": null,
+   "text": "You're ready to level up your business,"
+  },
+  {
+   "start": 30.7,
+   "end": 36.36,
+   "speaker": null,
+   "text": "but the pressure to find the right person to make that happen is intense. Indeed Sponsored Jobs can"
+  },
+  {
+   "start": 36.36,
+   "end": 41.78,
+   "speaker": null,
+   "text": "help carry the load. It boosts your job post to help it reach quality talent fast. Cut through"
+  },
+  {
+   "start": 41.78,
+   "end": 48.14,
+   "speaker": null,
+   "text": "the chaos with Indeed Sponsored Jobs. Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 48.56,
+   "end": 53.54,
+   "speaker": null,
+   "text": "Terms and conditions apply. Hiring now? Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 58.87,
+   "end": 63.69,
+   "speaker": null,
+   "text": "Markets, speculation, and risk. This is the Chat with Traders podcast."
+  },
+  {
+   "start": 63.69,
+   "end": 73.39,
+   "speaker": null,
+   "text": "Hey traders, how's it going? Welcome back. It's Tessa here, bringing you episode 241,"
+  },
+  {
+   "start": 73.71,
+   "end": 80.45,
+   "speaker": null,
+   "text": "which is unlike any other. Because today, Aaron and I have a very raw, fascinating,"
+  },
+  {
+   "start": 80.85,
+   "end": 87.33,
+   "speaker": null,
+   "text": "and at times colorful conversation with self-proclaimed merc jerk trading vet,"
+  },
+  {
+   "start": 88.15,
+   "end": 95.59,
+   "speaker": null,
+   "text": "Jimmy Jude. As we rewind to the early 90s, Jimmy relives the rough and tumble of CME's"
+  },
+  {
+   "start": 95.59,
+   "end": 101.41,
+   "speaker": null,
+   "text": "euro-dollar trading pit. He shares with us about the power struggles, immense risk-taking,"
+  },
+  {
+   "start": 101.71,
+   "end": 107.11,
+   "speaker": null,
+   "text": "and wisdoms gained from his peers. Jimmy also recounts some of the more notable and chaotic"
+  },
+  {
+   "start": 107.11,
+   "end": 113.59,
+   "speaker": null,
+   "text": "events he's witnessed, such as being front row to an $8 billion blow-up in natural gas when trading"
+  },
+  {
+   "start": 113.59,
+   "end": 119.41,
+   "speaker": null,
+   "text": "on the NYMEX floor. Then to finish, I asked Jimmy a few things about his way of trading nowadays,"
+  },
+  {
+   "start": 119.41,
+   "end": 125.69,
+   "speaker": null,
+   "text": "trading the VIX curve structures and E-mini futures. Now, just a quick note before we get"
+  },
+  {
+   "start": 125.69,
+   "end": 131.07,
+   "speaker": null,
+   "text": "into it. If you're offended by a frequent use of the F-bomb or have kids in the car,"
+  },
+  {
+   "start": 131.25,
+   "end": 137.47,
+   "speaker": null,
+   "text": "then you're best to sit this one out. Otherwise, strap yourself in. Here's the one and only"
+  },
+  {
+   "start": 137.47,
+   "end": 147.1,
+   "speaker": null,
+   "text": "Jimmy Jude. You know, from speaking with you the other day, it seems that like everywhere you go,"
+  },
+  {
+   "start": 147.1,
+   "end": 153.36,
+   "speaker": null,
+   "text": "chaos is sure to follow and you did say that you've been dubbed the Forrest Gump of trading"
+  },
+  {
+   "start": 153.36,
+   "end": 160.52,
+   "speaker": null,
+   "text": "which I found hilarious so let's go through some of those more chaotic moments from your past"
+  },
+  {
+   "start": 160.52,
+   "end": 168.62,
+   "speaker": null,
+   "text": "and I guess just starting right from the get-go it began when you entered the floor in 1993"
+  },
+  {
+   "start": 168.62,
+   "end": 176.18,
+   "speaker": null,
+   "text": "I believe you were a clerk for First Continental Trading so who was First Continental?"
+  },
+  {
+   "start": 177.1,
+   "end": 186.24,
+   "speaker": null,
+   "text": "And First Continental Trading was like this quintessential Chicago floor trading prop firm."
+  },
+  {
+   "start": 187.5,
+   "end": 193.44,
+   "speaker": null,
+   "text": "There was probably, back then, there was probably like 10 or 15 of them that were really big and"
+  },
+  {
+   "start": 193.44,
+   "end": 199.9,
+   "speaker": null,
+   "text": "competed against each other. And most of them were controlled by single, wealthy fellas that"
+  },
+  {
+   "start": 199.9,
+   "end": 205.78,
+   "speaker": null,
+   "text": "either had made it big in the pit or had made it big in the markets in some fashion. So Roger"
+  },
+  {
+   "start": 205.78,
+   "end": 212.36,
+   "speaker": null,
+   "text": "Carlson was the the owner of First Continental Trading and that's where I started um I mean I"
+  },
+  {
+   "start": 212.36,
+   "end": 217.42,
+   "speaker": null,
+   "text": "really started in this business almost by accident it was like you know I kind of like came into it"
+  },
+  {
+   "start": 217.42,
+   "end": 223.6,
+   "speaker": null,
+   "text": "ass backwards simply because I was like you know in the early 90s the recession was so brutal"
+  },
+  {
+   "start": 223.6,
+   "end": 229.92,
+   "speaker": null,
+   "text": "and and it was like a real recession not like this recession you know like there people like"
+  },
+  {
+   "start": 229.92,
+   "end": 235.46,
+   "speaker": null,
+   "text": "lost jobs and it was hard to get a job you know I got out of college and you couldn't get a job"
+  },
+  {
+   "start": 235.46,
+   "end": 242.68,
+   "speaker": null,
+   "text": "anywhere. So, um, you know, I was doing like horrendous menial labor, like really embarrassing"
+  },
+  {
+   "start": 242.68,
+   "end": 249.04,
+   "speaker": null,
+   "text": "shit, you know, for a college graduate. And, and, and my roommate called me, um, uh, an old college"
+  },
+  {
+   "start": 249.04,
+   "end": 253.92,
+   "speaker": null,
+   "text": "roommate called me that had gone on the floor in Chicago and was like, dude, you got to get out"
+  },
+  {
+   "start": 253.92,
+   "end": 259.14,
+   "speaker": null,
+   "text": "here. You got to see this. Like you gotta, this is, this is perfect for you. So, you know, I went"
+  },
+  {
+   "start": 259.14,
+   "end": 264.36,
+   "speaker": null,
+   "text": "out there and I got in and I immediately, he got me a clerking job or a runner job, you know, at"
+  },
+  {
+   "start": 264.36,
+   "end": 270.26,
+   "speaker": null,
+   "text": "First Continental. I started at the bottom. But I immediately, as soon as I saw it, I was like,"
+  },
+  {
+   "start": 270.34,
+   "end": 278.8,
+   "speaker": null,
+   "text": "oh, yeah, this is for me. This is perfect. And I don't know what quality. Personally,"
+  },
+  {
+   "start": 279.9,
+   "end": 284.16,
+   "speaker": null,
+   "text": "most of the traders that I know and most of the people that I've hung out on the floor,"
+  },
+  {
+   "start": 284.16,
+   "end": 290.06,
+   "speaker": null,
+   "text": "they all have a certain quality of mental illness about them."
+  },
+  {
+   "start": 290.06,
+   "end": 304.26,
+   "speaker": null,
+   "text": "Like, and it doesn't have to be like horrible mental illness, but like, you know, like, like you would like I used to walk by a guy working in a cubicle and be like, holy fuck, I can't even imagine being that human."
+  },
+  {
+   "start": 304.54,
+   "end": 307.8,
+   "speaker": null,
+   "text": "You know, like, what is he doing in that cubicle all day long?"
+  },
+  {
+   "start": 308.18,
+   "end": 319.84,
+   "speaker": null,
+   "text": "You know, like I need to be doing like 85 different things at once in order for my active mind not to like freak out and trading in the floor and markets and stuff was like perfect for me."
+  },
+  {
+   "start": 319.84,
+   "end": 325.18,
+   "speaker": null,
+   "text": "like immediately I knew I was like oh god you know all those like horrendous thoughts like"
+  },
+  {
+   "start": 325.18,
+   "end": 334.04,
+   "speaker": null,
+   "text": "went away because I was you're just so busy you know and and and and everyone I met at like"
+  },
+  {
+   "start": 334.04,
+   "end": 339.36,
+   "speaker": null,
+   "text": "First Continental and everyone I met on the floor were very like-minded like that you know like"
+  },
+  {
+   "start": 339.36,
+   "end": 344.72,
+   "speaker": null,
+   "text": "most traders are like that right they you know you need to be like you can't just be looking at"
+  },
+  {
+   "start": 344.72,
+   "end": 348.06,
+   "speaker": null,
+   "text": "a chart you have to be looking at a chart you have to be listening to this you have to be like"
+  },
+  {
+   "start": 348.06,
+   "end": 354.42,
+   "speaker": null,
+   "text": "you have to be doing like 85 things in order for your brain to like calculate everything."
+  },
+  {
+   "start": 354.42,
+   "end": 363.22,
+   "speaker": null,
+   "text": "You said the name Roger Carlson, the founder of the firm. I heard you talking just very briefly"
+  },
+  {
+   "start": 363.22,
+   "end": 371.72,
+   "speaker": null,
+   "text": "about him on Anthony Crudelli's podcast. And I think you said that he was like a lunatic with"
+  },
+  {
+   "start": 371.72,
+   "end": 377.6,
+   "speaker": null,
+   "text": "risk. He just really wanted you to hit the gas. I would love to hear a bit more about that."
+  },
+  {
+   "start": 377.6,
+   "end": 384.06,
+   "speaker": null,
+   "text": "like do you have an example that was the amazing thing about like where i ended up so like you know"
+  },
+  {
+   "start": 384.06,
+   "end": 390.0,
+   "speaker": null,
+   "text": "i i i i get plopped into first continental not knowing anything about markets not knowing"
+  },
+  {
+   "start": 390.0,
+   "end": 395.92,
+   "speaker": null,
+   "text": "you know anything about anything and here's this like owner of this company that like"
+  },
+  {
+   "start": 395.92,
+   "end": 402.24,
+   "speaker": null,
+   "text": "the guy's a complete maverick he doesn't give a shit whether you came from mit he doesn't give"
+  },
+  {
+   "start": 402.24,
+   "end": 409.62,
+   "speaker": null,
+   "text": "shit you know he he he knew like the complexion of traders um you know wasn't necessarily they"
+  },
+  {
+   "start": 409.62,
+   "end": 415.44,
+   "speaker": null,
+   "text": "didn't necessarily come from ivy league schools at that point you know um and he was willing to"
+  },
+  {
+   "start": 415.44,
+   "end": 422.34,
+   "speaker": null,
+   "text": "like take shots on guys and he let you i mean he let you go balls to the wall this guy like it was"
+  },
+  {
+   "start": 422.34,
+   "end": 428.64,
+   "speaker": null,
+   "text": "there was no risk that he wasn't completely comfortable with and every one of his traders"
+  },
+  {
+   "start": 428.64,
+   "end": 434.36,
+   "speaker": null,
+   "text": "traded big and were encouraged to trade big like if you weren't there to trade really big"
+  },
+  {
+   "start": 434.36,
+   "end": 439.72,
+   "speaker": null,
+   "text": "he didn't even want to know you you know it was like fuck off you know so like if he saw something"
+  },
+  {
+   "start": 439.72,
+   "end": 445.62,
+   "speaker": null,
+   "text": "in you that he knew you like you were you know you could handle that type of shit you knew so"
+  },
+  {
+   "start": 445.62,
+   "end": 452.82,
+   "speaker": null,
+   "text": "you knew like at least you had a shot did that come natural for you to trade really big um and"
+  },
+  {
+   "start": 452.82,
+   "end": 458.5,
+   "speaker": null,
+   "text": "when you say trading really big are these like calculated risks or is this almost like border"
+  },
+  {
+   "start": 458.5,
+   "end": 465.94,
+   "speaker": null,
+   "text": "borderline, relentless, sorry, what's the word I'm looking for here? Reckless. Is this like"
+  },
+  {
+   "start": 465.94,
+   "end": 473.24,
+   "speaker": null,
+   "text": "borderline reckless risk-taking? No, he wasn't looking for reckless risk-taking. He was looking"
+  },
+  {
+   "start": 473.24,
+   "end": 482.58,
+   "speaker": null,
+   "text": "for guys that developed themselves into traders and then had the balls to hit the gas. He didn't"
+  },
+  {
+   "start": 482.58,
+   "end": 488.2,
+   "speaker": null,
+   "text": "have patience for the guys that were like you know i've developed this and you know like there's"
+  },
+  {
+   "start": 488.2,
+   "end": 493.82,
+   "speaker": null,
+   "text": "a lot of guys out there that are super consistent but they don't make shit you know and they because"
+  },
+  {
+   "start": 493.82,
+   "end": 499.92,
+   "speaker": null,
+   "text": "they don't have like they don't i you know like and and as i don't know as archaic as it sounds"
+  },
+  {
+   "start": 499.92,
+   "end": 504.26,
+   "speaker": null,
+   "text": "they just don't have like the guts or the balls to do it you know so he was always looking for"
+  },
+  {
+   "start": 504.26,
+   "end": 511.4,
+   "speaker": null,
+   "text": "those guys that had like those intense intangible qualities and was that natural for you it was in"
+  },
+  {
+   "start": 511.4,
+   "end": 519.52,
+   "speaker": null,
+   "text": "the beginning yeah it was like i didn't i i i could i was when i was you know 24 years old 25"
+  },
+  {
+   "start": 519.52,
+   "end": 525.66,
+   "speaker": null,
+   "text": "i was trading absurd size in the euro dollar option pit and i didn't even really understand"
+  },
+  {
+   "start": 525.66,
+   "end": 532.74,
+   "speaker": null,
+   "text": "like what i you know like it was just because i i started trading huge i didn't like nothing i you"
+  },
+  {
+   "start": 532.74,
+   "end": 537.12,
+   "speaker": null,
+   "text": "know i i was desensitized by the numbers like immediately so it really didn't matter to me"
+  },
+  {
+   "start": 537.12,
+   "end": 547.6,
+   "speaker": null,
+   "text": "You know, I would do a trade and it would immediately be a $75,000 loser and blow, you know, and my boss would turn to me and be like, you're a fucking idiot."
+  },
+  {
+   "start": 547.72,
+   "end": 548.72,
+   "speaker": null,
+   "text": "Like, what the fuck's wrong with you?"
+  },
+  {
+   "start": 548.74,
+   "end": 552.72,
+   "speaker": null,
+   "text": "You just cost us 75 grand, you know, like, what the fuck?"
+  },
+  {
+   "start": 552.84,
+   "end": 556.96,
+   "speaker": null,
+   "text": "You know, you don't even own a car and you're costing us that kind of money, you know what I mean?"
+  },
+  {
+   "start": 557.44,
+   "end": 566.52,
+   "speaker": null,
+   "text": "Like, it was just an interesting moment in time, you know, like, and he was right because like right before I was trading on the floor,"
+  },
+  {
+   "start": 566.52,
+   "end": 571.74,
+   "speaker": null,
+   "text": "I was like a penniless hippie living in Boulder, Colorado as a ski bum, you know?"
+  },
+  {
+   "start": 572.18,
+   "end": 577.26,
+   "speaker": null,
+   "text": "So like these numbers were like jarring to me in a way."
+  },
+  {
+   "start": 578.0,
+   "end": 584.02,
+   "speaker": null,
+   "text": "But in another way, I was just playing this like big giant math game that like who could"
+  },
+  {
+   "start": 584.02,
+   "end": 587.48,
+   "speaker": null,
+   "text": "get the highest score type of thing when I was on the floor in the beginning."
+  },
+  {
+   "start": 588.28,
+   "end": 595.36,
+   "speaker": null,
+   "text": "So how would you define, I mean, trading the floor attracts a certain type of, you know,"
+  },
+  {
+   "start": 595.36,
+   "end": 603.04,
+   "speaker": null,
+   "text": "personality or mindset and how would you define that type of mindset well you definitely had to"
+  },
+  {
+   "start": 603.04,
+   "end": 609.32,
+   "speaker": null,
+   "text": "you had to be tough you know like you you you have to you know be beyond tough um and they and"
+  },
+  {
+   "start": 609.32,
+   "end": 614.2,
+   "speaker": null,
+   "text": "they weed out people you know because you're gonna have to clerk for two years before you go into the"
+  },
+  {
+   "start": 614.2,
+   "end": 620.94,
+   "speaker": null,
+   "text": "pit and these guys just throw the worst amount of shit on your head you know and you know what's"
+  },
+  {
+   "start": 620.94,
+   "end": 625.34,
+   "speaker": null,
+   "text": "funny is like a lot of traders that i see on like twitter and stuff now these guys have all"
+  },
+  {
+   "start": 625.34,
+   "end": 631.94,
+   "speaker": null,
+   "text": "gotten so soft you know they're like any type of like issue in their life or any type of issue in"
+  },
+  {
+   "start": 631.94,
+   "end": 638.3,
+   "speaker": null,
+   "text": "trading or the markets they're they're crying you know when back in you know the old school days"
+  },
+  {
+   "start": 638.3,
+   "end": 644.34,
+   "speaker": null,
+   "text": "like there was no crying like you you clerked and these guys shit on you and you clerked for"
+  },
+  {
+   "start": 644.34,
+   "end": 652.3,
+   "speaker": null,
+   "text": "pennies and if you could and and you you needed to take that like absolute constant ridicule"
+  },
+  {
+   "start": 652.3,
+   "end": 659.32,
+   "speaker": null,
+   "text": "and ball busting just to just to be able to be considered to make it to a trader in the pit"
+  },
+  {
+   "start": 659.32,
+   "end": 663.3,
+   "speaker": null,
+   "text": "because they knew like listen if you can't take that you're not going to be able to take this"
+  },
+  {
+   "start": 663.3,
+   "end": 670.28,
+   "speaker": null,
+   "text": "next round of shit and they were right because you know in reality the the pressure to make money"
+  },
+  {
+   "start": 670.28,
+   "end": 676.66,
+   "speaker": null,
+   "text": "is is is like the greatest pressure of them all you know like you could think of like oh it's"
+  },
+  {
+   "start": 676.66,
+   "end": 681.64,
+   "speaker": null,
+   "text": "pressure i got prep my boss is giving me this pressure my you know uh you know like you can"
+  },
+  {
+   "start": 681.64,
+   "end": 685.42,
+   "speaker": null,
+   "text": "you can all these little things say yeah they're terrible and everything to deal with but like"
+  },
+  {
+   "start": 685.42,
+   "end": 693.0,
+   "speaker": null,
+   "text": "when they put you in the pit and it's like okay dude let's see it make money that is like that's"
+  },
+  {
+   "start": 693.0,
+   "end": 698.56,
+   "speaker": null,
+   "text": "that that makes all that other shit pale in comparison when it comes to stress is there"
+  },
+  {
+   "start": 698.56,
+   "end": 706.1,
+   "speaker": null,
+   "text": "a certain higher level of satisfaction when you were trading on the floor back then that you can't"
+  },
+  {
+   "start": 706.1,
+   "end": 715.12,
+   "speaker": null,
+   "text": "really get with you know trading the way traders trade now electronically or yourself yeah there"
+  },
+  {
+   "start": 715.12,
+   "end": 720.86,
+   "speaker": null,
+   "text": "there was you know there was like that that you know there was the fact that i was standing in"
+  },
+  {
+   "start": 720.86,
+   "end": 727.9,
+   "speaker": null,
+   "text": "the middle of a pit of a hundred guys and we were all like exchanging you know body blows to each"
+  },
+  {
+   "start": 727.9,
+   "end": 734.06,
+   "speaker": null,
+   "text": "other and fucking with each other and when you were right on a trade you got to get in the guy's"
+  },
+  {
+   "start": 734.06,
+   "end": 738.84,
+   "speaker": null,
+   "text": "face that like so you know took the other side to it and bust his balls and fuck with them and"
+  },
+  {
+   "start": 738.84,
+   "end": 745.4,
+   "speaker": null,
+   "text": "you know there was that there's like all of that but you know like in reality like i see a lot of"
+  },
+  {
+   "start": 745.4,
+   "end": 751.16,
+   "speaker": null,
+   "text": "that on twitter now i see like i feel like twitter is almost like the pit of of the world you know"
+  },
+  {
+   "start": 751.16,
+   "end": 756.04,
+   "speaker": null,
+   "text": "in these markets because you see these guys just like you know difference of opinion slamming each"
+  },
+  {
+   "start": 756.04,
+   "end": 760.74,
+   "speaker": null,
+   "text": "other you know what you know like that's the way the pits were and it was it was it was actually"
+  },
+  {
+   "start": 760.74,
+   "end": 769.06,
+   "speaker": null,
+   "text": "great. Not only did you have to be a competitive person to make it in the pit, period, but you"
+  },
+  {
+   "start": 769.06,
+   "end": 774.42,
+   "speaker": null,
+   "text": "have to be a competitive person to make it in the markets. And you want to be that guy. You want to"
+  },
+  {
+   "start": 774.42,
+   "end": 780.68,
+   "speaker": null,
+   "text": "be the guy that talks shit. You want to be the guy that looks at the asshole that just hit your"
+  },
+  {
+   "start": 780.68,
+   "end": 785.88,
+   "speaker": null,
+   "text": "market and told you you're a fucking asshole. You're a moron. And then you were right. You"
+  },
+  {
+   "start": 785.88,
+   "end": 790.78,
+   "speaker": null,
+   "text": "know what i mean like that's like that's one of the most wonderful feelings of trading other than"
+  },
+  {
+   "start": 790.78,
+   "end": 798.6,
+   "speaker": null,
+   "text": "the money i mean the money's great too but you know like i like being right too when i interviewed"
+  },
+  {
+   "start": 798.6,
+   "end": 805.54,
+   "speaker": null,
+   "text": "um chris caddy a couple episodes back and i feel like some people are gonna hear his episode and"
+  },
+  {
+   "start": 805.54,
+   "end": 809.88,
+   "speaker": null,
+   "text": "then they're gonna hear this episode and be like these are two very different um points of view"
+  },
+  {
+   "start": 809.88,
+   "end": 816.0,
+   "speaker": null,
+   "text": "chris almost made it sound like the pit was almost like a gentleman's affair kind of thing"
+  },
+  {
+   "start": 816.0,
+   "end": 822.78,
+   "speaker": null,
+   "text": "like um he spoke of professional courtesy and that type of thing i don't hear any of that from you"
+  },
+  {
+   "start": 822.78,
+   "end": 830.08,
+   "speaker": null,
+   "text": "the euro dollar options pit was that possibly a more aggressive pit than some of the others"
+  },
+  {
+   "start": 830.08,
+   "end": 835.96,
+   "speaker": null,
+   "text": "that were around fuck the euro dollar options pit like i traded from 94 to 04 in there"
+  },
+  {
+   "start": 835.96,
+   "end": 842.9,
+   "speaker": null,
+   "text": "that pit was the baddest ass pit on the planet it had the great it had hands down the greatest"
+  },
+  {
+   "start": 842.9,
+   "end": 849.62,
+   "speaker": null,
+   "text": "traders and guys that would like take down banks that were sitting in there you know like it was"
+  },
+  {
+   "start": 849.62,
+   "end": 854.9,
+   "speaker": null,
+   "text": "it was incredible plus the time of trading from 94 to 04 you know and rates and it was it was"
+  },
+  {
+   "start": 854.9,
+   "end": 860.48,
+   "speaker": null,
+   "text": "like the golden age of like you know the fed and you know before any of this qe or any of that"
+  },
+  {
+   "start": 860.48,
+   "end": 866.5,
+   "speaker": null,
+   "text": "bullshit happened. But with all these personalities that were in that pit, they were so fucking good."
+  },
+  {
+   "start": 866.5,
+   "end": 870.24,
+   "speaker": null,
+   "text": "And these guys were making so much money. I mean, think about it. There was probably"
+  },
+  {
+   "start": 870.24,
+   "end": 877.06,
+   "speaker": null,
+   "text": "40 guys in that pit that were making like 10 million bucks a year. Those are strong personalities."
+  },
+  {
+   "start": 877.42,
+   "end": 886.08,
+   "speaker": null,
+   "text": "No one's backing down to anyone. And no one is, there's no mercy. So you're a new trader in that"
+  },
+  {
+   "start": 886.08,
+   "end": 891.9,
+   "speaker": null,
+   "text": "pit you walk in there they're immediately bludgeoning you you know so it was there this"
+  },
+  {
+   "start": 891.9,
+   "end": 897.42,
+   "speaker": null,
+   "text": "was not a gentleman's game i've been to i i i know what you're talking about like i remember being on"
+  },
+  {
+   "start": 897.42,
+   "end": 901.94,
+   "speaker": null,
+   "text": "the new york stock exchange i there there's different there's different exchange floors"
+  },
+  {
+   "start": 901.94,
+   "end": 907.96,
+   "speaker": null,
+   "text": "that have like different rules but like this this was you know the year that was not the case on the"
+  },
+  {
+   "start": 907.96,
+   "end": 913.34,
+   "speaker": null,
+   "text": "chicago floor this was i mean you could get your ass kicked you're like if you talk you know you"
+  },
+  {
+   "start": 913.34,
+   "end": 918.28,
+   "speaker": null,
+   "text": "talk to the wrong person you're getting punched in the face you know and that's like i remember"
+  },
+  {
+   "start": 918.28,
+   "end": 924.04,
+   "speaker": null,
+   "text": "having to wear sneakers or gym shoes whatever one day and my wife's like wait why are you wearing"
+  },
+  {
+   "start": 924.04,
+   "end": 929.3,
+   "speaker": null,
+   "text": "gym shoes those you look like a fucking idiot in those pants i'm like oh because i think like i"
+  },
+  {
+   "start": 929.3,
+   "end": 933.12,
+   "speaker": null,
+   "text": "think this guy's gonna attack me like on the open like i'm gonna make a market and he's gonna"
+  },
+  {
+   "start": 933.12,
+   "end": 940.3,
+   "speaker": null,
+   "text": "immediately fight me she's like what the fuck dude she's like that's so fucked up that you"
+  },
+  {
+   "start": 940.3,
+   "end": 946.28,
+   "speaker": null,
+   "text": "have to deal with that at work but you know what i i actually liked it i you know what i mean i"
+  },
+  {
+   "start": 946.28,
+   "end": 950.82,
+   "speaker": null,
+   "text": "liked the fact that i was going to go in there and maybe have a get into a fist fight like that's"
+  },
+  {
+   "start": 950.82,
+   "end": 954.84,
+   "speaker": null,
+   "text": "you know you have to have that type of personality yeah it sounds like you're a great match for the"
+  },
+  {
+   "start": 954.84,
+   "end": 961.84,
+   "speaker": null,
+   "text": "floor um and you make it sound like it was just complete anarchy yeah absolutely i loved it and"
+  },
+  {
+   "start": 961.84,
+   "end": 966.22,
+   "speaker": null,
+   "text": "you know what you know what's funny it's like people are like i used to the floor was great"
+  },
+  {
+   "start": 966.22,
+   "end": 971.42,
+   "speaker": null,
+   "text": "Because they would send guys, especially into the Eurodollar option pit, there was so much money going in there."
+  },
+  {
+   "start": 971.68,
+   "end": 975.94,
+   "speaker": null,
+   "text": "And it was such a – the market was a difficult market to trade."
+  },
+  {
+   "start": 976.2,
+   "end": 980.6,
+   "speaker": null,
+   "text": "You had major players in there, like we've spoken about."
+  },
+  {
+   "start": 980.74,
+   "end": 982.02,
+   "speaker": null,
+   "text": "Don Wilson was in there."
+  },
+  {
+   "start": 983.06,
+   "end": 986.22,
+   "speaker": null,
+   "text": "It was a difficult place to trade."
+  },
+  {
+   "start": 987.0,
+   "end": 995.06,
+   "speaker": null,
+   "text": "And people used to – personally, I grew up with an Italian mother from Newark and an Irish father from Boston"
+  },
+  {
+   "start": 995.06,
+   "end": 1001.64,
+   "speaker": null,
+   "text": "who was like a fbi agent like my home life was an absolute fucking like chaos the entire time they"
+  },
+  {
+   "start": 1001.64,
+   "end": 1006.94,
+   "speaker": null,
+   "text": "were screaming at each other he was drinking you know i mean like when i got to the pit it wasn't"
+  },
+  {
+   "start": 1006.94,
+   "end": 1012.96,
+   "speaker": null,
+   "text": "really that much different for me and i and and and like they would they would be sending in these"
+  },
+  {
+   "start": 1012.96,
+   "end": 1018.82,
+   "speaker": null,
+   "text": "guys from like the national honor society that like graduated from mit that way you know and"
+  },
+  {
+   "start": 1018.82,
+   "end": 1024.42,
+   "speaker": null,
+   "text": "they'd be standing next to me and you know the brokers would be screaming at him you fucking"
+  },
+  {
+   "start": 1024.42,
+   "end": 1029.68,
+   "speaker": null,
+   "text": "moron that was you know that market sucked you you know like what the fuck are you you know and"
+  },
+  {
+   "start": 1029.68,
+   "end": 1033.88,
+   "speaker": null,
+   "text": "these guys would just stand there like and i and i could see them melting because they had never"
+  },
+  {
+   "start": 1033.88,
+   "end": 1040.14,
+   "speaker": null,
+   "text": "heard that type of language before you know but me that was kind of like that i was like all right"
+  },
+  {
+   "start": 1040.14,
+   "end": 1045.68,
+   "speaker": null,
+   "text": "this seems like home you know whatever you mentioned um you mentioned trading with uh or"
+  },
+  {
+   "start": 1045.68,
+   "end": 1051.14,
+   "speaker": null,
+   "text": "trading on the same floor with margie teller you know one of the very few dominant female"
+  },
+  {
+   "start": 1051.14,
+   "end": 1054.44,
+   "speaker": null,
+   "text": "floor traders at the time. How was it trading on the same floor with her?"
+  },
+  {
+   "start": 1055.62,
+   "end": 1062.28,
+   "speaker": null,
+   "text": "Well, you know what? We went a step further. After the floor, Margie and I,"
+  },
+  {
+   "start": 1062.28,
+   "end": 1076.52,
+   "speaker": null,
+   "text": "we tried to start a hedge fund together. We got a little bit into it, but there was"
+  },
+  {
+   "start": 1076.52,
+   "end": 1083.08,
+   "speaker": null,
+   "text": "a lot of people involved and a lot of conflicting personalities. So it never really, it never really"
+  },
+  {
+   "start": 1083.08,
+   "end": 1090.68,
+   "speaker": null,
+   "text": "got to where I would have loved it to get to, but I got to hang out with Margie in a really"
+  },
+  {
+   "start": 1090.68,
+   "end": 1096.54,
+   "speaker": null,
+   "text": "intimate way. You know, like, you know, I got to hang out at her, at her crib, you know,"
+  },
+  {
+   "start": 1096.54,
+   "end": 1102.12,
+   "speaker": null,
+   "text": "and exchange war stories with her and, you know, drink in her kitchen and just like,"
+  },
+  {
+   "start": 1102.12,
+   "end": 1108.66,
+   "speaker": null,
+   "text": "you know she's such a cool lady and she's so fucking intense and like the entire time I was"
+  },
+  {
+   "start": 1108.66,
+   "end": 1114.42,
+   "speaker": null,
+   "text": "in her presence I was extremely intimidated just because like just her eyes and the way she talks"
+  },
+  {
+   "start": 1114.42,
+   "end": 1119.72,
+   "speaker": null,
+   "text": "like she's just you know she's just a different human being plus I know how fucking smart she is"
+  },
+  {
+   "start": 1119.72,
+   "end": 1125.22,
+   "speaker": null,
+   "text": "and I know the combination like when she when she was telling me like different you know I would ask"
+  },
+  {
+   "start": 1125.22,
+   "end": 1129.7,
+   "speaker": null,
+   "text": "her questions um you know like what was the biggest shit show you ever got involved in you"
+  },
+  {
+   "start": 1129.7,
+   "end": 1133.64,
+   "speaker": null,
+   "text": "know what was the worst position how do you get out of it type of stuff and she would describe"
+  },
+  {
+   "start": 1133.64,
+   "end": 1139.66,
+   "speaker": null,
+   "text": "these positions that she was in and and how she got out and it was just like like i you know her"
+  },
+  {
+   "start": 1139.66,
+   "end": 1144.66,
+   "speaker": null,
+   "text": "not only was she like a mathematical genius and not only could she see the entire board"
+  },
+  {
+   "start": 1144.66,
+   "end": 1151.14,
+   "speaker": null,
+   "text": "in in ways that no one could see it she you know she could see it like like an algo she like her"
+  },
+  {
+   "start": 1151.14,
+   "end": 1159.2,
+   "speaker": null,
+   "text": "brain is an alcohol you know um but she also had like like it there you know that she had that"
+  },
+  {
+   "start": 1159.2,
+   "end": 1167.4,
+   "speaker": null,
+   "text": "like intestinal fortitude to execute and execute for size like she would you know and she one of"
+  },
+  {
+   "start": 1167.4,
+   "end": 1172.58,
+   "speaker": null,
+   "text": "the things that like i i i remember getting from her um because you you always get these like from"
+  },
+  {
+   "start": 1172.58,
+   "end": 1179.08,
+   "speaker": null,
+   "text": "older people like hey you know don't you know the trend is your friend and don't fade this and that"
+  },
+  {
+   "start": 1179.08,
+   "end": 1182.42,
+   "speaker": null,
+   "text": "And I remember asking her, what's your favorite trade?"
+  },
+  {
+   "start": 1182.9,
+   "end": 1184.64,
+   "speaker": null,
+   "text": "What's your wheelhouse trade?"
+  },
+  {
+   "start": 1185.22,
+   "end": 1189.16,
+   "speaker": null,
+   "text": "When you see it, you just fucking hammer it thousands of times."
+  },
+  {
+   "start": 1189.92,
+   "end": 1191.96,
+   "speaker": null,
+   "text": "And she was like, oh, I love fading."
+  },
+  {
+   "start": 1192.12,
+   "end": 1197.52,
+   "speaker": null,
+   "text": "I love fading big moves, big spikes, either up or down."
+  },
+  {
+   "start": 1198.18,
+   "end": 1198.98,
+   "speaker": null,
+   "text": "And I'm like, really?"
+  },
+  {
+   "start": 1199.58,
+   "end": 1201.66,
+   "speaker": null,
+   "text": "I've always been told, never fade."
+  },
+  {
+   "start": 1201.76,
+   "end": 1202.4,
+   "speaker": null,
+   "text": "Don't do that."
+  },
+  {
+   "start": 1202.82,
+   "end": 1203.7,
+   "speaker": null,
+   "text": "Trend is your friend."
+  },
+  {
+   "start": 1203.9,
+   "end": 1204.78,
+   "speaker": null,
+   "text": "Stay out of the market."
+  },
+  {
+   "start": 1205.06,
+   "end": 1206.26,
+   "speaker": null,
+   "text": "You see that shit, whatever."
+  },
+  {
+   "start": 1206.4,
+   "end": 1207.84,
+   "speaker": null,
+   "text": "And she's like, fuck that."
+  },
+  {
+   "start": 1207.84,
+   "end": 1209.12,
+   "speaker": null,
+   "text": "That's where you make your money."
+  },
+  {
+   "start": 1209.44,
+   "end": 1210.24,
+   "speaker": null,
+   "text": "She's like, I will."
+  },
+  {
+   "start": 1210.5,
+   "end": 1212.0,
+   "speaker": null,
+   "text": "She's like, well, think about it."
+  },
+  {
+   "start": 1212.42,
+   "end": 1219.8,
+   "speaker": null,
+   "text": "I can come in on the bottom of that spike and buy the fuck out of everything and have"
+  },
+  {
+   "start": 1219.8,
+   "end": 1224.96,
+   "speaker": null,
+   "text": "literally a thousand guys caught and then do my work for me."
+  },
+  {
+   "start": 1225.8,
+   "end": 1231.14,
+   "speaker": null,
+   "text": "You know, she's like, and all I have to do is have the balls and the size and the knowledge"
+  },
+  {
+   "start": 1231.14,
+   "end": 1233.1,
+   "speaker": null,
+   "text": "to, you know, hit it where I want to hit it."
+  },
+  {
+   "start": 1233.5,
+   "end": 1237.44,
+   "speaker": null,
+   "text": "And it's like, you know, when she said that to me, I was like, wow, you know, like,"
+  },
+  {
+   "start": 1237.84,
+   "end": 1243.82,
+   "speaker": null,
+   "text": "you know, a lot of these, a lot of these like trading, you know,"
+  },
+  {
+   "start": 1245.16,
+   "end": 1251.22,
+   "speaker": null,
+   "text": "I don't, yeah, that we hear, you know, like, yeah, they, they don't, you know,"
+  },
+  {
+   "start": 1251.24,
+   "end": 1254.68,
+   "speaker": null,
+   "text": "it doesn't apply for everyone. It doesn't, you know, like you can't just,"
+  },
+  {
+   "start": 1254.88,
+   "end": 1258.06,
+   "speaker": null,
+   "text": "you know, like I get it. The trend is your friend and don't, you know,"
+  },
+  {
+   "start": 1258.08,
+   "end": 1260.52,
+   "speaker": null,
+   "text": "fading, you get fucked. Or, you know, I,"
+  },
+  {
+   "start": 1260.62,
+   "end": 1265.12,
+   "speaker": null,
+   "text": "I also know another guy that I worked with who was fantastically wealthy,"
+  },
+  {
+   "start": 1265.12,
+   "end": 1272.88,
+   "speaker": null,
+   "text": "dragged 40 million out of the year dollar pit that loved to um average not only did he love to"
+  },
+  {
+   "start": 1272.88,
+   "end": 1277.98,
+   "speaker": null,
+   "text": "average he loved to martingale this fucking lunatic would like he would just keep going going and"
+  },
+  {
+   "start": 1277.98,
+   "end": 1282.92,
+   "speaker": null,
+   "text": "going and going and going in and at the end he would just like drop a bomb at you know what i"
+  },
+  {
+   "start": 1282.92,
+   "end": 1288.38,
+   "speaker": null,
+   "text": "mean like he would get bigger as he fucking averaged in and it worked for and like he was"
+  },
+  {
+   "start": 1288.38,
+   "end": 1292.12,
+   "speaker": null,
+   "text": "like well you know there's you know you just got to have deep pockets and there comes a point where"
+  },
+  {
+   "start": 1292.12,
+   "end": 1294.66,
+   "speaker": null,
+   "text": "you know, where people will break and this and that."
+  },
+  {
+   "start": 1294.86,
+   "end": 1299.1,
+   "speaker": null,
+   "text": "And like, so there's, there's no, like all these rules,"
+  },
+  {
+   "start": 1299.56,
+   "end": 1302.26,
+   "speaker": null,
+   "text": "you know, if anything, my experience has told me,"
+  },
+  {
+   "start": 1302.36,
+   "end": 1304.14,
+   "speaker": null,
+   "text": "you know, I've taught me that, you know,"
+  },
+  {
+   "start": 1305.12,
+   "end": 1307.2,
+   "speaker": null,
+   "text": "they're flexible at best."
+  },
+  {
+   "start": 1307.94,
+   "end": 1309.96,
+   "speaker": null,
+   "text": "Tessa asked you about Margie Teller there."
+  },
+  {
+   "start": 1309.96,
+   "end": 1313.36,
+   "speaker": null,
+   "text": "Was she in the Eurodollar options pit with you?"
+  },
+  {
+   "start": 1314.22,
+   "end": 1316.68,
+   "speaker": null,
+   "text": "No, she was in the, she was in the back months."
+  },
+  {
+   "start": 1316.84,
+   "end": 1318.58,
+   "speaker": null,
+   "text": "She was like all the way across the pit."
+  },
+  {
+   "start": 1318.72,
+   "end": 1321.6,
+   "speaker": null,
+   "text": "She was, she, she traded like,"
+  },
+  {
+   "start": 1322.12,
+   "end": 1328.82,
+   "speaker": null,
+   "text": "rates from basically two years out. She probably traded the whole curve, but whatever. But"
+  },
+  {
+   "start": 1328.82,
+   "end": 1337.76,
+   "speaker": null,
+   "text": "she traded heavily from rates two years out to five years out. That red, green, blue, purple"
+  },
+  {
+   "start": 1337.76,
+   "end": 1345.58,
+   "speaker": null,
+   "text": "part of the euro dollar curve, which is extremely difficult to trade. Especially, she was just"
+  },
+  {
+   "start": 1345.58,
+   "end": 1351.96,
+   "speaker": null,
+   "text": "buried in this deep pit with no computers and all she could look up at as a pricing board."
+  },
+  {
+   "start": 1352.12,
+   "end": 1359.78,
+   "speaker": null,
+   "text": "just work the orders that are around her you know and and yet still you know be 50 000 up and i mean"
+  },
+  {
+   "start": 1359.78,
+   "end": 1368.62,
+   "speaker": null,
+   "text": "she's she's special yeah you also mentioned uh don wilson don is someone who i've made several"
+  },
+  {
+   "start": 1368.62,
+   "end": 1373.54,
+   "speaker": null,
+   "text": "attempts to bring on the podcast he's just that would just be fantastic if i could get him on but"
+  },
+  {
+   "start": 1373.54,
+   "end": 1381.58,
+   "speaker": null,
+   "text": "what was it like to be trading uh in the same pit as don wilson during the 90s there when um you"
+  },
+  {
+   "start": 1381.58,
+   "end": 1387.28,
+   "speaker": null,
+   "text": "know, DIY was nothing like what it's become nowadays. Yeah. When it was like, yeah, it was"
+  },
+  {
+   "start": 1387.28,
+   "end": 1396.46,
+   "speaker": null,
+   "text": "like 12 guys. I literally like it was 12 guys. Um, and it was great. Cause, um, you know, in the"
+  },
+  {
+   "start": 1396.46,
+   "end": 1400.82,
+   "speaker": null,
+   "text": "beginning, when I first went into the pit, he wasn't there right away. He was in a London"
+  },
+  {
+   "start": 1400.82,
+   "end": 1406.74,
+   "speaker": null,
+   "text": "developing like a London office. And so I was like, we're, you know, when I went in the pit,"
+  },
+  {
+   "start": 1406.82,
+   "end": 1411.22,
+   "speaker": null,
+   "text": "I traded for a year without him in that pit. And I was under the impression that like,"
+  },
+  {
+   "start": 1411.22,
+   "end": 1416.82,
+   "speaker": null,
+   "text": "you just lost your shit anytime anything went against you because my boss behaved that way"
+  },
+  {
+   "start": 1416.82,
+   "end": 1421.78,
+   "speaker": null,
+   "text": "and a lot of people behave that way in the pit you know and then like Wilson came in the pit"
+  },
+  {
+   "start": 1421.78,
+   "end": 1429.14,
+   "speaker": null,
+   "text": "and started and I and I I moved my spot to like right over next to him just by chance someone"
+  },
+  {
+   "start": 1429.14,
+   "end": 1434.52,
+   "speaker": null,
+   "text": "left our group and I got this spot and I was standing next to him so he comes in and I I"
+  },
+  {
+   "start": 1434.52,
+   "end": 1441.58,
+   "speaker": null,
+   "text": "i just know him as like at that point he's just like this dude that um that like got down there"
+  },
+  {
+   "start": 1441.58,
+   "end": 1448.62,
+   "speaker": null,
+   "text": "super young like the guy graduated college at like i don't know 19 or whatever and was trading you"
+  },
+  {
+   "start": 1448.62,
+   "end": 1453.76,
+   "speaker": null,
+   "text": "know he was on the floor at like 20 you know and that's all i knew about this guy so you know but"
+  },
+  {
+   "start": 1453.76,
+   "end": 1459.98,
+   "speaker": null,
+   "text": "but but the first thing i i saw from him is that like no matter like a he was trading huge and b"
+  },
+  {
+   "start": 1459.98,
+   "end": 1465.56,
+   "speaker": null,
+   "text": "he was unshakable like he was he would never lose his shit like even like when shit was going"
+  },
+  {
+   "start": 1465.56,
+   "end": 1471.32,
+   "speaker": null,
+   "text": "against him and like he was just like completely under control and I was like wow I'm doing this"
+  },
+  {
+   "start": 1471.32,
+   "end": 1476.7,
+   "speaker": null,
+   "text": "wrong like I you know like I'm you know my my mentor is a fucking moron look at this guy this"
+  },
+  {
+   "start": 1476.7,
+   "end": 1482.44,
+   "speaker": null,
+   "text": "guy's fucking this is the way to do it you know so I started like learning from him incrementally"
+  },
+  {
+   "start": 1482.44,
+   "end": 1488.48,
+   "speaker": null,
+   "text": "like that just to like you know like just the way he behaved under pressure um but then I then I got"
+  },
+  {
+   "start": 1488.48,
+   "end": 1493.24,
+   "speaker": null,
+   "text": "I grew close to him and obviously, you know, you're standing shoulder to shoulder for,"
+  },
+  {
+   "start": 1493.24,
+   "end": 1500.36,
+   "speaker": null,
+   "text": "you know, five years, you start talking and, um, and then, and, and, and we, and, and we forged"
+  },
+  {
+   "start": 1500.36,
+   "end": 1508.2,
+   "speaker": null,
+   "text": "a pretty solid friendship, um, as much as a friendship as a guy like that can have, because"
+  },
+  {
+   "start": 1508.2,
+   "end": 1514.4,
+   "speaker": null,
+   "text": "like he is a unique individual, you know, he is so fucking smart. He's hard to talk to."
+  },
+  {
+   "start": 1514.4,
+   "end": 1521.98,
+   "speaker": null,
+   "text": "he's socially retarded he's like i mean he's got all like you know even when he was like"
+  },
+  {
+   "start": 1521.98,
+   "end": 1526.08,
+   "speaker": null,
+   "text": "telling me he's you know i'm getting married i'm having kids and everything and i'm like"
+  },
+  {
+   "start": 1526.08,
+   "end": 1533.48,
+   "speaker": null,
+   "text": "i you know i you know god bless your wife but like you know the guy works like 24 7 he's never home"
+  },
+  {
+   "start": 1533.48,
+   "end": 1539.46,
+   "speaker": null,
+   "text": "you know i mean like he he's a driven individual he's one of those beasts that like i knew he was"
+  },
+  {
+   "start": 1539.46,
+   "end": 1546.22,
+   "speaker": null,
+   "text": "going to be a fucking billionaire when the guy was like in his 20s and he you know had five guys"
+  },
+  {
+   "start": 1546.22,
+   "end": 1552.88,
+   "speaker": null,
+   "text": "working for him we all knew it you know he was just like he had that intangible quality and he"
+  },
+  {
+   "start": 1552.88,
+   "end": 1559.26,
+   "speaker": null,
+   "text": "was like i mean just the way the guy he's there's there's like three people that i know that can"
+  },
+  {
+   "start": 1559.26,
+   "end": 1565.36,
+   "speaker": null,
+   "text": "work a pricing board um and just put com well up four people i would say that could work a pricing"
+  },
+  {
+   "start": 1565.36,
+   "end": 1571.36,
+   "speaker": null,
+   "text": "board and put combinations together that like and and you just can't beat them in any in any fashion"
+  },
+  {
+   "start": 1571.36,
+   "end": 1582.26,
+   "speaker": null,
+   "text": "um and that would be like don wilson um margie teller um and um who's the uh who's the guy from"
+  },
+  {
+   "start": 1582.26,
+   "end": 1593.9,
+   "speaker": null,
+   "text": "the net net gas um arnold what's his name john arnold do you know john honor no it doesn't ring"
+  },
+  {
+   "start": 1593.9,
+   "end": 1600.74,
+   "speaker": null,
+   "text": "bill no he he's he's he's a guy like after i after i traded for 10 years in that pit i went over"
+  },
+  {
+   "start": 1600.74,
+   "end": 1607.16,
+   "speaker": null,
+   "text": "i i switched over in new york and and went and traded uh natural gas and he and watching john"
+  },
+  {
+   "start": 1607.16,
+   "end": 1612.2,
+   "speaker": null,
+   "text": "arnold trade the board in natural gas was like a freak of nature too like just mathematical"
+  },
+  {
+   "start": 1612.2,
+   "end": 1619.22,
+   "speaker": null,
+   "text": "geniuses that could put together like puzzles that you know i even to this day i don't know if"
+  },
+  {
+   "start": 1619.22,
+   "end": 1633.54,
+   "speaker": null,
+   "text": "I know people have all programmed the computers and the spreads to do what they used to do mentally, but I still believe they could beat those computers to markets just because they could synthesize information faster."
+  },
+  {
+   "start": 1633.9,
+   "end": 1634.12,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 1649.22,
+   "end": 1650.3,
+   "speaker": null,
+   "text": "you've had open for weeks."
+  },
+  {
+   "start": 1650.76,
+   "end": 1652.08,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 1652.36,
+   "end": 1654.1,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 1654.46,
+   "end": 1655.78,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 1656.1,
+   "end": 1657.86,
+   "speaker": null,
+   "text": "Check responses set up required compatibility"
+  },
+  {
+   "start": 1657.86,
+   "end": 1659.38,
+   "speaker": null,
+   "text": "and availability varies 18 plus."
+  },
+  {
+   "start": 1661.32,
+   "end": 1663.28,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed."
+  },
+  {
+   "start": 1663.8,
+   "end": 1665.54,
+   "speaker": null,
+   "text": "You're ready to level up your business,"
+  },
+  {
+   "start": 1665.54,
+   "end": 1667.42,
+   "speaker": null,
+   "text": "but the pressure to find the right person"
+  },
+  {
+   "start": 1667.42,
+   "end": 1669.56,
+   "speaker": null,
+   "text": "to make that happen is intense."
+  },
+  {
+   "start": 1670.08,
+   "end": 1672.22,
+   "speaker": null,
+   "text": "Indeed Sponsored Jobs can help carry the load."
+  },
+  {
+   "start": 1672.7,
+   "end": 1673.84,
+   "speaker": null,
+   "text": "It boosts your job post"
+  },
+  {
+   "start": 1673.84,
+   "end": 1675.82,
+   "speaker": null,
+   "text": "to help it reach quality talent fast."
+  },
+  {
+   "start": 1676.28,
+   "end": 1678.52,
+   "speaker": null,
+   "text": "Cut through the chaos with Indeed Sponsored Jobs."
+  },
+  {
+   "start": 1678.52,
+   "end": 1684.52,
+   "speaker": null,
+   "text": "get a $75 sponsored job credit at indeed.com slash podcast. Terms and conditions apply."
+  },
+  {
+   "start": 1685.14,
+   "end": 1688.36,
+   "speaker": null,
+   "text": "Hiring now? Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 1691.24,
+   "end": 1700.72,
+   "speaker": null,
+   "text": "Someone who wasn't such a genius, but who I've heard you speak about on the Market Huddle podcast"
+  },
+  {
+   "start": 1700.72,
+   "end": 1709.04,
+   "speaker": null,
+   "text": "with Kevin Muir is a gentleman by the name of Chad, who I think you may have described as a"
+  },
+  {
+   "start": 1709.04,
+   "end": 1714.9,
+   "speaker": null,
+   "text": "pot smoking degenerate yeah but from the way you were talking about him even though you did call"
+  },
+  {
+   "start": 1714.9,
+   "end": 1719.22,
+   "speaker": null,
+   "text": "him a pot smoking degenerate it sounded as though there was something which you actually quite"
+  },
+  {
+   "start": 1719.22,
+   "end": 1725.58,
+   "speaker": null,
+   "text": "admired about him who was Chad and what did you like about his uh his style if you will"
+  },
+  {
+   "start": 1725.58,
+   "end": 1735.62,
+   "speaker": null,
+   "text": "you know like Chad or I could say like the Chads that I'd met in in my like training career"
+  },
+  {
+   "start": 1735.62,
+   "end": 1742.48,
+   "speaker": null,
+   "text": "are just those like you know it's that that guy like a first of all you have to be smart you have"
+  },
+  {
+   "start": 1742.48,
+   "end": 1746.38,
+   "speaker": null,
+   "text": "to know what you're doing you have to you know you have to be a good trader you have to you know"
+  },
+  {
+   "start": 1746.38,
+   "end": 1752.32,
+   "speaker": null,
+   "text": "every all of that shit i'm not just saying like you know just being a pot smoking degenerate is"
+  },
+  {
+   "start": 1752.32,
+   "end": 1758.38,
+   "speaker": null,
+   "text": "going to be helpful in your trading no you have to be like a fuck you have to know your shit but"
+  },
+  {
+   "start": 1758.38,
+   "end": 1766.1,
+   "speaker": null,
+   "text": "like the chads and the chads story was the you know the point of it was like i've met these dudes"
+  },
+  {
+   "start": 1766.1,
+   "end": 1774.8,
+   "speaker": null,
+   "text": "in trading that just they're just so fucking laid back and they're and they're so chill and they and"
+  },
+  {
+   "start": 1774.8,
+   "end": 1781.42,
+   "speaker": null,
+   "text": "they can sit there and they can watch the market and buy their time and wait for that one moment"
+  },
+  {
+   "start": 1781.42,
+   "end": 1791.32,
+   "speaker": null,
+   "text": "and then slam it for huge size drag their money out and walk away and it's like the the reason"
+  },
+  {
+   "start": 1791.32,
+   "end": 1797.08,
+   "speaker": null,
+   "text": "you know i think the reason i originally had like told the chad story is like like it's not who you"
+  },
+  {
+   "start": 1797.08,
+   "end": 1804.08,
+   "speaker": null,
+   "text": "think it is you know chad wasn't disciplined in his life he was you know he played video games"
+  },
+  {
+   "start": 1804.08,
+   "end": 1811.24,
+   "speaker": null,
+   "text": "and smoked pot all day long but he was disciplined in his trading like um so it's like uh"
+  },
+  {
+   "start": 1811.24,
+   "end": 1818.1,
+   "speaker": null,
+   "text": "it's such an you know it's such an interesting you know fact that like like a lot of these guys"
+  },
+  {
+   "start": 1818.1,
+   "end": 1824.92,
+   "speaker": null,
+   "text": "that i've seen that are so fucking good they just like they have that that quality where they"
+  },
+  {
+   "start": 1824.92,
+   "end": 1833.36,
+   "speaker": null,
+   "text": "they just don't sweat the small stuff you know and i think um i think that's like"
+  },
+  {
+   "start": 1833.36,
+   "end": 1839.96,
+   "speaker": null,
+   "text": "you know one one of the since i you know i've i've seen so many really good traders"
+  },
+  {
+   "start": 1839.96,
+   "end": 1845.16,
+   "speaker": null,
+   "text": "like that's probably the greatest thing that my career i've ever like that's ever happened to me"
+  },
+  {
+   "start": 1845.16,
+   "end": 1850.9,
+   "speaker": null,
+   "text": "in my career is being able to be so close to so many good traders and really see how they do it"
+  },
+  {
+   "start": 1850.9,
+   "end": 1856.3,
+   "speaker": null,
+   "text": "and everything and i and i realized like you know they all like if there's one quality that they all"
+  },
+  {
+   "start": 1856.3,
+   "end": 1863.56,
+   "speaker": null,
+   "text": "have in common is that they they don't freak out you know they don't they don't they they take it"
+  },
+  {
+   "start": 1863.56,
+   "end": 1875.06,
+   "speaker": null,
+   "text": "all in stride. They're all super even keeled. Um, and you know, they, um, they, they, you know,"
+  },
+  {
+   "start": 1875.06,
+   "end": 1884.02,
+   "speaker": null,
+   "text": "it's hard to put into words, but it's like, um, you know, they just, they, they, they're unflappable"
+  },
+  {
+   "start": 1884.02,
+   "end": 1890.92,
+   "speaker": null,
+   "text": "and, and it, and, and, and it doesn't, and you don't have to be like macho, you know,"
+  },
+  {
+   "start": 1890.92,
+   "end": 1895.32,
+   "speaker": null,
+   "text": "like some macho asshole and you don't have to be a man and you don't have to be some weightlifting"
+  },
+  {
+   "start": 1895.32,
+   "end": 1902.62,
+   "speaker": null,
+   "text": "dude to be that you know it's it's a mental thing it's not you know and a lot of people"
+  },
+  {
+   "start": 1902.62,
+   "end": 1910.14,
+   "speaker": null,
+   "text": "like confuse that um but all these people that i'm talking about like chad you know doogie all"
+  },
+  {
+   "start": 1910.14,
+   "end": 1916.5,
+   "speaker": null,
+   "text": "these guys you know these guys were this was all this was all mental but they could make they could"
+  },
+  {
+   "start": 1916.5,
+   "end": 1924.42,
+   "speaker": null,
+   "text": "make grown men that were on steroids cry you know which was great to see you know what i mean"
+  },
+  {
+   "start": 1924.42,
+   "end": 1931.26,
+   "speaker": null,
+   "text": "that's and that was their difference i'd love to flesh out some of the more chaotic moments i mean"
+  },
+  {
+   "start": 1931.26,
+   "end": 1937.0,
+   "speaker": null,
+   "text": "all of your story so far has been uh fairly chaotic but i know there's been some specific"
+  },
+  {
+   "start": 1937.0,
+   "end": 1942.4,
+   "speaker": null,
+   "text": "events yeah first of all though before we move off this we've kind of been talking about some of the"
+  },
+  {
+   "start": 1942.4,
+   "end": 1946.34,
+   "speaker": null,
+   "text": "some of your peers or some of the people you've been trading with over the years"
+  },
+  {
+   "start": 1946.34,
+   "end": 1953.9,
+   "speaker": null,
+   "text": "just a quick question is there anything that just jumps to the front of your mind when i ask you"
+  },
+  {
+   "start": 1953.9,
+   "end": 1961.3,
+   "speaker": null,
+   "text": "about any of the bold or brazen kind of trading mantras or philosophies that you remember some"
+  },
+  {
+   "start": 1961.3,
+   "end": 1967.38,
+   "speaker": null,
+   "text": "of the old heads saying to you you know you said before a lot of the the trading wisdoms that you"
+  },
+  {
+   "start": 1967.38,
+   "end": 1973.82,
+   "speaker": null,
+   "text": "you hear are you know they serve a purpose but there's a lot of people who do the complete"
+  },
+  {
+   "start": 1973.82,
+   "end": 1980.76,
+   "speaker": null,
+   "text": "opposite and make huge amounts of money um are there any like kind of one-liners or little quotes"
+  },
+  {
+   "start": 1980.76,
+   "end": 1988.06,
+   "speaker": null,
+   "text": "that you can recall from you know like what i i know i tweeted this out um so it's it's repetitive"
+  },
+  {
+   "start": 1988.06,
+   "end": 1994.2,
+   "speaker": null,
+   "text": "but like the one you know like there were there were like there were tons of them in the pit from"
+  },
+  {
+   "start": 1994.2,
+   "end": 1999.48,
+   "speaker": null,
+   "text": "the older guys and i and i try to like i tweet them out so i can remember them and i and i don't"
+  },
+  {
+   "start": 1999.48,
+   "end": 2006.18,
+   "speaker": null,
+   "text": "forget them you know but like that the one that like was so great that i remember was when i was"
+  },
+  {
+   "start": 2006.18,
+   "end": 2016.74,
+   "speaker": null,
+   "text": "I had like a finally jumped on the train in the natural gas during like Katrina and it was really"
+  },
+  {
+   "start": 2016.74,
+   "end": 2021.32,
+   "speaker": null,
+   "text": "hard to get on that train you know like when the market's moving that fast you know the bidding"
+  },
+  {
+   "start": 2021.32,
+   "end": 2025.46,
+   "speaker": null,
+   "text": "offers really wide and it's like it's just so hard to get on you know what I mean without ending up"
+  },
+  {
+   "start": 2025.46,
+   "end": 2033.72,
+   "speaker": null,
+   "text": "under the wheels and I got on the train and then I like immediately offered like everything I had"
+  },
+  {
+   "start": 2033.72,
+   "end": 2040.9,
+   "speaker": null,
+   "text": "you know like 70 cents higher and it was like holy shit like and the and the old man next to"
+  },
+  {
+   "start": 2040.9,
+   "end": 2047.94,
+   "speaker": null,
+   "text": "me grabbed me and he was like hey hey hey he's like listen you know if you're if you're taking"
+  },
+  {
+   "start": 2047.94,
+   "end": 2054.72,
+   "speaker": null,
+   "text": "the train to california you know you don't get off in chicago all right and and like squeezed my arm"
+  },
+  {
+   "start": 2054.72,
+   "end": 2061.3,
+   "speaker": null,
+   "text": "and like you know it was like little little sayings like that where i was like oh man you"
+  },
+  {
+   "start": 2061.3,
+   "end": 2065.82,
+   "speaker": null,
+   "text": "know like he's right like what the fuck you know it's so i like i waited all day to get in this"
+  },
+  {
+   "start": 2065.82,
+   "end": 2071.7,
+   "speaker": null,
+   "text": "market i'm on this train it's going in one direction like don't just don't just trade"
+  },
+  {
+   "start": 2071.7,
+   "end": 2077.0,
+   "speaker": null,
+   "text": "your pnl don't be like oh that's enough money that yeah oh that would be a great win you know"
+  },
+  {
+   "start": 2077.0,
+   "end": 2082.88,
+   "speaker": null,
+   "text": "i mean like things like that i i get and you know i got to i got to constantly hear about stuff"
+  },
+  {
+   "start": 2082.88,
+   "end": 2088.8,
+   "speaker": null,
+   "text": "little things like that you know what you know or i i used to hear about most of the greatest stuff"
+  },
+  {
+   "start": 2088.8,
+   "end": 2092.88,
+   "speaker": null,
+   "text": "is over at the CQG machines on the floor"
+  },
+  {
+   "start": 2092.88,
+   "end": 2095.12,
+   "speaker": null,
+   "text": "because that's where all the old men would gather"
+  },
+  {
+   "start": 2095.12,
+   "end": 2097.36,
+   "speaker": null,
+   "text": "and they would all be looking at charts"
+  },
+  {
+   "start": 2097.36,
+   "end": 2099.6,
+   "speaker": null,
+   "text": "and all the young guys would, you know, be in the pit"
+  },
+  {
+   "start": 2099.6,
+   "end": 2102.04,
+   "speaker": null,
+   "text": "like fighting each other and like screaming, you know,"
+  },
+  {
+   "start": 2102.06,
+   "end": 2104.2,
+   "speaker": null,
+   "text": "and all the old farts would be over at the CQG."
+  },
+  {
+   "start": 2105.22,
+   "end": 2109.24,
+   "speaker": null,
+   "text": "And that's where I would learn like all like the old stuff,"
+  },
+  {
+   "start": 2109.46,
+   "end": 2111.18,
+   "speaker": null,
+   "text": "the really good stuff."
+  },
+  {
+   "start": 2111.74,
+   "end": 2113.64,
+   "speaker": null,
+   "text": "Okay. Yeah, I love that one."
+  },
+  {
+   "start": 2113.76,
+   "end": 2116.46,
+   "speaker": null,
+   "text": "That's going to stick in my mind, I think."
+  },
+  {
+   "start": 2116.46,
+   "end": 2123.96,
+   "speaker": null,
+   "text": "the uh the train quote there so chaotic events or moments from your career yeah i know when we"
+  },
+  {
+   "start": 2123.96,
+   "end": 2129.28,
+   "speaker": null,
+   "text": "caught up the other day you mentioned something about you were in the pit when uh a guy by the"
+  },
+  {
+   "start": 2129.28,
+   "end": 2134.66,
+   "speaker": null,
+   "text": "name of brian hunter i don't really know this story but apparently he was huge he blew up eight"
+  },
+  {
+   "start": 2134.66,
+   "end": 2139.68,
+   "speaker": null,
+   "text": "nine billion dollars or something you were there at the time that's like part of the forest gump"
+  },
+  {
+   "start": 2139.68,
+   "end": 2145.26,
+   "speaker": null,
+   "text": "uh fable where i you know i mean like the grim reaper wherever i go because i was like"
+  },
+  {
+   "start": 2145.26,
+   "end": 2153.96,
+   "speaker": null,
+   "text": "in the beginning, I blew out a couple of times in the dollar option pit. The second time I blew"
+  },
+  {
+   "start": 2153.96,
+   "end": 2163.42,
+   "speaker": null,
+   "text": "out was on the millennial fly, which is a whole weird story anyways. But then I did finally migrate"
+  },
+  {
+   "start": 2163.42,
+   "end": 2169.9,
+   "speaker": null,
+   "text": "over to the natural gas. And I went over there really to create just to trade Katrina at the"
+  },
+  {
+   "start": 2169.9,
+   "end": 2176.76,
+   "speaker": null,
+   "text": "time. Because you couldn't get to the physical contract unless you were in the pit. Everything"
+  },
+  {
+   "start": 2176.76,
+   "end": 2182.96,
+   "speaker": null,
+   "text": "else was financially settled. It was like ice and stuff like that, contracts. And as soon as I get"
+  },
+  {
+   "start": 2182.96,
+   "end": 2187.6,
+   "speaker": null,
+   "text": "over there, I trade Katrina. We trade it really well. We make a bunch of money. And next thing you"
+  },
+  {
+   "start": 2187.6,
+   "end": 2198.38,
+   "speaker": null,
+   "text": "know, boom, the Brian Hunter blow-up happens. And I had a first-row seat for that. And I had"
+  },
+  {
+   "start": 2198.38,
+   "end": 2203.58,
+   "speaker": null,
+   "text": "i had seen blow-ups before like i had even seen massive blow-ups i had watched long-term capital"
+  },
+  {
+   "start": 2203.58,
+   "end": 2210.12,
+   "speaker": null,
+   "text": "blow up and you know but i have never seen like like i knew it was one individual that was fucked"
+  },
+  {
+   "start": 2210.12,
+   "end": 2215.7,
+   "speaker": null,
+   "text": "because we we all like we all found out like immediately like why you know like this guy was"
+  },
+  {
+   "start": 2215.7,
+   "end": 2222.7,
+   "speaker": null,
+   "text": "screwed and then and then like and then the uh the sharks came in and that's when like guys like"
+  },
+  {
+   "start": 2222.7,
+   "end": 2232.92,
+   "speaker": null,
+   "text": "John Arnold came in and I was, I was kind of standing between the broker for, um, John Arnold"
+  },
+  {
+   "start": 2232.92,
+   "end": 2239.18,
+   "speaker": null,
+   "text": "and Brian Hunter. And they were, they were like, they were exchanging body shots"
+  },
+  {
+   "start": 2239.18,
+   "end": 2246.28,
+   "speaker": null,
+   "text": "where like in parts of the pricing curve where you didn't even think like anyone had positions"
+  },
+  {
+   "start": 2246.28,
+   "end": 2253.38,
+   "speaker": null,
+   "text": "on like it was like completely illiquid parts of the curve and they would like ask for like a"
+  },
+  {
+   "start": 2253.38,
+   "end": 2260.4,
+   "speaker": null,
+   "text": "calendar strip and you know and they and the guy and they would like they would do 17 000 of them"
+  },
+  {
+   "start": 2260.4,
+   "end": 2266.28,
+   "speaker": null,
+   "text": "like boom boom boom you know and you're thinking to yourself like holy fuck 17 000 of those cal"
+  },
+  {
+   "start": 2266.28,
+   "end": 2271.08,
+   "speaker": null,
+   "text": "strips like at this price like if this guy just puked that's a billion dollars you know like"
+  },
+  {
+   "start": 2271.08,
+   "end": 2282.46,
+   "speaker": null,
+   "text": "The money, I have never seen a guy lose that amount of money so quickly and another man destroy him so brutally."
+  },
+  {
+   "start": 2283.08,
+   "end": 2290.84,
+   "speaker": null,
+   "text": "Because John Arnold knew he was on the ropes and just absolutely made this guy puke at the fucking worst prices."
+  },
+  {
+   "start": 2291.34,
+   "end": 2293.6,
+   "speaker": null,
+   "text": "And his pukes were scary."
+  },
+  {
+   "start": 2293.6,
+   "end": 2298.94,
+   "speaker": null,
+   "text": "i was too afraid to even enter the market because the bid and ask for most of the market at when"
+  },
+  {
+   "start": 2298.94,
+   "end": 2307.34,
+   "speaker": null,
+   "text": "when things were getting so crazy you know the bid and ask could blow you out yeah you know so"
+  },
+  {
+   "start": 2307.34,
+   "end": 2312.84,
+   "speaker": null,
+   "text": "it was like i was literally i was like fuck this i'm standing here this is an incredible moment to"
+  },
+  {
+   "start": 2312.84,
+   "end": 2319.96,
+   "speaker": null,
+   "text": "watch you know one man take eight billion dollars from another man in a very short amount of time"
+  },
+  {
+   "start": 2319.96,
+   "end": 2323.74,
+   "speaker": null,
+   "text": "And it was, it was, it was fucking, uh, you know, that."
+  },
+  {
+   "start": 2324.38,
+   "end": 2326.82,
+   "speaker": null,
+   "text": "So was this Brian Hunter, was he a floor trader?"
+  },
+  {
+   "start": 2327.62,
+   "end": 2328.7,
+   "speaker": null,
+   "text": "No, no."
+  },
+  {
+   "start": 2328.8,
+   "end": 2330.14,
+   "speaker": null,
+   "text": "He was in like Calgary."
+  },
+  {
+   "start": 2330.44,
+   "end": 2334.96,
+   "speaker": null,
+   "text": "He was trading for a, uh, uh, a hedge fund called Ameren."
+  },
+  {
+   "start": 2335.52,
+   "end": 2338.42,
+   "speaker": null,
+   "text": "And, uh, he was in Calgary in like a remote office."
+  },
+  {
+   "start": 2338.42,
+   "end": 2343.5,
+   "speaker": null,
+   "text": "And you know, what's great is, is he was fucking the, the, the, the real part of the story"
+  },
+  {
+   "start": 2343.5,
+   "end": 2345.5,
+   "speaker": null,
+   "text": "is like Brian Hunter was killing it."
+  },
+  {
+   "start": 2345.5,
+   "end": 2352.9,
+   "speaker": null,
+   "text": "he had made like $2 billion trading natural gas the year before he blew out. And this hedge fund,"
+  },
+  {
+   "start": 2353.04,
+   "end": 2358.1,
+   "speaker": null,
+   "text": "Amaranth, he was so fucking good at trading natural gas and was making so much money."
+  },
+  {
+   "start": 2358.56,
+   "end": 2367.34,
+   "speaker": null,
+   "text": "Amaranth very quietly was like, here, just keep going. He was the best thing they had going."
+  },
+  {
+   "start": 2367.66,
+   "end": 2373.4,
+   "speaker": null,
+   "text": "You know what I mean? They were no longer a hedge fund. They were just $8 billion or $9 billion"
+  },
+  {
+   "start": 2373.4,
+   "end": 2379.12,
+   "speaker": null,
+   "text": "under management with one lunatic going fucking crazy in the natural gas and their numbers looking"
+  },
+  {
+   "start": 2379.12,
+   "end": 2388.08,
+   "speaker": null,
+   "text": "fantastic you know um until well until it did until he ran it right right what about the gfc"
+  },
+  {
+   "start": 2388.08,
+   "end": 2393.5,
+   "speaker": null,
+   "text": "uh in 2008 was there anything mad that happened during that time outside of the"
+  },
+  {
+   "start": 2393.5,
+   "end": 2400.12,
+   "speaker": null,
+   "text": "well chaos that we know you know like the thing i remember about the gfc is like hey it happened"
+  },
+  {
+   "start": 2400.12,
+   "end": 2407.4,
+   "speaker": null,
+   "text": "late. I thought it was going to happen. I figured that would happen in 2005 with the way things"
+  },
+  {
+   "start": 2407.4,
+   "end": 2415.54,
+   "speaker": null,
+   "text": "were going. But if there's anything that I can draw about that, I was trading natural gas and"
+  },
+  {
+   "start": 2415.54,
+   "end": 2422.06,
+   "speaker": null,
+   "text": "crude oil at the time and commuting into New York City from Southern Connecticut. And if there's"
+  },
+  {
+   "start": 2422.06,
+   "end": 2430.04,
+   "speaker": null,
+   "text": "anything that i could i like i draw from that moment is that um like the train going into the"
+  },
+  {
+   "start": 2430.04,
+   "end": 2440.8,
+   "speaker": null,
+   "text": "city was standing room only in like july of 08 and then in by the end of september"
+  },
+  {
+   "start": 2440.8,
+   "end": 2449.18,
+   "speaker": null,
+   "text": "of 08 the train was basically empty going into the city so like the thing that i drew from it"
+  },
+  {
+   "start": 2449.18,
+   "end": 2455.62,
+   "speaker": null,
+   "text": "was like, shit can happen, you know, shit can go south real quick, you know, like,"
+  },
+  {
+   "start": 2456.36,
+   "end": 2460.7,
+   "speaker": null,
+   "text": "and even like right now, when I look at the moment that we're in right now, like, yeah,"
+  },
+  {
+   "start": 2460.88,
+   "end": 2467.14,
+   "speaker": null,
+   "text": "you know, it's an extremely tenable situation. And people are like, we're not, we're not,"
+  },
+  {
+   "start": 2467.68,
+   "end": 2471.88,
+   "speaker": null,
+   "text": "you know, everything's, it's not that bad, you know, like, you know, look at employment,"
+  },
+  {
+   "start": 2472.04,
+   "end": 2476.96,
+   "speaker": null,
+   "text": "look at this. But I just know that like, yes, we could be fine. Everything could be cool. We"
+  },
+  {
+   "start": 2476.96,
+   "end": 2483.4,
+   "speaker": null,
+   "text": "i get a soft landing but i just know like if 08 taught me anything because i saw it is is how"
+  },
+  {
+   "start": 2483.4,
+   "end": 2490.7,
+   "speaker": null,
+   "text": "fucking fast you can go from being okay to being not okay yeah you know in this economy in this"
+  },
+  {
+   "start": 2490.7,
+   "end": 2497.38,
+   "speaker": null,
+   "text": "world and in these markets you briefly mentioned that there's been a few times in your career where"
+  },
+  {
+   "start": 2497.38,
+   "end": 2504.28,
+   "speaker": null,
+   "text": "you've kind of blown up and i don't know to what extent that has been a true blow up as in i mean"
+  },
+  {
+   "start": 2504.28,
+   "end": 2510.04,
+   "speaker": null,
+   "text": "the first thing that comes to mind for most people when you hear blow up is like you lose the lot I"
+  },
+  {
+   "start": 2510.04,
+   "end": 2514.1,
+   "speaker": null,
+   "text": "don't know if that's been the case but I know there's been several times through your career"
+  },
+  {
+   "start": 2514.1,
+   "end": 2522.52,
+   "speaker": null,
+   "text": "that you've taken huge hits yeah um what were these points and what caused it to happen like"
+  },
+  {
+   "start": 2522.52,
+   "end": 2529.6,
+   "speaker": null,
+   "text": "was it you know a factor of being too aggressive yeah the first one I blew out really kind of like"
+  },
+  {
+   "start": 2529.6,
+   "end": 2538.22,
+   "speaker": null,
+   "text": "near like that 97 um asian ruble shit show it was just one too many body blows after another"
+  },
+  {
+   "start": 2538.22,
+   "end": 2546.08,
+   "speaker": null,
+   "text": "and um i was i was just short premium and i was a new trader and i um i just thought like selling"
+  },
+  {
+   "start": 2546.08,
+   "end": 2550.74,
+   "speaker": null,
+   "text": "options was the greatest fucking thing in the world like i couldn't believe anyone why anyone"
+  },
+  {
+   "start": 2550.74,
+   "end": 2559.1,
+   "speaker": null,
+   "text": "would ever buy an option you know uh and which was a great lesson learned you know um like"
+  },
+  {
+   "start": 2559.1,
+   "end": 2564.24,
+   "speaker": null,
+   "text": "there's an art to everything there's an art to selling options there's an art to buying options"
+  },
+  {
+   "start": 2564.24,
+   "end": 2571.46,
+   "speaker": null,
+   "text": "there's an art you know but i was that that blow up was just pure ignorance inexperience stupidity"
+  },
+  {
+   "start": 2571.46,
+   "end": 2578.64,
+   "speaker": null,
+   "text": "you know um making making millions of dollars being short options for two years and then losing"
+  },
+  {
+   "start": 2578.64,
+   "end": 2584.64,
+   "speaker": null,
+   "text": "it all in a short amount of time you know and people say that stuff about like option sellers"
+  },
+  {
+   "start": 2584.64,
+   "end": 2589.74,
+   "speaker": null,
+   "text": "You know, they make money every day, every week, every month, and then they lose it all."
+  },
+  {
+   "start": 2590.08,
+   "end": 2591.6,
+   "speaker": null,
+   "text": "And, you know, and that's true."
+  },
+  {
+   "start": 2591.68,
+   "end": 2593.16,
+   "speaker": null,
+   "text": "I got to experience that."
+  },
+  {
+   "start": 2593.26,
+   "end": 2594.28,
+   "speaker": null,
+   "text": "So that was that."
+  },
+  {
+   "start": 2594.62,
+   "end": 2599.24,
+   "speaker": null,
+   "text": "My second blow up and my first blow ups were massive."
+  },
+  {
+   "start": 2599.9,
+   "end": 2606.3,
+   "speaker": null,
+   "text": "You know, I mean, we're talking, you know, millions of dollars and me being young."
+  },
+  {
+   "start": 2606.62,
+   "end": 2609.06,
+   "speaker": null,
+   "text": "So it was difficult."
+  },
+  {
+   "start": 2609.44,
+   "end": 2610.66,
+   "speaker": null,
+   "text": "It was difficult psychologically."
+  },
+  {
+   "start": 2610.66,
+   "end": 2622.74,
+   "speaker": null,
+   "text": "And it was difficult because I was losing millions of dollars and having to speak to, like, grown men that were, like, 20 years older than me and explain to them why I was losing millions of dollars."
+  },
+  {
+   "start": 2622.78,
+   "end": 2623.94,
+   "speaker": null,
+   "text": "Like, it was just difficult."
+  },
+  {
+   "start": 2624.24,
+   "end": 2625.94,
+   "speaker": null,
+   "text": "You know, I was 26 years old."
+  },
+  {
+   "start": 2626.06,
+   "end": 2627.66,
+   "speaker": null,
+   "text": "I didn't know what I was doing."
+  },
+  {
+   "start": 2627.86,
+   "end": 2628.82,
+   "speaker": null,
+   "text": "It was tough."
+  },
+  {
+   "start": 2628.82,
+   "end": 2644.04,
+   "speaker": null,
+   "text": "The second blowout, again, which was big money, was the millennial fly in 99, which that one was, you know, like if it was my fault, it was because I didn't react quick enough."
+  },
+  {
+   "start": 2644.84,
+   "end": 2647.06,
+   "speaker": null,
+   "text": "It happened in December."
+  },
+  {
+   "start": 2647.24,
+   "end": 2648.4,
+   "speaker": null,
+   "text": "Can I just jump in there?"
+  },
+  {
+   "start": 2648.56,
+   "end": 2650.02,
+   "speaker": null,
+   "text": "What is the millennial fly?"
+  },
+  {
+   "start": 2650.02,
+   "end": 2656.72,
+   "speaker": null,
+   "text": "it was a um it's you know you can like any like the listeners can google it and kind of get a"
+  },
+  {
+   "start": 2656.72,
+   "end": 2661.9,
+   "speaker": null,
+   "text": "better idea about it but well like i'll try to flesh it out like in the most simplistic way it"
+  },
+  {
+   "start": 2661.9,
+   "end": 2671.18,
+   "speaker": null,
+   "text": "was it was really like a um it was player it was a play around rates around the millennium"
+  },
+  {
+   "start": 2671.18,
+   "end": 2676.3,
+   "speaker": null,
+   "text": "that people started getting nervous about a year out that like there was going to be all sorts of"
+  },
+  {
+   "start": 2676.3,
+   "end": 2683.38,
+   "speaker": null,
+   "text": "financial you know chaos are you talking about the y2k the y2k thing that the computers were"
+  },
+  {
+   "start": 2683.38,
+   "end": 2687.9,
+   "speaker": null,
+   "text": "going to cause this yes and this was going to cause and then and all of a sudden this like"
+  },
+  {
+   "start": 2687.9,
+   "end": 2692.42,
+   "speaker": null,
+   "text": "blew into the euro dollar curve as if this was going to cause like a disturbance in the rates"
+  },
+  {
+   "start": 2692.42,
+   "end": 2697.2,
+   "speaker": null,
+   "text": "the fed was going to have to like move on this you know what i mean now this was all just like"
+  },
+  {
+   "start": 2697.2,
+   "end": 2702.3,
+   "speaker": null,
+   "text": "complete conjecture it was all bullshit and everything you know but the problem was is like"
+  },
+  {
+   "start": 2702.3,
+   "end": 2708.88,
+   "speaker": null,
+   "text": "i had these fucking massive positions going into december which was stupid you know i like that"
+  },
+  {
+   "start": 2708.88,
+   "end": 2714.22,
+   "speaker": null,
+   "text": "was another thing i learned off blowing out here you know shore it up don't have positions in"
+  },
+  {
+   "start": 2714.22,
+   "end": 2718.48,
+   "speaker": null,
+   "text": "december fucked up shit can happen people aren't trading there's you know what i mean there's less"
+  },
+  {
+   "start": 2718.48,
+   "end": 2727.5,
+   "speaker": null,
+   "text": "liquidity you know so all of a sudden like this fly this butterfly which was in the red part of"
+  },
+  {
+   "start": 2727.5,
+   "end": 2737.4,
+   "speaker": null,
+   "text": "the euro dollar curve starts to like invert um in in in like in a way that was historically like"
+  },
+  {
+   "start": 2737.4,
+   "end": 2746.32,
+   "speaker": null,
+   "text": "i was taught it was impossible and then vol in the euro option pit started like stuff that had"
+  },
+  {
+   "start": 2746.32,
+   "end": 2755.84,
+   "speaker": null,
+   "text": "like further out i mean stuff that yeah the the the straddle from december of the millennium you"
+  },
+  {
+   "start": 2755.84,
+   "end": 2759.84,
+   "speaker": null,
+   "text": "know like when y2k was going to happen when everyone was worried that thing started trading"
+  },
+  {
+   "start": 2759.84,
+   "end": 2768.66,
+   "speaker": null,
+   "text": "like above all its neighbors even shit that had like further out um time dated options it was it"
+  },
+  {
+   "start": 2768.66,
+   "end": 2775.04,
+   "speaker": null,
+   "text": "was like it was stuff that like i was told was impossible like this was like this didn't happen"
+  },
+  {
+   "start": 2775.04,
+   "end": 2779.82,
+   "speaker": null,
+   "text": "this was mathematically impossible for this straddle to trade over that because this one"
+  },
+  {
+   "start": 2779.82,
+   "end": 2785.28,
+   "speaker": null,
+   "text": "has three months and there's you know there's time decay there's a but here we you know there i was"
+  },
+  {
+   "start": 2785.28,
+   "end": 2795.5,
+   "speaker": null,
+   "text": "you know blowing up right before christmas which was nice um you know what about it yeah yeah and"
+  },
+  {
+   "start": 2795.5,
+   "end": 2803.06,
+   "speaker": null,
+   "text": "you know it was funny i was like i was uh i was just about to get married and i was this cocky"
+  },
+  {
+   "start": 2803.06,
+   "end": 2809.92,
+   "speaker": null,
+   "text": "prick too and i was like looking shopping for like new range rovers and i was making all this money"
+  },
+  {
+   "start": 2809.92,
+   "end": 2811.92,
+   "speaker": null,
+   "text": "and I fucking blew up so hard"
+  },
+  {
+   "start": 2811.92,
+   "end": 2813.04,
+   "speaker": null,
+   "text": "on this millennial fly"
+  },
+  {
+   "start": 2813.04,
+   "end": 2816.14,
+   "speaker": null,
+   "text": "I was shopping for like range rovers"
+  },
+  {
+   "start": 2816.14,
+   "end": 2818.0,
+   "speaker": null,
+   "text": "and like talking to the guy"
+  },
+  {
+   "start": 2818.0,
+   "end": 2819.9,
+   "speaker": null,
+   "text": "about like being like a little bit"
+  },
+  {
+   "start": 2819.9,
+   "end": 2821.96,
+   "speaker": null,
+   "text": "miffed that I couldn't get like the interior"
+  },
+  {
+   "start": 2821.96,
+   "end": 2823.42,
+   "speaker": null,
+   "text": "and the color I wanted"
+  },
+  {
+   "start": 2823.42,
+   "end": 2825.7,
+   "speaker": null,
+   "text": "to like in January"
+  },
+  {
+   "start": 2825.7,
+   "end": 2827.02,
+   "speaker": null,
+   "text": "I was like"
+  },
+  {
+   "start": 2827.02,
+   "end": 2829.92,
+   "speaker": null,
+   "text": "looking for used Jeep Cherokees"
+  },
+  {
+   "start": 2830.52,
+   "end": 2831.26,
+   "speaker": null,
+   "text": "you know"
+  },
+  {
+   "start": 2831.26,
+   "end": 2834.0,
+   "speaker": null,
+   "text": "you know what I mean"
+  },
+  {
+   "start": 2834.0,
+   "end": 2834.28,
+   "speaker": null,
+   "text": "like"
+  },
+  {
+   "start": 2834.28,
+   "end": 2837.98,
+   "speaker": null,
+   "text": "but that's it's that type"
+  },
+  {
+   "start": 2837.98,
+   "end": 2839.36,
+   "speaker": null,
+   "text": "of shit that's happened to me"
+  },
+  {
+   "start": 2839.92,
+   "end": 2845.9,
+   "speaker": null,
+   "text": "I, it's, you know, and at the time it sucks, it's brutal, but it's made me better. It's,"
+  },
+  {
+   "start": 2845.96,
+   "end": 2850.66,
+   "speaker": null,
+   "text": "it's, it's made me bulletproof in the long run because, you know, like, I don't know about"
+  },
+  {
+   "start": 2850.66,
+   "end": 2855.88,
+   "speaker": null,
+   "text": "other people, but it feels like, I feel like I need to learn every lesson the hard way. So,"
+  },
+  {
+   "start": 2856.18,
+   "end": 2861.52,
+   "speaker": null,
+   "text": "and I have, um, and the market would, the market's more than willing to do that for you."
+  },
+  {
+   "start": 2861.98,
+   "end": 2866.4,
+   "speaker": null,
+   "text": "Jimmy, the next few questions I wanted to ask would probably lead us into"
+  },
+  {
+   "start": 2866.4,
+   "end": 2873.02,
+   "speaker": null,
+   "text": "your trading approach. When you were trading in the pit, you traded mostly big. Is it hard to"
+  },
+  {
+   "start": 2873.02,
+   "end": 2878.12,
+   "speaker": null,
+   "text": "trade smaller once you've traded big? How do you trade right now? Is there structure to your"
+  },
+  {
+   "start": 2878.12,
+   "end": 2884.1,
+   "speaker": null,
+   "text": "trading now? Or do some of the habits that you learned from trading in the floor, are they still"
+  },
+  {
+   "start": 2884.1,
+   "end": 2891.42,
+   "speaker": null,
+   "text": "carried with you today? A lot of the stuff that I learned in the pits, it's like the big picture"
+  },
+  {
+   "start": 2891.42,
+   "end": 2899.04,
+   "speaker": null,
+   "text": "stuff that I still carry with me. When I left the pits, I went to a firm, an electronic trading"
+  },
+  {
+   "start": 2899.04,
+   "end": 2909.28,
+   "speaker": null,
+   "text": "firm called the International Trading Group in 2005. And what I learned there is probably more"
+  },
+  {
+   "start": 2909.28,
+   "end": 2916.5,
+   "speaker": null,
+   "text": "applicable to how I trade now, just because it was like when I converted to electronic and stuff"
+  },
+  {
+   "start": 2916.5,
+   "end": 2922.36,
+   "speaker": null,
+   "text": "like that like those little like minute nuances of all these little different markets electronically"
+  },
+  {
+   "start": 2922.36,
+   "end": 2927.92,
+   "speaker": null,
+   "text": "that had to be like relearn that was not pit stuff that was i was you know i was like a babe"
+  },
+  {
+   "start": 2927.92,
+   "end": 2934.54,
+   "speaker": null,
+   "text": "in the woods when i got out of the pit and and made that transition i was just as you know green"
+  },
+  {
+   "start": 2934.54,
+   "end": 2941.04,
+   "speaker": null,
+   "text": "as as the fucking next guy um i did know i did know like the main drivers of stuff so i didn't"
+  },
+  {
+   "start": 2941.04,
+   "end": 2950.88,
+   "speaker": null,
+   "text": "have to think about the way to react to the market when it was reacting to live, whether"
+  },
+  {
+   "start": 2950.88,
+   "end": 2957.88,
+   "speaker": null,
+   "text": "it was an economic number or whatever. That part of the pit always carried with me. I was very good"
+  },
+  {
+   "start": 2957.88,
+   "end": 2969.96,
+   "speaker": null,
+   "text": "at being able to react. But the electronic side, that's difficult. I still think I'm a student"
+  },
+  {
+   "start": 2969.96,
+   "end": 2978.06,
+   "speaker": null,
+   "text": "of the electronic side. I'm never going to feel completely comfortable. I always feel like I can"
+  },
+  {
+   "start": 2978.06,
+   "end": 2982.48,
+   "speaker": null,
+   "text": "learn more. I always feel like there's a little bit of something I need to know."
+  },
+  {
+   "start": 2983.3,
+   "end": 2987.84,
+   "speaker": null,
+   "text": "Are you trading alone mostly now or with other people?"
+  },
+  {
+   "start": 2988.38,
+   "end": 2995.78,
+   "speaker": null,
+   "text": "I trade alone now financially. I'm on my own accounts. I trade with people,"
+  },
+  {
+   "start": 2995.78,
+   "end": 3001.84,
+   "speaker": null,
+   "text": "like-minded individuals that I like, you know, either have like guys I've been hanging out with"
+  },
+  {
+   "start": 3001.84,
+   "end": 3008.02,
+   "speaker": null,
+   "text": "for years, guys I met in New York, guys I met in Chicago, you know, so we share ideas and stuff"
+  },
+  {
+   "start": 3008.02,
+   "end": 3013.62,
+   "speaker": null,
+   "text": "like that. And I share a lot of ideas on Twitter with like a lot of, I DM a lot of guys and,"
+  },
+  {
+   "start": 3013.62,
+   "end": 3019.82,
+   "speaker": null,
+   "text": "you know, like, like, you know, I love, you know, the, one of the, one of the greatest things about"
+  },
+  {
+   "start": 3019.82,
+   "end": 3025.16,
+   "speaker": null,
+   "text": "the pit was like, you know, I, I had a guy that was standing, you know, within, within five feet"
+  },
+  {
+   "start": 3025.16,
+   "end": 3030.64,
+   "speaker": null,
+   "text": "of me, I had 15 guys and one guy was like always right. One guy was always wrong. One guy was"
+  },
+  {
+   "start": 3030.64,
+   "end": 3035.48,
+   "speaker": null,
+   "text": "always early. One guy was late. One guy was a pussy. One guy was too aggressive. So I got to"
+  },
+  {
+   "start": 3035.48,
+   "end": 3040.46,
+   "speaker": null,
+   "text": "watch like all these assholes and how they like reacted to the market and just like be able to"
+  },
+  {
+   "start": 3040.46,
+   "end": 3044.3,
+   "speaker": null,
+   "text": "be like, okay, you know, the guy that's always early is doing this. The guy's that, you know,"
+  },
+  {
+   "start": 3044.64,
+   "end": 3050.6,
+   "speaker": null,
+   "text": "so, and that like, that was, that was huge. That, that, that, that helped me like make my decisions."
+  },
+  {
+   "start": 3050.6,
+   "end": 3059.26,
+   "speaker": null,
+   "text": "Now, I use Twitter that way now, and I use social media that way in the same respect."
+  },
+  {
+   "start": 3059.52,
+   "end": 3065.96,
+   "speaker": null,
+   "text": "I watch these guys, and I study them, especially the guys that you know that are slinging it."
+  },
+  {
+   "start": 3066.5,
+   "end": 3070.38,
+   "speaker": null,
+   "text": "There's guys on Twitter that are just full of shit, and they're just fucking chumps."
+  },
+  {
+   "start": 3070.7,
+   "end": 3072.86,
+   "speaker": null,
+   "text": "But then there's guys that you know that are working it."
+  },
+  {
+   "start": 3072.86,
+   "end": 3079.22,
+   "speaker": null,
+   "text": "Um, and so I use a combination of, you know, peeps that I know that have skin in the game"
+  },
+  {
+   "start": 3079.22,
+   "end": 3084.46,
+   "speaker": null,
+   "text": "and veterans that I've been trading with for years to talk this shit through, but I am alone."
+  },
+  {
+   "start": 3085.42,
+   "end": 3092.44,
+   "speaker": null,
+   "text": "Right. And you mentioned a lot about, um, in your trading strategy today, uh, looking at the VIX"
+  },
+  {
+   "start": 3092.44,
+   "end": 3098.2,
+   "speaker": null,
+   "text": "curve and E-mini futures. I could be wrong, but personally, I think the vast majority of traders"
+  },
+  {
+   "start": 3098.2,
+   "end": 3104.8,
+   "speaker": null,
+   "text": "maybe don't really trade complex strategies and structures, especially beginner retail"
+  },
+  {
+   "start": 3104.8,
+   "end": 3110.26,
+   "speaker": null,
+   "text": "traders, but do you think that there are opportunities for smaller retail traders"
+  },
+  {
+   "start": 3110.26,
+   "end": 3118.72,
+   "speaker": null,
+   "text": "and investors to play this volatility game? Absolutely. Absolutely, for sure. And you know"
+  },
+  {
+   "start": 3118.72,
+   "end": 3128.18,
+   "speaker": null,
+   "text": "what? The way I play it, they could play it. I always break down. I usually start"
+  },
+  {
+   "start": 3128.18,
+   "end": 3158.16,
+   "speaker": null,
+   "text": "I start with really complex ideas and then I break them down to the most simplistic ways I can execute the trade. And, you know, I'm always trying to simplify things. So like, you know, like my VIX trade, the way I trade the VIX, you know, like my idea is like, you know, and I'm sure, you know, whenever you talk about volatility products, you're always going to have like 50 people come in and tell you you're a fucking moron and you're looking at it wrong because everyone's a fucking genius that trades vol."
+  },
+  {
+   "start": 3158.18,
+   "end": 3185.6,
+   "speaker": null,
+   "text": "You know, but, you know, I, the way I look at the VIX is the VIX is kind of like the Colorado River, you know, like all the tributaries, like, you know, flow into it and, and, you know, it's hard to hide, like, it's hard to hide vol in the VIX curve, you almost can't, you know, like, you can hide, you can, you can push skews in one market in this way or that way."
+  },
+  {
+   "start": 3185.6,
+   "end": 3190.7,
+   "speaker": null,
+   "text": "But like the VIX is just, it's, it's kind of like everything dumping into one thing."
+  },
+  {
+   "start": 3190.8,
+   "end": 3194.14,
+   "speaker": null,
+   "text": "And that's why I love it because I feel like I'm seeing everything."
+  },
+  {
+   "start": 3194.38,
+   "end": 3198.16,
+   "speaker": null,
+   "text": "I'm not seeing like one little, you know, like if I'm just watching like some little"
+  },
+  {
+   "start": 3198.16,
+   "end": 3202.68,
+   "speaker": null,
+   "text": "skew and some like EW option or whatever, like maybe that's just some fucking, you know,"
+  },
+  {
+   "start": 3202.68,
+   "end": 3204.52,
+   "speaker": null,
+   "text": "maybe that's just a one thing, you know, one off."
+  },
+  {
+   "start": 3204.64,
+   "end": 3207.28,
+   "speaker": null,
+   "text": "But like, I, you know, the VIX is not a one-off thing."
+  },
+  {
+   "start": 3207.28,
+   "end": 3214.66,
+   "speaker": null,
+   "text": "So the, but I've broken it down, um, basically to trade the spreads and to just trade the"
+  },
+  {
+   "start": 3214.66,
+   "end": 3220.94,
+   "speaker": null,
+   "text": "shape of the actual curve or what they call the term structure a lot of the time and to trade it"
+  },
+  {
+   "start": 3220.94,
+   "end": 3228.88,
+   "speaker": null,
+   "text": "against ES levels. And a lot of the times you can either be very active in it if you want,"
+  },
+  {
+   "start": 3228.88,
+   "end": 3236.62,
+   "speaker": null,
+   "text": "or you can just wait for extremes. But either way, and you know what, I've taught a couple of"
+  },
+  {
+   "start": 3236.62,
+   "end": 3243.76,
+   "speaker": null,
+   "text": "guys how to do it. When people ask, I leave breadcrumbs around the trade. The fact of the"
+  },
+  {
+   "start": 3243.76,
+   "end": 3249.36,
+   "speaker": null,
+   "text": "matter is, is I'm not a trade educator. It doesn't behoove me to like teach everybody my fucking"
+  },
+  {
+   "start": 3249.36,
+   "end": 3254.04,
+   "speaker": null,
+   "text": "trade. You know, I don't want, you know, like then, then, then it's a crowded trade, you know,"
+  },
+  {
+   "start": 3254.06,
+   "end": 3261.76,
+   "speaker": null,
+   "text": "like, um, I just, you know, like I, I, I'm trying to give a little bit of experience to people,"
+  },
+  {
+   "start": 3261.76,
+   "end": 3266.74,
+   "speaker": null,
+   "text": "like show them, like lead them, Hey, this is where you look. This is where you, you know,"
+  },
+  {
+   "start": 3266.82,
+   "end": 3271.7,
+   "speaker": null,
+   "text": "this is what to, you know, put some breadcrumbs out there and then you do your own thing and you"
+  },
+  {
+   "start": 3271.7,
+   "end": 3275.9,
+   "speaker": null,
+   "text": "come to your own conclusions and the fact of the matter is like there's a lot of guys out there that"
+  },
+  {
+   "start": 3275.9,
+   "end": 3282.16,
+   "speaker": null,
+   "text": "are smart enough to ask me really smart questions on twitter and those are the guys that like i hook"
+  },
+  {
+   "start": 3282.16,
+   "end": 3288.08,
+   "speaker": null,
+   "text": "up with on dm because i know that they're really close to understanding and getting it and then"
+  },
+  {
+   "start": 3288.08,
+   "end": 3293.04,
+   "speaker": null,
+   "text": "you know and then i'll work with those guys but i just don't i just don't have the time to like"
+  },
+  {
+   "start": 3293.04,
+   "end": 3299.32,
+   "speaker": null,
+   "text": "you know nor nor do i care to you know teach everybody this trade"
+  },
+  {
+   "start": 3299.32,
+   "end": 3305.7,
+   "speaker": null,
+   "text": "yeah and you're busy trading right right and i'm trading that's the other thing right you know like"
+  },
+  {
+   "start": 3305.7,
+   "end": 3309.82,
+   "speaker": null,
+   "text": "that's the most that's the that's the fucked up thing that you see on social media is like all"
+  },
+  {
+   "start": 3309.82,
+   "end": 3314.26,
+   "speaker": null,
+   "text": "these people are like constantly like look at my trade look at my trade you know look at how great"
+  },
+  {
+   "start": 3314.26,
+   "end": 3319.92,
+   "speaker": null,
+   "text": "my trade is like yeah like you know hey and you're like all right dude so when does the subservice"
+  },
+  {
+   "start": 3319.92,
+   "end": 3326.38,
+   "speaker": null,
+   "text": "start you know you like you know i'm not that guy i don't give a shit i'm not starting a subservice"
+  },
+  {
+   "start": 3326.38,
+   "end": 3337.96,
+   "speaker": null,
+   "text": "I don't want to do one. I'm a fucking trader. I always have been. So, you know, I'll disseminate my information the way I want to, because I'm not looking to monetize it that way."
+  },
+  {
+   "start": 3337.96,
+   "end": 3355.62,
+   "speaker": null,
+   "text": "Yeah. Really quickly, back to that volatility play. I mean, I guess, is there a retail product, do you know, that allows a trader to play the volatility without having to go into options or futures, for example?"
+  },
+  {
+   "start": 3356.38,
+   "end": 3373.48,
+   "speaker": null,
+   "text": "This trade, when you're trading the VIX curve versus whether it's E-mini futures or EW options, this isn't retail."
+  },
+  {
+   "start": 3373.48,
+   "end": 3384.9,
+   "speaker": null,
+   "text": "You can open an account with probably $50,000 and get these products and start trading them."
+  },
+  {
+   "start": 3384.9,
+   "end": 3387.78,
+   "speaker": null,
+   "text": "But this is a little more advanced than that."
+  },
+  {
+   "start": 3388.56,
+   "end": 3394.58,
+   "speaker": null,
+   "text": "The thing that I would say to retail is that you don't even have to trade this."
+  },
+  {
+   "start": 3395.08,
+   "end": 3398.98,
+   "speaker": null,
+   "text": "You can learn it and you can watch it and it can help you in your other trading."
+  },
+  {
+   "start": 3398.98,
+   "end": 3406.96,
+   "speaker": null,
+   "text": "If you just want to be a futures trader, if you just want to like, if you just want, you know, maybe you have like, I don't know, a thousand bucks, 10,000 bucks in an account."
+  },
+  {
+   "start": 3406.96,
+   "end": 3410.74,
+   "speaker": null,
+   "text": "and you're like, just watching that VIX curve"
+  },
+  {
+   "start": 3410.74,
+   "end": 3413.22,
+   "speaker": null,
+   "text": "and learning those VIX spreads"
+  },
+  {
+   "start": 3413.22,
+   "end": 3415.08,
+   "speaker": null,
+   "text": "and learning the butterflies and how they react,"
+  },
+  {
+   "start": 3415.26,
+   "end": 3418.98,
+   "speaker": null,
+   "text": "that's going to help you in your trading anyways"
+  },
+  {
+   "start": 3418.98,
+   "end": 3421.66,
+   "speaker": null,
+   "text": "because they're coming there first."
+  },
+  {
+   "start": 3422.52,
+   "end": 3423.66,
+   "speaker": null,
+   "text": "So if that doesn't, you know,"
+  },
+  {
+   "start": 3423.82,
+   "end": 3427.5,
+   "speaker": null,
+   "text": "like they always hit the vol products first."
+  },
+  {
+   "start": 3428.32,
+   "end": 3431.34,
+   "speaker": null,
+   "text": "So those are the tea leaves you want to be watching."
+  },
+  {
+   "start": 3431.66,
+   "end": 3434.04,
+   "speaker": null,
+   "text": "Now, if you want to take it a step further and trade it,"
+  },
+  {
+   "start": 3434.04,
+   "end": 3441.04,
+   "speaker": null,
+   "text": "it's not an ETF. It's not a Charles Schwab account type thing. It's a little bit more"
+  },
+  {
+   "start": 3441.04,
+   "end": 3446.92,
+   "speaker": null,
+   "text": "intense. Yeah, that's helpful. It's not impossible, though. It's like an"
+  },
+  {
+   "start": 3446.92,
+   "end": 3455.08,
+   "speaker": null,
+   "text": "interactive broker. It's not impossible to do. And you can do it small, but it's more intense than"
+  },
+  {
+   "start": 3455.08,
+   "end": 3461.06,
+   "speaker": null,
+   "text": "an ETF. You know what I mean? There's nothing out there that really captures this like that."
+  },
+  {
+   "start": 3461.06,
+   "end": 3467.3,
+   "speaker": null,
+   "text": "something that you mentioned i heard in um on another podcast and i thought it was really"
+  },
+  {
+   "start": 3467.3,
+   "end": 3473.46,
+   "speaker": null,
+   "text": "something that i want to keep in mind um stay i'm going to quote you you said stay in the game when"
+  },
+  {
+   "start": 3473.46,
+   "end": 3481.24,
+   "speaker": null,
+   "text": "it's lame and be able to be there when it's killer um tell us about you know having the mental"
+  },
+  {
+   "start": 3481.24,
+   "end": 3486.88,
+   "speaker": null,
+   "text": "strength to to stay in this game how did you get it and and what's kept you in the game for so long"
+  },
+  {
+   "start": 3486.88,
+   "end": 3495.06,
+   "speaker": null,
+   "text": "for 30 plus years and how do you do it um well first of all i love it you know you gotta love it"
+  },
+  {
+   "start": 3495.06,
+   "end": 3500.06,
+   "speaker": null,
+   "text": "and and and i mean you don't have to it's you know it's a it's a fucking nightmare"
+  },
+  {
+   "start": 3500.06,
+   "end": 3506.44,
+   "speaker": null,
+   "text": "and as well you know obviously training you know is is a wide wide range of emotions but"
+  },
+  {
+   "start": 3506.44,
+   "end": 3512.84,
+   "speaker": null,
+   "text": "base case you have to love it and i love it and i love i just i love figuring it out you know i"
+  },
+  {
+   "start": 3512.84,
+   "end": 3520.26,
+   "speaker": null,
+   "text": "I love figure, I love like, there's, there's always that consensus and then there's that"
+  },
+  {
+   "start": 3520.26,
+   "end": 3522.72,
+   "speaker": null,
+   "text": "like second derivative thinking."
+  },
+  {
+   "start": 3522.72,
+   "end": 3527.6,
+   "speaker": null,
+   "text": "And then there's that like third and fourth derivative thinking that we're like, you"
+  },
+  {
+   "start": 3527.6,
+   "end": 3530.38,
+   "speaker": null,
+   "text": "catch everyone off on the wrong side of the boat."
+  },
+  {
+   "start": 3530.5,
+   "end": 3535.08,
+   "speaker": null,
+   "text": "And you, you know, like it's that type of like, uh, that just like, uh, you know, I'm"
+  },
+  {
+   "start": 3535.08,
+   "end": 3536.04,
+   "speaker": null,
+   "text": "a competitive person."
+  },
+  {
+   "start": 3536.04,
+   "end": 3538.48,
+   "speaker": null,
+   "text": "I love, I love playing that game every day."
+  },
+  {
+   "start": 3538.48,
+   "end": 3540.94,
+   "speaker": null,
+   "text": "I love like, I love being able to keep score."
+  },
+  {
+   "start": 3540.94,
+   "end": 3544.18,
+   "speaker": null,
+   "text": "I love being able to see my score at the end of the day."
+  },
+  {
+   "start": 3544.36,
+   "end": 3545.36,
+   "speaker": null,
+   "text": "Like, I just love it."
+  },
+  {
+   "start": 3545.44,
+   "end": 3546.3,
+   "speaker": null,
+   "text": "It speaks to my brain."
+  },
+  {
+   "start": 3546.3,
+   "end": 3547.2,
+   "speaker": null,
+   "text": "It's the challenge, right?"
+  },
+  {
+   "start": 3547.48,
+   "end": 3549.36,
+   "speaker": null,
+   "text": "Yeah, yeah, totally, you know."
+  },
+  {
+   "start": 3550.12,
+   "end": 3554.1,
+   "speaker": null,
+   "text": "And that's why there's, like, a lot – there was always a lot of athletes on the floor, you know."
+  },
+  {
+   "start": 3554.22,
+   "end": 3556.98,
+   "speaker": null,
+   "text": "Like, these guys like to compete."
+  },
+  {
+   "start": 3557.1,
+   "end": 3558.6,
+   "speaker": null,
+   "text": "They wanted to fucking win, you know."
+  },
+  {
+   "start": 3559.04,
+   "end": 3563.32,
+   "speaker": null,
+   "text": "Like, so, you know, I'm no different."
+  },
+  {
+   "start": 3563.48,
+   "end": 3566.68,
+   "speaker": null,
+   "text": "Like, I love that shit, you know, and I need it."
+  },
+  {
+   "start": 3567.22,
+   "end": 3569.12,
+   "speaker": null,
+   "text": "You love it, but you know what?"
+  },
+  {
+   "start": 3569.12,
+   "end": 3575.16,
+   "speaker": null,
+   "text": "we can love it but could be so stressful so how do you balance trading and and taking care of"
+  },
+  {
+   "start": 3575.16,
+   "end": 3581.82,
+   "speaker": null,
+   "text": "yourself mentally physically emotionally spiritually how do you do that well you know the i that was the"
+  },
+  {
+   "start": 3581.82,
+   "end": 3589.06,
+   "speaker": null,
+   "text": "the other thing is like you know as as much as mentors have taught me how to like trade or or"
+  },
+  {
+   "start": 3589.06,
+   "end": 3596.32,
+   "speaker": null,
+   "text": "you know they've taught me how to like live too um like my favorite guys my favorite mentors have"
+  },
+  {
+   "start": 3596.32,
+   "end": 3603.66,
+   "speaker": null,
+   "text": "been like these guys that have like traded mind boggling size bigger than i've even traded and"
+  },
+  {
+   "start": 3603.66,
+   "end": 3612.06,
+   "speaker": null,
+   "text": "they and they're and they're like their entire life is just like silliness and and like um uh"
+  },
+  {
+   "start": 3612.06,
+   "end": 3621.52,
+   "speaker": null,
+   "text": "like gallows humor and like they they just like you know and when i see i see that i'm like all"
+  },
+  {
+   "start": 3621.52,
+   "end": 3627.1,
+   "speaker": null,
+   "text": "I, I, you know, like that was the most wonderful thing to like, you know, like you don't have to"
+  },
+  {
+   "start": 3627.1,
+   "end": 3632.64,
+   "speaker": null,
+   "text": "be a stressed out asshole 24 seven because, you know, this is what you've chosen to do. Like,"
+  },
+  {
+   "start": 3633.08,
+   "end": 3641.08,
+   "speaker": null,
+   "text": "like when this shuts off, I'm as stupid and as ridiculous as, you know, like I, I almost like"
+  },
+  {
+   "start": 3641.08,
+   "end": 3647.88,
+   "speaker": null,
+   "text": "my children say to me like, dad, you can, you almost can't be in most social situations. And"
+  },
+  {
+   "start": 3647.88,
+   "end": 3654.86,
+   "speaker": null,
+   "text": "and it's true. I'm not really an adult. They used to say on the floor that you stopped"
+  },
+  {
+   "start": 3654.86,
+   "end": 3662.0,
+   "speaker": null,
+   "text": "progressing emotionally as soon as you got on the floor. And I got on the floor at 24 years old."
+  },
+  {
+   "start": 3662.0,
+   "end": 3671.56,
+   "speaker": null,
+   "text": "So I'm extremely mature and goofy. And that's how I handle the stress. I need to laugh. I need to"
+  },
+  {
+   "start": 3671.56,
+   "end": 3678.3,
+   "speaker": null,
+   "text": "make fun of it i can't like i can't be the guy that's like oh i i'm you know this is stressful"
+  },
+  {
+   "start": 3678.3,
+   "end": 3684.48,
+   "speaker": null,
+   "text": "i'm taking all this risk everyone shut the fuck up around me i'm you know i have this risk on you"
+  },
+  {
+   "start": 3684.48,
+   "end": 3691.3,
+   "speaker": null,
+   "text": "know like like that's so fucking lame you know and i and i've met dudes like you know like i"
+  },
+  {
+   "start": 3691.3,
+   "end": 3696.56,
+   "speaker": null,
+   "text": "worked with this guy ken alpart who who was like one of the greatest traders i've i've ever been"
+  },
+  {
+   "start": 3696.56,
+   "end": 3701.86,
+   "speaker": null,
+   "text": "in the presence of and he like he would do like as he was taking like you know he would be like"
+  },
+  {
+   "start": 3701.86,
+   "end": 3708.42,
+   "speaker": null,
+   "text": "hitting like thousand vick spreads and and then he would like tell like this goofy story about how"
+  },
+  {
+   "start": 3708.42,
+   "end": 3714.76,
+   "speaker": null,
+   "text": "his mother stunk up the bathroom you know at his place this weekend you know like it was never there"
+  },
+  {
+   "start": 3714.76,
+   "end": 3720.08,
+   "speaker": null,
+   "text": "was never any consistency like and and i realized like holy shit that's how he's dealing with it"
+  },
+  {
+   "start": 3720.08,
+   "end": 3724.9,
+   "speaker": null,
+   "text": "that's how these you know i mean he's dealing with like that that mind-numbing stress by like"
+  },
+  {
+   "start": 3724.9,
+   "end": 3731.86,
+   "speaker": null,
+   "text": "being funny and being silly like you can't you know and that's and and i i've adopted that like"
+  },
+  {
+   "start": 3731.86,
+   "end": 3738.2,
+   "speaker": null,
+   "text": "i and you see me on twitter like i try to be like i try to most of the times i'm saying something"
+  },
+  {
+   "start": 3738.2,
+   "end": 3742.34,
+   "speaker": null,
+   "text": "funny on twitter it's usually because i have a position up my ass and i'm getting murdered"
+  },
+  {
+   "start": 3742.34,
+   "end": 3748.12,
+   "speaker": null,
+   "text": "and i'm just trying to bring some like you know i was waiting for you to say that you take off"
+  },
+  {
+   "start": 3748.12,
+   "end": 3757.54,
+   "speaker": null,
+   "text": "down the beach on a motorized bike i do that too actually a lot i have one more question um to those"
+  },
+  {
+   "start": 3757.54,
+   "end": 3764.72,
+   "speaker": null,
+   "text": "who who are on the fence about going into trading these days um or maybe even a bit intimidated by"
+  },
+  {
+   "start": 3764.72,
+   "end": 3772.74,
+   "speaker": null,
+   "text": "it what would you say i would say training is like is first of all you've never had more tools"
+  },
+  {
+   "start": 3772.74,
+   "end": 3777.18,
+   "speaker": null,
+   "text": "at your disposal for free or extremely cheap."
+  },
+  {
+   "start": 3777.48,
+   "end": 3781.72,
+   "speaker": null,
+   "text": "So if the bug bites you, go into it."
+  },
+  {
+   "start": 3782.06,
+   "end": 3783.68,
+   "speaker": null,
+   "text": "There's so much you can learn."
+  },
+  {
+   "start": 3784.12,
+   "end": 3785.16,
+   "speaker": null,
+   "text": "You can do it."
+  },
+  {
+   "start": 3785.28,
+   "end": 3786.46,
+   "speaker": null,
+   "text": "You can become a trader."
+  },
+  {
+   "start": 3786.46,
+   "end": 3792.8,
+   "speaker": null,
+   "text": "You could open up a small ninja trader account"
+  },
+  {
+   "start": 3792.8,
+   "end": 3797.04,
+   "speaker": null,
+   "text": "and trade a few micros a day here and there"
+  },
+  {
+   "start": 3797.04,
+   "end": 3799.26,
+   "speaker": null,
+   "text": "and make $50, $100 a day or whatever."
+  },
+  {
+   "start": 3799.42,
+   "end": 3799.74,
+   "speaker": null,
+   "text": "You know what I mean?"
+  },
+  {
+   "start": 3799.74,
+   "end": 3803.08,
+   "speaker": null,
+   "text": "And there's so many different ways you can do it now."
+  },
+  {
+   "start": 3803.46,
+   "end": 3807.48,
+   "speaker": null,
+   "text": "Back when I started, it was all balls in or out."
+  },
+  {
+   "start": 3807.76,
+   "end": 3808.1,
+   "speaker": null,
+   "text": "You know what I mean?"
+  },
+  {
+   "start": 3808.16,
+   "end": 3813.46,
+   "speaker": null,
+   "text": "You either had to get a job, go through some brutal interviews,"
+  },
+  {
+   "start": 3813.7,
+   "end": 3816.0,
+   "speaker": null,
+   "text": "and then you had to get your balls busted for two years"
+  },
+  {
+   "start": 3816.0,
+   "end": 3817.06,
+   "speaker": null,
+   "text": "while making no money."
+  },
+  {
+   "start": 3817.68,
+   "end": 3821.92,
+   "speaker": null,
+   "text": "The barrier to access markets now is so low."
+  },
+  {
+   "start": 3822.76,
+   "end": 3823.82,
+   "speaker": null,
+   "text": "I say go for it."
+  },
+  {
+   "start": 3823.82,
+   "end": 3828.78,
+   "speaker": null,
+   "text": "But don't do it thinking you're going to be like,"
+  },
+  {
+   "start": 3828.78,
+   "end": 3835.16,
+   "speaker": null,
+   "text": "oh, I'm going to trade the rest for my living. I'm going to be able to live anywhere and all"
+  },
+  {
+   "start": 3835.16,
+   "end": 3841.48,
+   "speaker": null,
+   "text": "that bullshit. If you go into it, you're going to fail. Trading is a part-time job"
+  },
+  {
+   "start": 3841.48,
+   "end": 3853.0,
+   "speaker": null,
+   "text": "for a new retail trader. Treat it like a part-time job. It's there for you. It's accessible. It's"
+  },
+  {
+   "start": 3853.0,
+   "end": 3858.56,
+   "speaker": null,
+   "text": "possible. I'm telling you it's possible, but you better have another job. You better have other"
+  },
+  {
+   "start": 3858.56,
+   "end": 3866.96,
+   "speaker": null,
+   "text": "you know, avenues for revenue, you know, and in reality, like even me now today,"
+  },
+  {
+   "start": 3867.56,
+   "end": 3875.62,
+   "speaker": null,
+   "text": "you know, at my age, like I need other avenues of revenue, like to free me up mentally to trade."
+  },
+  {
+   "start": 3876.08,
+   "end": 3881.12,
+   "speaker": null,
+   "text": "You know, like pressure. Yeah, you don't like, yeah. So I would say to the new retail person,"
+  },
+  {
+   "start": 3881.12,
+   "end": 3886.82,
+   "speaker": null,
+   "text": "like, yes, you absolutely can do it. It's all there. There's so many learning products. It's,"
+  },
+  {
+   "start": 3886.82,
+   "end": 3889.52,
+   "speaker": null,
+   "text": "There's so many pods, dudes talking about it."
+  },
+  {
+   "start": 3889.7,
+   "end": 3896.76,
+   "speaker": null,
+   "text": "You've never had this much information, but it's difficult and you have a much better"
+  },
+  {
+   "start": 3896.76,
+   "end": 3907.04,
+   "speaker": null,
+   "text": "shot if you don't put all your eggs in one basket and think about it as a career as opposed"
+  },
+  {
+   "start": 3907.04,
+   "end": 3913.94,
+   "speaker": null,
+   "text": "to, you can think of it as a career later on after you're doing well, after you've had"
+  },
+  {
+   "start": 3913.94,
+   "end": 3921.24,
+   "speaker": null,
+   "text": "a couple solid years tinkering um but in the beginning you know don't kid yourself don't"
+  },
+  {
+   "start": 3921.24,
+   "end": 3927.24,
+   "speaker": null,
+   "text": "don't have a couple good you know two good months and start doing the math over the next 10 years"
+  },
+  {
+   "start": 3927.24,
+   "end": 3934.54,
+   "speaker": null,
+   "text": "and think you're fucking you're all right you know everyone does that and yeah all right let's"
+  },
+  {
+   "start": 3934.54,
+   "end": 3939.44,
+   "speaker": null,
+   "text": "wrap this show up uh jimmy this has been truly epic man thank you very much for coming on the"
+  },
+  {
+   "start": 3939.44,
+   "end": 3945.84,
+   "speaker": null,
+   "text": "podcast you're one hell of a storyteller um and i cannot wait for your book to come out um is there"
+  },
+  {
+   "start": 3945.84,
+   "end": 3953.86,
+   "speaker": null,
+   "text": "a eta on when it might drop um you know i'm like right in the middle of uh talking to literary"
+  },
+  {
+   "start": 3953.86,
+   "end": 3959.7,
+   "speaker": null,
+   "text": "agents and everything you know i i would love for it to drop so people could read it at christmas"
+  },
+  {
+   "start": 3959.7,
+   "end": 3966.32,
+   "speaker": null,
+   "text": "but i i have no idea but hey listen you know what aaron tessa it was it was awesome talking to you"
+  },
+  {
+   "start": 3966.32,
+   "end": 3970.82,
+   "speaker": null,
+   "text": "guys like i could just you know like there's certain people that you talk to that you know"
+  },
+  {
+   "start": 3970.82,
+   "end": 3978.62,
+   "speaker": null,
+   "text": "trade and know the markets as opposed to people that are just you know that like talk about the"
+  },
+  {
+   "start": 3978.62,
+   "end": 3983.62,
+   "speaker": null,
+   "text": "markets and i and it's just been a pleasure talking to you guys because i i can just tell"
+  },
+  {
+   "start": 3983.62,
+   "end": 3991.28,
+   "speaker": null,
+   "text": "that you guys you guys are in it thank you very much for anyone listening who wants to find you"
+  },
+  {
+   "start": 3991.28,
+   "end": 4000.38,
+   "speaker": null,
+   "text": "on twitter uh can you please share your twitter handle uh jimmy jude 13 jimmy jude 13 easy as that"
+  },
+  {
+   "start": 4000.38,
+   "end": 4007.18,
+   "speaker": null,
+   "text": "yes yeah and i'm not selling anything to anybody i'm just out there talking shit and trying to"
+  },
+  {
+   "start": 4007.18,
+   "end": 4013.56,
+   "speaker": null,
+   "text": "make it maybe easier for some people 100 and we appreciate that man all right jimmy thank you"
+  },
+  {
+   "start": 4013.56,
+   "end": 4019.85,
+   "speaker": null,
+   "text": "enjoy your evening and we'll chat soon you've reached the end of this episode of chat with"
+  },
+  {
+   "start": 4019.85,
+   "end": 4026.23,
+   "speaker": null,
+   "text": "traders but rest assured there are more episodes loaded with real market insight and zero hype"
+  },
+  {
+   "start": 4026.23,
+   "end": 4032.33,
+   "speaker": null,
+   "text": "on the way soon so to stay updated with each great new release subscribe to the podcast and"
+  },
+  {
+   "start": 4032.33,
+   "end": 4037.89,
+   "speaker": null,
+   "text": "itunes and we'd love it if you'd leave a rating and review we'll catch you next time on chat with"
+  },
+  {
+   "start": 4037.89,
+   "end": 4081.85,
+   "speaker": null,
+   "text": "traders for 24th you still have one gift left to buy but you're a sam's club member you don't"
+  },
+  {
+   "start": 4081.85,
+   "end": 4086.73,
+   "speaker": null,
+   "text": "panicked you pick up curbside top-notch gifts right to your trunk come join us"
+  },
+  {
+   "start": 4086.73,
+   "end": 4091.33,
+   "speaker": null,
+   "text": "sam's club uneligible items see sam's club.com slash terms and conditions for full terms"
+  }
+ ]
+}

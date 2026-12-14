@@ -1,0 +1,3264 @@
+{
+ "filename": "c3f7db7cda332d77",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: 220: Erik Swanson – Meet the Market Makers on the Other Side of Your Trade"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: Erik Swanson's the CEO of Simplex Trading... While unknown to many, the Chicago-based trading firm is one of the top market makers in U.S."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "equity options—providing liquidity in (almost) every listed options contract, and in recent times, transacting upwards of 2-million contracts daily."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "In our chat, Erik pulls back the curtain, giving a rare insight to how market makers operate; from quoting to hedging, and the complexities that take place in between. Learn more about your ad choices. Visit megaphone.fm/adchoices"
+  },
+  {
+   "start": 0.98,
+   "end": 3.26,
+   "speaker": null,
+   "text": "This episode is brought to you by Google Chrome."
+  },
+  {
+   "start": 3.48,
+   "end": 6.48,
+   "speaker": null,
+   "text": "You think you know a browser, but Gemini and Chrome, that's new."
+  },
+  {
+   "start": 6.76,
+   "end": 8.7,
+   "speaker": null,
+   "text": "It can help you with practically anything on the web,"
+  },
+  {
+   "start": 8.98,
+   "end": 12.38,
+   "speaker": null,
+   "text": "like restoring a vintage motorcycle from a 50-page restoration block,"
+  },
+  {
+   "start": 12.48,
+   "end": 15.44,
+   "speaker": null,
+   "text": "or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 15.88,
+   "end": 17.22,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 17.5,
+   "end": 19.26,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 19.62,
+   "end": 20.94,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 21.24,
+   "end": 24.56,
+   "speaker": null,
+   "text": "Check responses set up required, compatibility and availability varies 18+."
+  },
+  {
+   "start": 24.56,
+   "end": 28.52,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed."
+  },
+  {
+   "start": 28.8,
+   "end": 30.7,
+   "speaker": null,
+   "text": "You're ready to level up your business,"
+  },
+  {
+   "start": 30.7,
+   "end": 36.36,
+   "speaker": null,
+   "text": "but the pressure to find the right person to make that happen is intense. Indeed Sponsored Jobs can"
+  },
+  {
+   "start": 36.36,
+   "end": 41.78,
+   "speaker": null,
+   "text": "help carry the load. It boosts your job post to help it reach quality talent fast. Cut through"
+  },
+  {
+   "start": 41.78,
+   "end": 48.14,
+   "speaker": null,
+   "text": "the chaos with Indeed Sponsored Jobs. Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 48.56,
+   "end": 53.54,
+   "speaker": null,
+   "text": "Terms and conditions apply. Hiring now? Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 58.87,
+   "end": 63.69,
+   "speaker": null,
+   "text": "Markets, speculation, and risk. This is the Chat with Traders podcast,"
+  },
+  {
+   "start": 63.69,
+   "end": 70.99,
+   "speaker": null,
+   "text": "hosted by Aaron Fifield. Traders, welcome to the show. Thank you for joining me on episode"
+  },
+  {
+   "start": 70.99,
+   "end": 80.53,
+   "speaker": null,
+   "text": "220. And I have a very, very special guest for you, Eric Swanson, CEO of Simplex Trading in"
+  },
+  {
+   "start": 80.53,
+   "end": 87.95,
+   "speaker": null,
+   "text": "Chicago. While unknown to many, Simplex is one of the top market-making firms in US equity options,"
+  },
+  {
+   "start": 87.95,
+   "end": 95.49,
+   "speaker": null,
+   "text": "providing liquidity in almost every listed options contract and in recent times trading upwards of"
+  },
+  {
+   "start": 95.49,
+   "end": 102.41,
+   "speaker": null,
+   "text": "2 million contracts daily. So as you could imagine all of my questions for Eric were intended for"
+  },
+  {
+   "start": 102.41,
+   "end": 109.49,
+   "speaker": null,
+   "text": "you and I to get a better understanding of how market makers operate from quoting to hedging"
+  },
+  {
+   "start": 109.49,
+   "end": 116.99,
+   "speaker": null,
+   "text": "and the complexities that take place in between. Eric also speaks on the GameStop saga but"
+  },
+  {
+   "start": 116.99,
+   "end": 123.49,
+   "speaker": null,
+   "text": "importantly from his position as a market maker. Then following on from this, the often sensitive"
+  },
+  {
+   "start": 123.49,
+   "end": 129.93,
+   "speaker": null,
+   "text": "topic of payment for order flow, a practice that Simplex is becoming increasingly involved in."
+  },
+  {
+   "start": 130.81,
+   "end": 135.75,
+   "speaker": null,
+   "text": "Personally, I found this chat with Eric to be hugely interesting and I hope you will also."
+  },
+  {
+   "start": 136.49,
+   "end": 140.55,
+   "speaker": null,
+   "text": "You know, unless you work within one of these firms, I feel as though it's actually quite"
+  },
+  {
+   "start": 140.55,
+   "end": 147.25,
+   "speaker": null,
+   "text": "difficult to get this level of insight anywhere else to how market makers do what they do."
+  },
+  {
+   "start": 147.95,
+   "end": 156.44,
+   "speaker": null,
+   "text": "So let's get to it. My friends, I'm pleased to present Eric Swanson. From what I've read,"
+  },
+  {
+   "start": 156.44,
+   "end": 164.34,
+   "speaker": null,
+   "text": "you came through the door of Simplex in about 2008. Six years later, you're the CEO. How did"
+  },
+  {
+   "start": 164.34,
+   "end": 170.42,
+   "speaker": null,
+   "text": "that happen? Simplex changed a lot during that period. When I originally started in 2008,"
+  },
+  {
+   "start": 170.42,
+   "end": 178.6,
+   "speaker": null,
+   "text": "It was my first job coming out of college and just kind of a weird accident of fate led me to Chicago and to start at Simplex."
+  },
+  {
+   "start": 179.8,
+   "end": 192.34,
+   "speaker": null,
+   "text": "Trading hadn't really been on my radar, but once I started, we were trading options at the time in a somewhat less automated way than we trade them now."
+  },
+  {
+   "start": 193.0,
+   "end": 198.56,
+   "speaker": null,
+   "text": "And Simplex really needed just people to help support the technology that we were running at the time."
+  },
+  {
+   "start": 198.56,
+   "end": 203.0,
+   "speaker": null,
+   "text": "yeah, there was just a lot of opportunity in 2008. It was a crazy time to start."
+  },
+  {
+   "start": 203.72,
+   "end": 211.78,
+   "speaker": null,
+   "text": "But over the next couple of years, trends in trading as well as some market structure changes"
+  },
+  {
+   "start": 211.78,
+   "end": 217.72,
+   "speaker": null,
+   "text": "affected the way that we were operating. So we had to make some changes in 2011,"
+  },
+  {
+   "start": 218.84,
+   "end": 224.62,
+   "speaker": null,
+   "text": "kind of recalibrate the way the firm approached opportunity. And at that point,"
+  },
+  {
+   "start": 224.62,
+   "end": 236.92,
+   "speaker": null,
+   "text": "There was a little bit of a restructuring that empowered me and our CTO to kind of run the business in a more day-to-day way, with the partners taking a little bit more of a step back."
+  },
+  {
+   "start": 237.32,
+   "end": 253.18,
+   "speaker": null,
+   "text": "And then in 2014, after we had really committed to trading in a more automated fashion, we moved our trading into a broker-dealer, which we previously had not been doing, at which point we needed a new CEO."
+  },
+  {
+   "start": 253.18,
+   "end": 260.54,
+   "speaker": null,
+   "text": "And so as I had been taking on more responsibility over time, at that point, I took on the CEO role."
+  },
+  {
+   "start": 261.26,
+   "end": 265.46,
+   "speaker": null,
+   "text": "Okay. So what was your role when you did first start? Were you a trader?"
+  },
+  {
+   "start": 266.16,
+   "end": 274.12,
+   "speaker": null,
+   "text": "I was a trader. Yeah. One of at the time, something like 80, I think. So we were trading"
+  },
+  {
+   "start": 274.12,
+   "end": 279.84,
+   "speaker": null,
+   "text": "in a fairly manual fashion options as well, but identifying mispricings in the market and"
+  },
+  {
+   "start": 279.84,
+   "end": 285.88,
+   "speaker": null,
+   "text": "executing them with a mixture of hand orders and some light automation that was supporting"
+  },
+  {
+   "start": 285.88,
+   "end": 293.48,
+   "speaker": null,
+   "text": "the trading at the time. Now this was presumably still very systematic. You were still market"
+  },
+  {
+   "start": 293.48,
+   "end": 300.36,
+   "speaker": null,
+   "text": "making or were you taking more maybe directional bets and using a bit more discretion? It was"
+  },
+  {
+   "start": 300.36,
+   "end": 307.58,
+   "speaker": null,
+   "text": "always a market making oriented strategy. So the idea of Simplex from the beginning has been that"
+  },
+  {
+   "start": 307.58,
+   "end": 314.34,
+   "speaker": null,
+   "text": "the market's prevailing prices are generally correct. And as much as possible, we want to"
+  },
+  {
+   "start": 314.34,
+   "end": 320.88,
+   "speaker": null,
+   "text": "buy on the bid and sell on the ask. And when we remove liquidity, it's typically in the service of"
+  },
+  {
+   "start": 320.88,
+   "end": 325.98,
+   "speaker": null,
+   "text": "still buying below what we consider to be fair value and selling above what we consider to be"
+  },
+  {
+   "start": 325.98,
+   "end": 331.56,
+   "speaker": null,
+   "text": "fair value. So that model was in place from the very beginning when I started at Simplex."
+  },
+  {
+   "start": 332.06,
+   "end": 336.1,
+   "speaker": null,
+   "text": "So I would call it, while we were not technically market making at the time, what we were doing was"
+  },
+  {
+   "start": 336.1,
+   "end": 341.52,
+   "speaker": null,
+   "text": "in the spirit of market banking. Gotcha. Okay. So before we go too much further,"
+  },
+  {
+   "start": 341.9,
+   "end": 347.16,
+   "speaker": null,
+   "text": "you know, although Simplex is a major player in the US market, I presume most of my audience"
+  },
+  {
+   "start": 347.16,
+   "end": 355.6,
+   "speaker": null,
+   "text": "probably aren't familiar with who you are. So just to preface our chat, what is Simplex or who is"
+  },
+  {
+   "start": 355.6,
+   "end": 363.32,
+   "speaker": null,
+   "text": "Simplex? So Simplex is an automated options focused market making company here in the United States."
+  },
+  {
+   "start": 363.32,
+   "end": 370.34,
+   "speaker": null,
+   "text": "um we've been around since 2004 in various permutations as i just mentioned it's been"
+  },
+  {
+   "start": 370.34,
+   "end": 377.58,
+   "speaker": null,
+   "text": "a period there's been a lot of evolution over the history of the firm but since 2015 we have"
+  },
+  {
+   "start": 377.58,
+   "end": 384.04,
+   "speaker": null,
+   "text": "been a registered market maker in u.s listed equity options we currently make markets on"
+  },
+  {
+   "start": 384.04,
+   "end": 391.96,
+   "speaker": null,
+   "text": "14 of the 16 listed u.s options exchanges and we trade the entire universe of listed symbols so"
+  },
+  {
+   "start": 391.96,
+   "end": 397.5,
+   "speaker": null,
+   "text": "everything that you can trade options on in the US, we are willing to make a market in."
+  },
+  {
+   "start": 399.04,
+   "end": 407.46,
+   "speaker": null,
+   "text": "And we have positions in nearly all of those names. We're quite active trading a high single"
+  },
+  {
+   "start": 407.46,
+   "end": 413.54,
+   "speaker": null,
+   "text": "digit market share on a daily basis, you know, more than 2 million contracts a day so far in,"
+  },
+  {
+   "start": 413.54,
+   "end": 421.01,
+   "speaker": null,
+   "text": "you know, recently, recent months. What does it mean to be a registered market maker? Like,"
+  },
+  {
+   "start": 421.01,
+   "end": 428.67,
+   "speaker": null,
+   "text": "do you have an obligation to provide a set amount of liquidity? Sure. It comes with responsibilities"
+  },
+  {
+   "start": 428.67,
+   "end": 435.97,
+   "speaker": null,
+   "text": "to be present in the market a certain amount of time at certain market widths. Often the markets"
+  },
+  {
+   "start": 435.97,
+   "end": 440.53,
+   "speaker": null,
+   "text": "widths that are prevailing are considerably tighter than the obligations. I think there's"
+  },
+  {
+   "start": 440.53,
+   "end": 445.37,
+   "speaker": null,
+   "text": "a very robust level of competition between market makers to provide competitive liquidity."
+  },
+  {
+   "start": 445.37,
+   "end": 452.51,
+   "speaker": null,
+   "text": "but it does come with those obligations to be there and also comes with some privileges in"
+  },
+  {
+   "start": 452.51,
+   "end": 461.03,
+   "speaker": null,
+   "text": "terms of margin relief and some other ancillary bonuses okay now as an options market maker"
+  },
+  {
+   "start": 461.03,
+   "end": 465.77,
+   "speaker": null,
+   "text": "just from a very high level before i ask some more specific questions here"
+  },
+  {
+   "start": 465.77,
+   "end": 472.61,
+   "speaker": null,
+   "text": "can you just explain like what is your objective like where do you seek to gain an edge i mean i"
+  },
+  {
+   "start": 472.61,
+   "end": 476.85,
+   "speaker": null,
+   "text": "don't know if you you've already kind of answered this by saying you know we essentially want to buy"
+  },
+  {
+   "start": 476.85,
+   "end": 481.95,
+   "speaker": null,
+   "text": "on the bid and sell on the offer i mean is it as simple as that or i mean what's what's the objective"
+  },
+  {
+   "start": 481.95,
+   "end": 488.89,
+   "speaker": null,
+   "text": "what's the what's the premise of your trades for us it pretty much is as simple as that so there's"
+  },
+  {
+   "start": 488.89,
+   "end": 493.59,
+   "speaker": null,
+   "text": "a ton of trading going on in the market every day and we've built an electronic system that can"
+  },
+  {
+   "start": 493.59,
+   "end": 500.93,
+   "speaker": null,
+   "text": "look across all of that different activity and find places where we feel like we're likely to"
+  },
+  {
+   "start": 500.93,
+   "end": 507.59,
+   "speaker": null,
+   "text": "be able to either add or remove liquidity at prices that are competitive, are better than"
+  },
+  {
+   "start": 507.59,
+   "end": 513.37,
+   "speaker": null,
+   "text": "the prevailing fair value. So we want to just make as many trades like that as possible,"
+  },
+  {
+   "start": 514.07,
+   "end": 519.75,
+   "speaker": null,
+   "text": "hedge them as effectively as we can, and then just manage the risk of the resulting book."
+  },
+  {
+   "start": 520.25,
+   "end": 527.43,
+   "speaker": null,
+   "text": "So really for us, we don't have an opinion on what the stocks that we're trading are likely to do"
+  },
+  {
+   "start": 527.43,
+   "end": 533.39,
+   "speaker": null,
+   "text": "other than maybe some very short term signals. And we don't have any opinions really even on"
+  },
+  {
+   "start": 533.39,
+   "end": 538.59,
+   "speaker": null,
+   "text": "volatility other than that we want to minimize our exposure to it. We're pretty much just trying"
+  },
+  {
+   "start": 538.59,
+   "end": 545.51,
+   "speaker": null,
+   "text": "to make sure that we are buying below fair value and selling above fair value as many times as we"
+  },
+  {
+   "start": 545.51,
+   "end": 554.33,
+   "speaker": null,
+   "text": "possibly can to maximize the likelihood that that works out on average. Okay. So I'm going to make"
+  },
+  {
+   "start": 554.33,
+   "end": 561.79,
+   "speaker": null,
+   "text": "a note here to ask you about how you determine what's fair value. But let's say it's first thing"
+  },
+  {
+   "start": 561.79,
+   "end": 568.53,
+   "speaker": null,
+   "text": "in the morning, you walk into the office, come in, fire up your systems. Are you starting each day"
+  },
+  {
+   "start": 568.53,
+   "end": 575.75,
+   "speaker": null,
+   "text": "flat? Because I think that's quite common amongst low latency market making firms is that they do"
+  },
+  {
+   "start": 575.75,
+   "end": 582.69,
+   "speaker": null,
+   "text": "start each day flat and they go home each day flat. Is that the case for you or are you constantly"
+  },
+  {
+   "start": 582.69,
+   "end": 590.73,
+   "speaker": null,
+   "text": "running a book overnight. That is definitely not the case for us. And while I agree with you that"
+  },
+  {
+   "start": 590.73,
+   "end": 597.65,
+   "speaker": null,
+   "text": "it is very common in market makers who focus on what are called Delta One products, so cash"
+  },
+  {
+   "start": 597.65,
+   "end": 606.71,
+   "speaker": null,
+   "text": "equities, futures, FX, etc., options traders, it's really impossible to go home flat because the"
+  },
+  {
+   "start": 606.71,
+   "end": 613.03,
+   "speaker": null,
+   "text": "activity is dispersed so widely into different strikes. Even as a market maker, like if I'm a"
+  },
+  {
+   "start": 613.03,
+   "end": 617.93,
+   "speaker": null,
+   "text": "market maker in Apple, my goal is to, say, buy Apple and then sell that same share right back"
+  },
+  {
+   "start": 617.93,
+   "end": 626.35,
+   "speaker": null,
+   "text": "out to another participant. But as an options market maker, if I buy the Apple 250 call, say,"
+  },
+  {
+   "start": 627.13,
+   "end": 633.09,
+   "speaker": null,
+   "text": "in a particular expiration, I'm very unlikely to be able to sell that exact strike back to"
+  },
+  {
+   "start": 633.09,
+   "end": 638.17,
+   "speaker": null,
+   "text": "another participant. So I'm always going to be looking to either hedge that trade with deltas,"
+  },
+  {
+   "start": 638.55,
+   "end": 643.73,
+   "speaker": null,
+   "text": "sell a similar call, either in the same expiry in a closer strike or a nearby expiry, say."
+  },
+  {
+   "start": 644.81,
+   "end": 650.21,
+   "speaker": null,
+   "text": "So our hedging results in this constant accumulation of positions. And as a result,"
+  },
+  {
+   "start": 650.21,
+   "end": 656.17,
+   "speaker": null,
+   "text": "we have a very large amount of open interest all the time. That's a big part of being a"
+  },
+  {
+   "start": 656.17,
+   "end": 661.03,
+   "speaker": null,
+   "text": "successful options market maker. And I think is true for us and basically all our competitors as"
+  },
+  {
+   "start": 661.03,
+   "end": 666.99,
+   "speaker": null,
+   "text": "well. So when at the beginning of the day, I know this might be a bit of a difficult question to"
+  },
+  {
+   "start": 666.99,
+   "end": 673.15,
+   "speaker": null,
+   "text": "answer, but I mean, how do you determine what stocks or what options contracts you're going to"
+  },
+  {
+   "start": 673.15,
+   "end": 680.77,
+   "speaker": null,
+   "text": "post quotes in? There's no choice. Every day, it's every option. So every day, we're willing"
+  },
+  {
+   "start": 680.77,
+   "end": 687.99,
+   "speaker": null,
+   "text": "to trade every single option that is listed on US exchanges. Okay. And so as soon as the market"
+  },
+  {
+   "start": 687.99,
+   "end": 694.83,
+   "speaker": null,
+   "text": "opens, you're firing your orders, you're posting liquidity and pretty much every option contract"
+  },
+  {
+   "start": 694.83,
+   "end": 701.23,
+   "speaker": null,
+   "text": "out there. Right. So there's over a million listed strikes. Not every single one of them"
+  },
+  {
+   "start": 701.23,
+   "end": 709.03,
+   "speaker": null,
+   "text": "will have an actual resting quote from us every moment. But pursuant to our obligations as a"
+  },
+  {
+   "start": 709.03,
+   "end": 715.17,
+   "speaker": null,
+   "text": "market maker, we have to cover a large percentage of those strikes all of the time. And then whether"
+  },
+  {
+   "start": 715.17,
+   "end": 719.73,
+   "speaker": null,
+   "text": "or not we have an instantaneous quote at any moment, we do have a price at which we are"
+  },
+  {
+   "start": 719.73,
+   "end": 721.23,
+   "speaker": null,
+   "text": "willing to buy and sell that option."
+  },
+  {
+   "start": 722.03,
+   "end": 728.03,
+   "speaker": null,
+   "text": "And if an order appears that would trade at a price that we think is favorable, we are"
+  },
+  {
+   "start": 728.03,
+   "end": 729.07,
+   "speaker": null,
+   "text": "always willing to trade it."
+  },
+  {
+   "start": 729.13,
+   "end": 734.55,
+   "speaker": null,
+   "text": "So every single strike, we have a buy and a sell price, with maybe some minor exceptions"
+  },
+  {
+   "start": 734.55,
+   "end": 738.07,
+   "speaker": null,
+   "text": "where we've violated a risk limit and we're no longer willing to take more."
+  },
+  {
+   "start": 738.07,
+   "end": 743.79,
+   "speaker": null,
+   "text": "But call it 99.5% of strikes that aren't in that case, we have a buy and a sell price"
+  },
+  {
+   "start": 743.79,
+   "end": 748.41,
+   "speaker": null,
+   "text": "every moment that the market is open. Okay. And so are you submitting quotes"
+  },
+  {
+   "start": 748.41,
+   "end": 756.59,
+   "speaker": null,
+   "text": "only into the options contracts? Like you're not trying to make a market in the underlying stock?"
+  },
+  {
+   "start": 758.23,
+   "end": 764.93,
+   "speaker": null,
+   "text": "That's broadly true. Yes. So we do trade a lot of cash equities or stock, underlying stock,"
+  },
+  {
+   "start": 765.11,
+   "end": 772.51,
+   "speaker": null,
+   "text": "but really just in service of our hedging right now. So because we have such a large book of"
+  },
+  {
+   "start": 772.51,
+   "end": 779.55,
+   "speaker": null,
+   "text": "options positions, we're always exposed to the underlying stock movement through our options"
+  },
+  {
+   "start": 779.55,
+   "end": 786.89,
+   "speaker": null,
+   "text": "deltas. And we're always trying to minimize those positions. So at any given moment, say I'm long"
+  },
+  {
+   "start": 786.89,
+   "end": 792.67,
+   "speaker": null,
+   "text": "deltas in Apple, there's a good chance I will be making some effort to be selling Apple stock,"
+  },
+  {
+   "start": 792.87,
+   "end": 798.45,
+   "speaker": null,
+   "text": "either by doing something that looks like market making or crossing the spread, whatever I think"
+  },
+  {
+   "start": 798.45,
+   "end": 804.15,
+   "speaker": null,
+   "text": "is the most advantageous. But we really focus on options as our source of edge in the market."
+  },
+  {
+   "start": 805.35,
+   "end": 808.63,
+   "speaker": null,
+   "text": "You know, sticking with this example of when you walk through the door, you come in in the morning,"
+  },
+  {
+   "start": 809.85,
+   "end": 815.45,
+   "speaker": null,
+   "text": "do you give any consideration to what's happened overnight in markets abroad? I mean, I know you"
+  },
+  {
+   "start": 815.45,
+   "end": 822.35,
+   "speaker": null,
+   "text": "keep emphasizing that you are not trying to have an opinion on direction and volatility, etc. But"
+  },
+  {
+   "start": 822.35,
+   "end": 828.61,
+   "speaker": null,
+   "text": "is that something that you need to give any consideration to or you know does that change"
+  },
+  {
+   "start": 828.61,
+   "end": 835.21,
+   "speaker": null,
+   "text": "how you're going to operate or how you're going to um you know submit quotes for the start of"
+  },
+  {
+   "start": 835.21,
+   "end": 842.75,
+   "speaker": null,
+   "text": "the session or to reiterate a little bit what i said before we basically are of the opinion that"
+  },
+  {
+   "start": 842.75,
+   "end": 848.59,
+   "speaker": null,
+   "text": "the prevailing prices in the market are correct uh and if they're not correct we typically don't"
+  },
+  {
+   "start": 848.59,
+   "end": 853.23,
+   "speaker": null,
+   "text": "have an opinion about which way they're not correct. So when you talk about markets abroad,"
+  },
+  {
+   "start": 854.27,
+   "end": 861.25,
+   "speaker": null,
+   "text": "our general opinion is that those are already properly priced into local markets and the"
+  },
+  {
+   "start": 861.25,
+   "end": 869.21,
+   "speaker": null,
+   "text": "underlying equities that we're trading. So we're not particularly considering those changes or the"
+  },
+  {
+   "start": 869.21,
+   "end": 874.49,
+   "speaker": null,
+   "text": "market moves of other markets or even really of the stocks that we are actually trading. So"
+  },
+  {
+   "start": 874.49,
+   "end": 879.83,
+   "speaker": null,
+   "text": "as much as possible, we've tried to design a system that is self-calibrating."
+  },
+  {
+   "start": 880.57,
+   "end": 886.25,
+   "speaker": null,
+   "text": "So when you look at what our trading staff actually does on a day-to-day basis, when they"
+  },
+  {
+   "start": 886.25,
+   "end": 894.51,
+   "speaker": null,
+   "text": "come in in the morning, they're not typically reacting to specific events of that morning."
+  },
+  {
+   "start": 895.31,
+   "end": 901.61,
+   "speaker": null,
+   "text": "So the way our system is designed, if the market opens and spreads are wider than usual, say,"
+  },
+  {
+   "start": 901.61,
+   "end": 907.53,
+   "speaker": null,
+   "text": "because there's been a high amount of volatility, all of our systems will automatically calibrate"
+  },
+  {
+   "start": 907.53,
+   "end": 912.75,
+   "speaker": null,
+   "text": "our buy and sell prices and our risk management strategy to respond to that market condition."
+  },
+  {
+   "start": 913.83,
+   "end": 921.27,
+   "speaker": null,
+   "text": "So because of that self-calibrating nature, the traders that we have are not interacting"
+  },
+  {
+   "start": 921.27,
+   "end": 928.45,
+   "speaker": null,
+   "text": "with our trading models really even on a daily basis. So I would say it's more common for us"
+  },
+  {
+   "start": 928.45,
+   "end": 935.89,
+   "speaker": null,
+   "text": "to make parameter changes say every you know a given strategy maybe we'll tweak things on a"
+  },
+  {
+   "start": 935.89,
+   "end": 941.89,
+   "speaker": null,
+   "text": "weekly basis on a broad strategy basis and maybe several weeks or even months before between making"
+  },
+  {
+   "start": 941.89,
+   "end": 947.77,
+   "speaker": null,
+   "text": "actual parameter changes we're much more focused on trying to design the self-calibrating nature"
+  },
+  {
+   "start": 947.77,
+   "end": 954.15,
+   "speaker": null,
+   "text": "into the system and then kind of let it run with as much thorough oversight as it needs but"
+  },
+  {
+   "start": 954.15,
+   "end": 960.35,
+   "speaker": null,
+   "text": "not with constant tweaking from our actual humans are you able to give an example of a parameter"
+  },
+  {
+   "start": 960.35,
+   "end": 968.97,
+   "speaker": null,
+   "text": "change say we have a pricing say we have a strategy that is looking at every option in the"
+  },
+  {
+   "start": 968.97,
+   "end": 977.77,
+   "speaker": null,
+   "text": "market and waiting for uh an order that we think is posted at an attractive price to show up"
+  },
+  {
+   "start": 977.77,
+   "end": 985.43,
+   "speaker": null,
+   "text": "So you might have heard this described as like an electronic eye, say, is a commonly used phrase for it."
+  },
+  {
+   "start": 985.53,
+   "end": 992.47,
+   "speaker": null,
+   "text": "So wherever there's a order that crosses your fair value, you're going to evaluate whether or not that's a good opportunity to trade."
+  },
+  {
+   "start": 993.53,
+   "end": 1003.53,
+   "speaker": null,
+   "text": "So we have a set of parameters that describe how aggressive we are willing to be with regard to our pricing in our electronic eye."
+  },
+  {
+   "start": 1004.11,
+   "end": 1018.87,
+   "speaker": null,
+   "text": "So if I say normally in a particular situation, I want to require a certain amount of edge, like these parameters are slightly more self-calibrating than I'm describing right now."
+  },
+  {
+   "start": 1018.87,
+   "end": 1028.47,
+   "speaker": null,
+   "text": "But say our typical amount of required edge says if I'm going to buy an option in Apple, I want to get $1 per contract in edge."
+  },
+  {
+   "start": 1028.47,
+   "end": 1042.81,
+   "speaker": null,
+   "text": "We might be seeing in our data over time that requiring $1 contract is not enough to compensate us for the long-term slippage of the trades that we're making."
+  },
+  {
+   "start": 1043.87,
+   "end": 1055.11,
+   "speaker": null,
+   "text": "And so our traders would make a database, a data-based case for why $1 of edge is not sufficient in Apple."
+  },
+  {
+   "start": 1055.11,
+   "end": 1060.11,
+   "speaker": null,
+   "text": "and as a group we would make a decision about whether or not they're correct and if we agree"
+  },
+  {
+   "start": 1060.11,
+   "end": 1065.53,
+   "speaker": null,
+   "text": "then we might change that parameter say okay going forward i'm going to require a dollar and 25 cents"
+  },
+  {
+   "start": 1065.53,
+   "end": 1074.49,
+   "speaker": null,
+   "text": "per contract of edge in apple to be willing to make a trade so how do you i mean i'm i've got"
+  },
+  {
+   "start": 1074.49,
+   "end": 1079.47,
+   "speaker": null,
+   "text": "to try and walk the line of not prying too much here but um i'm very curious as to how you do this"
+  },
+  {
+   "start": 1079.47,
+   "end": 1085.97,
+   "speaker": null,
+   "text": "but how do you determine, how do you put a dollar value on how much edge there is in a particular"
+  },
+  {
+   "start": 1085.97,
+   "end": 1096.69,
+   "speaker": null,
+   "text": "trade? Because we're largely relying on the market for information about what fair pricing is, we"
+  },
+  {
+   "start": 1096.69,
+   "end": 1105.73,
+   "speaker": null,
+   "text": "build a model for every option that takes a series of market inputs, you know, mostly around"
+  },
+  {
+   "start": 1105.73,
+   "end": 1112.87,
+   "speaker": null,
+   "text": "the market data that we're observing in those markets and distill them down to a single fair"
+  },
+  {
+   "start": 1112.87,
+   "end": 1118.59,
+   "speaker": null,
+   "text": "value for that strike that we're, you know, constantly grinding on the whole universe of"
+  },
+  {
+   "start": 1118.59,
+   "end": 1124.51,
+   "speaker": null,
+   "text": "options to come up with what our fair value is, uh, based on a combination of, of that market"
+  },
+  {
+   "start": 1124.51,
+   "end": 1131.05,
+   "speaker": null,
+   "text": "data and say, you know, a proprietary volatility model that kind of discounts changes over time,"
+  },
+  {
+   "start": 1131.05,
+   "end": 1141.01,
+   "speaker": null,
+   "text": "etc. And edge is really just the deviation from that fair value model adjusted by the fees that"
+  },
+  {
+   "start": 1141.01,
+   "end": 1147.21,
+   "speaker": null,
+   "text": "we have to pay to make trades. So if I think an option is worth a dollar and I see an offer"
+  },
+  {
+   "start": 1147.21,
+   "end": 1156.31,
+   "speaker": null,
+   "text": "to sell at 98 cents posted on an exchange that has a half a penny remove fee, then I would say,"
+  },
+  {
+   "start": 1156.31,
+   "end": 1161.55,
+   "speaker": null,
+   "text": "okay, well, there's 1.5 cents of edge in that opportunity and that may be good enough or it"
+  },
+  {
+   "start": 1161.55,
+   "end": 1166.37,
+   "speaker": null,
+   "text": "may not be good enough depending on my parameterizations. Okay, I'm with you. So I guess"
+  },
+  {
+   "start": 1166.37,
+   "end": 1174.34,
+   "speaker": null,
+   "text": "the next obvious question is how do you deem what is fair value? So I tried to get into that a little"
+  },
+  {
+   "start": 1174.34,
+   "end": 1180.24,
+   "speaker": null,
+   "text": "bit on the previous answer, but yeah, fair value, we basically have an internal model that combines"
+  },
+  {
+   "start": 1180.24,
+   "end": 1188.04,
+   "speaker": null,
+   "text": "the observed market data that we have with our internal volatility modeling to spit out"
+  },
+  {
+   "start": 1188.04,
+   "end": 1193.5,
+   "speaker": null,
+   "text": "a fair value for every option, basically. I mean, generally, just as a general rule,"
+  },
+  {
+   "start": 1193.5,
+   "end": 1199.02,
+   "speaker": null,
+   "text": "if you look at an options market, depending on how much visibility into market data that you have,"
+  },
+  {
+   "start": 1199.98,
+   "end": 1206.34,
+   "speaker": null,
+   "text": "if you can see the bid and ask, typically, our fair value will be something like the"
+  },
+  {
+   "start": 1206.34,
+   "end": 1212.76,
+   "speaker": null,
+   "text": "midpoint of the bid and ask. There's lots of situations where it might deviate, but if the"
+  },
+  {
+   "start": 1212.76,
+   "end": 1219.26,
+   "speaker": null,
+   "text": "best bid and option is a dollar and the best ask is $1.10, most of the time we think the fair value"
+  },
+  {
+   "start": 1219.26,
+   "end": 1227.9,
+   "speaker": null,
+   "text": "is $1.05. So here, I guess we've spoken quite a bit about how you're quoting and putting orders"
+  },
+  {
+   "start": 1227.9,
+   "end": 1236.14,
+   "speaker": null,
+   "text": "out there into the market let's say you are lifted uh you're filled on one of those orders"
+  },
+  {
+   "start": 1236.14,
+   "end": 1247.1,
+   "speaker": null,
+   "text": "so let's say i come along um and i buy 10 call options in apple um and what happens next"
+  },
+  {
+   "start": 1247.1,
+   "end": 1256.46,
+   "speaker": null,
+   "text": "from your point of view sure so you so erin comes into the market and buys 10 calls in apple say"
+  },
+  {
+   "start": 1256.46,
+   "end": 1263.86,
+   "speaker": null,
+   "text": "there are 50 Delta calls and Simplex is the seller. Correct. Yeah. So a few things happen. So"
+  },
+  {
+   "start": 1263.86,
+   "end": 1273.68,
+   "speaker": null,
+   "text": "first of all, the easiest risk for an options market maker to address is Delta because there's"
+  },
+  {
+   "start": 1273.68,
+   "end": 1278.8,
+   "speaker": null,
+   "text": "relatively less friction in trading stock than there is in trading options. So I'm going to"
+  },
+  {
+   "start": 1278.8,
+   "end": 1287.44,
+   "speaker": null,
+   "text": "make a consideration, okay, what is the aggregate delta position that I have in Apple? And is it at"
+  },
+  {
+   "start": 1287.44,
+   "end": 1293.58,
+   "speaker": null,
+   "text": "a level that I feel like I need to hedge? So in this case, since you just bought 10 calls, that's"
+  },
+  {
+   "start": 1293.58,
+   "end": 1298.78,
+   "speaker": null,
+   "text": "not really a lot of risk for me. So there's a good chance I might do nothing. If you bought a thousand"
+  },
+  {
+   "start": 1298.78,
+   "end": 1305.8,
+   "speaker": null,
+   "text": "calls, then there's a much higher likelihood that I'm going to go in immediately and start trying"
+  },
+  {
+   "start": 1305.8,
+   "end": 1314.82,
+   "speaker": null,
+   "text": "to buy stock. So you're the call buyer, I'm the call seller, which means I'm functionally short"
+  },
+  {
+   "start": 1314.82,
+   "end": 1320.68,
+   "speaker": null,
+   "text": "exposure to the stock through my short calls. So I'm going to want to be a buyer of equities"
+  },
+  {
+   "start": 1320.68,
+   "end": 1327.5,
+   "speaker": null,
+   "text": "to hedge that position. So that would be a typical response. Also, because we have this"
+  },
+  {
+   "start": 1327.5,
+   "end": 1335.68,
+   "speaker": null,
+   "text": "large self-calibrating risk management system, every option basically has a bias based on our"
+  },
+  {
+   "start": 1335.68,
+   "end": 1343.12,
+   "speaker": null,
+   "text": "existing book, whether or not we have a position in it. So say you bought the Apple 250 call,"
+  },
+  {
+   "start": 1344.28,
+   "end": 1352.48,
+   "speaker": null,
+   "text": "every single other call input in that expiration and other expirations is going to have a slightly"
+  },
+  {
+   "start": 1352.48,
+   "end": 1362.52,
+   "speaker": null,
+   "text": "tweaked bias within Simplex's system about how we want to trade. So every call bid,"
+  },
+  {
+   "start": 1362.52,
+   "end": 1365.88,
+   "speaker": null,
+   "text": "for basically every option bid everywhere"
+  },
+  {
+   "start": 1365.88,
+   "end": 1368.18,
+   "speaker": null,
+   "text": "will be very slightly increased"
+  },
+  {
+   "start": 1368.18,
+   "end": 1372.5,
+   "speaker": null,
+   "text": "and every option ask will be slightly brought higher"
+  },
+  {
+   "start": 1372.5,
+   "end": 1376.26,
+   "speaker": null,
+   "text": "to account for the fact that we now have a short risk"
+  },
+  {
+   "start": 1376.26,
+   "end": 1379.28,
+   "speaker": null,
+   "text": "in Apple that we want to be reducing."
+  },
+  {
+   "start": 1379.82,
+   "end": 1381.62,
+   "speaker": null,
+   "text": "So we're always trying to be reducing."
+  },
+  {
+   "start": 1383.0,
+   "end": 1385.3,
+   "speaker": null,
+   "text": "This episode is brought to you by Google Chrome."
+  },
+  {
+   "start": 1385.54,
+   "end": 1386.64,
+   "speaker": null,
+   "text": "You think you know a browser,"
+  },
+  {
+   "start": 1386.96,
+   "end": 1388.54,
+   "speaker": null,
+   "text": "but Gemini and Chrome, that's new."
+  },
+  {
+   "start": 1388.54,
+   "end": 1390.76,
+   "speaker": null,
+   "text": "It can help you with practically anything on the web,"
+  },
+  {
+   "start": 1390.76,
+   "end": 1394.44,
+   "speaker": null,
+   "text": "like restoring a vintage motorcycle from a 50-page restoration block"
+  },
+  {
+   "start": 1394.44,
+   "end": 1397.5,
+   "speaker": null,
+   "text": "or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 1397.94,
+   "end": 1399.28,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 1399.56,
+   "end": 1401.32,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 1401.68,
+   "end": 1402.98,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 1403.3,
+   "end": 1406.62,
+   "speaker": null,
+   "text": "Check responses set up required, compatibility and availability varies 18+."
+  },
+  {
+   "start": 1406.62,
+   "end": 1410.51,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed."
+  },
+  {
+   "start": 1411.03,
+   "end": 1412.75,
+   "speaker": null,
+   "text": "You're ready to level up your business,"
+  },
+  {
+   "start": 1413.01,
+   "end": 1416.77,
+   "speaker": null,
+   "text": "but the pressure to find the right person to make that happen is intense."
+  },
+  {
+   "start": 1417.25,
+   "end": 1419.43,
+   "speaker": null,
+   "text": "Indeed-sponsored jobs can help carry the load."
+  },
+  {
+   "start": 1419.43,
+   "end": 1423.05,
+   "speaker": null,
+   "text": "It boosts your job post to help it reach quality talent fast."
+  },
+  {
+   "start": 1423.51,
+   "end": 1425.73,
+   "speaker": null,
+   "text": "Cut through the chaos with Indeed Sponsored Jobs."
+  },
+  {
+   "start": 1426.11,
+   "end": 1430.21,
+   "speaker": null,
+   "text": "Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 1430.63,
+   "end": 1431.73,
+   "speaker": null,
+   "text": "Terms and conditions apply."
+  },
+  {
+   "start": 1432.37,
+   "end": 1432.97,
+   "speaker": null,
+   "text": "Hiring now?"
+  },
+  {
+   "start": 1433.25,
+   "end": 1435.57,
+   "speaker": null,
+   "text": "Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 1436.13,
+   "end": 1442.13,
+   "speaker": null,
+   "text": "Now, I probably should have asked you this a little bit sooner, but just for anyone who's"
+  },
+  {
+   "start": 1442.13,
+   "end": 1446.85,
+   "speaker": null,
+   "text": "unfamiliar with the terminology here, can you just explain Delta, please?"
+  },
+  {
+   "start": 1448.11,
+   "end": 1448.43,
+   "speaker": null,
+   "text": "Sure."
+  },
+  {
+   "start": 1448.43,
+   "end": 1465.97,
+   "speaker": null,
+   "text": "So, you know, I guess to get a little bit more elementary, even a call option is a contract that gives you the right to buy stock that gives the holder of the call option option, the long side, the right to buy stock at some specified price at some specified future date."
+  },
+  {
+   "start": 1465.97,
+   "end": 1477.23,
+   "speaker": null,
+   "text": "So if you own a call option, and the stock is going up, typically the value of your call option is going up."
+  },
+  {
+   "start": 1478.57,
+   "end": 1486.31,
+   "speaker": null,
+   "text": "The ratio in which your option moves relative to the price of the underlying is called delta."
+  },
+  {
+   "start": 1486.31,
+   "end": 1502.81,
+   "speaker": null,
+   "text": "So if you own a call and the stock goes up $1 and your call goes up $0.10, that has moved on a $0.10 delta because you got $0.10 of exposure for a $1 move."
+  },
+  {
+   "start": 1503.69,
+   "end": 1513.85,
+   "speaker": null,
+   "text": "So when we talk about being short and long delta, if you own a call, you have an economic exposure to the stock going up is good for you."
+  },
+  {
+   "start": 1513.95,
+   "end": 1518.03,
+   "speaker": null,
+   "text": "Then you're long delta, just as if you were long stock, you are also long delta."
+  },
+  {
+   "start": 1518.81,
+   "end": 1523.01,
+   "speaker": null,
+   "text": "And then short calls would be the opposite. Short calls are short delta."
+  },
+  {
+   "start": 1524.09,
+   "end": 1528.13,
+   "speaker": null,
+   "text": "And then if you have put options, which give you the right to sell a stock, it's the opposite."
+  },
+  {
+   "start": 1528.13,
+   "end": 1532.01,
+   "speaker": null,
+   "text": "So long puts give you short delta and short puts give you long delta."
+  },
+  {
+   "start": 1532.81,
+   "end": 1534.81,
+   "speaker": null,
+   "text": "Is that sufficient or still too technical?"
+  },
+  {
+   "start": 1535.17,
+   "end": 1536.99,
+   "speaker": null,
+   "text": "No, I think that's a good explanation."
+  },
+  {
+   "start": 1538.17,
+   "end": 1538.35,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 1539.01,
+   "end": 1545.03,
+   "speaker": null,
+   "text": "Yeah, so Delta is one of the options Greeks, which are an important part of our risk management regime."
+  },
+  {
+   "start": 1545.39,
+   "end": 1554.61,
+   "speaker": null,
+   "text": "We care a lot about our exposure to all the major option Greeks and some of the more minor ones."
+  },
+  {
+   "start": 1554.61,
+   "end": 1575.79,
+   "speaker": null,
+   "text": "So, basically, because options have a dimensionality of risk, they move with movements in the underlying, but they also move with movements in their implied volatility, which is a market measure of how likely the stock is to move over a given time period and how much."
+  },
+  {
+   "start": 1575.79,
+   "end": 1581.79,
+   "speaker": null,
+   "text": "and then they're also sensitive to interest rates and dividend expectations so there's a"
+  },
+  {
+   "start": 1581.79,
+   "end": 1586.35,
+   "speaker": null,
+   "text": "lot of dimensionality in managing options risk and so as an options market maker you have to"
+  },
+  {
+   "start": 1586.35,
+   "end": 1591.43,
+   "speaker": null,
+   "text": "kind of weigh all those risks together and figure out the best way to minimize them across your"
+  },
+  {
+   "start": 1591.43,
+   "end": 1598.31,
+   "speaker": null,
+   "text": "portfolio now in this example where i come along and i buy well let's just ramp it up let's say"
+  },
+  {
+   "start": 1598.31,
+   "end": 1603.23,
+   "speaker": null,
+   "text": "it's a thousand call options because you said that would um you know cause you to adjust your"
+  },
+  {
+   "start": 1603.23,
+   "end": 1611.84,
+   "speaker": null,
+   "text": "quotes everywhere yeah so right at the beginning you pretty much said we're just trying to buy on"
+  },
+  {
+   "start": 1611.84,
+   "end": 1618.5,
+   "speaker": null,
+   "text": "the bid and sell on the offer but it's it's kind of in this example it's it's certainly not as"
+  },
+  {
+   "start": 1618.5,
+   "end": 1624.72,
+   "speaker": null,
+   "text": "simple as that because i'm buying these call options from you uh and then you're going into"
+  },
+  {
+   "start": 1624.72,
+   "end": 1634.56,
+   "speaker": null,
+   "text": "the stock and um you know hedging in the stock so i guess where do you at what point is the"
+  },
+  {
+   "start": 1634.56,
+   "end": 1641.94,
+   "speaker": null,
+   "text": "trade kind of flattened? Like where is the money, where is your P&L realized on that trade?"
+  },
+  {
+   "start": 1641.94,
+   "end": 1646.2,
+   "speaker": null,
+   "text": "At what point? Or is it just a constantly evolving thing?"
+  },
+  {
+   "start": 1647.0,
+   "end": 1652.76,
+   "speaker": null,
+   "text": "It's really a constantly evolving thing. So that's one of the big differences between"
+  },
+  {
+   "start": 1652.76,
+   "end": 1659.06,
+   "speaker": null,
+   "text": "options market making and equity or futures market making, because I can never really be flat."
+  },
+  {
+   "start": 1659.06,
+   "end": 1680.66,
+   "speaker": null,
+   "text": "So ultimately, say your call that you bought expires in our next serial expiration, which is a week from Friday, August 20th, my P&L isn't really realized until the option rolls off or I happen to incidentally close it."
+  },
+  {
+   "start": 1680.66,
+   "end": 1685.6,
+   "speaker": null,
+   "text": "but that rarely is the case. So usually if I sell you a thousand call options, I am going to hold"
+  },
+  {
+   "start": 1685.6,
+   "end": 1694.08,
+   "speaker": null,
+   "text": "your specific call option trade until it expires. Or maybe you come back and try to take off your"
+  },
+  {
+   "start": 1694.08,
+   "end": 1699.96,
+   "speaker": null,
+   "text": "own position and I reduce against you. There's lots of ways that you would minimize. But as a"
+  },
+  {
+   "start": 1699.96,
+   "end": 1707.5,
+   "speaker": null,
+   "text": "theoretical matter, we basically treat it like the way I evaluate my P&L is imagining if we held it"
+  },
+  {
+   "start": 1707.5,
+   "end": 1716.02,
+   "speaker": null,
+   "text": "until it expires. So your thousand lot call trade, that's like the huge difference of market making"
+  },
+  {
+   "start": 1716.02,
+   "end": 1723.16,
+   "speaker": null,
+   "text": "too, versus like a trader who's trading a smaller number of instruments or making a smaller number"
+  },
+  {
+   "start": 1723.16,
+   "end": 1728.44,
+   "speaker": null,
+   "text": "of trades per day. Even your thousand lot call trade is small in the scheme of all of the trades"
+  },
+  {
+   "start": 1728.44,
+   "end": 1734.22,
+   "speaker": null,
+   "text": "that I'm making in a given day. And so I'm basically just hoping to balance my risk as"
+  },
+  {
+   "start": 1734.22,
+   "end": 1742.04,
+   "speaker": null,
+   "text": "best I can and have those edges that I'm building up through the day, have most of that still be"
+  },
+  {
+   "start": 1742.04,
+   "end": 1748.22,
+   "speaker": null,
+   "text": "there at the end of the day, but I'm still exposed to all those trades. So it never really closes"
+  },
+  {
+   "start": 1748.22,
+   "end": 1756.44,
+   "speaker": null,
+   "text": "until you have expirations. So how do you defend a position when it's moving against you? And I"
+  },
+  {
+   "start": 1756.44,
+   "end": 1764.98,
+   "speaker": null,
+   "text": "guess maybe using this word position isn't um the best term but uh let's say your your holdings in"
+  },
+  {
+   "start": 1764.98,
+   "end": 1772.82,
+   "speaker": null,
+   "text": "apple you know your whole book of you've got your long and short portfolio yeah it's yeah i mean"
+  },
+  {
+   "start": 1772.82,
+   "end": 1778.1,
+   "speaker": null,
+   "text": "normally when we think of a portfolio it's like a portfolio of a you know a hundred different stocks"
+  },
+  {
+   "start": 1778.1,
+   "end": 1784.48,
+   "speaker": null,
+   "text": "or something but i mean you've really got a portfolio just of all the instruments in one"
+  },
+  {
+   "start": 1784.48,
+   "end": 1791.06,
+   "speaker": null,
+   "text": "stock right so you know right so in apple i might have i don't know off the top of my head 500 or"
+  },
+  {
+   "start": 1791.06,
+   "end": 1796.24,
+   "speaker": null,
+   "text": "a thousand different individual strike positions in apple at any given moment plus a position in"
+  },
+  {
+   "start": 1796.24,
+   "end": 1806.72,
+   "speaker": null,
+   "text": "the underlying stock yeah so how do you defend um a portfolio of apple contracts when it's moving"
+  },
+  {
+   "start": 1806.72,
+   "end": 1814.96,
+   "speaker": null,
+   "text": "against you? So we constantly bias ourselves to be reducing our risk to reduce the likelihood that"
+  },
+  {
+   "start": 1814.96,
+   "end": 1824.22,
+   "speaker": null,
+   "text": "it will move against us. But unless something very extreme is happening, the real answer is"
+  },
+  {
+   "start": 1824.22,
+   "end": 1833.52,
+   "speaker": null,
+   "text": "pretty much nothing. So the idea is that I have been paid enough by the trades when I originally"
+  },
+  {
+   "start": 1833.52,
+   "end": 1840.94,
+   "speaker": null,
+   "text": "made them to compensate me for the risk of it moving against me. And if it does move against"
+  },
+  {
+   "start": 1840.94,
+   "end": 1845.6,
+   "speaker": null,
+   "text": "me, which certainly it does sometimes, and I'll lose money on a given position, I'm hoping that"
+  },
+  {
+   "start": 1845.6,
+   "end": 1851.06,
+   "speaker": null,
+   "text": "I have other positions that are moving in my favor that balance it out. So in terms of proactive"
+  },
+  {
+   "start": 1851.06,
+   "end": 1857.64,
+   "speaker": null,
+   "text": "risk management, we really only would go down that road if we felt like we were exposed at a level"
+  },
+  {
+   "start": 1857.64,
+   "end": 1863.94,
+   "speaker": null,
+   "text": "that created a lot of discomfort within the firm to say, okay, this is the kind of loss that would"
+  },
+  {
+   "start": 1863.94,
+   "end": 1869.76,
+   "speaker": null,
+   "text": "be irresponsible to take. But if, say, Apple's moving against me and I'm losing money, in terms"
+  },
+  {
+   "start": 1869.76,
+   "end": 1875.74,
+   "speaker": null,
+   "text": "of active management of that position, we really don't do anything. I know that might be shocking,"
+  },
+  {
+   "start": 1876.4,
+   "end": 1880.38,
+   "speaker": null,
+   "text": "but it's really, so market making is just so much a game of large numbers, right?"
+  },
+  {
+   "start": 1880.38,
+   "end": 1888.42,
+   "speaker": null,
+   "text": "so how do i put myself in a position to collect as much edge on the way in and have as little"
+  },
+  {
+   "start": 1888.42,
+   "end": 1896.3,
+   "speaker": null,
+   "text": "risk on the way out that over time i'm always coming out ahead you know when you're placing"
+  },
+  {
+   "start": 1896.3,
+   "end": 1902.68,
+   "speaker": null,
+   "text": "the casino side of a of a gambling game they know they're getting edge like yeah sometimes"
+  },
+  {
+   "start": 1902.68,
+   "end": 1907.44,
+   "speaker": null,
+   "text": "the players are winning somebody hits a hot streak in blackjack or whatever but the the"
+  },
+  {
+   "start": 1907.44,
+   "end": 1914.78,
+   "speaker": null,
+   "text": "casino doesn't care it's going to balance out at the end yeah so what would what are kind of the"
+  },
+  {
+   "start": 1914.78,
+   "end": 1921.92,
+   "speaker": null,
+   "text": "key factors that contribute to your profitability i was going to say on any given day but i don't"
+  },
+  {
+   "start": 1921.92,
+   "end": 1929.4,
+   "speaker": null,
+   "text": "know if that's that's the right question to ask but i mean what's like are there certain conditions"
+  },
+  {
+   "start": 1929.4,
+   "end": 1936.54,
+   "speaker": null,
+   "text": "like market conditions where you're going to do uh a lot better in um you know is that a market"
+  },
+  {
+   "start": 1936.54,
+   "end": 1942.1,
+   "speaker": null,
+   "text": "where volatility has dried up? Is it a market where volatility is expanding?"
+  },
+  {
+   "start": 1943.46,
+   "end": 1950.2,
+   "speaker": null,
+   "text": "So as a general rule for market makers, including us, we tend to do better when volatility is higher."
+  },
+  {
+   "start": 1951.86,
+   "end": 1957.62,
+   "speaker": null,
+   "text": "So the more volatility, well, at least historically, things have been a little bit"
+  },
+  {
+   "start": 1957.62,
+   "end": 1963.08,
+   "speaker": null,
+   "text": "on their head in 2021. But historically, volatility has had a high correlation with volume."
+  },
+  {
+   "start": 1963.08,
+   "end": 1972.8,
+   "speaker": null,
+   "text": "so when volatility is high you typically get more trading and since trades as a market maker"
+  },
+  {
+   "start": 1972.8,
+   "end": 1978.58,
+   "speaker": null,
+   "text": "trades come to us we don't proactively enter trades generally so the more trading that's"
+  },
+  {
+   "start": 1978.58,
+   "end": 1984.8,
+   "speaker": null,
+   "text": "happening in the market the more opportunity we have so high volume is good and then volatility"
+  },
+  {
+   "start": 1984.8,
+   "end": 1991.22,
+   "speaker": null,
+   "text": "also causes spreads to get wider so the difference between the bid and the ask tends to increase in"
+  },
+  {
+   "start": 1991.22,
+   "end": 1997.56,
+   "speaker": null,
+   "text": "periods of high volatility, which is also good for market maker profitability. So we definitely"
+  },
+  {
+   "start": 1997.56,
+   "end": 2006.36,
+   "speaker": null,
+   "text": "want, I mean, it's beneficial for us to have periods of high volatility, although transitions"
+  },
+  {
+   "start": 2006.36,
+   "end": 2011.78,
+   "speaker": null,
+   "text": "can be difficult, say. So sometimes if you go from the adjustment from a period of low volatility to"
+  },
+  {
+   "start": 2011.78,
+   "end": 2017.36,
+   "speaker": null,
+   "text": "high volatility can be bad depending on how you're positioned. But once you get to a period"
+  },
+  {
+   "start": 2017.36,
+   "end": 2023.44,
+   "speaker": null,
+   "text": "of high volatility, typically things are better. You said right at the beginning there things have"
+  },
+  {
+   "start": 2023.44,
+   "end": 2032.66,
+   "speaker": null,
+   "text": "been on their head a little bit in 2021. How come? So if you look at volumes in the options market,"
+  },
+  {
+   "start": 2033.26,
+   "end": 2042.88,
+   "speaker": null,
+   "text": "the level of volume that has been trading in 2021 in a period with relatively low realized volatility"
+  },
+  {
+   "start": 2042.88,
+   "end": 2048.42,
+   "speaker": null,
+   "text": "is, would have been unimaginable only a few years ago."
+  },
+  {
+   "start": 2049.2,
+   "end": 2054.52,
+   "speaker": null,
+   "text": "So, you know, average, I could be getting my numbers slightly wrong here, but I think"
+  },
+  {
+   "start": 2054.52,
+   "end": 2062.72,
+   "speaker": null,
+   "text": "that average volume in the second quarter of 2021 for listed equity options was over"
+  },
+  {
+   "start": 2062.72,
+   "end": 2068.54,
+   "speaker": null,
+   "text": "30 million contracts a day in a period that had actually quite low realized volatility"
+  },
+  {
+   "start": 2068.54,
+   "end": 2075.72,
+   "speaker": null,
+   "text": "in aggregate. Whereas 30 million options before 2019, say, would have been one of the busiest"
+  },
+  {
+   "start": 2075.72,
+   "end": 2082.46,
+   "speaker": null,
+   "text": "days of all time. And so here we are sitting in this period of relatively low volatility and"
+  },
+  {
+   "start": 2082.46,
+   "end": 2088.78,
+   "speaker": null,
+   "text": "trading these extremely elevated levels of options, which I think is an outgrowth of the"
+  },
+  {
+   "start": 2088.78,
+   "end": 2095.92,
+   "speaker": null,
+   "text": "huge surge in interest in retail trading, which has proved to be much more durable this year than"
+  },
+  {
+   "start": 2095.92,
+   "end": 2101.3,
+   "speaker": null,
+   "text": "I think a lot of people would have expected, myself included. At the beginning of the year,"
+  },
+  {
+   "start": 2101.34,
+   "end": 2105.6,
+   "speaker": null,
+   "text": "I did not imagine that we would be at such a consistently high level of volume this far"
+  },
+  {
+   "start": 2105.6,
+   "end": 2111.7,
+   "speaker": null,
+   "text": "through 2021. Okay. So the spike in retail participation, well, it's not so much a spike"
+  },
+  {
+   "start": 2111.7,
+   "end": 2118.92,
+   "speaker": null,
+   "text": "if it's maintained, is it? Yeah, it was a spike into a plateau. A quick run up and then we just"
+  },
+  {
+   "start": 2118.92,
+   "end": 2126.24,
+   "speaker": null,
+   "text": "stay high yeah so I obviously have to ask you about the GameStop saga and I know it's sort of"
+  },
+  {
+   "start": 2126.24,
+   "end": 2132.46,
+   "speaker": null,
+   "text": "been a bit overdone but given the position that you're in I think it's it's worth bringing up"
+  },
+  {
+   "start": 2132.46,
+   "end": 2141.56,
+   "speaker": null,
+   "text": "what impact did this have on you guys obviously you were an active market maker in that stock"
+  },
+  {
+   "start": 2141.56,
+   "end": 2147.46,
+   "speaker": null,
+   "text": "or in the end in those options um i mean what what did that mean for your business"
+  },
+  {
+   "start": 2147.46,
+   "end": 2156.71,
+   "speaker": null,
+   "text": "or your operation it was really just a shocking thing as it was happening"
+  },
+  {
+   "start": 2156.71,
+   "end": 2165.35,
+   "speaker": null,
+   "text": "there have been large moves sustained like this before and and certainly there you know i don't"
+  },
+  {
+   "start": 2165.35,
+   "end": 2173.57,
+   "speaker": null,
+   "text": "want to make a conclusion about exactly what drove the dynamics in in gme and some of these"
+  },
+  {
+   "start": 2173.57,
+   "end": 2179.21,
+   "speaker": null,
+   "text": "other stocks, but I mean, I assume that some part of it probably was a short squeeze and we have"
+  },
+  {
+   "start": 2179.21,
+   "end": 2188.57,
+   "speaker": null,
+   "text": "seen short squeezes before. But the strength and lasting nature of this one has really been"
+  },
+  {
+   "start": 2188.57,
+   "end": 2195.63,
+   "speaker": null,
+   "text": "a surprise. But to go back to that question you asked me a minute ago about what sort of"
+  },
+  {
+   "start": 2195.63,
+   "end": 2202.57,
+   "speaker": null,
+   "text": "market conditions make for good environments for market makers, volatility and market spreads"
+  },
+  {
+   "start": 2202.57,
+   "end": 2212.49,
+   "speaker": null,
+   "text": "being higher are the elements that maximize opportunity for us. So volume and spreads,"
+  },
+  {
+   "start": 2212.57,
+   "end": 2218.55,
+   "speaker": null,
+   "text": "rather. And we have never seen volume in individual names like this before. And the"
+  },
+  {
+   "start": 2218.55,
+   "end": 2223.79,
+   "speaker": null,
+   "text": "spreads were quite wide through the moves. So, I mean, I think broadly, the market making community"
+  },
+  {
+   "start": 2223.79,
+   "end": 2232.09,
+   "speaker": null,
+   "text": "did quite well on trading in GameStop and other similar stocks. I think that this narrative that"
+  },
+  {
+   "start": 2232.09,
+   "end": 2238.65,
+   "speaker": null,
+   "text": "that traders think that they're getting over on the market making community or particular firms"
+  },
+  {
+   "start": 2238.65,
+   "end": 2243.73,
+   "speaker": null,
+   "text": "is kind of hilarious like the things that they're doing are in many ways calibrated to maximize the"
+  },
+  {
+   "start": 2243.73,
+   "end": 2250.97,
+   "speaker": null,
+   "text": "profits of market makers but yeah i mean it has created some real interesting situations in risk"
+  },
+  {
+   "start": 2250.97,
+   "end": 2263.07,
+   "speaker": null,
+   "text": "management. Because historically, you just don't have to plan for 150%, 250%, even more potentially"
+  },
+  {
+   "start": 2263.07,
+   "end": 2273.31,
+   "speaker": null,
+   "text": "overnight moves in most single name equities. And it's created a ripple through the clearing firms"
+  },
+  {
+   "start": 2273.31,
+   "end": 2279.15,
+   "speaker": null,
+   "text": "or sort of prime brokers that market makers deal with, who now have significantly higher risk"
+  },
+  {
+   "start": 2279.15,
+   "end": 2284.79,
+   "speaker": null,
+   "text": "margins for us. So it's been an interesting challenge to figure out how you can calibrate"
+  },
+  {
+   "start": 2284.79,
+   "end": 2290.65,
+   "speaker": null,
+   "text": "your risk management model to deal with such an extreme situation. But on the whole, this"
+  },
+  {
+   "start": 2290.65,
+   "end": 2296.35,
+   "speaker": null,
+   "text": "frenzy of trading has created, I think, a lot of opportunity on the market making side."
+  },
+  {
+   "start": 2297.97,
+   "end": 2304.81,
+   "speaker": null,
+   "text": "When those types of events come around and the market moves in one direction so quickly,"
+  },
+  {
+   "start": 2304.81,
+   "end": 2314.03,
+   "speaker": null,
+   "text": "as much as you try to avoid having any directional risk, does that inevitably end up happening that"
+  },
+  {
+   "start": 2314.03,
+   "end": 2318.61,
+   "speaker": null,
+   "text": "you do have some directional risk or is it always perfectly hedged?"
+  },
+  {
+   "start": 2319.61,
+   "end": 2324.61,
+   "speaker": null,
+   "text": "Oh, absolutely. It does. It happens quite frequently, especially in a case like GameStop,"
+  },
+  {
+   "start": 2324.61,
+   "end": 2331.33,
+   "speaker": null,
+   "text": "where so much of the move was being dictated by options activity. As a market maker, if"
+  },
+  {
+   "start": 2331.33,
+   "end": 2339.93,
+   "speaker": null,
+   "text": "the customers that you're facing off against are very one-sided, say they're furiously buying calls"
+  },
+  {
+   "start": 2339.93,
+   "end": 2347.63,
+   "speaker": null,
+   "text": "while the stock rallies hard, we are going to be selling those calls to facilitate their buys."
+  },
+  {
+   "start": 2348.39,
+   "end": 2354.81,
+   "speaker": null,
+   "text": "And so that's going to give us short exposure to GameStop, which ordinarily we would like to hedge"
+  },
+  {
+   "start": 2354.81,
+   "end": 2361.57,
+   "speaker": null,
+   "text": "by buying shares. But two things are going on. One, the stock's rallying very, very hard in"
+  },
+  {
+   "start": 2361.57,
+   "end": 2365.35,
+   "speaker": null,
+   "text": "these scenarios, and it makes it difficult to buy stock. You have to be extremely aggressive"
+  },
+  {
+   "start": 2365.35,
+   "end": 2369.81,
+   "speaker": null,
+   "text": "to come in and cross the spread if you want to buy long delta exposure."
+  },
+  {
+   "start": 2371.09,
+   "end": 2378.85,
+   "speaker": null,
+   "text": "Second, part of options risk management is there's a second order Greek risk called gamma,"
+  },
+  {
+   "start": 2378.85,
+   "end": 2387.83,
+   "speaker": null,
+   "text": "which means if you are short a call and the stock rallies you actually get increasingly short"
+  },
+  {
+   "start": 2387.83,
+   "end": 2394.49,
+   "speaker": null,
+   "text": "exposure in the underlying so now as the stock rallies it's hard for me to buy and as the stock"
+  },
+  {
+   "start": 2394.49,
+   "end": 2399.11,
+   "speaker": null,
+   "text": "is rallying i am getting progressively more short exposure so that can be a very challenging"
+  },
+  {
+   "start": 2399.11,
+   "end": 2406.49,
+   "speaker": null,
+   "text": "situation as a market maker and i think on some of those very brisk uh you know really rapid moves"
+  },
+  {
+   "start": 2406.49,
+   "end": 2413.49,
+   "speaker": null,
+   "text": "it can be hard to keep up with that exposure and you end up overexposed and that can cause"
+  },
+  {
+   "start": 2413.49,
+   "end": 2421.09,
+   "speaker": null,
+   "text": "economic losses. But not every minute of every day looks like that. So, you know, you do poorly"
+  },
+  {
+   "start": 2421.09,
+   "end": 2428.05,
+   "speaker": null,
+   "text": "on a particular period of time and then if activity remains robust, you have an opportunity to kind of"
+  },
+  {
+   "start": 2428.05,
+   "end": 2434.67,
+   "speaker": null,
+   "text": "get back ahead. But that kind of delta risk is certainly for us a huge part of our business and"
+  },
+  {
+   "start": 2434.67,
+   "end": 2440.51,
+   "speaker": null,
+   "text": "managing it to be as small as possible is a constant focus that we put a lot of resources"
+  },
+  {
+   "start": 2440.51,
+   "end": 2445.63,
+   "speaker": null,
+   "text": "into. You may have explained it in your answer there, but I just thought that was an interesting"
+  },
+  {
+   "start": 2445.63,
+   "end": 2449.79,
+   "speaker": null,
+   "text": "comment where you said that a lot of the move was dictated by options activity."
+  },
+  {
+   "start": 2451.33,
+   "end": 2461.23,
+   "speaker": null,
+   "text": "Can you just explain that dynamic a little more? So I'll admit that I am editorializing a bit here."
+  },
+  {
+   "start": 2461.23,
+   "end": 2468.25,
+   "speaker": null,
+   "text": "I do not have data handy to really establish this, and on some level it would be hard to do so."
+  },
+  {
+   "start": 2468.81,
+   "end": 2485.15,
+   "speaker": null,
+   "text": "But certainly in the most frenzied days of meme stock movement, GME especially, we were seeing tremendous surges of options activity, including a lot of call buying."
+  },
+  {
+   "start": 2485.15,
+   "end": 2502.61,
+   "speaker": null,
+   "text": "So I think that there is a sort of, you know, narrative out there in the world that that call buying was a large factor in causing the rally in the stock price."
+  },
+  {
+   "start": 2502.61,
+   "end": 2519.61,
+   "speaker": null,
+   "text": "And part of it is through the mechanism that I just described, right? So as market makers sell options, sell calls rather, specifically, as you sell calls, you get short exposure. And the way market makers react to that short exposure is typically by trying to buy stock."
+  },
+  {
+   "start": 2519.61,
+   "end": 2527.59,
+   "speaker": null,
+   "text": "And if we're all trying to buy stock at once, it might create a bit of a demand excess that causes the price to go up."
+  },
+  {
+   "start": 2528.51,
+   "end": 2534.69,
+   "speaker": null,
+   "text": "And there's a bit of a self-fulfilling prophecy there because as the stock goes up, we get more short exposure."
+  },
+  {
+   "start": 2534.91,
+   "end": 2535.95,
+   "speaker": null,
+   "text": "We need to buy even more."
+  },
+  {
+   "start": 2536.67,
+   "end": 2542.69,
+   "speaker": null,
+   "text": "And there can be a bit of a snowball effect that causes the stock to move quite a bit."
+  },
+  {
+   "start": 2542.69,
+   "end": 2548.71,
+   "speaker": null,
+   "text": "I think, like I said, there's a bit of a narrative around that being one of the things that drove"
+  },
+  {
+   "start": 2548.71,
+   "end": 2554.85,
+   "speaker": null,
+   "text": "large moves in GameStop before. I certainly can't say with any concrete certainty that"
+  },
+  {
+   "start": 2554.85,
+   "end": 2558.27,
+   "speaker": null,
+   "text": "that's really what was happening. I mean, it's very hard to suss these things out."
+  },
+  {
+   "start": 2558.85,
+   "end": 2561.59,
+   "speaker": null,
+   "text": "But it seems plausible to me that it may have been a factor."
+  },
+  {
+   "start": 2562.31,
+   "end": 2567.01,
+   "speaker": null,
+   "text": "Yeah, it's really interesting to get your take on the whole saga, given the position you're in."
+  },
+  {
+   "start": 2568.01,
+   "end": 2572.33,
+   "speaker": null,
+   "text": "Let's switch gears a little bit. Let's talk about payment for order flow."
+  },
+  {
+   "start": 2572.33,
+   "end": 2577.95,
+   "speaker": null,
+   "text": "Now, Payment for Waterflow, it's not a new thing."
+  },
+  {
+   "start": 2578.61,
+   "end": 2582.75,
+   "speaker": null,
+   "text": "It's been around for a while, but from the sounds of it, it's something new to Simplex"
+  },
+  {
+   "start": 2582.75,
+   "end": 2585.65,
+   "speaker": null,
+   "text": "or it's something you're just starting to get involved with."
+  },
+  {
+   "start": 2586.53,
+   "end": 2588.75,
+   "speaker": null,
+   "text": "How come you're moving into this now?"
+  },
+  {
+   "start": 2590.45,
+   "end": 2599.13,
+   "speaker": null,
+   "text": "So Simplex historically has not been a player in the Payment for Waterflow space, but it's"
+  },
+  {
+   "start": 2599.13,
+   "end": 2604.29,
+   "speaker": null,
+   "text": "something that we decided to get into a few years ago and that right now we're really starting to"
+  },
+  {
+   "start": 2604.29,
+   "end": 2611.47,
+   "speaker": null,
+   "text": "ramp up our participation in. And basically, you know, we think that there's an opportunity for"
+  },
+  {
+   "start": 2611.47,
+   "end": 2617.97,
+   "speaker": null,
+   "text": "additional competition in the space because it's a relatively small number of players who've"
+  },
+  {
+   "start": 2617.97,
+   "end": 2627.13,
+   "speaker": null,
+   "text": "dominated it for a long time. And, you know, our experience in talking to retail firms has been"
+  },
+  {
+   "start": 2627.13,
+   "end": 2633.45,
+   "speaker": null,
+   "text": "that they are hungry for more competition. They don't want to have this extremely high"
+  },
+  {
+   "start": 2633.45,
+   "end": 2640.03,
+   "speaker": null,
+   "text": "level of allocation to a very small number of firms. So a few years ago, Simplex entered into"
+  },
+  {
+   "start": 2640.03,
+   "end": 2647.77,
+   "speaker": null,
+   "text": "a partnership with another broker-dealer called Matrix Executions, which is run by a former guest"
+  },
+  {
+   "start": 2647.77,
+   "end": 2656.07,
+   "speaker": null,
+   "text": "of yours, Tony Saliba. And through that partnership, Matrix is going out and dealing"
+  },
+  {
+   "start": 2656.07,
+   "end": 2663.91,
+   "speaker": null,
+   "text": "with retail firms directly. And Simplex is helping to provide liquidity behind those orders and"
+  },
+  {
+   "start": 2663.91,
+   "end": 2669.23,
+   "speaker": null,
+   "text": "providing payment for order flow through Matrix. So, you know, we think it's an opportunity for us"
+  },
+  {
+   "start": 2669.23,
+   "end": 2675.63,
+   "speaker": null,
+   "text": "to build our market share and, you know, find opportunity in the market, but also to"
+  },
+  {
+   "start": 2675.63,
+   "end": 2682.41,
+   "speaker": null,
+   "text": "provide value to retail firms who are routing orders to the market and who need more options"
+  },
+  {
+   "start": 2682.41,
+   "end": 2690.09,
+   "speaker": null,
+   "text": "in terms of firms to do that with. I saw a press release from a competitor of mine this morning"
+  },
+  {
+   "start": 2690.09,
+   "end": 2698.23,
+   "speaker": null,
+   "text": "citing that in recent 606 data, over 80% of PFAS eligible orders have been routed to"
+  },
+  {
+   "start": 2698.23,
+   "end": 2705.01,
+   "speaker": null,
+   "text": "just four firms and options. So it's a pretty narrow group and one that we think will benefit"
+  },
+  {
+   "start": 2705.01,
+   "end": 2710.75,
+   "speaker": null,
+   "text": "from growing. Now, payment for order flow can be a little bit of a sensitive topic."
+  },
+  {
+   "start": 2710.75,
+   "end": 2716.73,
+   "speaker": null,
+   "text": "what are the common criticisms that you hear about payment for order flow and how would you"
+  },
+  {
+   "start": 2716.73,
+   "end": 2723.87,
+   "speaker": null,
+   "text": "address those criticisms so there's definitely criticism around the fact that it creates"
+  },
+  {
+   "start": 2723.87,
+   "end": 2730.81,
+   "speaker": null,
+   "text": "conflicts of interest at broker dealers um and the fact that it doesn't necessarily provide the"
+  },
+  {
+   "start": 2730.81,
+   "end": 2738.63,
+   "speaker": null,
+   "text": "most effective price improvement scheme for or price improvement opportunity for the retail"
+  },
+  {
+   "start": 2738.63,
+   "end": 2747.21,
+   "speaker": null,
+   "text": "customers that are trading through PFOF accepting brokers. I think that there's kind of two"
+  },
+  {
+   "start": 2747.21,
+   "end": 2752.71,
+   "speaker": null,
+   "text": "separate questions, one around the idea of wholesaling and one around the idea of payment"
+  },
+  {
+   "start": 2752.71,
+   "end": 2761.05,
+   "speaker": null,
+   "text": "for order flow. So wholesaling is the idea that a retail brokerage would partner with"
+  },
+  {
+   "start": 2761.05,
+   "end": 2768.43,
+   "speaker": null,
+   "text": "a market maker to provide liquidity to their orders, where that market maker basically"
+  },
+  {
+   "start": 2768.43,
+   "end": 2773.95,
+   "speaker": null,
+   "text": "guarantees to provide a certain amount of price improvement in exchange for the ability to route"
+  },
+  {
+   "start": 2773.95,
+   "end": 2779.23,
+   "speaker": null,
+   "text": "those orders and to have a higher level of interaction with them. I think that it's basically"
+  },
+  {
+   "start": 2779.23,
+   "end": 2788.59,
+   "speaker": null,
+   "text": "indisputable that the retail orders that are routed that way get a better experience than"
+  },
+  {
+   "start": 2788.59,
+   "end": 2797.25,
+   "speaker": null,
+   "text": "if they were routed to the market. There just isn't really an opportunity in the U.S. options"
+  },
+  {
+   "start": 2797.25,
+   "end": 2806.89,
+   "speaker": null,
+   "text": "market structure for retail orders to experience price improvement other than through being exposed"
+  },
+  {
+   "start": 2806.89,
+   "end": 2814.35,
+   "speaker": null,
+   "text": "to a wholesaler. So the way our market structure works, orders that are paired and go down to an"
+  },
+  {
+   "start": 2814.35,
+   "end": 2819.79,
+   "speaker": null,
+   "text": "exchange have the opportunity to experience competitive price improvements through auction"
+  },
+  {
+   "start": 2819.79,
+   "end": 2828.03,
+   "speaker": null,
+   "text": "processes where even the wholesaler who creates an auction may not ultimately be the one who"
+  },
+  {
+   "start": 2828.03,
+   "end": 2832.73,
+   "speaker": null,
+   "text": "provides the most price improvement and other market makers have the opportunity to compete"
+  },
+  {
+   "start": 2832.73,
+   "end": 2839.21,
+   "speaker": null,
+   "text": "as opposed to equities where that's not the case. In options, every trade has to go through an"
+  },
+  {
+   "start": 2839.21,
+   "end": 2845.47,
+   "speaker": null,
+   "text": "exchange. And I think that provides a real value to those retail customers. The payment for order"
+  },
+  {
+   "start": 2845.47,
+   "end": 2853.53,
+   "speaker": null,
+   "text": "flow question is more about how you divvy up the pie between the customer receiving improvement"
+  },
+  {
+   "start": 2853.53,
+   "end": 2862.71,
+   "speaker": null,
+   "text": "and the firm that is routing their order for them, their broker. And I think that, you know,"
+  },
+  {
+   "start": 2862.71,
+   "end": 2868.13,
+   "speaker": null,
+   "text": "that's a question that customers can think about in terms of where they think their interests are"
+  },
+  {
+   "start": 2868.13,
+   "end": 2873.93,
+   "speaker": null,
+   "text": "best served. I'm not going to come out hard in response or in support of the idea of larger"
+  },
+  {
+   "start": 2873.93,
+   "end": 2879.09,
+   "speaker": null,
+   "text": "payment for order flow numbers or anything, but I think it's a blend between price improvement"
+  },
+  {
+   "start": 2879.09,
+   "end": 2884.67,
+   "speaker": null,
+   "text": "and payment for order flow that gets them superior service or lower commissions or whatever they're"
+  },
+  {
+   "start": 2884.67,
+   "end": 2889.65,
+   "speaker": null,
+   "text": "getting from their broker that they choose. I may just need some clarification here."
+  },
+  {
+   "start": 2889.65,
+   "end": 2896.75,
+   "speaker": null,
+   "text": "The way I understood it as payment for order flow works, it's like if I'm a retail trader"
+  },
+  {
+   "start": 2896.75,
+   "end": 2905.07,
+   "speaker": null,
+   "text": "and I have an account with a broker who you have an arrangement with and I try to buy"
+  },
+  {
+   "start": 2905.07,
+   "end": 2912.03,
+   "speaker": null,
+   "text": "an option, that order is actually routed to you in which you can then decide if you want to take"
+  },
+  {
+   "start": 2912.03,
+   "end": 2917.71,
+   "speaker": null,
+   "text": "the other side of that trade. Otherwise, you route that order to the exchange. To what extent"
+  },
+  {
+   "start": 2917.71,
+   "end": 2926.25,
+   "speaker": null,
+   "text": "is that statement true? So in equities, I think that that is a fairly accurate description. There's"
+  },
+  {
+   "start": 2926.25,
+   "end": 2934.57,
+   "speaker": null,
+   "text": "a little bit more nuanced than that. But in options, there's a big extra step, which is"
+  },
+  {
+   "start": 2934.57,
+   "end": 2942.45,
+   "speaker": null,
+   "text": "all orders that are traded in options must be routed to an exchange to be crossed."
+  },
+  {
+   "start": 2943.39,
+   "end": 2953.13,
+   "speaker": null,
+   "text": "So if you buy Apple stock, say, and it goes to a wholesale firm, they have an ability to"
+  },
+  {
+   "start": 2953.13,
+   "end": 2962.21,
+   "speaker": null,
+   "text": "do a cross in what's called the TRF, which would allow them to basically provide liquidity to your"
+  },
+  {
+   "start": 2962.21,
+   "end": 2968.39,
+   "speaker": null,
+   "text": "order without exposing it to the market until after the fact. In the options market, in order"
+  },
+  {
+   "start": 2968.39,
+   "end": 2975.81,
+   "speaker": null,
+   "text": "to do a cross, you either have to just route it to the screens where maybe you are waiting to"
+  },
+  {
+   "start": 2975.81,
+   "end": 2981.01,
+   "speaker": null,
+   "text": "provide liquidity. You had an order resting at a given price that may interact with it on the open"
+  },
+  {
+   "start": 2981.01,
+   "end": 2986.43,
+   "speaker": null,
+   "text": "market, or you have to internalize it in a price improvement auction, which allows an opportunity"
+  },
+  {
+   "start": 2986.43,
+   "end": 2992.19,
+   "speaker": null,
+   "text": "for other market makers to compete to provide additional price improvement to those customer"
+  },
+  {
+   "start": 2992.19,
+   "end": 3000.47,
+   "speaker": null,
+   "text": "orders. So for example, say you have an order in options where you want to buy a particular call"
+  },
+  {
+   "start": 3000.47,
+   "end": 3007.19,
+   "speaker": null,
+   "text": "for a dollar, and Simplex is willing to sell it to you at that price. So we start, a common way for"
+  },
+  {
+   "start": 3007.19,
+   "end": 3013.19,
+   "speaker": null,
+   "text": "us to internalize that order would be to start a price improvement auction that says okay here's a"
+  },
+  {
+   "start": 3013.19,
+   "end": 3019.83,
+   "speaker": null,
+   "text": "buyer at a dollar and simplex is willing to sell that dollar but that's broadcast out to all the"
+  },
+  {
+   "start": 3019.83,
+   "end": 3024.71,
+   "speaker": null,
+   "text": "participants in the market actually even non-market maker participants can listen if they'd like"
+  },
+  {
+   "start": 3024.71,
+   "end": 3031.99,
+   "speaker": null,
+   "text": "and respond um at more aggressive prices so say another one of my competitors is willing to sell"
+  },
+  {
+   "start": 3031.99,
+   "end": 3038.65,
+   "speaker": null,
+   "text": "98 cents, they can respond to that auction, provide additional price improvement, and then"
+  },
+  {
+   "start": 3038.65,
+   "end": 3043.55,
+   "speaker": null,
+   "text": "that would flow back to you. I wasn't aware of that. So I'm just trying to get my head around"
+  },
+  {
+   "start": 3043.55,
+   "end": 3050.85,
+   "speaker": null,
+   "text": "how that actually works. So if you're paying for this flow, but then your other competitors also"
+  },
+  {
+   "start": 3050.85,
+   "end": 3059.85,
+   "speaker": null,
+   "text": "have the option to participate in that flow, what's the benefit to you? Well, it's not a"
+  },
+  {
+   "start": 3059.85,
+   "end": 3066.65,
+   "speaker": null,
+   "text": "totally frictionless process. There's some allocation benefits to the initiator. I might"
+  },
+  {
+   "start": 3066.65,
+   "end": 3072.25,
+   "speaker": null,
+   "text": "have the right in that auction to, if I was willing to sell 98 cents as well, I might still"
+  },
+  {
+   "start": 3072.25,
+   "end": 3078.57,
+   "speaker": null,
+   "text": "get an allocation on that sale, for example. So, multiple people can participate at a single price,"
+  },
+  {
+   "start": 3079.47,
+   "end": 3085.19,
+   "speaker": null,
+   "text": "but it creates the opportunity for additional price improvement in a way that is not currently"
+  },
+  {
+   "start": 3085.19,
+   "end": 3089.83,
+   "speaker": null,
+   "text": "existing in the equities market. And how long does this whole process take? Like it's fairly"
+  },
+  {
+   "start": 3089.83,
+   "end": 3095.31,
+   "speaker": null,
+   "text": "it's fairly instant. It's quite quick. The historically the auction timers were about"
+  },
+  {
+   "start": 3095.31,
+   "end": 3102.15,
+   "speaker": null,
+   "text": "one second but they've broadly been compressed down to 100 milliseconds or even less. Okay so"
+  },
+  {
+   "start": 3102.15,
+   "end": 3106.49,
+   "speaker": null,
+   "text": "let's just. So it's definitely happening in computer time. Yeah. But for market makers 100"
+  },
+  {
+   "start": 3106.49,
+   "end": 3113.35,
+   "speaker": null,
+   "text": "milliseconds is still a very very long large amount of time. All right. Eric let's do one"
+  },
+  {
+   "start": 3113.35,
+   "end": 3120.97,
+   "speaker": null,
+   "text": "last question to take us out here now you compete in a very highly competitive area of the market"
+  },
+  {
+   "start": 3120.97,
+   "end": 3127.21,
+   "speaker": null,
+   "text": "how does simplex continue to maintain an edge over its peers you know you've got virtue you've"
+  },
+  {
+   "start": 3127.21,
+   "end": 3134.97,
+   "speaker": null,
+   "text": "got citadel sasquana jane street you know all these other firms and i imagine to a certain"
+  },
+  {
+   "start": 3134.97,
+   "end": 3143.33,
+   "speaker": null,
+   "text": "extent you know they're doing fairly similar kind of things how do you maintain a competitive edge"
+  },
+  {
+   "start": 3143.33,
+   "end": 3153.07,
+   "speaker": null,
+   "text": "in the market? I think that historically, Simplex has done a really good job of achieving a very"
+  },
+  {
+   "start": 3153.07,
+   "end": 3159.19,
+   "speaker": null,
+   "text": "high level of scale in a very efficient way. The way that we've architected our teams and"
+  },
+  {
+   "start": 3159.19,
+   "end": 3166.83,
+   "speaker": null,
+   "text": "our electronic systems has been to be able to trade the most securities with the least amount"
+  },
+  {
+   "start": 3166.83,
+   "end": 3172.77,
+   "speaker": null,
+   "text": "of hardware and humans. I think that that has given us a pretty durable advantage over time,"
+  },
+  {
+   "start": 3172.77,
+   "end": 3174.67,
+   "speaker": null,
+   "text": "the way we architected our systems originally."
+  },
+  {
+   "start": 3175.85,
+   "end": 3180.09,
+   "speaker": null,
+   "text": "And then, honestly, I think that we just have a team"
+  },
+  {
+   "start": 3180.09,
+   "end": 3182.89,
+   "speaker": null,
+   "text": "that's very good at digging into the data,"
+  },
+  {
+   "start": 3183.17,
+   "end": 3184.81,
+   "speaker": null,
+   "text": "deeply understanding market structure,"
+  },
+  {
+   "start": 3185.45,
+   "end": 3187.05,
+   "speaker": null,
+   "text": "figuring out where there are opportunities"
+  },
+  {
+   "start": 3187.05,
+   "end": 3189.03,
+   "speaker": null,
+   "text": "and the best way to go after those opportunities."
+  },
+  {
+   "start": 3189.67,
+   "end": 3191.75,
+   "speaker": null,
+   "text": "I agree with you that these other firms are doing,"
+  },
+  {
+   "start": 3192.09,
+   "end": 3194.77,
+   "speaker": null,
+   "text": "in a lot of ways, similar things to what we're doing."
+  },
+  {
+   "start": 3195.47,
+   "end": 3197.03,
+   "speaker": null,
+   "text": "But yeah, I mean, I think that over time,"
+  },
+  {
+   "start": 3197.03,
+   "end": 3199.93,
+   "speaker": null,
+   "text": "we've just been able to keep adapting"
+  },
+  {
+   "start": 3199.93,
+   "end": 3201.77,
+   "speaker": null,
+   "text": "with changing market structure."
+  },
+  {
+   "start": 3201.77,
+   "end": 3207.11,
+   "speaker": null,
+   "text": "and scaling up our footprint as we need to remain competitive."
+  },
+  {
+   "start": 3208.57,
+   "end": 3212.17,
+   "speaker": null,
+   "text": "Eric, I lied. There was one more thing I made a note to ask you about."
+  },
+  {
+   "start": 3212.95,
+   "end": 3213.41,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 3214.55,
+   "end": 3223.21,
+   "speaker": null,
+   "text": "Getting hired. Okay. So let's say someone's interested in joining Simplex or getting into"
+  },
+  {
+   "start": 3223.21,
+   "end": 3231.17,
+   "speaker": null,
+   "text": "maybe another firm or getting into this kind of trading. So Simplex is one of these firms where"
+  },
+  {
+   "start": 3231.17,
+   "end": 3238.65,
+   "speaker": null,
+   "text": "it's very obviously technology driven no one's there just trading an individual book you know"
+  },
+  {
+   "start": 3238.65,
+   "end": 3246.13,
+   "speaker": null,
+   "text": "it's a very much a collaborative type of um firm yeah absolutely it's a little bit different from"
+  },
+  {
+   "start": 3246.13,
+   "end": 3251.37,
+   "speaker": null,
+   "text": "you know some of these other uh firms where everyone has an individual book uh placing much"
+  },
+  {
+   "start": 3251.37,
+   "end": 3257.83,
+   "speaker": null,
+   "text": "more directional based trades what i guess two questions here like what are the most common"
+  },
+  {
+   "start": 3257.83,
+   "end": 3264.85,
+   "speaker": null,
+   "text": "positions which you hire for and what are some tips for how to get hired like what are the skill"
+  },
+  {
+   "start": 3264.85,
+   "end": 3272.55,
+   "speaker": null,
+   "text": "sets you're most looking for as a general rule we tend to hire more developers than traders"
+  },
+  {
+   "start": 3272.55,
+   "end": 3280.99,
+   "speaker": null,
+   "text": "and the developers that we hire you know have facility with low-level programming and you know"
+  },
+  {
+   "start": 3280.99,
+   "end": 3289.45,
+   "speaker": null,
+   "text": "large data set management stuff, a lot of speed optimization as well. But in terms of hiring"
+  },
+  {
+   "start": 3289.45,
+   "end": 3295.55,
+   "speaker": null,
+   "text": "traders, we're really looking for people who have strong quantitative and data backgrounds."
+  },
+  {
+   "start": 3296.35,
+   "end": 3303.35,
+   "speaker": null,
+   "text": "I think I mentioned a couple of times in our discussion about how when we want to change"
+  },
+  {
+   "start": 3303.35,
+   "end": 3309.23,
+   "speaker": null,
+   "text": "parameters or change strategies or whatever, the burden is on the trader to make a data-driven"
+  },
+  {
+   "start": 3309.23,
+   "end": 3317.31,
+   "speaker": null,
+   "text": "case for why that's a good idea. And so we need to have traders who have the facility with"
+  },
+  {
+   "start": 3317.31,
+   "end": 3321.67,
+   "speaker": null,
+   "text": "managing data and extracting information from it to be able to do that."
+  },
+  {
+   "start": 3322.05,
+   "end": 3324.87,
+   "speaker": null,
+   "text": "So we tend to look for people with very quantitative backgrounds."
+  },
+  {
+   "start": 3326.71,
+   "end": 3331.89,
+   "speaker": null,
+   "text": "We're very open to hiring people who have little or no financial experience. We're much more"
+  },
+  {
+   "start": 3331.89,
+   "end": 3339.89,
+   "speaker": null,
+   "text": "concerned with the ability to work with and manipulate large data sets than we are with"
+  },
+  {
+   "start": 3339.89,
+   "end": 3344.51,
+   "speaker": null,
+   "text": "knowing about finance. I feel like we can teach people about finance, but not the other side of"
+  },
+  {
+   "start": 3344.51,
+   "end": 3350.19,
+   "speaker": null,
+   "text": "it. So, you know, recently we've been hiring people who have worked at defense contractors"
+  },
+  {
+   "start": 3350.19,
+   "end": 3361.47,
+   "speaker": null,
+   "text": "or in biomedicine or fields like that who have good data skills and then training them"
+  },
+  {
+   "start": 3361.47,
+   "end": 3366.39,
+   "speaker": null,
+   "text": "to be traders as opposed to hiring people who are more focused on finance. So I would say if you"
+  },
+  {
+   "start": 3366.39,
+   "end": 3375.25,
+   "speaker": null,
+   "text": "want to work in the kind of quantitative finance that we do, you've got to focus on math and data"
+  },
+  {
+   "start": 3375.25,
+   "end": 3382.07,
+   "speaker": null,
+   "text": "analysis. So on paper, are there any set qualifications that you are looking for?"
+  },
+  {
+   "start": 3383.51,
+   "end": 3389.57,
+   "speaker": null,
+   "text": "You mean like minimum requirements? Yeah, I guess so. Like a degree in X or?"
+  },
+  {
+   "start": 3390.49,
+   "end": 3391.23,
+   "speaker": null,
+   "text": "Not particularly."
+  },
+  {
+   "start": 3391.45,
+   "end": 3393.39,
+   "speaker": null,
+   "text": "I would say we're not super picky about degrees."
+  },
+  {
+   "start": 3393.39,
+   "end": 3399.29,
+   "speaker": null,
+   "text": "We're not hyper-focused on hiring from only the best schools."
+  },
+  {
+   "start": 3399.79,
+   "end": 3405.89,
+   "speaker": null,
+   "text": "Really, just being able to show that you've developed those skills either in school or at another job."
+  },
+  {
+   "start": 3406.73,
+   "end": 3410.87,
+   "speaker": null,
+   "text": "Demonstrate that in the interview process, and I think that's the biggest key."
+  },
+  {
+   "start": 3411.65,
+   "end": 3416.53,
+   "speaker": null,
+   "text": "I think that we don't think that the raw credentials are the most important thing."
+  },
+  {
+   "start": 3416.61,
+   "end": 3418.89,
+   "speaker": null,
+   "text": "It's more about what we think you're capable of doing."
+  },
+  {
+   "start": 3418.89,
+   "end": 3425.79,
+   "speaker": null,
+   "text": "right gotcha cool bachelor's degrees are nice though most people expect that all right eric"
+  },
+  {
+   "start": 3425.79,
+   "end": 3431.21,
+   "speaker": null,
+   "text": "let's leave it there for now uh if someone wants to find out more about you or more about simplex"
+  },
+  {
+   "start": 3431.21,
+   "end": 3438.07,
+   "speaker": null,
+   "text": "where should they go so we have a website at simplex trading.com i would recommend them to"
+  },
+  {
+   "start": 3438.07,
+   "end": 3442.55,
+   "speaker": null,
+   "text": "go there and they can learn a little bit more about our team and our firm and what we do"
+  },
+  {
+   "start": 3442.55,
+   "end": 3449.65,
+   "speaker": null,
+   "text": "yeah and then as far as me personally i uh i'm not very vocal in any public forums other than"
+  },
+  {
+   "start": 3449.65,
+   "end": 3453.63,
+   "speaker": null,
+   "text": "making occasional appearances like this so i i would just direct people to the website"
+  },
+  {
+   "start": 3453.63,
+   "end": 3458.35,
+   "speaker": null,
+   "text": "all right eric well it's been an absolute pleasure to speak with you i'm very grateful"
+  },
+  {
+   "start": 3458.35,
+   "end": 3464.39,
+   "speaker": null,
+   "text": "to have had this opportunity so uh thank you for doing an interview and i'd love to chat again"
+  },
+  {
+   "start": 3464.39,
+   "end": 3469.27,
+   "speaker": null,
+   "text": "sometime absolutely well thank you very much for uh for talking to me today i i hope that"
+  },
+  {
+   "start": 3469.27,
+   "end": 3476.47,
+   "speaker": null,
+   "text": "your listeners found it interesting i'm sure they did thank you thanks you've reached the end of"
+  },
+  {
+   "start": 3476.47,
+   "end": 3482.61,
+   "speaker": null,
+   "text": "this episode of chat with traders but rest assured there are more episodes loaded with real market"
+  },
+  {
+   "start": 3482.61,
+   "end": 3489.43,
+   "speaker": null,
+   "text": "insight and zero hype on the way soon so to stay updated with each great new release subscribe to"
+  },
+  {
+   "start": 3489.43,
+   "end": 3494.59,
+   "speaker": null,
+   "text": "the podcast and itunes and we'd love it if you'd leave a rating and review we'll catch you next"
+  },
+  {
+   "start": 3494.59,
+   "end": 3537.71,
+   "speaker": null,
+   "text": "time on chat with traders sam's club is the club for every holiday club guess who's joining"
+  },
+  {
+   "start": 3537.71,
+   "end": 3543.61,
+   "speaker": null,
+   "text": "the club this season walmart plus yep sam's club plus membership now comes with walmart plus at no"
+  },
+  {
+   "start": 3543.61,
+   "end": 3549.55,
+   "speaker": null,
+   "text": "extra cost two memberships one great price just 120 bucks a year can save you time and over 700"
+  },
+  {
+   "start": 3549.55,
+   "end": 3554.43,
+   "speaker": null,
+   "text": "want to get in on the membership duo of the century visit sam's club.com come join us"
+  },
+  {
+   "start": 3554.43,
+   "end": 3558.25,
+   "speaker": null,
+   "text": "sam's club annual plan only auto renews tnc apply estimate based on average combined walmart plus"
+  },
+  {
+   "start": 3558.25,
+   "end": 3560.99,
+   "speaker": null,
+   "text": "and sam's club plus savings among members of both for one plus year versus non-member or club member"
+  },
+  {
+   "start": 3560.99,
+   "end": 3564.37,
+   "speaker": null,
+   "text": "pricing slash fees excludes membership fee see walmart plus terms and sam's club terms for more info"
+  }
+ ]
+}
