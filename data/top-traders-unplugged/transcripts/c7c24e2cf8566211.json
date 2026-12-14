@@ -1,0 +1,4548 @@
+{
+ "filename": "c7c24e2cf8566211",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: SI426: The Hard Part Isn't Buying Trend Following ft. Yoav Git"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: When markets turn against you, the strategy meant to protect your portfolio may be the last to respond. But is that a flaw in trend following, or have investors misunderstood what protection really means?"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "With Niels away, Alan Dunne is joined by Yoav Git to explore the hidden trade-offs behind building a resilient CTA portfolio."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "From sudden market crashes to prolonged inflationary shocks, they uncover why different strategies respond to crises in fundamentally different ways, and why the timing of those responses can matter as much as the returns themselves."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "As they examine the role of bonds, commodities and fast versus slow trend following, a deeper question emerges: can you build a portfolio that survives not only the next crisis, but also the long periods of disappointment in between?"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "----- JOIN THE TREND FOLLOWING MANIFESTO BOOK LAUNCH LIST TO GET SPECIAL LOW PRICE ON OUR UPCOMING BOOK DURING THE FIRST WEEK! - CLICK HERE ----- Follow Niels on Twitter , LinkedIn , YouTube or via the TTU website . IT’s TRUE ?"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "– most CIO’s read 50+ books each year – get your FREE copy of the Ultimate Guide to the Best Investment Books ever written here . And you can get a free copy of my latest book “ Ten Reasons to Add Trend Following to Your Portfolio ” here . Learn more about the Trend Barometer here ."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Send your questions to info@toptradersunplugged.com And please share this episode with a like-minded friend and leave an honest Rating & Review on iTunes or Spotify so more people can discover the podcast. Follow Alan on Twitter . Follow Yoav on LinkedIn."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Episode TimeStamps: 00:00 - Why trend following can be so difficult to stick with 04:26 - November performance and the challenges facing CTAs 08:39 - Three different reasons to include CTAs in a portfolio 11:43 - What convexity actually means for investors 14:59 - The difference between return"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "convexity and exposure convexity 20:02 - Why CTA exposure to bonds and equities behaves differently 26:19 - Where crisis protection really comes from in trend following 32:34 - How to tailor CTA allocations to different portfolio objectives 38:22 - Inflation, commodity trend and the future of AI"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "47:07 - Stagflation research and the limits of historical data 56:14 - Building a CTA portfolio for alpha or crisis protection 01:06:35 - Why chasing trend-following performance can backfire Copyright © 2026 – CMC AG – All Rights Reserved ---- PLUS: Whenever you're ready..."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "here are 3 ways I can help you in your investment Journey: 1."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "eBooks that cover key topics that you need to know about In my eBooks, I put together some key discoveries and things I have learnt during the more than 3 decades I have worked in the Trend Following industry, which I hope you will find useful. Click Here 2."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Daily Trend Barometer and Market Score One of the things I’m really proud of, is the fact that I have managed to published the Trend Barometer and Market Score each day for more than a decade...as these tools are really good at describing the environment for trend following managers as well as"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "giving insights into the general positioning of a trend following strategy! Click Here 3. Other Resources that can help you And if you are hungry for more useful resources from the trend following world...check out some precious resources that I have found over the years to be really valuable."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Click Here Privacy Policy Disclaimer"
+  },
+  {
+   "start": 0.66,
+   "end": 2.48,
+   "speaker": null,
+   "text": "You know, CTAs are difficult to live with."
+  },
+  {
+   "start": 2.58,
+   "end": 6.38,
+   "speaker": null,
+   "text": "You go down the stairs, come up the elevators, you might have three years with no performance."
+  },
+  {
+   "start": 6.9,
+   "end": 8.92,
+   "speaker": null,
+   "text": "Your investment committee will look at you like an idiot."
+  },
+  {
+   "start": 9.34,
+   "end": 10.58,
+   "speaker": null,
+   "text": "Why did you allocate this trend?"
+  },
+  {
+   "start": 13.08,
+   "end": 15.46,
+   "speaker": null,
+   "text": "Welcome to Top Traders Unplugged."
+  },
+  {
+   "start": 15.78,
+   "end": 19.5,
+   "speaker": null,
+   "text": "In markets, success doesn't come from predicting what happens next."
+  },
+  {
+   "start": 19.78,
+   "end": 22.62,
+   "speaker": null,
+   "text": "It comes from being prepared for what you can't predict."
+  },
+  {
+   "start": 23.54,
+   "end": 28.08,
+   "speaker": null,
+   "text": "In each episode, we go deep with some of the world's most thoughtful minds in investing,"
+  },
+  {
+   "start": 28.08,
+   "end": 33.48,
+   "speaker": null,
+   "text": "economics and beyond to understand how they think how they prepare and how they decide"
+  },
+  {
+   "start": 33.48,
+   "end": 40.48,
+   "speaker": null,
+   "text": "and the experiences that shaped how they see the world no noise no shortcuts just real conversations"
+  },
+  {
+   "start": 40.48,
+   "end": 49.03,
+   "speaker": null,
+   "text": "to help you think better and invest with confidence welcome back to top traders unplugged where each"
+  },
+  {
+   "start": 49.03,
+   "end": 53.31,
+   "speaker": null,
+   "text": "week we take the pulse of the market from the perspective of a rules-based investor"
+  },
+  {
+   "start": 53.31,
+   "end": 59.49,
+   "speaker": null,
+   "text": "my name is alan dunn i'm sitting in this week for neils who is away traveling and great to have you"
+  },
+  {
+   "start": 59.49,
+   "end": 66.41,
+   "speaker": null,
+   "text": "with me this week you have how are you oh pleasure uh absolutely wonderful actually i'm just back from"
+  },
+  {
+   "start": 66.41,
+   "end": 73.61,
+   "speaker": null,
+   "text": "uh to this country and enjoying the beautiful but very cold weather yes same here in dublin"
+  },
+  {
+   "start": 73.61,
+   "end": 79.73,
+   "speaker": null,
+   "text": "it's gone chilly but lovely uh kind of winter winter uh sun and uh but but definitely a bit"
+  },
+  {
+   "start": 79.73,
+   "end": 86.21,
+   "speaker": null,
+   "text": "cooler and where are we on your travels oh all around i've been to the usa and then i've been"
+  },
+  {
+   "start": 86.21,
+   "end": 91.59,
+   "speaker": null,
+   "text": "to the middle east and and now i'm back in the uk uh and just preparing for christmas it's very"
+  },
+  {
+   "start": 91.59,
+   "end": 98.75,
+   "speaker": null,
+   "text": "exciting good we're into the final run-in already yeah yeah what is it five or six weeks to go so"
+  },
+  {
+   "start": 98.75,
+   "end": 105.49,
+   "speaker": null,
+   "text": "that's yeah pretty pretty crazy um but lots to talk about as ever you know november has kicked"
+  },
+  {
+   "start": 105.49,
+   "end": 111.13,
+   "speaker": null,
+   "text": "off it's been an interesting month i suppose we would say hey interesting and inverted commas"
+  },
+  {
+   "start": 111.13,
+   "end": 114.39,
+   "speaker": null,
+   "text": "for CTAs, but we'll get to that."
+  },
+  {
+   "start": 115.01,
+   "end": 116.45,
+   "speaker": null,
+   "text": "But what's been on your radar?"
+  },
+  {
+   "start": 117.15,
+   "end": 119.25,
+   "speaker": null,
+   "text": "Oh, actually, because it's the end of the year,"
+  },
+  {
+   "start": 119.35,
+   "end": 122.33,
+   "speaker": null,
+   "text": "we're beginning the process of internships."
+  },
+  {
+   "start": 123.79,
+   "end": 126.33,
+   "speaker": null,
+   "text": "We've been running internships for many, many years,"
+  },
+  {
+   "start": 126.63,
+   "end": 129.31,
+   "speaker": null,
+   "text": "and we're looking for somebody in research,"
+  },
+  {
+   "start": 129.39,
+   "end": 130.93,
+   "speaker": null,
+   "text": "and we're looking for somebody in technology."
+  },
+  {
+   "start": 131.53,
+   "end": 133.91,
+   "speaker": null,
+   "text": "We have someone already in business development."
+  },
+  {
+   "start": 135.13,
+   "end": 137.49,
+   "speaker": null,
+   "text": "And I find it really exciting."
+  },
+  {
+   "start": 137.49,
+   "end": 145.03,
+   "speaker": null,
+   "text": "I mean, in the days of AI, people kind of tend to think that investing in juniors is not something that you should do, right?"
+  },
+  {
+   "start": 145.05,
+   "end": 146.95,
+   "speaker": null,
+   "text": "Because you can replace them with AI."
+  },
+  {
+   "start": 147.09,
+   "end": 150.83,
+   "speaker": null,
+   "text": "But actually, I think it's actually really important to develop the skills."
+  },
+  {
+   "start": 151.49,
+   "end": 162.55,
+   "speaker": null,
+   "text": "Even the skills of using AI, I think a lot of people coming from university just have a very limited experience of how to use it in certainly in a company setting."
+  },
+  {
+   "start": 163.15,
+   "end": 165.87,
+   "speaker": null,
+   "text": "And I think it's really important in investing in the next generation."
+  },
+  {
+   "start": 165.87,
+   "end": 172.77,
+   "speaker": null,
+   "text": "um and the way you kind of do that is by giving them meaningful project i think the like it's"
+  },
+  {
+   "start": 172.77,
+   "end": 182.21,
+   "speaker": null,
+   "text": "very i've been to many banks where interns you know get exposure to what's going on but don't"
+  },
+  {
+   "start": 182.21,
+   "end": 187.21,
+   "speaker": null,
+   "text": "are just basically shadowing um somebody more senior but actually don't get to do their own work"
+  },
+  {
+   "start": 187.21,
+   "end": 193.67,
+   "speaker": null,
+   "text": "um and i think it's really important the value comes from giving them meaningful projects that"
+  },
+  {
+   "start": 193.67,
+   "end": 200.03,
+   "speaker": null,
+   "text": "they can do and we've been very lucky in the past and I think I hope that we're"
+  },
+  {
+   "start": 200.03,
+   "end": 202.49,
+   "speaker": null,
+   "text": "going to be lucky in the future but we're just writing the spec for that and"
+  },
+  {
+   "start": 202.49,
+   "end": 206.69,
+   "speaker": null,
+   "text": "that has been keeping me busy great well then I'm sure that's a great"
+  },
+  {
+   "start": 206.69,
+   "end": 213.23,
+   "speaker": null,
+   "text": "opportunity for anybody any young researchers or programmers or whatever"
+  },
+  {
+   "start": 213.23,
+   "end": 216.59,
+   "speaker": null,
+   "text": "either interested in developing a career that would be a great opportunity and"
+  },
+  {
+   "start": 216.59,
+   "end": 221.69,
+   "speaker": null,
+   "text": "have you started the interviewing process yes or no no no it's just about"
+  },
+  {
+   "start": 221.69,
+   "end": 224.15,
+   "speaker": null,
+   "text": "but it's just about to go on the website"
+  },
+  {
+   "start": 224.15,
+   "end": 225.23,
+   "speaker": null,
+   "text": "in the applications."
+  },
+  {
+   "start": 225.53,
+   "end": 225.83,
+   "speaker": null,
+   "text": "Very good."
+  },
+  {
+   "start": 226.57,
+   "end": 226.83,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 227.25,
+   "end": 228.43,
+   "speaker": null,
+   "text": "Well, no doubt there will be"
+  },
+  {
+   "start": 228.43,
+   "end": 231.09,
+   "speaker": null,
+   "text": "a huge influx of applications"
+  },
+  {
+   "start": 231.09,
+   "end": 232.63,
+   "speaker": null,
+   "text": "there on the back of this promotion."
+  },
+  {
+   "start": 234.23,
+   "end": 237.13,
+   "speaker": null,
+   "text": "The problem that young people have"
+  },
+  {
+   "start": 237.13,
+   "end": 237.95,
+   "speaker": null,
+   "text": "is that unemployment,"
+  },
+  {
+   "start": 238.21,
+   "end": 239.39,
+   "speaker": null,
+   "text": "youth unemployment in this country"
+  },
+  {
+   "start": 239.39,
+   "end": 239.85,
+   "speaker": null,
+   "text": "is enormous."
+  },
+  {
+   "start": 240.27,
+   "end": 241.81,
+   "speaker": null,
+   "text": "And it's actually very difficult"
+  },
+  {
+   "start": 241.81,
+   "end": 242.95,
+   "speaker": null,
+   "text": "to go through the process"
+  },
+  {
+   "start": 242.95,
+   "end": 244.25,
+   "speaker": null,
+   "text": "of finding a position."
+  },
+  {
+   "start": 245.77,
+   "end": 247.59,
+   "speaker": null,
+   "text": "So the problem is not really,"
+  },
+  {
+   "start": 248.45,
+   "end": 250.79,
+   "speaker": null,
+   "text": "my problem is not lack of applications."
+  },
+  {
+   "start": 250.79,
+   "end": 252.17,
+   "speaker": null,
+   "text": "it's actually the opposite"
+  },
+  {
+   "start": 252.17,
+   "end": 254.63,
+   "speaker": null,
+   "text": "I think it just reflects"
+  },
+  {
+   "start": 254.63,
+   "end": 256.65,
+   "speaker": null,
+   "text": "the sad reality"
+  },
+  {
+   "start": 256.65,
+   "end": 258.97,
+   "speaker": null,
+   "text": "is that a lot of"
+  },
+  {
+   "start": 258.97,
+   "end": 260.57,
+   "speaker": null,
+   "text": "companies are just cutting"
+  },
+  {
+   "start": 260.57,
+   "end": 262.99,
+   "speaker": null,
+   "text": "back on the hiring"
+  },
+  {
+   "start": 262.99,
+   "end": 265.03,
+   "speaker": null,
+   "text": "process and it makes it very difficult"
+  },
+  {
+   "start": 265.03,
+   "end": 266.83,
+   "speaker": null,
+   "text": "for them. Interesting"
+  },
+  {
+   "start": 266.83,
+   "end": 269.27,
+   "speaker": null,
+   "text": "yeah definitely it's from my own experience"
+  },
+  {
+   "start": 269.27,
+   "end": 270.21,
+   "speaker": null,
+   "text": "interviewing"
+  },
+  {
+   "start": 270.21,
+   "end": 272.89,
+   "speaker": null,
+   "text": "people at that stage"
+  },
+  {
+   "start": 272.89,
+   "end": 274.81,
+   "speaker": null,
+   "text": "they seem to have all the right credentials"
+  },
+  {
+   "start": 274.81,
+   "end": 277.41,
+   "speaker": null,
+   "text": "these days, high academics"
+  },
+  {
+   "start": 277.41,
+   "end": 278.93,
+   "speaker": null,
+   "text": "you know managed funds"
+  },
+  {
+   "start": 278.93,
+   "end": 280.37,
+   "speaker": null,
+   "text": "you know"
+  },
+  {
+   "start": 280.37,
+   "end": 288.49,
+   "speaker": null,
+   "text": "participated in various, you know, entities at university and done all of that. So it seems like"
+  },
+  {
+   "start": 288.49,
+   "end": 294.69,
+   "speaker": null,
+   "text": "the competition is stronger and greater than ever. But anyway, best of luck with that. So we have"
+  },
+  {
+   "start": 294.69,
+   "end": 300.75,
+   "speaker": null,
+   "text": "a great lineup, some really interesting topics that we're going to get into around building"
+  },
+  {
+   "start": 300.75,
+   "end": 307.03,
+   "speaker": null,
+   "text": "CTA portfolios and what it can do for your overall portfolio and all of that. So maybe just to talk"
+  },
+  {
+   "start": 307.03,
+   "end": 313.57,
+   "speaker": null,
+   "text": "about performance first i didn't mention it being an interesting one uh so far for for cta so it's"
+  },
+  {
+   "start": 313.57,
+   "end": 321.95,
+   "speaker": null,
+   "text": "been a tough month obviously we've seen the bond market sell-off um correcting from i suppose from"
+  },
+  {
+   "start": 321.95,
+   "end": 326.71,
+   "speaker": null,
+   "text": "early october and that's carried forward into the early part of november and obviously we've had"
+  },
+  {
+   "start": 326.71,
+   "end": 332.85,
+   "speaker": null,
+   "text": "volatility in the equity market as well uh after the midterms really interesting moves after the"
+  },
+  {
+   "start": 332.85,
+   "end": 338.75,
+   "speaker": null,
+   "text": "midterms last week and then kind of further weakness and obviously the likes of nvidia with"
+  },
+  {
+   "start": 338.75,
+   "end": 344.09,
+   "speaker": null,
+   "text": "their own challenges but yeah from a cta perspective to the 11th of november the"
+  },
+  {
+   "start": 344.09,
+   "end": 352.65,
+   "speaker": null,
+   "text": "sock gen cta index is down 3.2 still up 10.2 on the year sock gen trends down 3.9 up 9.95 on the"
+  },
+  {
+   "start": 352.65,
+   "end": 360.45,
+   "speaker": null,
+   "text": "year that's to the 11th of november and so yesterday was a good day for cta so so we'll"
+  },
+  {
+   "start": 360.45,
+   "end": 365.55,
+   "speaker": null,
+   "text": "probably see a little bit of a comeback more but yeah i mean it's been a tough month and you have"
+  },
+  {
+   "start": 365.55,
+   "end": 372.03,
+   "speaker": null,
+   "text": "any observations from your side as to what's been interesting or challenging this month well i think"
+  },
+  {
+   "start": 372.03,
+   "end": 378.65,
+   "speaker": null,
+   "text": "quite a few uh news items uh obviously the midterms have brought a almost a reversal a lot in the in"
+  },
+  {
+   "start": 378.65,
+   "end": 384.53,
+   "speaker": null,
+   "text": "the commodity market so that that was actually quite tough um in um in the fixed income markets"
+  },
+  {
+   "start": 384.53,
+   "end": 389.37,
+   "speaker": null,
+   "text": "i think the main issue the main piece of news was actually inflation coming out a little bit higher"
+  },
+  {
+   "start": 389.37,
+   "end": 398.11,
+   "speaker": null,
+   "text": "than expected. I think it's about 3.9% per annum in the US. And that has caused again"
+  },
+  {
+   "start": 398.11,
+   "end": 405.75,
+   "speaker": null,
+   "text": "another reversal. So we've seen September, we've seen sort of done very well by bonds."
+  },
+  {
+   "start": 405.95,
+   "end": 410.85,
+   "speaker": null,
+   "text": "Then October was a little bit of a reversal. And then November is also very exciting in that"
+  },
+  {
+   "start": 410.85,
+   "end": 418.33,
+   "speaker": null,
+   "text": "respect. And equities, of course, we are less exposed to specific risk like NVIDIA,"
+  },
+  {
+   "start": 418.33,
+   "end": 424.95,
+   "speaker": null,
+   "text": "But I think NVIDIA is sufficiently large that it is projecting on the rest of the market."
+  },
+  {
+   "start": 426.19,
+   "end": 429.81,
+   "speaker": null,
+   "text": "So equities, I think equities are less of an issue."
+  },
+  {
+   "start": 429.93,
+   "end": 435.29,
+   "speaker": null,
+   "text": "I think what has been happening is that the midterms really switched markets' expectations"
+  },
+  {
+   "start": 435.29,
+   "end": 436.77,
+   "speaker": null,
+   "text": "of what's going to happen in Iran."
+  },
+  {
+   "start": 438.03,
+   "end": 440.35,
+   "speaker": null,
+   "text": "But of course, the Iranians think otherwise."
+  },
+  {
+   "start": 441.11,
+   "end": 441.31,
+   "speaker": null,
+   "text": "Yes."
+  },
+  {
+   "start": 442.03,
+   "end": 447.01,
+   "speaker": null,
+   "text": "So that has been, I think, the most exciting things in November."
+  },
+  {
+   "start": 447.01,
+   "end": 449.79,
+   "speaker": null,
+   "text": "and I think that's where most CTAs are feeling the pain."
+  },
+  {
+   "start": 450.29,
+   "end": 452.43,
+   "speaker": null,
+   "text": "Yeah, so from long energy positions, basically."
+  },
+  {
+   "start": 452.83,
+   "end": 453.23,
+   "speaker": null,
+   "text": "Exactly."
+  },
+  {
+   "start": 453.65,
+   "end": 456.37,
+   "speaker": null,
+   "text": "So, yeah, that has been a big reversal, actually."
+  },
+  {
+   "start": 462.48,
+   "end": 462.96,
+   "speaker": null,
+   "text": "Very good."
+  },
+  {
+   "start": 463.04,
+   "end": 464.28,
+   "speaker": null,
+   "text": "Well, it's still a positive year."
+  },
+  {
+   "start": 464.46,
+   "end": 466.96,
+   "speaker": null,
+   "text": "It's been, I mean, a lot of the gains this year"
+  },
+  {
+   "start": 466.96,
+   "end": 469.08,
+   "speaker": null,
+   "text": "have come through in the first few months of the year,"
+  },
+  {
+   "start": 469.16,
+   "end": 470.62,
+   "speaker": null,
+   "text": "I think maybe to May or so,"
+  },
+  {
+   "start": 470.66,
+   "end": 473.2,
+   "speaker": null,
+   "text": "and it's been up and down a bit choppy since then."
+  },
+  {
+   "start": 473.28,
+   "end": 475.9,
+   "speaker": null,
+   "text": "But net-net, still a very good year,"
+  },
+  {
+   "start": 475.9,
+   "end": 478.12,
+   "speaker": null,
+   "text": "you would have to say, for CTAs in a year"
+  },
+  {
+   "start": 478.12,
+   "end": 482.16,
+   "speaker": null,
+   "text": "where equities have also done well"
+  },
+  {
+   "start": 482.16,
+   "end": 492.94,
+   "speaker": null,
+   "text": "And actually, interestingly, equities probably did well in the early part of the year as well. The indices have been pretty much up and down in a range, I would say, for the last six months or so as well."
+  },
+  {
+   "start": 492.94,
+   "end": 500.56,
+   "speaker": null,
+   "text": "but they are all kind of um that's all related to what we're going to talk about um and i know"
+  },
+  {
+   "start": 500.56,
+   "end": 507.42,
+   "speaker": null,
+   "text": "you've published a number of blogs of late all around i suppose you know the role of cjs in in"
+  },
+  {
+   "start": 507.42,
+   "end": 515.74,
+   "speaker": null,
+   "text": "in broader portfolios um convexity you know different types of convexity and and putting"
+  },
+  {
+   "start": 515.74,
+   "end": 521.46,
+   "speaker": null,
+   "text": "all of that together so um where do you want to start on all of this oh okay so we're just going"
+  },
+  {
+   "start": 521.46,
+   "end": 527.22,
+   "speaker": null,
+   "text": "to talk a little bit about what does CTA bring to a portfolio? And I think what's happened is that"
+  },
+  {
+   "start": 527.22,
+   "end": 533.36,
+   "speaker": null,
+   "text": "this has all been precipitated essentially by discussions with clients because they've come"
+  },
+  {
+   "start": 533.36,
+   "end": 540.22,
+   "speaker": null,
+   "text": "to us. And of course, with the bond equity correlation turning positive, everybody is both"
+  },
+  {
+   "start": 540.22,
+   "end": 546.66,
+   "speaker": null,
+   "text": "concerned about inflation. People have also been concerned about stagflation. People have been"
+  },
+  {
+   "start": 546.66,
+   "end": 555.44,
+   "speaker": null,
+   "text": "concerned about like how does a cta help in into a 60 40 portfolio and especially in this"
+  },
+  {
+   "start": 555.44,
+   "end": 561.52,
+   "speaker": null,
+   "text": "macroeconomic environment um so we started thinking about it in earnest uh sort of the beginning of"
+  },
+  {
+   "start": 561.52,
+   "end": 569.82,
+   "speaker": null,
+   "text": "june and um i just kind of i think uh trying to put a little bit of structure over the process"
+  },
+  {
+   "start": 569.82,
+   "end": 575.8,
+   "speaker": null,
+   "text": "and what i kind of want to talk about is a lot of the people are very happy with just having okay"
+  },
+  {
+   "start": 575.8,
+   "end": 582.54,
+   "speaker": null,
+   "text": "here's here's a liquid cta my my consultant have recommended me that i want to have something"
+  },
+  {
+   "start": 582.54,
+   "end": 589.12,
+   "speaker": null,
+   "text": "defensive in my portfolio i've bought you know a mainstream liquid cta where do i go from here"
+  },
+  {
+   "start": 589.12,
+   "end": 594.16,
+   "speaker": null,
+   "text": "okay and the problem is that a lot of the clients if you look at this how much if you look at the"
+  },
+  {
+   "start": 594.16,
+   "end": 599.88,
+   "speaker": null,
+   "text": "total portfolio approach everybody wants you know you actually want a lot of ctas in your portfolio"
+  },
+  {
+   "start": 599.88,
+   "end": 606.78,
+   "speaker": null,
+   "text": "you put it into your cloud and cloud will tell you you want 20% CTAs okay and people go oh my god"
+  },
+  {
+   "start": 606.78,
+   "end": 613.06,
+   "speaker": null,
+   "text": "this is a big number and people are kind of afraid about what do I want to get out of the"
+  },
+  {
+   "start": 613.06,
+   "end": 619.3,
+   "speaker": null,
+   "text": "out of out of the CTA and you know not necessarily cloud may be very clever but it's not really"
+  },
+  {
+   "start": 619.3,
+   "end": 627.14,
+   "speaker": null,
+   "text": "attuned to what investors actually want from a CTA book so the way we've I view it is that there"
+  },
+  {
+   "start": 627.14,
+   "end": 632.86,
+   "speaker": null,
+   "text": "three ways potentially that you can have from a CTA basket. The first one is that you might want"
+  },
+  {
+   "start": 632.86,
+   "end": 637.56,
+   "speaker": null,
+   "text": "to think of it as like it's a standalone, it's a hedge fund, it's part of a hedge fund book."
+  },
+  {
+   "start": 637.92,
+   "end": 644.84,
+   "speaker": null,
+   "text": "I just want it to have a highest standalone alpha. You just want to have that. And that's"
+  },
+  {
+   "start": 644.84,
+   "end": 650.84,
+   "speaker": null,
+   "text": "absolutely fine. The second view is people want to say equity convexity, we want crisis alpha,"
+  },
+  {
+   "start": 651.2,
+   "end": 656.68,
+   "speaker": null,
+   "text": "we want to support the 60% allocation to equity that we want. And of course, the last discussion,"
+  },
+  {
+   "start": 656.68,
+   "end": 660.96,
+   "speaker": null,
+   "text": "which is actually more recent because people have been you know the bond index has not done"
+  },
+  {
+   "start": 660.96,
+   "end": 665.84,
+   "speaker": null,
+   "text": "particularly well this year um they want to say okay how do i protect my bond exposures because"
+  },
+  {
+   "start": 665.84,
+   "end": 671.32,
+   "speaker": null,
+   "text": "i've got 40 in my portfolio in bonds um how do i get bond convexity and bond crisis alpha"
+  },
+  {
+   "start": 671.32,
+   "end": 679.0,
+   "speaker": null,
+   "text": "so that's the kind of question that people have been um talking to us um and i've published before"
+  },
+  {
+   "start": 679.0,
+   "end": 686.06,
+   "speaker": null,
+   "text": "we i published like two blogs talking a little bit about uh first of all convexity and then um"
+  },
+  {
+   "start": 686.06,
+   "end": 691.26,
+   "speaker": null,
+   "text": "And then we can talk and try and maybe bring it all together sort of into a construction."
+  },
+  {
+   "start": 691.8,
+   "end": 697.36,
+   "speaker": null,
+   "text": "Before we do that, maybe, I mean, convexity is a term that's thrown around a lot in the industry."
+  },
+  {
+   "start": 697.7,
+   "end": 703.3,
+   "speaker": null,
+   "text": "So could we try and define that precisely before we start having a deep conversation about it?"
+  },
+  {
+   "start": 703.48,
+   "end": 704.06,
+   "speaker": null,
+   "text": "Oh, absolutely."
+  },
+  {
+   "start": 705.56,
+   "end": 706.36,
+   "speaker": null,
+   "text": "No, no, no."
+  },
+  {
+   "start": 706.8,
+   "end": 707.94,
+   "speaker": null,
+   "text": "You're absolutely right."
+  },
+  {
+   "start": 707.94,
+   "end": 715.2,
+   "speaker": null,
+   "text": "So essentially what we want to say is people understand correlation."
+  },
+  {
+   "start": 715.2,
+   "end": 719.5,
+   "speaker": null,
+   "text": "so bond positive correlation bond negative correlation people can understand you know if"
+  },
+  {
+   "start": 719.5,
+   "end": 724.84,
+   "speaker": null,
+   "text": "equities goes up bond are likely to go up or down okay that's the definition of correlation"
+  },
+  {
+   "start": 724.84,
+   "end": 729.72,
+   "speaker": null,
+   "text": "convexity is something nicer so convexity well positive convexity is something nicer it's a"
+  },
+  {
+   "start": 729.72,
+   "end": 733.74,
+   "speaker": null,
+   "text": "little bit like buying an option it makes money both on the upside and on the downside so the"
+  },
+  {
+   "start": 733.74,
+   "end": 742.73,
+   "speaker": null,
+   "text": "idea is if i observe the equity market to go up five percent in expectations what do i expect my"
+  },
+  {
+   "start": 742.73,
+   "end": 751.81,
+   "speaker": null,
+   "text": "this asset class to do okay so suppose normally long-term ctas have got a sharp of 0.5 and they"
+  },
+  {
+   "start": 751.81,
+   "end": 758.71,
+   "speaker": null,
+   "text": "make you know so they make maybe five percent a year if i see in the next quarter equity going up"
+  },
+  {
+   "start": 758.71,
+   "end": 767.27,
+   "speaker": null,
+   "text": "five percent how much more do i expect equity uh ctas to make and uh and that's really nice but"
+  },
+  {
+   "start": 767.27,
+   "end": 771.67,
+   "speaker": null,
+   "text": "it's also very nice the convexity it means that it makes both on the plus side on the negative side"
+  },
+  {
+   "start": 771.67,
+   "end": 786.19,
+   "speaker": null,
+   "text": "So if you fit like a mod X function, it basically says how much more do I expect a CTAs to make money if equities goes up 5% or down 5%, how much more does CTAs give us?"
+  },
+  {
+   "start": 786.39,
+   "end": 788.75,
+   "speaker": null,
+   "text": "And of course, most people are concerned about the negative side."
+  },
+  {
+   "start": 788.91,
+   "end": 792.97,
+   "speaker": null,
+   "text": "You know, what happens if my equity portfolio is going down 5%, what happens?"
+  },
+  {
+   "start": 793.25,
+   "end": 798.85,
+   "speaker": null,
+   "text": "And the problem, of course, that we have is that although your book may look diversified, it is essentially a growth bet."
+  },
+  {
+   "start": 798.97,
+   "end": 800.57,
+   "speaker": null,
+   "text": "Most of it is essentially a growth bet."
+  },
+  {
+   "start": 800.57,
+   "end": 807.15,
+   "speaker": null,
+   "text": "okay so um so a lot of the assets that you have whether they are private equity private credit"
+  },
+  {
+   "start": 807.15,
+   "end": 814.99,
+   "speaker": null,
+   "text": "public credit um a lot of that are actually very positively correlated to equity so that means"
+  },
+  {
+   "start": 814.99,
+   "end": 821.09,
+   "speaker": null,
+   "text": "if equity go down five percent they will tend to go on average down as well not necessarily but"
+  },
+  {
+   "start": 821.09,
+   "end": 828.87,
+   "speaker": null,
+   "text": "you kind of expect them to go down as well okay and ctas have the beautiful behavior that it"
+  },
+  {
+   "start": 828.87,
+   "end": 834.93,
+   "speaker": null,
+   "text": "actually tends to go up when equity goes down okay and um and that's what we kind of define"
+  },
+  {
+   "start": 834.93,
+   "end": 840.51,
+   "speaker": null,
+   "text": "as convexity and that gradient which is how many you know if it goes down if it has a convexity of"
+  },
+  {
+   "start": 840.51,
+   "end": 847.79,
+   "speaker": null,
+   "text": "say 15 percent then for five percent uh drawdown in equities we kind of expect to make an extra"
+  },
+  {
+   "start": 847.79,
+   "end": 855.45,
+   "speaker": null,
+   "text": "75 basis points in the cta space okay for that quarter that's kind of what we define as as the"
+  },
+  {
+   "start": 855.45,
+   "end": 861.07,
+   "speaker": null,
+   "text": "convexity and of course the bigger the number if it's 15 that's good if it's 100 it's even better"
+  },
+  {
+   "start": 861.07,
+   "end": 867.59,
+   "speaker": null,
+   "text": "right so if okay so we kind of want that positive convexity and by the way zero convexity like if i"
+  },
+  {
+   "start": 867.59,
+   "end": 872.57,
+   "speaker": null,
+   "text": "just uncorrelated to equity that's also great it's already like it's already going to likely to help"
+  },
+  {
+   "start": 872.57,
+   "end": 879.97,
+   "speaker": null,
+   "text": "you yeah because you know most of your assets are going down when equity is going down yeah so so"
+  },
+  {
+   "start": 879.97,
+   "end": 889.75,
+   "speaker": null,
+   "text": "I mean, in layman terms, obviously you want assets and strategies that can deliver positive returns when equities are down,"
+  },
+  {
+   "start": 889.85,
+   "end": 895.21,
+   "speaker": null,
+   "text": "and even better than if those returns are even bigger, the bigger the decline in equities."
+  },
+  {
+   "start": 895.33,
+   "end": 898.73,
+   "speaker": null,
+   "text": "It's not fair to say that's capturing the idea of convexity."
+  },
+  {
+   "start": 898.73,
+   "end": 899.65,
+   "speaker": null,
+   "text": "Yes, absolutely."
+  },
+  {
+   "start": 900.27,
+   "end": 906.37,
+   "speaker": null,
+   "text": "But I think what is important is that we should divide convexity into two things."
+  },
+  {
+   "start": 906.37,
+   "end": 911.09,
+   "speaker": null,
+   "text": "you can achieve like when equity goes down there are two ways for you to make money"
+  },
+  {
+   "start": 911.09,
+   "end": 915.79,
+   "speaker": null,
+   "text": "okay the first one is you happen to have a position say in bonds or in commodities or in"
+  },
+  {
+   "start": 915.79,
+   "end": 922.33,
+   "speaker": null,
+   "text": "an other in a different asset class and that asset that position uh that assets seem to have a"
+  },
+  {
+   "start": 922.33,
+   "end": 927.51,
+   "speaker": null,
+   "text": "correlation with equity and you happened to and they happen to go in the opposite direction so"
+  },
+  {
+   "start": 927.51,
+   "end": 934.05,
+   "speaker": null,
+   "text": "you know the classic example is that for many years and when inflation was low we saw if you're"
+  },
+  {
+   "start": 934.05,
+   "end": 941.51,
+   "speaker": null,
+   "text": "holding long bonds when equity went down bonded tend immediately to go up okay it was a risk on"
+  },
+  {
+   "start": 941.51,
+   "end": 946.77,
+   "speaker": null,
+   "text": "risk off trade and actually the same one that we saw in november and bond provided a little bit of"
+  },
+  {
+   "start": 946.77,
+   "end": 953.05,
+   "speaker": null,
+   "text": "respite to if you were long bonds um it provided respite to the long equity position because"
+  },
+  {
+   "start": 953.05,
+   "end": 959.45,
+   "speaker": null,
+   "text": "equity going down bonds tended to go up okay so that's that's uh what we call i would call like"
+  },
+  {
+   "start": 959.45,
+   "end": 964.01,
+   "speaker": null,
+   "text": "return convexity now there is something like exposure convexity because a cta provides"
+  },
+  {
+   "start": 964.01,
+   "end": 970.79,
+   "speaker": null,
+   "text": "exposure convexity that means that when equity goes down we will short equity in the same asset"
+  },
+  {
+   "start": 970.79,
+   "end": 978.19,
+   "speaker": null,
+   "text": "class we will tend to become over time short that position okay short that equity and that of course"
+  },
+  {
+   "start": 978.19,
+   "end": 985.89,
+   "speaker": null,
+   "text": "essentially reduces your your exposure so ctas act like as a midfield player they uh to borrow"
+  },
+  {
+   "start": 985.89,
+   "end": 991.73,
+   "speaker": null,
+   "text": "from you alan and let me i listened to your your your blog your your webinar it was really good"
+  },
+  {
+   "start": 991.73,
+   "end": 997.73,
+   "speaker": null,
+   "text": "um so you can be a midfield player and they will basically reduce they will go down to defense"
+  },
+  {
+   "start": 997.73,
+   "end": 1002.51,
+   "speaker": null,
+   "text": "and will reduce your exposure and equity so that's like an exposure convexity it's almost"
+  },
+  {
+   "start": 1002.51,
+   "end": 1009.47,
+   "speaker": null,
+   "text": "mechanical it will basically reduce your your your equity div uh beta um it's different type of"
+  },
+  {
+   "start": 1009.47,
+   "end": 1017.31,
+   "speaker": null,
+   "text": "different type of convexity how important is that distinction i mean ultimately people"
+  },
+  {
+   "start": 1017.31,
+   "end": 1024.53,
+   "speaker": null,
+   "text": "you know uh it's returns that that that drive performance you know you can't uh as people say"
+  },
+  {
+   "start": 1024.53,
+   "end": 1031.23,
+   "speaker": null,
+   "text": "you can't eat a sharp racer you can't eat uh position convexity and you know so so so how"
+  },
+  {
+   "start": 1031.23,
+   "end": 1035.23,
+   "speaker": null,
+   "text": "important is that distinction i guess so i think it's important in terms of understanding the"
+  },
+  {
+   "start": 1035.23,
+   "end": 1042.67,
+   "speaker": null,
+   "text": "dynamics of of like the timing of when each of them can become become useful so if you're holding"
+  },
+  {
+   "start": 1042.67,
+   "end": 1051.07,
+   "speaker": null,
+   "text": "bonds and bond so and the second difference is the guarantee okay so with with uh exposure"
+  },
+  {
+   "start": 1051.07,
+   "end": 1057.99,
+   "speaker": null,
+   "text": "convexity it will come it might come later so for example a cta which holds an uh an exposure to"
+  },
+  {
+   "start": 1057.99,
+   "end": 1064.63,
+   "speaker": null,
+   "text": "equity allocation to equity it will go short equity but it will take its time to actually"
+  },
+  {
+   "start": 1064.63,
+   "end": 1069.25,
+   "speaker": null,
+   "text": "build up this position because a drawdown by definition comes after a big rally equity rally"
+  },
+  {
+   "start": 1069.25,
+   "end": 1077.39,
+   "speaker": null,
+   "text": "so a cta will start its life actually of a crisis of a drawdown being positive equity okay so it"
+  },
+  {
+   "start": 1077.39,
+   "end": 1084.13,
+   "speaker": null,
+   "text": "will be more painful so actually a cta initially will lose money from an equity exposure convexity"
+  },
+  {
+   "start": 1084.13,
+   "end": 1089.89,
+   "speaker": null,
+   "text": "but after a month or maybe a month or two depending on the speed of the of the of the"
+  },
+  {
+   "start": 1089.89,
+   "end": 1094.71,
+   "speaker": null,
+   "text": "position it will turn negative and it's guaranteed because it's completely mechanical it will just"
+  },
+  {
+   "start": 1094.71,
+   "end": 1099.61,
+   "speaker": null,
+   "text": "take less beta. It will reduce your beta. And if its equity keeps going down, it will make money"
+  },
+  {
+   "start": 1099.61,
+   "end": 1107.81,
+   "speaker": null,
+   "text": "because it's going to be short equity. So it's one type of convexity, whereas the convexity we"
+  },
+  {
+   "start": 1107.81,
+   "end": 1112.83,
+   "speaker": null,
+   "text": "get from bonds, for example, it's immediate, right? It so happens that these two asset classes"
+  },
+  {
+   "start": 1112.83,
+   "end": 1119.91,
+   "speaker": null,
+   "text": "during low inflation tend to be negatively correlated. So if you're long bond and long"
+  },
+  {
+   "start": 1119.91,
+   "end": 1125.03,
+   "speaker": null,
+   "text": "equity, when equity goes down, immediately bond make money. Exactly what we saw in November,"
+  },
+  {
+   "start": 1125.23,
+   "end": 1129.73,
+   "speaker": null,
+   "text": "right? It's what we call a first responder, what the consultants would like to call it."
+  },
+  {
+   "start": 1130.83,
+   "end": 1137.07,
+   "speaker": null,
+   "text": "The problem with that is that it's not guaranteed. It so happens that bonds and equities happen to"
+  },
+  {
+   "start": 1137.07,
+   "end": 1142.25,
+   "speaker": null,
+   "text": "have low correlation, negative correlation at times. But sometimes in different environments,"
+  },
+  {
+   "start": 1143.03,
+   "end": 1149.27,
+   "speaker": null,
+   "text": "some of them are positively correlated. So it's immediate, but it's not 100%, right? It really"
+  },
+  {
+   "start": 1149.27,
+   "end": 1154.39,
+   "speaker": null,
+   "text": "depends on the macro environment and on the nature of the crisis as it plays out and i think the two"
+  },
+  {
+   "start": 1154.39,
+   "end": 1160.81,
+   "speaker": null,
+   "text": "um the two papers actually talk about that so that's so let's let's let's uh um so that's kind"
+  },
+  {
+   "start": 1160.81,
+   "end": 1165.81,
+   "speaker": null,
+   "text": "of the differences between the convexities and when you build up the portfolio you kind of want"
+  },
+  {
+   "start": 1165.81,
+   "end": 1172.27,
+   "speaker": null,
+   "text": "a little bit a little bit of both in terms of how do you um how do you construct a defensive basket"
+  },
+  {
+   "start": 1172.27,
+   "end": 1179.13,
+   "speaker": null,
+   "text": "yeah so it's interesting i mean as you say um in your blogs you talk about the i suppose you"
+  },
+  {
+   "start": 1179.13,
+   "end": 1185.27,
+   "speaker": null,
+   "text": "You know, I suppose on a look-through basis, and this would have been the experience for"
+  },
+  {
+   "start": 1185.27,
+   "end": 1192.25,
+   "speaker": null,
+   "text": "much of the last decade, you know, if you actually, if you took money out of bonds and"
+  },
+  {
+   "start": 1192.25,
+   "end": 1197.93,
+   "speaker": null,
+   "text": "invested in a CTA, you probably would have ended up with more bond exposure because you're"
+  },
+  {
+   "start": 1197.93,
+   "end": 1201.31,
+   "speaker": null,
+   "text": "getting leveraged bond exposure from the CTA side."
+  },
+  {
+   "start": 1201.43,
+   "end": 1203.25,
+   "speaker": null,
+   "text": "So is that a good thing or a bad thing?"
+  },
+  {
+   "start": 1203.91,
+   "end": 1205.79,
+   "speaker": null,
+   "text": "Well, it's about the construction, right?"
+  },
+  {
+   "start": 1205.79,
+   "end": 1211.71,
+   "speaker": null,
+   "text": "it's if you understand the sizing yeah and you can understand what you kind of want yeah right"
+  },
+  {
+   "start": 1211.71,
+   "end": 1219.65,
+   "speaker": null,
+   "text": "um so um but but the the the reality is that in the real market if if the i think that the first"
+  },
+  {
+   "start": 1219.65,
+   "end": 1225.35,
+   "speaker": null,
+   "text": "blog is talking about the in the real market people invest dollars yeah and if you if you"
+  },
+  {
+   "start": 1225.35,
+   "end": 1230.61,
+   "speaker": null,
+   "text": "have 60 40 allocation to equities and bonds your risk allocation to equity is much higher because"
+  },
+  {
+   "start": 1230.61,
+   "end": 1238.21,
+   "speaker": null,
+   "text": "bonds are let's say called 20 percent volatility per annum whereas sorry equity is equity yeah"
+  },
+  {
+   "start": 1238.21,
+   "end": 1243.15,
+   "speaker": null,
+   "text": "whereas bonds is around say five six percent volatility per annum depending i mean and short"
+  },
+  {
+   "start": 1243.15,
+   "end": 1247.75,
+   "speaker": null,
+   "text": "terms of which ones it depends on which bond depends on the duration you know but broadly"
+  },
+  {
+   "start": 1247.75,
+   "end": 1253.47,
+   "speaker": null,
+   "text": "much lower volatility which is the right thing so your 40 allocation to bonds doesn't actually"
+  },
+  {
+   "start": 1253.47,
+   "end": 1259.57,
+   "speaker": null,
+   "text": "have as much risk as your 60 allocation to equities now when it comes to cta is cta is"
+  },
+  {
+   "start": 1259.57,
+   "end": 1267.51,
+   "speaker": null,
+   "text": "basically try to get equal risk in each asset class. And most CTAs, let's call it run at 15%"
+  },
+  {
+   "start": 1267.51,
+   "end": 1274.39,
+   "speaker": null,
+   "text": "vol, what they will do is they will actually delever their position in equity and"
+  },
+  {
+   "start": 1274.39,
+   "end": 1281.87,
+   "speaker": null,
+   "text": "lever up their exposure in bonds so that both asset class internally within the CTA"
+  },
+  {
+   "start": 1281.87,
+   "end": 1288.25,
+   "speaker": null,
+   "text": "are running at 15%. Okay, what does this mean from a convexity point of view to you?"
+  },
+  {
+   "start": 1288.25,
+   "end": 1295.51,
+   "speaker": null,
+   "text": "it means that if i look at the exposure convexity okay um you get you get a very interesting"
+  },
+  {
+   "start": 1295.51,
+   "end": 1303.59,
+   "speaker": null,
+   "text": "behavior so most people think that the reason why ctas give give uh perform well when equity goes"
+  },
+  {
+   "start": 1303.59,
+   "end": 1310.19,
+   "speaker": null,
+   "text": "down is because of the equity right it's because of exposure convexity the cta will go short and"
+  },
+  {
+   "start": 1310.19,
+   "end": 1316.39,
+   "speaker": null,
+   "text": "therefore it will make money and what i'm saying is that actually does it doesn't actually give"
+  },
+  {
+   "start": 1316.39,
+   "end": 1326.33,
+   "speaker": null,
+   "text": "you that much beta so if you because the internally the cta levers down the leverer the equity exposure"
+  },
+  {
+   "start": 1326.33,
+   "end": 1334.61,
+   "speaker": null,
+   "text": "then if you have a 10 cta you are basically getting plus minus three and a half percent exposure in"
+  },
+  {
+   "start": 1334.61,
+   "end": 1345.57,
+   "speaker": null,
+   "text": "equity okay and that's relatively low okay um but if you are holding say uh but but in terms of the"
+  },
+  {
+   "start": 1345.57,
+   "end": 1352.81,
+   "speaker": null,
+   "text": "bond exposure from your perspective if i've got a 10 exposure to a cta it's almost equivalent to"
+  },
+  {
+   "start": 1352.81,
+   "end": 1358.63,
+   "speaker": null,
+   "text": "being plus minus 10 depending on how bonds are going so it's a much more efficient cta is much"
+  },
+  {
+   "start": 1358.63,
+   "end": 1361.97,
+   "speaker": null,
+   "text": "more capital efficient when it comes to the bond sector than it is to the equity sector"
+  },
+  {
+   "start": 1361.97,
+   "end": 1371.31,
+   "speaker": null,
+   "text": "so um so i think the first paper was like be aware of that right it is um the if you're kind"
+  },
+  {
+   "start": 1371.31,
+   "end": 1378.83,
+   "speaker": null,
+   "text": "of relying on mechanical exposure adjustment for your equity portfolios, CTAs actually"
+  },
+  {
+   "start": 1378.83,
+   "end": 1381.11,
+   "speaker": null,
+   "text": "don't really offer that, okay?"
+  },
+  {
+   "start": 1381.31,
+   "end": 1386.27,
+   "speaker": null,
+   "text": "And that was the first paper, is that, you know, if you want to adjust your bond exposure,"
+  },
+  {
+   "start": 1386.27,
+   "end": 1393.13,
+   "speaker": null,
+   "text": "so you take your 40%, and you take 10% out of your bond exposure, and you put it in a"
+  },
+  {
+   "start": 1393.13,
+   "end": 1398.47,
+   "speaker": null,
+   "text": "CTA, what you're going to get is you're going to get still, you know, when the going is"
+  },
+  {
+   "start": 1398.47,
+   "end": 1403.15,
+   "speaker": null,
+   "text": "good you'll be you'll get your original 40 exposure and when the going is bad you get 20"
+  },
+  {
+   "start": 1403.15,
+   "end": 1411.83,
+   "speaker": null,
+   "text": "exposure so you actually get very distant mechanical sort of adaptive exposure from your cta"
+  },
+  {
+   "start": 1411.83,
+   "end": 1417.57,
+   "speaker": null,
+   "text": "but with the same thing if you put 10 in your cta you only get 60 plus minus 3"
+  },
+  {
+   "start": 1417.57,
+   "end": 1425.17,
+   "speaker": null,
+   "text": "exposure and then the last thing the last point in the um in the paper which is important it which"
+  },
+  {
+   "start": 1425.17,
+   "end": 1434.71,
+   "speaker": null,
+   "text": "it is depending on it really depends on your speed okay so one of the things which is important"
+  },
+  {
+   "start": 1434.71,
+   "end": 1442.23,
+   "speaker": null,
+   "text": "is active risk management which is what ctas do means that we like on average we are not fully in"
+  },
+  {
+   "start": 1442.23,
+   "end": 1448.79,
+   "speaker": null,
+   "text": "okay you can't commit always 100 and then go minus 100 when trend is negative you have a very"
+  },
+  {
+   "start": 1448.79,
+   "end": 1454.85,
+   "speaker": null,
+   "text": "grad you change your position gradually and that means that on average in a positive trend in"
+  },
+  {
+   "start": 1454.85,
+   "end": 1462.55,
+   "speaker": null,
+   "text": "equity if you're a slow trend over the over a year say you might get 60 exposure to equity"
+  },
+  {
+   "start": 1462.55,
+   "end": 1469.33,
+   "speaker": null,
+   "text": "you you give up a little bit okay um which is fine because what you get is that if equity goes down"
+  },
+  {
+   "start": 1469.33,
+   "end": 1476.85,
+   "speaker": null,
+   "text": "uh over the year uh with a sharp one move then you're likely to be minus 60 exposure so that's"
+  },
+  {
+   "start": 1476.85,
+   "end": 1483.19,
+   "speaker": null,
+   "text": "what it gives you okay we fasted trend the faster the trend the less committing it is because it"
+  },
+  {
+   "start": 1483.19,
+   "end": 1488.47,
+   "speaker": null,
+   "text": "changes itself so quickly it's sort of it's always asking itself do am i still in a trend am i still"
+  },
+  {
+   "start": 1488.47,
+   "end": 1496.65,
+   "speaker": null,
+   "text": "in a trend am i still in the trend then um fast trend gives you on average less exposure it acts"
+  },
+  {
+   "start": 1496.65,
+   "end": 1504.77,
+   "speaker": null,
+   "text": "faster but it gives you a less exposure so if a fast cta will have uh plus minus three and a half"
+  },
+  {
+   "start": 1504.77,
+   "end": 1512.53,
+   "speaker": null,
+   "text": "uh sorry a slow cta must have plus minus three and a half in in equity exposure a fast cta will"
+  },
+  {
+   "start": 1512.53,
+   "end": 1518.49,
+   "speaker": null,
+   "text": "only have maybe plus minus two percent exposure so you should be aware that the speed selection"
+  },
+  {
+   "start": 1518.49,
+   "end": 1525.61,
+   "speaker": null,
+   "text": "also affects your conversity this the it will arrive faster with a fast uh with a fast trend"
+  },
+  {
+   "start": 1525.61,
+   "end": 1530.79,
+   "speaker": null,
+   "text": "but overall on average it will actually be lower so that's actually a very interesting"
+  },
+  {
+   "start": 1530.79,
+   "end": 1536.17,
+   "speaker": null,
+   "text": "something which comes in from the like from the from the mathematics it's not uh i'm not inventing"
+  },
+  {
+   "start": 1536.17,
+   "end": 1542.89,
+   "speaker": null,
+   "text": "the wheel here yeah and i mean i suppose there's a question of um does it matter i mean you could"
+  },
+  {
+   "start": 1542.89,
+   "end": 1548.75,
+   "speaker": null,
+   "text": "say your equity positioning is it your equity beta though that really matters for the cta"
+  },
+  {
+   "start": 1548.75,
+   "end": 1553.19,
+   "speaker": null,
+   "text": "portfolio you know obviously as you say because you're going to pick up equity beta from your"
+  },
+  {
+   "start": 1553.19,
+   "end": 1559.69,
+   "speaker": null,
+   "text": "bond side your commodity side your currency side um which all combine as well alongside maybe a"
+  },
+  {
+   "start": 1559.69,
+   "end": 1568.01,
+   "speaker": null,
+   "text": "smaller short in equities so so does you know does it matter well so so so in in a way no so"
+  },
+  {
+   "start": 1568.01,
+   "end": 1573.85,
+   "speaker": null,
+   "text": "but but we it just i'm just going to say that it really the the type of um protection that you're"
+  },
+  {
+   "start": 1573.85,
+   "end": 1581.33,
+   "speaker": null,
+   "text": "going to get from a cta depends on the allocation to different asset classes within it sure and uh"
+  },
+  {
+   "start": 1581.33,
+   "end": 1588.39,
+   "speaker": null,
+   "text": "it will play slightly differently so um and i think i think that's kind of the the um it's a"
+  },
+  {
+   "start": 1588.39,
+   "end": 1594.27,
+   "speaker": null,
+   "text": "interesting people fail to appreciate that actually what you what you get is that the"
+  },
+  {
+   "start": 1594.27,
+   "end": 1599.39,
+   "speaker": null,
+   "text": "convex the protection that you get from the cta is not actually necessarily coming just from"
+  },
+  {
+   "start": 1599.39,
+   "end": 1607.49,
+   "speaker": null,
+   "text": "equities um it comes so the uh the other primary source of convexity comes from the other asset"
+  },
+  {
+   "start": 1607.49,
+   "end": 1615.79,
+   "speaker": null,
+   "text": "classes and there the behavior um is very interesting so um so what we find is that um"
+  },
+  {
+   "start": 1615.79,
+   "end": 1626.07,
+   "speaker": null,
+   "text": "bond trend generally have positive convexity over all inflation environments. And the reason"
+  },
+  {
+   "start": 1626.07,
+   "end": 1631.67,
+   "speaker": null,
+   "text": "why we look at inflation environment as the explainer is because bond themselves actually"
+  },
+  {
+   "start": 1631.67,
+   "end": 1642.29,
+   "speaker": null,
+   "text": "are very dependent on inflation regime. So if we look at how bond provide protection to equity"
+  },
+  {
+   "start": 1642.29,
+   "end": 1649.55,
+   "speaker": null,
+   "text": "downturn it really depends on inflation okay if you go back historically and you look say on the"
+  },
+  {
+   "start": 1649.55,
+   "end": 1657.45,
+   "speaker": null,
+   "text": "10 most severe drawdowns in equity over the last sort of 65 years what you find is that"
+  },
+  {
+   "start": 1657.45,
+   "end": 1664.17,
+   "speaker": null,
+   "text": "when inflation is high bonds will perform well you get a negative correlation when inflation is"
+  },
+  {
+   "start": 1664.17,
+   "end": 1671.09,
+   "speaker": null,
+   "text": "when inflation is low bonds will perform well the correlation is negative and they assist you"
+  },
+  {
+   "start": 1671.09,
+   "end": 1675.73,
+   "speaker": null,
+   "text": "in an equity drawdown but when inflation is high it's like what we're seeing at the moment"
+  },
+  {
+   "start": 1675.73,
+   "end": 1682.09,
+   "speaker": null,
+   "text": "it's not necessarily so i think around four five percent is kind of the middle ground"
+  },
+  {
+   "start": 1682.09,
+   "end": 1689.19,
+   "speaker": null,
+   "text": "um above above that level you definitely start getting a very positive correlation between bonds"
+  },
+  {
+   "start": 1689.19,
+   "end": 1694.49,
+   "speaker": null,
+   "text": "and equity so when equity goes down bond goes down as well and we saw that in um you know in"
+  },
+  {
+   "start": 1694.49,
+   "end": 1700.57,
+   "speaker": null,
+   "text": "2022 we saw two and a half like we saw eight and eight percent inflation and we saw equity tanking"
+  },
+  {
+   "start": 1700.57,
+   "end": 1707.39,
+   "speaker": null,
+   "text": "and we saw bond tanking as well okay um and that's that's what it is but but bond trend interestingly"
+  },
+  {
+   "start": 1707.39,
+   "end": 1715.45,
+   "speaker": null,
+   "text": "is actually uh immune to that because um ctas kind of tend to flip their positions so it kind"
+  },
+  {
+   "start": 1715.45,
+   "end": 1720.73,
+   "speaker": null,
+   "text": "of detects the change in correlation regime between bonds and equities and by and large"
+  },
+  {
+   "start": 1720.73,
+   "end": 1727.53,
+   "speaker": null,
+   "text": "even during high inflation periods, bond offers a decent positive convexity. So just in terms of"
+  },
+  {
+   "start": 1727.53,
+   "end": 1738.95,
+   "speaker": null,
+   "text": "numbers, equity convexity is like 40, we say 35%. Bond convexity is around sort of 20%. So actually"
+  },
+  {
+   "start": 1738.95,
+   "end": 1745.39,
+   "speaker": null,
+   "text": "very, very decent. If we look at the other asset classes, if we look at commodity trend and FX"
+  },
+  {
+   "start": 1745.39,
+   "end": 1751.37,
+   "speaker": null,
+   "text": "trend what we see is essentially a flat they're actually uncorrelated they are relatively uncorrelated"
+  },
+  {
+   "start": 1751.37,
+   "end": 1759.39,
+   "speaker": null,
+   "text": "to equity so um what you get is you get general alpha from commodity so in a crisis commodity"
+  },
+  {
+   "start": 1759.39,
+   "end": 1764.35,
+   "speaker": null,
+   "text": "trend is you know likely to work because it works all the time so you're likely to make money out of"
+  },
+  {
+   "start": 1764.35,
+   "end": 1769.23,
+   "speaker": null,
+   "text": "that not because it has positive convexity just because it's uncorrelated that's already better"
+  },
+  {
+   "start": 1769.23,
+   "end": 1774.77,
+   "speaker": null,
+   "text": "than most of your asset classes but it's kind of flat it's not it's neither it's neither positive"
+  },
+  {
+   "start": 1774.77,
+   "end": 1782.67,
+   "speaker": null,
+   "text": "no negative to equity downturns um if anything commodity is slightly negative um but but that's"
+  },
+  {
+   "start": 1782.67,
+   "end": 1789.55,
+   "speaker": null,
+   "text": "kind of the interplay so what you have is you have a cta is built off a second responder which at the"
+  },
+  {
+   "start": 1789.55,
+   "end": 1795.75,
+   "speaker": null,
+   "text": "moment beginning of the of the the downturn in equity is actually likely to go down because"
+  },
+  {
+   "start": 1795.75,
+   "end": 1802.31,
+   "speaker": null,
+   "text": "it's the equity exposure because it's it starts being positive and then after a while it will"
+  },
+  {
+   "start": 1802.31,
+   "end": 1806.15,
+   "speaker": null,
+   "text": "kick in and it will give you meaningful from a risk perspective it will give you minimum"
+  },
+  {
+   "start": 1806.15,
+   "end": 1809.91,
+   "speaker": null,
+   "text": "minimum performance and we can see that because if again if we look at historical"
+  },
+  {
+   "start": 1809.91,
+   "end": 1818.57,
+   "speaker": null,
+   "text": "crisis in the past if you sort them by the length of crisis right um you will see that"
+  },
+  {
+   "start": 1818.57,
+   "end": 1828.39,
+   "speaker": null,
+   "text": "equity trend is very helpful in protracted long drawdowns because it then changes its exposure"
+  },
+  {
+   "start": 1828.39,
+   "end": 1837.51,
+   "speaker": null,
+   "text": "it is it goes negative it really helps sort of the it really starts making money but if you have"
+  },
+  {
+   "start": 1837.51,
+   "end": 1846.67,
+   "speaker": null,
+   "text": "very sharp drawdown followed by recovery then it's exactly the opposite equity tends to suffer"
+  },
+  {
+   "start": 1846.67,
+   "end": 1853.01,
+   "speaker": null,
+   "text": "both directions in fact a lot of the time and we saw that again we saw that in in the trump"
+  },
+  {
+   "start": 1853.01,
+   "end": 1859.57,
+   "speaker": null,
+   "text": "crises, right? So we saw a little bit of that in March, we saw a little bit of that in April"
+  },
+  {
+   "start": 1859.57,
+   "end": 1870.85,
+   "speaker": null,
+   "text": "Liberation Day last year. When we see a sharp crisis, the equity part of the convexity"
+  },
+  {
+   "start": 1870.85,
+   "end": 1876.65,
+   "speaker": null,
+   "text": "actually is just too late to the party, okay? And most of the convexity that you're getting"
+  },
+  {
+   "start": 1876.65,
+   "end": 1882.45,
+   "speaker": null,
+   "text": "is actually from the first responder from the bond portfolio. And that's just kind of"
+  },
+  {
+   "start": 1882.45,
+   "end": 1886.97,
+   "speaker": null,
+   "text": "historically, how it plays out with the CTA land."
+  },
+  {
+   "start": 1886.97,
+   "end": 1891.83,
+   "speaker": null,
+   "text": "So the reason I'm saying it is because a lot of the people"
+  },
+  {
+   "start": 1891.83,
+   "end": 1898.73,
+   "speaker": null,
+   "text": "you know that in our company we run asset class specific CTAs."
+  },
+  {
+   "start": 1898.73,
+   "end": 1905.89,
+   "speaker": null,
+   "text": "OK, and I just want to kind of articulate."
+  },
+  {
+   "start": 1905.89,
+   "end": 1908.75,
+   "speaker": null,
+   "text": "People were going, why would I want to tilt my allocation"
+  },
+  {
+   "start": 1908.75,
+   "end": 1912.41,
+   "speaker": null,
+   "text": "into one asset class or the other in terms of the CTA land?"
+  },
+  {
+   "start": 1912.41,
+   "end": 1915.15,
+   "speaker": null,
+   "text": "why don't I just want to have a normal CTA?"
+  },
+  {
+   "start": 1916.15,
+   "end": 1918.19,
+   "speaker": null,
+   "text": "And it's just in terms of understanding"
+  },
+  {
+   "start": 1918.19,
+   "end": 1920.47,
+   "speaker": null,
+   "text": "the properties of each asset class"
+  },
+  {
+   "start": 1920.47,
+   "end": 1922.81,
+   "speaker": null,
+   "text": "plays within a CTA"
+  },
+  {
+   "start": 1922.81,
+   "end": 1924.47,
+   "speaker": null,
+   "text": "is actually kind of important."
+  },
+  {
+   "start": 1925.69,
+   "end": 1926.17,
+   "speaker": null,
+   "text": "Interesting."
+  },
+  {
+   "start": 1926.31,
+   "end": 1927.51,
+   "speaker": null,
+   "text": "I mean, so obviously you have,"
+  },
+  {
+   "start": 1927.63,
+   "end": 1929.01,
+   "speaker": null,
+   "text": "I suppose you've got equity beta,"
+  },
+  {
+   "start": 1929.19,
+   "end": 1929.93,
+   "speaker": null,
+   "text": "you've bond beta,"
+  },
+  {
+   "start": 1930.11,
+   "end": 1931.75,
+   "speaker": null,
+   "text": "and equity trend and bond trend,"
+  },
+  {
+   "start": 1931.75,
+   "end": 1935.21,
+   "speaker": null,
+   "text": "and they all have a role potentially in a portfolio."
+  },
+  {
+   "start": 1935.47,
+   "end": 1937.19,
+   "speaker": null,
+   "text": "So I suppose the question is"
+  },
+  {
+   "start": 1937.19,
+   "end": 1938.97,
+   "speaker": null,
+   "text": "how much should you be allocating to each?"
+  },
+  {
+   "start": 1939.05,
+   "end": 1941.01,
+   "speaker": null,
+   "text": "And obviously you can get your equity trend"
+  },
+  {
+   "start": 1941.01,
+   "end": 1947.15,
+   "speaker": null,
+   "text": "a bond trend via a diversified cta or else you can try and finesse that a little bit more by"
+  },
+  {
+   "start": 1947.15,
+   "end": 1953.23,
+   "speaker": null,
+   "text": "tilting up or down by selecting a manager who specializes more in in a certain asset class"
+  },
+  {
+   "start": 1953.23,
+   "end": 1961.83,
+   "speaker": null,
+   "text": "i guess that's what you're saying so yeah so i the way the way i see it is that um for an if you want"
+  },
+  {
+   "start": 1961.83,
+   "end": 1968.81,
+   "speaker": null,
+   "text": "equity um if you want an equity cta you actually need to give it a very large allocation if you"
+  },
+  {
+   "start": 1968.81,
+   "end": 1977.61,
+   "speaker": null,
+   "text": "want an equity cta in order to help with your um exposure convexity okay so um you know it's almost"
+  },
+  {
+   "start": 1977.61,
+   "end": 1985.05,
+   "speaker": null,
+   "text": "one-to-one if if anything to your exposure so if you want um if you have your 60 equity and you"
+  },
+  {
+   "start": 1985.05,
+   "end": 1993.07,
+   "speaker": null,
+   "text": "want to tilt it to uh 40 to 60 then you actually really need to have a 10 in a dedicated equity"
+  },
+  {
+   "start": 1993.07,
+   "end": 2000.77,
+   "speaker": null,
+   "text": "exposure cta and it's kind of it's going to give you just about um the the it's kind of expensive"
+  },
+  {
+   "start": 2000.77,
+   "end": 2008.15,
+   "speaker": null,
+   "text": "from a cash uh cash allocation point of view um in a bond in a bond uh cta allocation you actually"
+  },
+  {
+   "start": 2008.15,
+   "end": 2014.87,
+   "speaker": null,
+   "text": "get your money's worth in terms of uh capital efficiency simply because cta is leverage up"
+  },
+  {
+   "start": 2014.87,
+   "end": 2017.97,
+   "speaker": null,
+   "text": "their positions in bonds"
+  },
+  {
+   "start": 2017.97,
+   "end": 2019.47,
+   "speaker": null,
+   "text": "to get the risk allocation"
+  },
+  {
+   "start": 2019.47,
+   "end": 2021.49,
+   "speaker": null,
+   "text": "that you want."
+  },
+  {
+   "start": 2022.45,
+   "end": 2023.41,
+   "speaker": null,
+   "text": "But in terms of,"
+  },
+  {
+   "start": 2023.47,
+   "end": 2024.57,
+   "speaker": null,
+   "text": "if you want to think about it"
+  },
+  {
+   "start": 2024.57,
+   "end": 2028.71,
+   "speaker": null,
+   "text": "in terms of the cross-asset convexity,"
+  },
+  {
+   "start": 2029.43,
+   "end": 2031.25,
+   "speaker": null,
+   "text": "then you basically want to understand"
+  },
+  {
+   "start": 2031.25,
+   "end": 2033.87,
+   "speaker": null,
+   "text": "that bonds give you equity"
+  },
+  {
+   "start": 2033.87,
+   "end": 2037.33,
+   "speaker": null,
+   "text": "first responsive convexity."
+  },
+  {
+   "start": 2038.01,
+   "end": 2039.27,
+   "speaker": null,
+   "text": "But not always, actually."
+  },
+  {
+   "start": 2039.51,
+   "end": 2040.67,
+   "speaker": null,
+   "text": "Not, obviously."
+  },
+  {
+   "start": 2040.77,
+   "end": 2041.67,
+   "speaker": null,
+   "text": "Because we've seen that, obviously,"
+  },
+  {
+   "start": 2041.75,
+   "end": 2042.71,
+   "speaker": null,
+   "text": "in the last month as well."
+  },
+  {
+   "start": 2042.71,
+   "end": 2044.19,
+   "speaker": null,
+   "text": "Yeah, completely not guaranteed."
+  },
+  {
+   "start": 2044.65,
+   "end": 2047.15,
+   "speaker": null,
+   "text": "Actually, this month has been quite good for me on the bond trend."
+  },
+  {
+   "start": 2047.31,
+   "end": 2048.55,
+   "speaker": null,
+   "text": "So, not too bad, actually."
+  },
+  {
+   "start": 2049.03,
+   "end": 2051.13,
+   "speaker": null,
+   "text": "But in terms of the…"
+  },
+  {
+   "start": 2051.13,
+   "end": 2056.51,
+   "speaker": null,
+   "text": "But we have had a situation in the last month where equities have gone down and bonds have been going up."
+  },
+  {
+   "start": 2056.83,
+   "end": 2060.33,
+   "speaker": null,
+   "text": "And bond trend has been going down because trend followers have been short bonds."
+  },
+  {
+   "start": 2060.41,
+   "end": 2060.57,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 2061.05,
+   "end": 2067.65,
+   "speaker": null,
+   "text": "So, again, that kind of convexity is not guaranteed, right?"
+  },
+  {
+   "start": 2068.83,
+   "end": 2071.51,
+   "speaker": null,
+   "text": "It's in expectation and over history."
+  },
+  {
+   "start": 2071.51,
+   "end": 2073.45,
+   "speaker": null,
+   "text": "That's kind of the observation that we see."
+  },
+  {
+   "start": 2073.45,
+   "end": 2079.09,
+   "speaker": null,
+   "text": "in the same way that bonds you know bonds equity correlation is not guaranteed depends on the shape"
+  },
+  {
+   "start": 2079.09,
+   "end": 2084.45,
+   "speaker": null,
+   "text": "of the crisis and what what happens um but in terms of risk allocation that's kind of the the"
+  },
+  {
+   "start": 2084.45,
+   "end": 2091.41,
+   "speaker": null,
+   "text": "the game what is very interesting is that that equities offer very little bond convexity so what"
+  },
+  {
+   "start": 2091.41,
+   "end": 2096.87,
+   "speaker": null,
+   "text": "i mean if you're worried about inflation rising and your bond portfolio doing well equity historically"
+  },
+  {
+   "start": 2096.87,
+   "end": 2104.99,
+   "speaker": null,
+   "text": "equity trend has done nothing to you like literally nothing um whereas uh um it goes it"
+  },
+  {
+   "start": 2104.99,
+   "end": 2110.83,
+   "speaker": null,
+   "text": "only goes one way unfortunately um we would have liked equity to be a first responder to bonds and"
+  },
+  {
+   "start": 2110.83,
+   "end": 2115.21,
+   "speaker": null,
+   "text": "bonds to be first responder to equities but there is there is an asymmetry here which is actually"
+  },
+  {
+   "start": 2115.21,
+   "end": 2120.53,
+   "speaker": null,
+   "text": "very interesting historically so what's that i mean could you say off the top of your head like"
+  },
+  {
+   "start": 2120.53,
+   "end": 2126.21,
+   "speaker": null,
+   "text": "what's for a typical trend following program applied purely to equities versus purely to"
+  },
+  {
+   "start": 2126.21,
+   "end": 2133.11,
+   "speaker": null,
+   "text": "bonds what's the sharp ratio for each of them so so historically equities has been disastrous"
+  },
+  {
+   "start": 2133.11,
+   "end": 2139.77,
+   "speaker": null,
+   "text": "and bond has been very good so up until if you asked me three years ago i would have said equity"
+  },
+  {
+   "start": 2139.77,
+   "end": 2147.81,
+   "speaker": null,
+   "text": "um the problem with equity is that you see a lot of uh value players in the market so you tend to"
+  },
+  {
+   "start": 2147.81,
+   "end": 2154.41,
+   "speaker": null,
+   "text": "see um you tend to see reversals you tend to see negative autocorrelation in equity so if equity"
+  },
+  {
+   "start": 2154.41,
+   "end": 2158.27,
+   "speaker": null,
+   "text": "goes down on day one, it's likely to go up actually on day two. We're likely to see a reversal"
+  },
+  {
+   "start": 2158.27,
+   "end": 2163.75,
+   "speaker": null,
+   "text": "because people are kind of coming in to buy. And we can talk about it. We can actually see"
+  },
+  {
+   "start": 2163.75,
+   "end": 2171.29,
+   "speaker": null,
+   "text": "this data in flows. So if we look at ETFs, we look at the performance last month and we see the"
+  },
+  {
+   "start": 2171.29,
+   "end": 2178.87,
+   "speaker": null,
+   "text": "flow the following month, you actually see a slight negative correlation, i.e. if equities go"
+  },
+  {
+   "start": 2178.87,
+   "end": 2186.17,
+   "speaker": null,
+   "text": "down you actually see more flows uh a little bit more flows a month later um people are basically"
+  },
+  {
+   "start": 2186.17,
+   "end": 2191.27,
+   "speaker": null,
+   "text": "buying the dips and and that kind of and that kind of means that uh inequity in general it's"
+  },
+  {
+   "start": 2191.27,
+   "end": 2196.81,
+   "speaker": null,
+   "text": "actually makes it very fast trend is actually very difficult um slow trend has worked reasonably"
+  },
+  {
+   "start": 2196.81,
+   "end": 2204.99,
+   "speaker": null,
+   "text": "sharp equity equity single uh just equity portfolio sharp is has not been great average"
+  },
+  {
+   "start": 2204.99,
+   "end": 2211.41,
+   "speaker": null,
+   "text": "market sharp is not as been like 0.2, 0.1, 0.2. In bonds, it's sort of sitting actually"
+  },
+  {
+   "start": 2211.41,
+   "end": 2217.27,
+   "speaker": null,
+   "text": "quite a bit higher historically. But, you know, I don't want to make a claim because"
+  },
+  {
+   "start": 2217.27,
+   "end": 2224.39,
+   "speaker": null,
+   "text": "over time things change. I think the good things about bonds is that carry gives you a sort of a"
+  },
+  {
+   "start": 2224.39,
+   "end": 2232.33,
+   "speaker": null,
+   "text": "general drift that tends to make long-term trend actually perform very well. But, you know,"
+  },
+  {
+   "start": 2232.33,
+   "end": 2241.27,
+   "speaker": null,
+   "text": "So having said it, in the last four years, bonds have been trading sideways, and bond trend has been a disaster, like a negative one shop, okay?"
+  },
+  {
+   "start": 2241.47,
+   "end": 2250.05,
+   "speaker": null,
+   "text": "So nothing is guaranteed in life, and I wouldn't advise you to go, you know, fully into just asset class."
+  },
+  {
+   "start": 2250.13,
+   "end": 2250.91,
+   "speaker": null,
+   "text": "I've just picked it."
+  },
+  {
+   "start": 2251.35,
+   "end": 2258.67,
+   "speaker": null,
+   "text": "I think, right, the way you kind of, I like to think about it, is that you want to think about the CTA, you know, it's a diversified program,"
+  },
+  {
+   "start": 2258.73,
+   "end": 2261.83,
+   "speaker": null,
+   "text": "but then you kind of want to think about what I want to achieve with it."
+  },
+  {
+   "start": 2261.83,
+   "end": 2269.99,
+   "speaker": null,
+   "text": "And that means you actually want to tilt it, depending on, you know, your equity bonds and commodities, and we can come to that."
+  },
+  {
+   "start": 2270.85,
+   "end": 2273.85,
+   "speaker": null,
+   "text": "Okay, well, what about regimes and macro environments?"
+  },
+  {
+   "start": 2274.15,
+   "end": 2278.51,
+   "speaker": null,
+   "text": "I mean, because obviously this is another factor to what you've been thinking and writing about."
+  },
+  {
+   "start": 2278.85,
+   "end": 2290.25,
+   "speaker": null,
+   "text": "And, you know, we've obviously, as you alluded to there, had a regime of low inflation, falling interest rates, and a negative bond equity correlation in the 2010s."
+  },
+  {
+   "start": 2290.25,
+   "end": 2297.47,
+   "speaker": null,
+   "text": "now we're into a positive correlation we've had more supply shocks etc and more periods of"
+  },
+  {
+   "start": 2297.47,
+   "end": 2302.91,
+   "speaker": null,
+   "text": "stagflationary pressures if not maybe outright stagflation so how does that play into it"
+  },
+  {
+   "start": 2302.91,
+   "end": 2309.69,
+   "speaker": null,
+   "text": "yes so that's that's that's uh actually really interesting so um yeah inflation inflation going"
+  },
+  {
+   "start": 2309.69,
+   "end": 2314.71,
+   "speaker": null,
+   "text": "up is as really uh change people's perception of like where the world is coming going to"
+  },
+  {
+   "start": 2314.71,
+   "end": 2330.31,
+   "speaker": null,
+   "text": "And of course, the problem with the fiscal situation of many, many developed markets is that debt is now sitting at 120% of GDP, 120% of GDP is there about."
+  },
+  {
+   "start": 2331.01,
+   "end": 2341.71,
+   "speaker": null,
+   "text": "And that means that there's a lot less space for central banks and for governments to really provide relief in the case of an equity downturn."
+  },
+  {
+   "start": 2341.71,
+   "end": 2348.67,
+   "speaker": null,
+   "text": "downturn. So people are kind of very rightly to be worried actually, I have to say. So I think"
+  },
+  {
+   "start": 2349.71,
+   "end": 2359.79,
+   "speaker": null,
+   "text": "me and Adam wrote a paper in January this year about the combination of, about how"
+  },
+  {
+   "start": 2360.91,
+   "end": 2369.95,
+   "speaker": null,
+   "text": "commodity trend plays with bonds in different inflationary regimes. And that's actually"
+  },
+  {
+   "start": 2369.95,
+   "end": 2379.87,
+   "speaker": null,
+   "text": "triggered quite a lot of conversations so um what you find with um with the most important variable"
+  },
+  {
+   "start": 2379.87,
+   "end": 2390.99,
+   "speaker": null,
+   "text": "that affects trend performance is actually uh inflation and um it plays most with commodities"
+  },
+  {
+   "start": 2390.99,
+   "end": 2396.19,
+   "speaker": null,
+   "text": "and it plays most with bond with one it's actually an easier story to understand"
+  },
+  {
+   "start": 2396.19,
+   "end": 2402.01,
+   "speaker": null,
+   "text": "And if inflation starts rising, we tend to see rates rising, and what you find is that"
+  },
+  {
+   "start": 2402.01,
+   "end": 2407.17,
+   "speaker": null,
+   "text": "initially bonds will perform poorly, exactly for the same reason that we discussed."
+  },
+  {
+   "start": 2407.29,
+   "end": 2413.95,
+   "speaker": null,
+   "text": "There are second responders, but if we see sustained rise in yields, eventually bonds"
+  },
+  {
+   "start": 2413.95,
+   "end": 2415.23,
+   "speaker": null,
+   "text": "will offer a great convexity."
+  },
+  {
+   "start": 2415.23,
+   "end": 2430.47,
+   "speaker": null,
+   "text": "Okay. In terms of commodities, it's actually very, it's more interesting because commodities in many ways is inflation, right?"
+  },
+  {
+   "start": 2430.51,
+   "end": 2437.99,
+   "speaker": null,
+   "text": "The prices of commodities is the feeder to AI, the feeder to all industrial production."
+  },
+  {
+   "start": 2437.99,
+   "end": 2448.55,
+   "speaker": null,
+   "text": "and um you get if you get uh if you get sort of high industrial product production you're going"
+  },
+  {
+   "start": 2448.55,
+   "end": 2454.71,
+   "speaker": null,
+   "text": "to get a lot of demand to industrial commodities you're going to get a lot of demand to um to"
+  },
+  {
+   "start": 2454.71,
+   "end": 2459.49,
+   "speaker": null,
+   "text": "energy futures and you're going to you're going to start seeing a rise in there and that will"
+  },
+  {
+   "start": 2459.49,
+   "end": 2466.71,
+   "speaker": null,
+   "text": "actually be very supportive to trend but inflation is actually the primary the primary driver um in"
+  },
+  {
+   "start": 2466.71,
+   "end": 2472.21,
+   "speaker": null,
+   "text": "terms of conditioning on commodity trend. And what you find is that they actually almost a"
+  },
+  {
+   "start": 2472.21,
+   "end": 2480.37,
+   "speaker": null,
+   "text": "mirror image of the way that long bonds exposure behave. So if you're a long bond and inflation"
+  },
+  {
+   "start": 2480.37,
+   "end": 2488.95,
+   "speaker": null,
+   "text": "is rising, then, or inflation is high, bonds tend to perform very poorly. But commodity trend is"
+  },
+  {
+   "start": 2488.95,
+   "end": 2492.71,
+   "speaker": null,
+   "text": "exactly the time when commodity trend really shines. And the reason for that is because commodity"
+  },
+  {
+   "start": 2492.71,
+   "end": 2499.27,
+   "speaker": null,
+   "text": "as a positive convexity to inflation because it's one of the biggest drivers for commodities"
+  },
+  {
+   "start": 2499.27,
+   "end": 2508.57,
+   "speaker": null,
+   "text": "performance. Conversely, if inflation is really low and the economy is doing very well,"
+  },
+  {
+   "start": 2508.95,
+   "end": 2516.51,
+   "speaker": null,
+   "text": "then what you get to see is that bonds will do wonderfully, but commodity trend will tend to"
+  },
+  {
+   "start": 2516.51,
+   "end": 2525.17,
+   "speaker": null,
+   "text": "underperform. So the combination of commodities and bonds actually creates almost like an inflation"
+  },
+  {
+   "start": 2525.17,
+   "end": 2530.13,
+   "speaker": null,
+   "text": "plus 4% portfolio. So if you're looking for a defensive portfolio, which is like, you know,"
+  },
+  {
+   "start": 2530.13,
+   "end": 2538.17,
+   "speaker": null,
+   "text": "a lot of the public pension funds or the actually sovereign wealth funds have a target of inflation"
+  },
+  {
+   "start": 2538.17,
+   "end": 2547.55,
+   "speaker": null,
+   "text": "plus. And bonds plus commodity trends are actually very good to create that sort of"
+  },
+  {
+   "start": 2547.55,
+   "end": 2557.79,
+   "speaker": null,
+   "text": "all-weather inflation plus 4% sort of portfolio. Equities are a growth gain. So what you see"
+  },
+  {
+   "start": 2557.79,
+   "end": 2564.89,
+   "speaker": null,
+   "text": "is when inflation is going down or inflation is low, equity will more than give you, will"
+  },
+  {
+   "start": 2564.89,
+   "end": 2573.13,
+   "speaker": null,
+   "text": "have a very will give you inflation plus 10 or 12 percent right so during benign economic conditions"
+  },
+  {
+   "start": 2573.13,
+   "end": 2579.51,
+   "speaker": null,
+   "text": "equity seems to be able to give you not just inflation but also a great amount of growth"
+  },
+  {
+   "start": 2579.51,
+   "end": 2586.19,
+   "speaker": null,
+   "text": "and it goes like you know 10 12 percent that's really great um but when you think about um but"
+  },
+  {
+   "start": 2586.19,
+   "end": 2594.55,
+   "speaker": null,
+   "text": "when you think at a high inflation uh environment equities are kind of barely are still able to give"
+  },
+  {
+   "start": 2594.55,
+   "end": 2598.71,
+   "speaker": null,
+   "text": "you inflation but they're not going to give you the inflation plus so that's kind of why i think"
+  },
+  {
+   "start": 2598.71,
+   "end": 2605.21,
+   "speaker": null,
+   "text": "about equities as a growth portfolio it's inflation plus something which varies with growth whereas a"
+  },
+  {
+   "start": 2605.21,
+   "end": 2610.67,
+   "speaker": null,
+   "text": "bond plus commodity trend give you essentially inflation plus a constant number so these are"
+  },
+  {
+   "start": 2610.67,
+   "end": 2615.33,
+   "speaker": null,
+   "text": "the two things that kind of are the building blocks for i think for for people who want to"
+  },
+  {
+   "start": 2615.33,
+   "end": 2621.67,
+   "speaker": null,
+   "text": "build an all-weather portfolio so that's the paper that's the paper that we wrote in in i think it"
+  },
+  {
+   "start": 2621.67,
+   "end": 2627.41,
+   "speaker": null,
+   "text": "was January, me and Adam Peddle. And a lot of the clients came back into us and talked about"
+  },
+  {
+   "start": 2627.41,
+   "end": 2636.27,
+   "speaker": null,
+   "text": "stagflation. And they said, okay, what happens to industrial production? What happens if the"
+  },
+  {
+   "start": 2636.27,
+   "end": 2642.41,
+   "speaker": null,
+   "text": "economy actually starts tanking? And that's a real concern, right? Because if we start seeing"
+  },
+  {
+   "start": 2642.41,
+   "end": 2649.91,
+   "speaker": null,
+   "text": "problem in financing the capex that we are seeing in equities, stagflation might be an issue."
+  },
+  {
+   "start": 2649.91,
+   "end": 2655.75,
+   "speaker": null,
+   "text": "by the way the ai that may not play out right i'm not going to i'm not going to like it could be"
+  },
+  {
+   "start": 2655.75,
+   "end": 2662.65,
+   "speaker": null,
+   "text": "that we are going to see i i'm personally quite bullish on the i think what we've seen so far"
+  },
+  {
+   "start": 2662.65,
+   "end": 2671.95,
+   "speaker": null,
+   "text": "is infrastructure they're just like i don't think about the hyperscalers as like ai the ai bet i"
+  },
+  {
+   "start": 2671.95,
+   "end": 2676.45,
+   "speaker": null,
+   "text": "think what they've what they're doing is they're laying the pipeworks they're laying the cables"
+  },
+  {
+   "start": 2676.45,
+   "end": 2681.77,
+   "speaker": null,
+   "text": "you know that in the dot com bubble you just had to put a lot of capex in order just to"
+  },
+  {
+   "start": 2681.77,
+   "end": 2687.61,
+   "speaker": null,
+   "text": "set up the internet infrastructure by the way they were not the beneficiary of that boom so"
+  },
+  {
+   "start": 2687.61,
+   "end": 2693.19,
+   "speaker": null,
+   "text": "the people that benefited most were actually google and amazon and facebook that built that"
+  },
+  {
+   "start": 2693.19,
+   "end": 2700.65,
+   "speaker": null,
+   "text": "built cash rich low capex businesses on top of those pipelines it's the people who lay the"
+  },
+  {
+   "start": 2700.65,
+   "end": 2705.25,
+   "speaker": null,
+   "text": "pipelines didn't actually make that much money okay what we're seeing now is we're seeing that"
+  },
+  {
+   "start": 2705.25,
+   "end": 2709.31,
+   "speaker": null,
+   "text": "We're seeing the beginning of the revolution, in my mind."
+  },
+  {
+   "start": 2709.47,
+   "end": 2712.37,
+   "speaker": null,
+   "text": "So we are seeing all of these hyperscalers"
+  },
+  {
+   "start": 2712.37,
+   "end": 2714.39,
+   "speaker": null,
+   "text": "actually turning into infrastructure companies."
+  },
+  {
+   "start": 2714.65,
+   "end": 2716.81,
+   "speaker": null,
+   "text": "They are laying the pipes, they are laying the cables"
+  },
+  {
+   "start": 2716.81,
+   "end": 2722.05,
+   "speaker": null,
+   "text": "to build the basic unit, which is called an LLM or an AI."
+  },
+  {
+   "start": 2722.97,
+   "end": 2724.63,
+   "speaker": null,
+   "text": "And what you do with it right now,"
+  },
+  {
+   "start": 2724.63,
+   "end": 2728.05,
+   "speaker": null,
+   "text": "we haven't even begun to investigate what we can do with it."
+  },
+  {
+   "start": 2728.59,
+   "end": 2732.93,
+   "speaker": null,
+   "text": "So I'm actually very bullish on AI,"
+  },
+  {
+   "start": 2732.93,
+   "end": 2739.97,
+   "speaker": null,
+   "text": "but we are like i think we are we haven't even started to see the benefit in the sort of the"
+  },
+  {
+   "start": 2739.97,
+   "end": 2747.27,
+   "speaker": null,
+   "text": "people the software the low capex companies which are just consuming ai and really uh improving we"
+  },
+  {
+   "start": 2747.27,
+   "end": 2751.91,
+   "speaker": null,
+   "text": "haven't i don't even know how it's going to play out but i'm much more excited about those type"
+  },
+  {
+   "start": 2751.91,
+   "end": 2757.81,
+   "speaker": null,
+   "text": "of companies i'm excited by the way on like the industrial commodities on the bottom and i'm"
+  },
+  {
+   "start": 2757.81,
+   "end": 2765.25,
+   "speaker": null,
+   "text": "excited by to see what sort of applications we're going to see later on but but but but you know"
+  },
+  {
+   "start": 2765.25,
+   "end": 2772.73,
+   "speaker": null,
+   "text": "people are rightly concerned that you know just like the dot-com bubble we might need to go through"
+  },
+  {
+   "start": 2772.73,
+   "end": 2781.53,
+   "speaker": null,
+   "text": "an adjustment where we see a collapse in uh in valuation um and then the real economy will kick"
+  },
+  {
+   "start": 2781.53,
+   "end": 2786.79,
+   "speaker": null,
+   "text": "in and the real applications of the internet or the real at the time will start kicking in and"
+  },
+  {
+   "start": 2786.79,
+   "end": 2789.41,
+   "speaker": null,
+   "text": "the real application in AI will start kicking in as well."
+  },
+  {
+   "start": 2789.57,
+   "end": 2791.77,
+   "speaker": null,
+   "text": "So that's kind of my worldview."
+  },
+  {
+   "start": 2792.41,
+   "end": 2794.55,
+   "speaker": null,
+   "text": "But clients were kind of worried about it,"
+  },
+  {
+   "start": 2794.57,
+   "end": 2796.19,
+   "speaker": null,
+   "text": "and they said, okay, what's about industrial production?"
+  },
+  {
+   "start": 2797.09,
+   "end": 2798.85,
+   "speaker": null,
+   "text": "And we looked at it at the time,"
+  },
+  {
+   "start": 2799.57,
+   "end": 2803.87,
+   "speaker": null,
+   "text": "and it's really interesting that trend doesn't seem to be,"
+  },
+  {
+   "start": 2804.83,
+   "end": 2808.41,
+   "speaker": null,
+   "text": "in my mind, trend didn't seem to be"
+  },
+  {
+   "start": 2809.07,
+   "end": 2812.57,
+   "speaker": null,
+   "text": "particularly affected by industrial production."
+  },
+  {
+   "start": 2812.57,
+   "end": 2820.07,
+   "speaker": null,
+   "text": "the most significant impact which is not surprising is exactly what we just discussed is that if we"
+  },
+  {
+   "start": 2820.07,
+   "end": 2825.69,
+   "speaker": null,
+   "text": "look at industrial commodities if we look at energy commodities they do well when industrial"
+  },
+  {
+   "start": 2825.69,
+   "end": 2831.51,
+   "speaker": null,
+   "text": "production is up i mean that's like sure yeah it makes sense you know it makes perfect sense and"
+  },
+  {
+   "start": 2831.51,
+   "end": 2835.55,
+   "speaker": null,
+   "text": "actually it's nothing to do with inflation you know independently of inflation industrial production"
+  },
+  {
+   "start": 2835.55,
+   "end": 2842.21,
+   "speaker": null,
+   "text": "is up is very supportive of commodities and and uh in general um and by the way we're seeing"
+  },
+  {
+   "start": 2842.21,
+   "end": 2846.25,
+   "speaker": null,
+   "text": "industrial production in the u.s up as well so you know it's not it's not uh it's not all doom"
+  },
+  {
+   "start": 2846.25,
+   "end": 2853.41,
+   "speaker": null,
+   "text": "and gloom uh i think it's like 1.6 at the moment um uh capacity utilization is up i'm kind of excited"
+  },
+  {
+   "start": 2853.41,
+   "end": 2860.21,
+   "speaker": null,
+   "text": "by that um so it's not it's not all doom and gloom on the industrial production side um but"
+  },
+  {
+   "start": 2860.21,
+   "end": 2864.43,
+   "speaker": null,
+   "text": "we didn't find anything to do with trend that was significant and and that's why i was quite excited"
+  },
+  {
+   "start": 2864.43,
+   "end": 2872.47,
+   "speaker": null,
+   "text": "There was a paper, came in October by our friend in Mann."
+  },
+  {
+   "start": 2873.97,
+   "end": 2878.55,
+   "speaker": null,
+   "text": "That was a guy called Panashi, I hope I pronounced it correct, Panashi Berra,"
+  },
+  {
+   "start": 2879.67,
+   "end": 2887.15,
+   "speaker": null,
+   "text": "and a new, I think, a new strategist, chief economist, I think, or chief strategist,"
+  },
+  {
+   "start": 2887.15,
+   "end": 2893.55,
+   "speaker": null,
+   "text": "Christina Hooper and Cam Canavi, who I have a tremendous amount of respect to, really writes"
+  },
+  {
+   "start": 2893.55,
+   "end": 2901.83,
+   "speaker": null,
+   "text": "incredible papers. And a man wrote a paper with Otto van Hemmet a couple of years back, I think"
+  },
+  {
+   "start": 2901.83,
+   "end": 2906.43,
+   "speaker": null,
+   "text": "it was 2022, about inflation, the best time for inflation. And I suspect they've been struggling"
+  },
+  {
+   "start": 2906.43,
+   "end": 2915.51,
+   "speaker": null,
+   "text": "with industrial production as well. So they kind of, they probably said, okay, what happens when"
+  },
+  {
+   "start": 2915.51,
+   "end": 2921.45,
+   "speaker": null,
+   "text": "you try to marry industrial production with inflation and they divided the the data set"
+  },
+  {
+   "start": 2921.45,
+   "end": 2929.55,
+   "speaker": null,
+   "text": "they go actually further back they go all the way back to about 115 years and uh and they say okay"
+  },
+  {
+   "start": 2929.55,
+   "end": 2937.85,
+   "speaker": null,
+   "text": "can we um can we divide the history and see which which systematic strategy does better"
+  },
+  {
+   "start": 2937.85,
+   "end": 2945.79,
+   "speaker": null,
+   "text": "over periods of stagflation over periods of an inflation runaway overheating and you know the"
+  },
+  {
+   "start": 2945.79,
+   "end": 2954.95,
+   "speaker": null,
+   "text": "rest so that's kind of the paper it just came up in october um and i've got to say i'm not"
+  },
+  {
+   "start": 2954.95,
+   "end": 2962.55,
+   "speaker": null,
+   "text": "actually subscribing too much to what they came up i mean even if you look at what the data i don't"
+  },
+  {
+   "start": 2962.55,
+   "end": 2967.07,
+   "speaker": null,
+   "text": "think i agree with the data i'm not sure i agree with their conclusions let's put this way"
+  },
+  {
+   "start": 2967.07,
+   "end": 2973.05,
+   "speaker": null,
+   "text": "so so so what they do is they cut the the history into if you look at the high inflation periods"
+  },
+  {
+   "start": 2973.05,
+   "end": 2977.97,
+   "speaker": null,
+   "text": "that gives you about 30 percent of the history so let's say from 100 years we got down to 30 years"
+  },
+  {
+   "start": 2977.97,
+   "end": 2982.61,
+   "speaker": null,
+   "text": "and then they kind of divide it based based on such inflation over heating based on the change"
+  },
+  {
+   "start": 2982.61,
+   "end": 2989.79,
+   "speaker": null,
+   "text": "in industrial production um and that kind of divides you into 15 percent 50 to 15 15 year"
+  },
+  {
+   "start": 2989.79,
+   "end": 2996.97,
+   "speaker": null,
+   "text": "periods roughly okay and then they try to look not just at trend by the way they look at um"
+  },
+  {
+   "start": 2996.97,
+   "end": 3003.67,
+   "speaker": null,
+   "text": "they look at equity factors so uh you know quality versus junk"
+  },
+  {
+   "start": 3003.67,
+   "end": 3016.04,
+   "speaker": null,
+   "text": "yep uh sort of sort of the the barra factors or the um okay and um i'm not i wasn't overwhelmed"
+  },
+  {
+   "start": 3016.04,
+   "end": 3020.86,
+   "speaker": null,
+   "text": "that there was actually any difference between the stagflation and the overheating the the main"
+  },
+  {
+   "start": 3020.86,
+   "end": 3022.88,
+   "speaker": null,
+   "text": "In terms of the results or what?"
+  },
+  {
+   "start": 3022.98,
+   "end": 3024.9,
+   "speaker": null,
+   "text": "In terms of how it's played historically."
+  },
+  {
+   "start": 3024.9,
+   "end": 3039.96,
+   "speaker": null,
+   "text": "I mean, if you look at the various large, big, minor, small, whatever, all of these equity factors, with the possible exception of the betting against beta, which is actually a very different factor from the rest of them."
+  },
+  {
+   "start": 3040.22,
+   "end": 3041.28,
+   "speaker": null,
+   "text": "It's not about equity selection."
+  },
+  {
+   "start": 3041.44,
+   "end": 3045.28,
+   "speaker": null,
+   "text": "It's about betting against beta is actually a diversification argument."
+  },
+  {
+   "start": 3045.28,
+   "end": 3051.6,
+   "speaker": null,
+   "text": "with the exception of that pretty much they all performed uh pretty similarly as far as i can tell"
+  },
+  {
+   "start": 3051.6,
+   "end": 3055.64,
+   "speaker": null,
+   "text": "between it would have been nice if they put some error bars on that because then then"
+  },
+  {
+   "start": 3055.64,
+   "end": 3061.22,
+   "speaker": null,
+   "text": "you'll see actually there's very little there um they come up with the same observation that"
+  },
+  {
+   "start": 3061.22,
+   "end": 3067.44,
+   "speaker": null,
+   "text": "commodities and in particular industrial and energy commodities do very well in um overheating so"
+  },
+  {
+   "start": 3067.44,
+   "end": 3073.52,
+   "speaker": null,
+   "text": "they do well in inflationary and in stagflationary periods no no no no no no when you look at if you"
+  },
+  {
+   "start": 3073.52,
+   "end": 3078.48,
+   "speaker": null,
+   "text": "see a stagflation, then industrial commodities are not doing well."
+  },
+  {
+   "start": 3081.68,
+   "end": 3086.56,
+   "speaker": null,
+   "text": "Commodity trend does wonderfully because it's got convexity to industrial production."
+  },
+  {
+   "start": 3087.36,
+   "end": 3095.12,
+   "speaker": null,
+   "text": "Commodity trend does very well either in stagflation or in overheating. As long as"
+  },
+  {
+   "start": 3095.12,
+   "end": 3101.76,
+   "speaker": null,
+   "text": "there's good inflation, it's happy. I guess in a stagflationary environment,"
+  },
+  {
+   "start": 3101.76,
+   "end": 3107.82,
+   "speaker": null,
+   "text": "you know historically there have generally been energy crises so presumably yes energy prices go"
+  },
+  {
+   "start": 3107.82,
+   "end": 3114.52,
+   "speaker": null,
+   "text": "up but metals uh industrial commodities don't do as well is that kind of how so it has played out"
+  },
+  {
+   "start": 3114.52,
+   "end": 3119.5,
+   "speaker": null,
+   "text": "i think as you go historically i mean there's a there's a lot of data management that you need"
+  },
+  {
+   "start": 3119.5,
+   "end": 3123.94,
+   "speaker": null,
+   "text": "to be very careful about when you go back historically uh i'll just give you an example"
+  },
+  {
+   "start": 3123.94,
+   "end": 3143.98,
+   "speaker": null,
+   "text": "So, you know, you have the energy crisis, which really towards the late 70s is kind of a very interesting period that really affects quite a lot because you see a huge rise in yields."
+  },
+  {
+   "start": 3143.98,
+   "end": 3153.34,
+   "speaker": null,
+   "text": "um and following the breton wood uh collapse what you see is uh is a period where there's like"
+  },
+  {
+   "start": 3153.34,
+   "end": 3159.36,
+   "speaker": null,
+   "text": "huge trends and you see yields going up you see gold you see effects there's a lot of there's a"
+  },
+  {
+   "start": 3159.36,
+   "end": 3166.84,
+   "speaker": null,
+   "text": "lot that period is actually very very difficult um um very difficult from uh to include in a sort"
+  },
+  {
+   "start": 3166.84,
+   "end": 3171.34,
+   "speaker": null,
+   "text": "of stationary analysis because it tends to affect the data if you go back of course the world war"
+  },
+  {
+   "start": 3171.34,
+   "end": 3175.52,
+   "speaker": null,
+   "text": "II, World War I, will also tend to affect your data a little bit, let's put it this way."
+  },
+  {
+   "start": 3176.24,
+   "end": 3176.46,
+   "speaker": null,
+   "text": "Sure."
+  },
+  {
+   "start": 3176.7,
+   "end": 3179.44,
+   "speaker": null,
+   "text": "And in terms of the amount of data that you have, right?"
+  },
+  {
+   "start": 3179.52,
+   "end": 3184.9,
+   "speaker": null,
+   "text": "I mean, commodities, commodity futures, you start seeing sort of in the 70s, a little"
+  },
+  {
+   "start": 3184.9,
+   "end": 3186.2,
+   "speaker": null,
+   "text": "bit earlier than that, 60s."
+  },
+  {
+   "start": 3187.0,
+   "end": 3193.06,
+   "speaker": null,
+   "text": "If you start looking at TIPS, then TIPS only started trading in 1997, I think."
+  },
+  {
+   "start": 3193.44,
+   "end": 3194.06,
+   "speaker": null,
+   "text": "Yeah, okay."
+  },
+  {
+   "start": 3194.06,
+   "end": 3198.88,
+   "speaker": null,
+   "text": "So, like, extending it backwards, it's a bit dodgy."
+  },
+  {
+   "start": 3198.88,
+   "end": 3208.08,
+   "speaker": null,
+   "text": "you know it's uh it's it's kind of a difficult problem there's a lot of data on um you have to"
+  },
+  {
+   "start": 3208.08,
+   "end": 3213.42,
+   "speaker": null,
+   "text": "be you have to be very careful about how you extend um extend the data backwards uh i know"
+  },
+  {
+   "start": 3213.42,
+   "end": 3219.16,
+   "speaker": null,
+   "text": "because i've gone through that process as well um so so the amount of the conclusions that you"
+  },
+  {
+   "start": 3219.16,
+   "end": 3223.26,
+   "speaker": null,
+   "text": "can make are kind of reduced because although you might be thinking i'm doing 115 years of"
+  },
+  {
+   "start": 3223.26,
+   "end": 3230.72,
+   "speaker": null,
+   "text": "of data you don't actually have that and even the even the economic publication of industrial"
+  },
+  {
+   "start": 3230.72,
+   "end": 3236.98,
+   "speaker": null,
+   "text": "production and inflation don't necessarily go back all that right i can't remember when they"
+  },
+  {
+   "start": 3236.98,
+   "end": 3244.22,
+   "speaker": null,
+   "text": "started get published so there's a lot of back fitting of the actual uh economic data that you're"
+  },
+  {
+   "start": 3244.22,
+   "end": 3251.42,
+   "speaker": null,
+   "text": "doing so so it's it's it's complicated um so the reason why i can make the claim about industrial"
+  },
+  {
+   "start": 3251.42,
+   "end": 3254.9,
+   "speaker": null,
+   "text": "production and industrial commodities, is because you don't actually need to condition"
+  },
+  {
+   "start": 3254.9,
+   "end": 3259.24,
+   "speaker": null,
+   "text": "on inflation. If you don't condition on inflation, that sort of behavior is consistent historically."
+  },
+  {
+   "start": 3259.94,
+   "end": 3266.82,
+   "speaker": null,
+   "text": "Okay? So good industrial activity is good for industrial commodities. And you can kind of"
+  },
+  {
+   "start": 3266.82,
+   "end": 3275.88,
+   "speaker": null,
+   "text": "understand what's happening there. With the rest of the pack, with the commodity, with the"
+  },
+  {
+   "start": 3275.88,
+   "end": 3277.64,
+   "speaker": null,
+   "text": "different types of trend."
+  },
+  {
+   "start": 3278.74,
+   "end": 3280.9,
+   "speaker": null,
+   "text": "I don't think that there is much in there."
+  },
+  {
+   "start": 3281.2,
+   "end": 3282.3,
+   "speaker": null,
+   "text": "I don't think industrial production"
+  },
+  {
+   "start": 3282.3,
+   "end": 3284.68,
+   "speaker": null,
+   "text": "is actually a bigger factor."
+  },
+  {
+   "start": 3286.14,
+   "end": 3289.08,
+   "speaker": null,
+   "text": "And with the equity factors,"
+  },
+  {
+   "start": 3289.22,
+   "end": 3291.36,
+   "speaker": null,
+   "text": "again, with the possible exception"
+  },
+  {
+   "start": 3291.36,
+   "end": 3295.8,
+   "speaker": null,
+   "text": "of the betting against beta,"
+  },
+  {
+   "start": 3296.56,
+   "end": 3297.88,
+   "speaker": null,
+   "text": "I'm not sure that there's anything there."
+  },
+  {
+   "start": 3298.54,
+   "end": 3300.26,
+   "speaker": null,
+   "text": "And then they go on and divide it"
+  },
+  {
+   "start": 3300.26,
+   "end": 3302.7,
+   "speaker": null,
+   "text": "to accelerating and accelerating regimes,"
+  },
+  {
+   "start": 3303.06,
+   "end": 3304.18,
+   "speaker": null,
+   "text": "which even divides the data"
+  },
+  {
+   "start": 3304.18,
+   "end": 3305.26,
+   "speaker": null,
+   "text": "even to smaller bits"
+  },
+  {
+   "start": 3305.26,
+   "end": 3312.0,
+   "speaker": null,
+   "text": "and i'm not sure i'm not sure it's it's i'm not sure i read what they read into it"
+  },
+  {
+   "start": 3312.0,
+   "end": 3318.1,
+   "speaker": null,
+   "text": "it becomes very unstable from a like a t-stat sort of statement to make these that segments"
+  },
+  {
+   "start": 3318.1,
+   "end": 3323.64,
+   "speaker": null,
+   "text": "so from your perspective nothing conclusive i would say i would say the one thing that"
+  },
+  {
+   "start": 3323.64,
+   "end": 3327.46,
+   "speaker": null,
+   "text": "clients should be aware is that if we're actually going to see good industrial production and we're"
+  },
+  {
+   "start": 3327.46,
+   "end": 3336.2,
+   "speaker": null,
+   "text": "going to see AI playing out, then, you know, a portfolio of, you know, copper, other industrial"
+  },
+  {
+   "start": 3336.2,
+   "end": 3342.34,
+   "speaker": null,
+   "text": "productions, particularly in AI, energy futures are going to do wonderfully, like it's a long"
+  },
+  {
+   "start": 3342.34,
+   "end": 3348.32,
+   "speaker": null,
+   "text": "long exposure. Even if the AI doesn't, isn't going to play out and we're going to see stepflation,"
+  },
+  {
+   "start": 3348.8,
+   "end": 3354.44,
+   "speaker": null,
+   "text": "then commodity trend is going to do very well. Thank you very much. So that's kind of the"
+  },
+  {
+   "start": 3354.44,
+   "end": 3365.2,
+   "speaker": null,
+   "text": "conclusion i can take out of this one so you mentioned a bunch of different papers and blogs"
+  },
+  {
+   "start": 3365.2,
+   "end": 3372.64,
+   "speaker": null,
+   "text": "and issues that contribute to the kind of the overall selection and construction of your cta"
+  },
+  {
+   "start": 3372.64,
+   "end": 3378.4,
+   "speaker": null,
+   "text": "portfolio if you're like bringing that all together what what would you say oh okay so so i actually"
+  },
+  {
+   "start": 3378.4,
+   "end": 3382.24,
+   "speaker": null,
+   "text": "have a table in front of me or maybe i should put it afterwards we should put it so it's like it"
+  },
+  {
+   "start": 3382.24,
+   "end": 3387.26,
+   "speaker": null,
+   "text": "really depends again what you want out of your portfolio so some clients just say okay i want"
+  },
+  {
+   "start": 3387.26,
+   "end": 3392.08,
+   "speaker": null,
+   "text": "a CTA portfolio that I can live with you know CTAs are difficult to live with you go down the stairs"
+  },
+  {
+   "start": 3392.08,
+   "end": 3397.28,
+   "speaker": null,
+   "text": "you come up the elevators you might have three years with no performance your IC will look at"
+  },
+  {
+   "start": 3397.28,
+   "end": 3401.62,
+   "speaker": null,
+   "text": "you sorry investment committee will look at you like an idiot why did you allocate it to trend so"
+  },
+  {
+   "start": 3401.62,
+   "end": 3407.86,
+   "speaker": null,
+   "text": "you kind of want to create a basket which you can live with so you might want to say just I want"
+  },
+  {
+   "start": 3407.86,
+   "end": 3414.3,
+   "speaker": null,
+   "text": "high alpha CTA book okay and for that it's actually very very simple"
+  },
+  {
+   "start": 3414.3,
+   "end": 3421.84,
+   "speaker": null,
+   "text": "um what you have is your basic ingredient which is called liquid that's liquid cta you can get it"
+  },
+  {
+   "start": 3421.84,
+   "end": 3426.94,
+   "speaker": null,
+   "text": "very cheaply you can get an you can get a index replicator you can get an etf you can get something"
+  },
+  {
+   "start": 3426.94,
+   "end": 3434.86,
+   "speaker": null,
+   "text": "with a very low fee it's all very exciting okay balanced across all asset classes and then you"
+  },
+  {
+   "start": 3434.86,
+   "end": 3441.32,
+   "speaker": null,
+   "text": "think about what can i possibly add to my portfolio that will add value to me so there's obviously"
+  },
+  {
+   "start": 3441.32,
+   "end": 3449.04,
+   "speaker": null,
+   "text": "alternative CTAs. And alt-market CTAs, let's assume they have the same sharpness as liquid"
+  },
+  {
+   "start": 3449.04,
+   "end": 3458.82,
+   "speaker": null,
+   "text": "CTAs, and they have historically 70%, maybe 80%, really depending on the CTA. It's been going up"
+  },
+  {
+   "start": 3458.82,
+   "end": 3466.38,
+   "speaker": null,
+   "text": "as capacity has been constrained, but somewhere between 70% and 80% correlation. What this tells"
+  },
+  {
+   "start": 3466.38,
+   "end": 3473.72,
+   "speaker": null,
+   "text": "you is that if you had if you add let's say 50 allocation to an alternative cta that will give"
+  },
+  {
+   "start": 3473.72,
+   "end": 3482.1,
+   "speaker": null,
+   "text": "you that will take you from a sharp of one to shop of 1.08 say it will give you maybe eight percent"
+  },
+  {
+   "start": 3482.1,
+   "end": 3493.06,
+   "speaker": null,
+   "text": "increase on your sharp okay now let's look at fast trend okay so what fast trend a lot of"
+  },
+  {
+   "start": 3493.06,
+   "end": 3501.46,
+   "speaker": null,
+   "text": "a lot of fast trend program, there's the STTI, the SokGen Short-Term Trading Index."
+  },
+  {
+   "start": 3502.34,
+   "end": 3506.0,
+   "speaker": null,
+   "text": "And what you see is that from an alpha perspective, it's actually not very conducive"
+  },
+  {
+   "start": 3506.0,
+   "end": 3512.22,
+   "speaker": null,
+   "text": "because historically they've really struggled because of that negative autocorrelation"
+  },
+  {
+   "start": 3512.22,
+   "end": 3522.94,
+   "speaker": null,
+   "text": "in the short term, and they still have a 50%, 60% correlation to liquid trend."
+  },
+  {
+   "start": 3523.78,
+   "end": 3530.14,
+   "speaker": null,
+   "text": "So they're actually sort of negatively additive if you just want a standalone shop."
+  },
+  {
+   "start": 3532.04,
+   "end": 3536.08,
+   "speaker": null,
+   "text": "Just based on historical, I mean, of course, maybe in the next year,"
+  },
+  {
+   "start": 3536.08,
+   "end": 3543.32,
+   "speaker": null,
+   "text": "stti you don't kick it you know um um kick it out of the field but i but historically it's been"
+  },
+  {
+   "start": 3543.32,
+   "end": 3547.86,
+   "speaker": null,
+   "text": "very it's a very very tough space for them and if you're looking just for a standalone shop it's"
+  },
+  {
+   "start": 3547.86,
+   "end": 3556.52,
+   "speaker": null,
+   "text": "very difficult then you have like speciality ctas so you might want to have spread cta so you know"
+  },
+  {
+   "start": 3556.52,
+   "end": 3561.66,
+   "speaker": null,
+   "text": "our friends moritz and moritz have got a lot of exposure there so um shout out to them they will"
+  },
+  {
+   "start": 3561.66,
+   "end": 3567.74,
+   "speaker": null,
+   "text": "have very reasonably low correlation to trend, and you might want to add that, you're going to have"
+  },
+  {
+   "start": 3567.74,
+   "end": 3573.5,
+   "speaker": null,
+   "text": "commodity trend, so asset-specific. So what you find with asset class-specific is that equity trend"
+  },
+  {
+   "start": 3573.5,
+   "end": 3579.18,
+   "speaker": null,
+   "text": "is going to be very highly correlated to your CTA, and bond trend will be very highly correlated to"
+  },
+  {
+   "start": 3579.18,
+   "end": 3586.06,
+   "speaker": null,
+   "text": "CTA. And the reason for that is because the risk factors that they are trading are necessarily that"
+  },
+  {
+   "start": 3586.06,
+   "end": 3594.12,
+   "speaker": null,
+   "text": "growth factor, that trend in growth, you know, macro trend, a big factor that all CTAs tend to"
+  },
+  {
+   "start": 3594.12,
+   "end": 3601.16,
+   "speaker": null,
+   "text": "over-allocate to. The one asset class that is very distinct, because these are very distinct"
+  },
+  {
+   "start": 3601.16,
+   "end": 3606.56,
+   "speaker": null,
+   "text": "risk factors, is exactly commodity trend. So commodity trend, if you look historically,"
+  },
+  {
+   "start": 3606.56,
+   "end": 3618.02,
+   "speaker": null,
+   "text": "has only maybe 20 or 30 percent correlation to um to liquid trend so if you add it that will bump"
+  },
+  {
+   "start": 3618.02,
+   "end": 3624.78,
+   "speaker": null,
+   "text": "up your performance 30 percent so you're going going from say a liquid trend 60 you're going"
+  },
+  {
+   "start": 3624.78,
+   "end": 3630.88,
+   "speaker": null,
+   "text": "to go to 80 to sorry from a sharp of 0.6 to a sharp of 0.8 okay and that makes it a lot easier"
+  },
+  {
+   "start": 3630.88,
+   "end": 3635.82,
+   "speaker": null,
+   "text": "for you to live with by the way once you add commodity trend it adds no value whatsoever to"
+  },
+  {
+   "start": 3635.82,
+   "end": 3641.14,
+   "speaker": null,
+   "text": "add alternative trend like the additional sharp from alternative trend after you add commodity"
+  },
+  {
+   "start": 3641.14,
+   "end": 3650.68,
+   "speaker": null,
+   "text": "trend is like literally zero okay so um so actually in terms of the what you have is uh in"
+  },
+  {
+   "start": 3650.68,
+   "end": 3656.22,
+   "speaker": null,
+   "text": "order to add to your liquid allocation alternative trend will add you a little bit it will it will be"
+  },
+  {
+   "start": 3656.22,
+   "end": 3662.12,
+   "speaker": null,
+   "text": "adding a little bit of diversification and maybe bump you up from 60 to 65 basis point"
+  },
+  {
+   "start": 3662.12,
+   "end": 3669.52,
+   "speaker": null,
+   "text": "commodity trend will add you to around 80 basis points spread trend will add you a little bit"
+  },
+  {
+   "start": 3669.52,
+   "end": 3675.2,
+   "speaker": null,
+   "text": "more as well so that's kind of the way that you kind of want to think about it but then you might"
+  },
+  {
+   "start": 3675.2,
+   "end": 3681.4,
+   "speaker": null,
+   "text": "say actually what i want is equity convexity or i want bond convexity okay and there you kind of"
+  },
+  {
+   "start": 3681.4,
+   "end": 3686.44,
+   "speaker": null,
+   "text": "have to think about what you want so um commodity trend doesn't really add you any any equity"
+  },
+  {
+   "start": 3686.44,
+   "end": 3694.2,
+   "speaker": null,
+   "text": "convexity whatsoever okay it will add commodity commodity trend will add to bond convexity but"
+  },
+  {
+   "start": 3694.2,
+   "end": 3699.96,
+   "speaker": null,
+   "text": "just as we discussed about bonds and commodity interaction but very little equity convexity"
+  },
+  {
+   "start": 3699.96,
+   "end": 3705.38,
+   "speaker": null,
+   "text": "you're not buying commodity trends for crisis alpha the interesting thing actually that if"
+  },
+  {
+   "start": 3705.38,
+   "end": 3709.9,
+   "speaker": null,
+   "text": "you look at the analysis is that alternative trend doesn't add you equity convexity either"
+  },
+  {
+   "start": 3709.9,
+   "end": 3716.32,
+   "speaker": null,
+   "text": "so if you look at alt trend historically i looked at pretty much all the usual suspect"
+  },
+  {
+   "start": 3716.32,
+   "end": 3722.8,
+   "speaker": null,
+   "text": "you break it down um essentially very little equity trend very very little equity convexity"
+  },
+  {
+   "start": 3722.8,
+   "end": 3727.34,
+   "speaker": null,
+   "text": "and i think it's reasonable because what you find is that a lot of the allocation alternative trend"
+  },
+  {
+   "start": 3727.34,
+   "end": 3732.66,
+   "speaker": null,
+   "text": "is already less in the equity space um and the reason for that is because when you look at the"
+  },
+  {
+   "start": 3732.66,
+   "end": 3736.42,
+   "speaker": null,
+   "text": "alternative markets there is a little bit of credit and credit does have equity between it"
+  },
+  {
+   "start": 3736.42,
+   "end": 3742.68,
+   "speaker": null,
+   "text": "um but it's very much focused in the interest rates swap market uh it's very much in alternative"
+  },
+  {
+   "start": 3742.68,
+   "end": 3747.94,
+   "speaker": null,
+   "text": "commodities so so it kind of it's it's it's a little bit it's a little bit it doesn't seem to"
+  },
+  {
+   "start": 3747.94,
+   "end": 3753.86,
+   "speaker": null,
+   "text": "you know the data that doesn't doesn't give you that much it does give you again some bond"
+  },
+  {
+   "start": 3753.86,
+   "end": 3758.2,
+   "speaker": null,
+   "text": "convexity and that's kind of to be expected again because a lot of interest rate swaps being traded"
+  },
+  {
+   "start": 3758.2,
+   "end": 3765.68,
+   "speaker": null,
+   "text": "and cash bonds and whatnot fast trend is very exciting because a lot of people want to buy"
+  },
+  {
+   "start": 3765.68,
+   "end": 3772.74,
+   "speaker": null,
+   "text": "fast trend for added convexity and i think the what we talked about about the exposure convexity"
+  },
+  {
+   "start": 3772.74,
+   "end": 3780.8,
+   "speaker": null,
+   "text": "comes to play here because what you see with fast trend is it comes and it's it's it's more of a"
+  },
+  {
+   "start": 3780.8,
+   "end": 3789.98,
+   "speaker": null,
+   "text": "first responder because the position will turn very quickly but long term do you remember what"
+  },
+  {
+   "start": 3789.98,
+   "end": 3797.24,
+   "speaker": null,
+   "text": "we talked about in terms of the how much committed trend is the exposure the exposure convexity that"
+  },
+  {
+   "start": 3797.24,
+   "end": 3803.6,
+   "speaker": null,
+   "text": "it gets it it gets like two percent instead of three and a half percent um it it because fast"
+  },
+  {
+   "start": 3803.6,
+   "end": 3810.08,
+   "speaker": null,
+   "text": "trend is less because it manages the risk so much it is less committed on average to the full trend"
+  },
+  {
+   "start": 3810.08,
+   "end": 3815.26,
+   "speaker": null,
+   "text": "it doesn't go full latte like a really slow trend basically takes time to build a position but then"
+  },
+  {
+   "start": 3815.26,
+   "end": 3821.12,
+   "speaker": null,
+   "text": "is like i'm fully in okay but a fast trend is like i'm going to change my mind so often that"
+  },
+  {
+   "start": 3821.12,
+   "end": 3825.66,
+   "speaker": null,
+   "text": "in expectations i end up actually not having too much exposure and this is by the way born out if"
+  },
+  {
+   "start": 3825.66,
+   "end": 3831.5,
+   "speaker": null,
+   "text": "you look at the stti so if you look at the short-term trading index if you look at the one"
+  },
+  {
+   "start": 3831.5,
+   "end": 3837.8,
+   "speaker": null,
+   "text": "month one month crisis and you do the analysis and you try to fit the convexity you get fast"
+  },
+  {
+   "start": 3837.8,
+   "end": 3844.54,
+   "speaker": null,
+   "text": "trend giving twice as much convexity as a normal trend program but if you look at quarterly crisis"
+  },
+  {
+   "start": 3844.54,
+   "end": 3853.88,
+   "speaker": null,
+   "text": "in equity. Fast trend is already the same as a normal trend exposure. So it really depends. If"
+  },
+  {
+   "start": 3853.88,
+   "end": 3859.9,
+   "speaker": null,
+   "text": "you want to protect yourself against very sharp shocks, like one month in, then fast trend will"
+  },
+  {
+   "start": 3859.9,
+   "end": 3866.1,
+   "speaker": null,
+   "text": "give you that little bit of extra. But actually, from a long-term perspective, like quarterly"
+  },
+  {
+   "start": 3866.1,
+   "end": 3873.82,
+   "speaker": null,
+   "text": "drawdowns, yearly drawdowns, which is a stagflation environment, fast trend isn't actually the one"
+  },
+  {
+   "start": 3873.82,
+   "end": 3878.98,
+   "speaker": null,
+   "text": "is going to give you the most convexity for your money, because it only gives you like"
+  },
+  {
+   "start": 3878.98,
+   "end": 3885.5,
+   "speaker": null,
+   "text": "30% commitment rather than 60% commitment that slow trend gives you. So that's kind"
+  },
+  {
+   "start": 3885.5,
+   "end": 3892.0,
+   "speaker": null,
+   "text": "of the convexity argument. Now, if you want bond convexity, then you should go to bond"
+  },
+  {
+   "start": 3892.0,
+   "end": 3899.18,
+   "speaker": null,
+   "text": "trend. That's kind of an easy manager. You get a little bit from commodity trend, you"
+  },
+  {
+   "start": 3899.18,
+   "end": 3904.62,
+   "speaker": null,
+   "text": "to get a little bit from alt trend, but actually from a capacity, from a capital efficiency point"
+  },
+  {
+   "start": 3904.62,
+   "end": 3909.22,
+   "speaker": null,
+   "text": "of view, like there's nothing to compare to it, like nothing compares to this. So that's kind of"
+  },
+  {
+   "start": 3909.22,
+   "end": 3914.08,
+   "speaker": null,
+   "text": "the business. So if you want additive alpha, you basically just want commodity trend. If you want"
+  },
+  {
+   "start": 3914.08,
+   "end": 3921.28,
+   "speaker": null,
+   "text": "equity convexity, then you kind of, it's very difficult in general. Bond trend will give you"
+  },
+  {
+   "start": 3921.28,
+   "end": 3926.52,
+   "speaker": null,
+   "text": "a little bit of first responder exposure. Equity trend, you'll just have to buy a lot of it."
+  },
+  {
+   "start": 3926.52,
+   "end": 3931.54,
+   "speaker": null,
+   "text": "fast trend is not going to give you as much as you like unless you really are very focused on"
+  },
+  {
+   "start": 3931.54,
+   "end": 3938.38,
+   "speaker": null,
+   "text": "very short-term short-term uh crisis i guess what you're saying is obviously and i mean this comes"
+  },
+  {
+   "start": 3938.38,
+   "end": 3945.5,
+   "speaker": null,
+   "text": "back to a theme that we touched on a lot when we did the full series back in 2023 we're talking to"
+  },
+  {
+   "start": 3945.5,
+   "end": 3953.3,
+   "speaker": null,
+   "text": "all of the ctas you know in terms of what is your objective with a cta portfolio is it absolute"
+  },
+  {
+   "start": 3953.3,
+   "end": 3958.62,
+   "speaker": null,
+   "text": "return uh which you would i suppose you're talking about alpha or is it absolute return"
+  },
+  {
+   "start": 3958.62,
+   "end": 3965.46,
+   "speaker": null,
+   "text": "plus crisis alpha or more crisis alpha oriented i guess what you're saying is how you think about"
+  },
+  {
+   "start": 3965.46,
+   "end": 3972.5,
+   "speaker": null,
+   "text": "all of that not only determines um you know how much or maybe it it should can it should drive"
+  },
+  {
+   "start": 3972.5,
+   "end": 3978.96,
+   "speaker": null,
+   "text": "the nature of your cta exposure and obviously you can get that if you are building a cta or else"
+  },
+  {
+   "start": 3978.96,
+   "end": 3985.76,
+   "speaker": null,
+   "text": "i guess in terms of manager selection as well um now there was another paper we we were going to"
+  },
+  {
+   "start": 3985.76,
+   "end": 3990.34,
+   "speaker": null,
+   "text": "talk on that but i don't think we're going to have time to to delve into that unfortunately but um"
+  },
+  {
+   "start": 3990.34,
+   "end": 3997.14,
+   "speaker": null,
+   "text": "maybe that's best left for for another episode but is it fair to say that's the natural extension"
+  },
+  {
+   "start": 3997.14,
+   "end": 4002.52,
+   "speaker": null,
+   "text": "of your analysis so i i think um i think there's a wonderful paper i mean we're not going to talk"
+  },
+  {
+   "start": 4002.52,
+   "end": 4010.88,
+   "speaker": null,
+   "text": "about it but the quantica recent paper about um about being paid to play um which was uh part of"
+  },
+  {
+   "start": 4010.88,
+   "end": 4016.96,
+   "speaker": null,
+   "text": "quarterly insight and what they're talking about is is not actually what they they take a different"
+  },
+  {
+   "start": 4016.96,
+   "end": 4023.28,
+   "speaker": null,
+   "text": "angle but i think what is important to understand is that um the way that people tend to invest what"
+  },
+  {
+   "start": 4023.28,
+   "end": 4026.76,
+   "speaker": null,
+   "text": "they've observed is the way that people tend to invest in trend following is basically trend"
+  },
+  {
+   "start": 4026.76,
+   "end": 4033.56,
+   "speaker": null,
+   "text": "following trend following so uh they they look at our performance and and the flows that we see in"
+  },
+  {
+   "start": 4033.56,
+   "end": 4042.4,
+   "speaker": null,
+   "text": "the etf and in the in the mutual um funds um they reflect very much uh a trend following behavior"
+  },
+  {
+   "start": 4042.4,
+   "end": 4050.38,
+   "speaker": null,
+   "text": "by the way with the same sort of 60 a slow trend 60 exposure to uh delta to to trend following"
+  },
+  {
+   "start": 4050.38,
+   "end": 4058.94,
+   "speaker": null,
+   "text": "um and i i think it's it it's very destructive from um an investor's perspective if the investor"
+  },
+  {
+   "start": 4058.94,
+   "end": 4065.28,
+   "speaker": null,
+   "text": "just have one manager and he will and the allocator is going to change his mind and he's"
+  },
+  {
+   "start": 4065.28,
+   "end": 4070.02,
+   "speaker": null,
+   "text": "going to trend follow that trend follower i think what the quantica paper demonstrated is actually"
+  },
+  {
+   "start": 4070.02,
+   "end": 4078.04,
+   "speaker": null,
+   "text": "how destructive how destructive it is right yeah um and i think what is important is what i wanted"
+  },
+  {
+   "start": 4078.04,
+   "end": 4082.32,
+   "speaker": null,
+   "text": "to talk about it like how many managers you want to have but i suspect in order to alleviate that"
+  },
+  {
+   "start": 4082.32,
+   "end": 4086.42,
+   "speaker": null,
+   "text": "that risk from your perspective because you if you know that you're going to try and follow"
+  },
+  {
+   "start": 4086.42,
+   "end": 4091.18,
+   "speaker": null,
+   "text": "performance you can accept it but then say okay let's let's try and create something which is"
+  },
+  {
+   "start": 4091.18,
+   "end": 4096.74,
+   "speaker": null,
+   "text": "more stable across managers um but we don't have time so so i think that will wait for a different"
+  },
+  {
+   "start": 4096.74,
+   "end": 4102.14,
+   "speaker": null,
+   "text": "another day another day okay well good stuff good to chat to you i mean if people want to"
+  },
+  {
+   "start": 4102.14,
+   "end": 4108.98,
+   "speaker": null,
+   "text": "see your table and delve into that analysis a bit more there are blogs uh that you've written"
+  },
+  {
+   "start": 4108.98,
+   "end": 4114.46,
+   "speaker": null,
+   "text": "under you find them on linkedin so if people want to delve into them in a bit more detail"
+  },
+  {
+   "start": 4114.46,
+   "end": 4122.06,
+   "speaker": null,
+   "text": "and i'm sure you you would welcome any feedback as well so they're they're on linkedin for for"
+  },
+  {
+   "start": 4122.06,
+   "end": 4130.68,
+   "speaker": null,
+   "text": "people to um to access so um next week and nils is back um here so if you have any questions feel"
+  },
+  {
+   "start": 4130.68,
+   "end": 4137.28,
+   "speaker": null,
+   "text": "free to send them in for nails and yeah from all of us here at top traders unplugged thanks for"
+  },
+  {
+   "start": 4137.28,
+   "end": 4144.07,
+   "speaker": null,
+   "text": "tuning in we'll be back again soon with more content thanks for listening to top traders"
+  },
+  {
+   "start": 4144.07,
+   "end": 4148.79,
+   "speaker": null,
+   "text": "unplugged if you feel you learned something of value from today's episode the best way to stay"
+  },
+  {
+   "start": 4148.79,
+   "end": 4153.51,
+   "speaker": null,
+   "text": "updated is to go on over to your favorite podcast platform and follow the show so that you'll be"
+  },
+  {
+   "start": 4153.51,
+   "end": 4158.15,
+   "speaker": null,
+   "text": "sure to get all the new episodes as they're released we have some amazing guests lined up"
+  },
+  {
+   "start": 4158.15,
+   "end": 4162.33,
+   "speaker": null,
+   "text": "for you, and to ensure our show continues to grow, please leave us an honest rating and review."
+  },
+  {
+   "start": 4162.73,
+   "end": 4167.49,
+   "speaker": null,
+   "text": "It only takes a minute, and it's the best way to show us you love the podcast. We'll see you next"
+  },
+  {
+   "start": 4167.49,
+   "end": 4172.75,
+   "speaker": null,
+   "text": "time on Top Traders Unplugged. This podcast expresses the views of its hosts and the guests"
+  },
+  {
+   "start": 4172.75,
+   "end": 4176.35,
+   "speaker": null,
+   "text": "appearing on the podcast as of the date of its recording, and such views are subject to change"
+  },
+  {
+   "start": 4176.35,
+   "end": 4180.27,
+   "speaker": null,
+   "text": "without notice. Top Traders Unplugged do not have any duty or obligation to update the information"
+  },
+  {
+   "start": 4180.27,
+   "end": 4184.13,
+   "speaker": null,
+   "text": "contained herein. Furthermore, Top Traders Unplugged make no representation to its accuracy,"
+  },
+  {
+   "start": 4184.33,
+   "end": 4187.89,
+   "speaker": null,
+   "text": "and it shall not be assumed that past investment performance is an indication of future"
+  },
+  {
+   "start": 4187.89,
+   "end": 4192.05,
+   "speaker": null,
+   "text": "results. Moreover, wherever there is a potential for profit, there is also the possibility of loss."
+  },
+  {
+   "start": 4192.23,
+   "end": 4195.75,
+   "speaker": null,
+   "text": "This content is made available for educational purposes only and should not be used for any"
+  },
+  {
+   "start": 4195.75,
+   "end": 4199.49,
+   "speaker": null,
+   "text": "other purpose. The information contained in this podcast does not constitute and should not be"
+  },
+  {
+   "start": 4199.49,
+   "end": 4203.93,
+   "speaker": null,
+   "text": "construed as investment advice or an offer to sell or a solicitation to buy any securities or"
+  },
+  {
+   "start": 4203.93,
+   "end": 4207.89,
+   "speaker": null,
+   "text": "related financial instruments in any jurisdiction. Certain information contained herein concerning"
+  },
+  {
+   "start": 4207.89,
+   "end": 4212.23,
+   "speaker": null,
+   "text": "economic trends and performance is based on or derived from information provided by independent"
+  },
+  {
+   "start": 4212.23,
+   "end": 4215.65,
+   "speaker": null,
+   "text": "third-party sources. Top Traders Unplugged may believe that the sources from which such"
+  },
+  {
+   "start": 4215.65,
+   "end": 4219.35,
+   "speaker": null,
+   "text": "information are obtained or reliable. However, Top Traders Unplugged cannot guarantee the accuracy"
+  },
+  {
+   "start": 4219.35,
+   "end": 4223.33,
+   "speaker": null,
+   "text": "of such information and has not independently verified the accuracy or completeness of such"
+  },
+  {
+   "start": 4223.33,
+   "end": 4227.25,
+   "speaker": null,
+   "text": "information or the assumptions on which such information is based. This podcast, including"
+  },
+  {
+   "start": 4227.25,
+   "end": 4231.33,
+   "speaker": null,
+   "text": "the information contained herein, may not be reproduced, copied, republished, or posted in"
+  },
+  {
+   "start": 4231.33,
+   "end": 4235.19,
+   "speaker": null,
+   "text": "whole or in part in any form without the prior written consent of Top Traders Unplugged."
+  }
+ ]
+}

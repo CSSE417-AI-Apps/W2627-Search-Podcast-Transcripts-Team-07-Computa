@@ -1,0 +1,4656 @@
+{
+ "filename": "3aa1c752002df630",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: UGO09: Playing the Players in a Narrative Market ft. Ben Hunt"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: Cem Karsan sits down with Ben Hunt, founder of Epsilon Theory, to explore how narratives shape markets, politics, and decision making itself."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Drawing on decades of experience across academia, hedge funds, and applied AI, Ben explains why stories, not data, increasingly drive outcomes in modern markets. The conversation spans unstructured data, inference, common knowledge, and the mechanics of narrative momentum."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Together, they examine consumer expectations, inflation silence, geopolitical signaling, and the slow shift away from US dominance. What emerges is a framework for understanding markets as reflexive systems, where perception often matters more than reality."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "----- JOIN THE TREND FOLLOWING MANIFESTO BOOK LAUNCH LIST TO GET SPECIAL LOW PRICE ON OUR UPCOMING BOOK DURING THE FIRST WEEK! - CLICK HERE ----- Follow Niels on Twitter , LinkedIn , YouTube or via the TTU website . IT’s TRUE ?"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "– most CIO’s read 50+ books each year – get your FREE copy of the Ultimate Guide to the Best Investment Books ever written here . And you can get a free copy of my latest book “ Ten Reasons to Add Trend Following to Your Portfolio ” here . Learn more about the Trend Barometer here ."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Send your questions to info@toptradersunplugged.com And please share this episode with a like-minded friend and leave an honest Rating & Review on iTunes or Spotify so more people can discover the podcast. Follow Cem on Twitter ."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Episode TimeStamps: 00:00 - Introduction to U Got Options and the trading floor setting 02:18 - Ben Hunt’s background and Epsilon Theory origins 04:11 - Markets as the ultimate multiplayer game 06:15 - Inference, unstructured data, and narrative analysis 08:18 - Why sentiment and word counts miss"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "the real signal 11:16 - Mapping meaning and truthy stories 15:00 - LLMs as operating systems, not oracles 18:01 - Giving money back and when models stop working 21:16 - Applying narrative tools beyond markets 24:10 - Consumer weakness versus bullish expectations 30:43 - Inflation, recession, and why"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "markets do not care 33:29 - Dormant stories and volatility discovery 34:26 - The sell America narrative and capital flows 40:05 - Common knowledge and reflexivity 45:44 - Regime change, multipolarity, and narrative dominance Copyright © 2026 – CMC AG – All Rights Reserved ---- PLUS: Whenever you're"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "ready... here are 3 ways I can help you in your investment Journey: 1."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "eBooks that cover key topics that you need to know about In my eBooks, I put together some key discoveries and things I have learnt during the more than 3 decades I have worked in the Trend Following industry, which I hope you will find useful. Click Here 2."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Daily Trend Barometer and Market Score One of the things I’m really proud of, is the fact that I have managed to published the Trend Barometer and Market Score each day for more than a decade...as these tools are really good at describing the environment for trend following managers as well as"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "giving insights into the general positioning of a trend following strategy! Click Here 3. Other Resources that can help you And if you are hungry for more useful resources from the trend following world...check out some precious resources that I have found over the years to be really valuable."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Click Here Privacy Policy Disclaimer"
+  },
+  {
+   "start": 3.34,
+   "end": 17.38,
+   "speaker": null,
+   "text": "Welcome to You Got Options, an exciting series right here on Top Traders Unplugged,"
+  },
+  {
+   "start": 17.7,
+   "end": 23.34,
+   "speaker": null,
+   "text": "hosted by none other than Jem Carson, one of the sharpest minds when it comes to understanding"
+  },
+  {
+   "start": 23.34,
+   "end": 28.88,
+   "speaker": null,
+   "text": "what's really driving market moves beneath the surface. In this series, Jem brings his deep"
+  },
+  {
+   "start": 28.88,
+   "end": 34.44,
+   "speaker": null,
+   "text": "expertise and unique perspective honed from years of experience on the trading floor to candid"
+  },
+  {
+   "start": 34.44,
+   "end": 39.86,
+   "speaker": null,
+   "text": "conversations with some of the brightest minds in the industry. Together, they unpack the shifting"
+  },
+  {
+   "start": 39.86,
+   "end": 45.94,
+   "speaker": null,
+   "text": "tides and underlying forces that move markets and the opportunities they create. A quick reminder"
+  },
+  {
+   "start": 45.94,
+   "end": 50.56,
+   "speaker": null,
+   "text": "before we dive in, You Got Options is for informational and educational purposes only."
+  },
+  {
+   "start": 50.86,
+   "end": 54.88,
+   "speaker": null,
+   "text": "None of the discussions you're about to hear should be considered investment advice. As always,"
+  },
+  {
+   "start": 54.88,
+   "end": 58.78,
+   "speaker": null,
+   "text": "please do your own research and consult with a professional advisor before making any"
+  },
+  {
+   "start": 58.78,
+   "end": 63.24,
+   "speaker": null,
+   "text": "investment decisions. Now, what makes this series truly special is that it's recorded"
+  },
+  {
+   "start": 63.24,
+   "end": 68.28,
+   "speaker": null,
+   "text": "right from the heart of the action on the trading floor of the SIBO. That means you might catch a"
+  },
+  {
+   "start": 68.28,
+   "end": 73.74,
+   "speaker": null,
+   "text": "little background buzz, phones ringing, traders shouting, as Jem and his guests unpack real-world"
+  },
+  {
+   "start": 73.74,
+   "end": 78.84,
+   "speaker": null,
+   "text": "insights in real time. We wouldn't have it any other way, because this is as authentic as it"
+  },
+  {
+   "start": 78.84,
+   "end": 83.86,
+   "speaker": null,
+   "text": "gets. And with that, it's time to hear from those who live and breathe this complex corner of the"
+  },
+  {
+   "start": 83.86,
+   "end": 92.3,
+   "speaker": null,
+   "text": "markets. Here is your host, Jem Carson. Hello, and welcome back to You Got Options from the"
+  },
+  {
+   "start": 92.3,
+   "end": 99.06,
+   "speaker": null,
+   "text": "SIBO floor, presented to you by Kai Media and Top Traders Unplugged. Today, we talk to Ben Hunt,"
+  },
+  {
+   "start": 99.44,
+   "end": 105.58,
+   "speaker": null,
+   "text": "one of my favorite of all times. Ben is an old friend going back 10 years. We talk about the"
+  },
+  {
+   "start": 105.58,
+   "end": 112.04,
+   "speaker": null,
+   "text": "power of narratives, how important it is to play the players in the game, and how AI and narrative"
+  },
+  {
+   "start": 112.04,
+   "end": 116.84,
+   "speaker": null,
+   "text": "arc changing the game when it comes to markets. You're going to love this one. Check it out."
+  },
+  {
+   "start": 116.84,
+   "end": 123.02,
+   "speaker": null,
+   "text": "yo live it up don't settle for less you got options put your skills to the test it's your"
+  },
+  {
+   "start": 123.02,
+   "end": 129.24,
+   "speaker": null,
+   "text": "call time to strike make your move grab the mic mic mic you got you got you got options"
+  },
+  {
+   "start": 129.24,
+   "end": 134.64,
+   "speaker": null,
+   "text": "execute your trade you bet you bet you bet your money just got made you got you got you facts"
+  },
+  {
+   "start": 134.64,
+   "end": 142.61,
+   "speaker": null,
+   "text": "soon as you got the fate is the message of the trade hey welcome back to a little you got options"
+  },
+  {
+   "start": 142.61,
+   "end": 146.11,
+   "speaker": null,
+   "text": "I have one of my favorite people, actually."
+  },
+  {
+   "start": 146.25,
+   "end": 147.61,
+   "speaker": null,
+   "text": "We have an incredible story."
+  },
+  {
+   "start": 148.41,
+   "end": 149.91,
+   "speaker": null,
+   "text": "We actually probably met about a decade ago."
+  },
+  {
+   "start": 149.95,
+   "end": 151.21,
+   "speaker": null,
+   "text": "Yeah, it's been a long time, yeah."
+  },
+  {
+   "start": 151.37,
+   "end": 152.97,
+   "speaker": null,
+   "text": "Through a good friend of ours, Brian Portnoy."
+  },
+  {
+   "start": 154.23,
+   "end": 158.79,
+   "speaker": null,
+   "text": "He and I have a reading group, a book club that we do,"
+  },
+  {
+   "start": 159.27,
+   "end": 161.43,
+   "speaker": null,
+   "text": "which is absolutely an incredible group of guys"
+  },
+  {
+   "start": 161.43,
+   "end": 163.41,
+   "speaker": null,
+   "text": "talking about the world and how it's changing."
+  },
+  {
+   "start": 164.61,
+   "end": 166.65,
+   "speaker": null,
+   "text": "And we were fortunate enough to have Ben,"
+  },
+  {
+   "start": 166.73,
+   "end": 168.03,
+   "speaker": null,
+   "text": "who's a good friend of Brian's as well,"
+  },
+  {
+   "start": 168.51,
+   "end": 169.73,
+   "speaker": null,
+   "text": "pop through about a decade ago."
+  },
+  {
+   "start": 169.73,
+   "end": 171.41,
+   "speaker": null,
+   "text": "what an incredible"
+  },
+  {
+   "start": 171.41,
+   "end": 172.57,
+   "speaker": null,
+   "text": "time flies man"
+  },
+  {
+   "start": 172.57,
+   "end": 173.59,
+   "speaker": null,
+   "text": "I can't believe it was"
+  },
+  {
+   "start": 173.59,
+   "end": 174.33,
+   "speaker": null,
+   "text": "10 years ago"
+  },
+  {
+   "start": 174.33,
+   "end": 174.83,
+   "speaker": null,
+   "text": "yeah"
+  },
+  {
+   "start": 174.83,
+   "end": 175.87,
+   "speaker": null,
+   "text": "but"
+  },
+  {
+   "start": 175.87,
+   "end": 177.81,
+   "speaker": null,
+   "text": "so wonderful to get you here"
+  },
+  {
+   "start": 177.81,
+   "end": 178.35,
+   "speaker": null,
+   "text": "and kind of"
+  },
+  {
+   "start": 178.35,
+   "end": 179.43,
+   "speaker": null,
+   "text": "share those conversations"
+  },
+  {
+   "start": 179.43,
+   "end": 179.69,
+   "speaker": null,
+   "text": "here"
+  },
+  {
+   "start": 179.69,
+   "end": 180.83,
+   "speaker": null,
+   "text": "with the rest of the world"
+  },
+  {
+   "start": 180.83,
+   "end": 181.67,
+   "speaker": null,
+   "text": "it's great to be here"
+  },
+  {
+   "start": 181.67,
+   "end": 182.73,
+   "speaker": null,
+   "text": "I really appreciate it"
+  },
+  {
+   "start": 182.73,
+   "end": 184.07,
+   "speaker": null,
+   "text": "a lot of people"
+  },
+  {
+   "start": 184.07,
+   "end": 185.59,
+   "speaker": null,
+   "text": "are familiar with your"
+  },
+  {
+   "start": 185.59,
+   "end": 186.75,
+   "speaker": null,
+   "text": "kind of seminal work"
+  },
+  {
+   "start": 186.75,
+   "end": 188.27,
+   "speaker": null,
+   "text": "in Epsilon Theory"
+  },
+  {
+   "start": 188.27,
+   "end": 188.61,
+   "speaker": null,
+   "text": "I mean"
+  },
+  {
+   "start": 188.61,
+   "end": 189.57,
+   "speaker": null,
+   "text": "and if you're not"
+  },
+  {
+   "start": 189.57,
+   "end": 190.23,
+   "speaker": null,
+   "text": "by the way"
+  },
+  {
+   "start": 190.23,
+   "end": 191.69,
+   "speaker": null,
+   "text": "go"
+  },
+  {
+   "start": 191.69,
+   "end": 192.65,
+   "speaker": null,
+   "text": "read"
+  },
+  {
+   "start": 192.65,
+   "end": 193.25,
+   "speaker": null,
+   "text": "subscribe"
+  },
+  {
+   "start": 193.25,
+   "end": 194.21,
+   "speaker": null,
+   "text": "oh thank you"
+  },
+  {
+   "start": 194.21,
+   "end": 195.31,
+   "speaker": null,
+   "text": "I mean some of the most"
+  },
+  {
+   "start": 195.31,
+   "end": 196.23,
+   "speaker": null,
+   "text": "insightful stuff"
+  },
+  {
+   "start": 196.23,
+   "end": 197.85,
+   "speaker": null,
+   "text": "and he's been doing it for"
+  },
+  {
+   "start": 197.85,
+   "end": 199.03,
+   "speaker": null,
+   "text": "when did you start"
+  },
+  {
+   "start": 199.03,
+   "end": 199.59,
+   "speaker": null,
+   "text": "Epsilon Theory"
+  },
+  {
+   "start": 199.59,
+   "end": 229.55,
+   "speaker": null,
+   "text": "About 13 years ago. Crazy enough. Yeah. 14 years. Yeah. 13, 14 years. And I think over 100,000 people subscribe and read your work. Yeah. Yeah. Yeah. Yeah. Pretty incredible. And if you're not familiar, you know, a lot of talk about narratives, a lot of thinking about the messaging and the players in the game and how they react kind of within within the broad story of where this world is."
+  },
+  {
+   "start": 229.55,
+   "end": 241.55,
+   "speaker": null,
+   "text": "And I love the nudge, right? How important the nudge is in our current world and political environment. But a lot of people don't know your connection to financial markets as well."
+  },
+  {
+   "start": 241.73,
+   "end": 243.99,
+   "speaker": null,
+   "text": "Yeah. The origin story."
+  },
+  {
+   "start": 244.15,
+   "end": 252.67,
+   "speaker": null,
+   "text": "Yeah. And so I'd love for you to kind of just lead us off with a little, you know, how did you get involved in markets? How did you start and how did you get involved in markets?"
+  },
+  {
+   "start": 252.67,
+   "end": 276.87,
+   "speaker": null,
+   "text": "Yeah, sure. Well, I mean, ultimately, I got involved in Marcus because it's the biggest game in the world. And like you, I know, Jeremy, we're game players. We love that intrinsically. And I'm sure like most of the people watching, game players, poker players, you know, it's not just playing the cards, it's playing the player."
+  },
+  {
+   "start": 277.53,
+   "end": 280.89,
+   "speaker": null,
+   "text": "And this is where we are, right? It's all about playing the player."
+  },
+  {
+   "start": 281.33,
+   "end": 282.19,
+   "speaker": null,
+   "text": "More than ever."
+  },
+  {
+   "start": 282.19,
+   "end": 299.59,
+   "speaker": null,
+   "text": "More than ever. And what's always been my field and my focus, and we'll talk about what that has been, right, and why it got focused on the markets, is about, well, you know, playing the players in an environment like a big distributed game like markets or politics."
+  },
+  {
+   "start": 299.59,
+   "end": 305.75,
+   "speaker": null,
+   "text": "it's what you're really looking at is what are the stories what are the what's the the information"
+  },
+  {
+   "start": 305.75,
+   "end": 314.71,
+   "speaker": null,
+   "text": "flow out there what's what's driving player behavior what what you think you think that"
+  },
+  {
+   "start": 314.71,
+   "end": 318.65,
+   "speaker": null,
+   "text": "they think that you think you know and you would you would think that'd be an infinitely"
+  },
+  {
+   "start": 318.65,
+   "end": 325.45,
+   "speaker": null,
+   "text": "recursively but it's really not it's really something you can measure and study so i got"
+  },
+  {
+   "start": 325.45,
+   "end": 334.39,
+   "speaker": null,
+   "text": "started in markets late. I was a political science professor of all oxymorons. But the thing there,"
+  },
+  {
+   "start": 334.39,
+   "end": 340.39,
+   "speaker": null,
+   "text": "it was at Harvard in the 80s, and that was really where the scientific study of inference,"
+  },
+  {
+   "start": 340.93,
+   "end": 347.07,
+   "speaker": null,
+   "text": "which is all the rage now. You talk about Jensen Wong when he's talking about their revenues. It's"
+  },
+  {
+   "start": 347.07,
+   "end": 351.75,
+   "speaker": null,
+   "text": "about, well, there's the model training, but where the real money's from is from inference. It's from"
+  },
+  {
+   "start": 351.75,
+   "end": 357.85,
+   "speaker": null,
+   "text": "using generative AI to get, to pull nuggets of information."
+  },
+  {
+   "start": 358.19,
+   "end": 360.35,
+   "speaker": null,
+   "text": "That's what that Grok purchase was recently about, right?"
+  },
+  {
+   "start": 360.43,
+   "end": 361.99,
+   "speaker": null,
+   "text": "It's all about inference."
+  },
+  {
+   "start": 362.39,
+   "end": 367.83,
+   "speaker": null,
+   "text": "And so I was there at the beginning and inference is getting needles out of a haystack."
+  },
+  {
+   "start": 367.95,
+   "end": 368.27,
+   "speaker": null,
+   "text": "Cool."
+  },
+  {
+   "start": 368.67,
+   "end": 374.07,
+   "speaker": null,
+   "text": "Where, you know, in the past, most of those haystacks have been structured data."
+  },
+  {
+   "start": 375.07,
+   "end": 379.99,
+   "speaker": null,
+   "text": "What's possible now, and this has always been my field, how do you get those needles, those"
+  },
+  {
+   "start": 379.99,
+   "end": 388.51,
+   "speaker": null,
+   "text": "pieces of information signal out of unstructured data, out of the stuff we read, out of the"
+  },
+  {
+   "start": 388.51,
+   "end": 393.37,
+   "speaker": null,
+   "text": "things we hear, out of a transcript of this conversation, all of that."
+  },
+  {
+   "start": 394.09,
+   "end": 401.45,
+   "speaker": null,
+   "text": "So we're very used in markets to dealing with structured data, flow data, tick data,"
+  },
+  {
+   "start": 401.45,
+   "end": 404.49,
+   "speaker": null,
+   "text": "you know, price, all of the structured data."
+  },
+  {
+   "start": 404.49,
+   "end": 417.43,
+   "speaker": null,
+   "text": "What I'm telling you is that the real fertile ground, the undiscovered country, is applying that same level of rigor to unstructured data."
+  },
+  {
+   "start": 417.77,
+   "end": 419.65,
+   "speaker": null,
+   "text": "And that's what I've been doing for 35 years."
+  },
+  {
+   "start": 420.19,
+   "end": 420.21,
+   "speaker": null,
+   "text": "Amazing."
+  },
+  {
+   "start": 420.87,
+   "end": 421.61,
+   "speaker": null,
+   "text": "Absolutely amazing."
+  },
+  {
+   "start": 422.25,
+   "end": 426.39,
+   "speaker": null,
+   "text": "So how did you start that process of doing it?"
+  },
+  {
+   "start": 426.67,
+   "end": 428.35,
+   "speaker": null,
+   "text": "And where are you now?"
+  },
+  {
+   "start": 428.97,
+   "end": 432.83,
+   "speaker": null,
+   "text": "So the start of it was in, like I say, academia."
+  },
+  {
+   "start": 433.01,
+   "end": 433.21,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 433.21,
+   "end": 458.13,
+   "speaker": null,
+   "text": "Right. So some of the very early work on inference. The math is the same math we were using back then. No one's invented cold fusion when it comes to understanding patterns in unstructured data. Those patterns, by the way, you can use fancy terms for it, like semantic structures and semantic search. What we're really talking about is story. We're really talking about is narrative."
+  },
+  {
+   "start": 458.13,
+   "end": 467.07,
+   "speaker": null,
+   "text": "there's a the meaning the thesis the idea it's not sentiment it's not are you using nice words"
+  },
+  {
+   "start": 467.07,
+   "end": 473.73,
+   "speaker": null,
+   "text": "or mean words that's a mistake there's very little signal in sentiment very little there's"
+  },
+  {
+   "start": 473.73,
+   "end": 480.13,
+   "speaker": null,
+   "text": "also very little signal in what's called topic clustering like let's do a google search for how"
+  },
+  {
+   "start": 480.13,
+   "end": 484.71,
+   "speaker": null,
+   "text": "many times they mentioned ai in this earnings report there's actually very little signal in"
+  },
+  {
+   "start": 484.71,
+   "end": 495.35,
+   "speaker": null,
+   "text": "Where their signal, because this is what drives our own decision-making process, is in, what's the story that's being told?"
+  },
+  {
+   "start": 495.85,
+   "end": 497.61,
+   "speaker": null,
+   "text": "What are the logical frameworks on this?"
+  },
+  {
+   "start": 499.23,
+   "end": 504.57,
+   "speaker": null,
+   "text": "You know, I'll call it logical, maybe, but it doesn't matter if it's logical."
+  },
+  {
+   "start": 504.69,
+   "end": 507.71,
+   "speaker": null,
+   "text": "It matters if it rings true to you as a human."
+  },
+  {
+   "start": 507.81,
+   "end": 508.67,
+   "speaker": null,
+   "text": "I meant the word logical."
+  },
+  {
+   "start": 509.05,
+   "end": 510.19,
+   "speaker": null,
+   "text": "Yeah, it's that old Colbert."
+  },
+  {
+   "start": 510.19,
+   "end": 511.33,
+   "speaker": null,
+   "text": "I've got to be careful with semantics."
+  },
+  {
+   "start": 511.33,
+   "end": 512.65,
+   "speaker": null,
+   "text": "Yeah, yeah, yeah, you do, you do."
+  },
+  {
+   "start": 512.65,
+   "end": 531.97,
+   "speaker": null,
+   "text": "So it's that old Colbert saying of it's truthy, right? It's maybe not truth with a capital T. I have no idea what truth is with a capital T. But I can tell you when a story is truthy, when it sounds right. And that's what clicks for humans always has and it always will."
+  },
+  {
+   "start": 531.97,
+   "end": 535.59,
+   "speaker": null,
+   "text": "Now, like I say, the math to understand that hasn't changed."
+  },
+  {
+   "start": 535.81,
+   "end": 537.03,
+   "speaker": null,
+   "text": "It's very simple math."
+  },
+  {
+   "start": 537.73,
+   "end": 539.09,
+   "speaker": null,
+   "text": "Three things have changed, though."
+  },
+  {
+   "start": 539.49,
+   "end": 541.23,
+   "speaker": null,
+   "text": "The first is our access to the data."
+  },
+  {
+   "start": 541.97,
+   "end": 547.75,
+   "speaker": null,
+   "text": "So right now, you know, our company, we get everything that's published in the world,"
+  },
+  {
+   "start": 548.29,
+   "end": 555.31,
+   "speaker": null,
+   "text": "every language, every transcript, every broadcast, every blog, you name it."
+  },
+  {
+   "start": 555.43,
+   "end": 556.43,
+   "speaker": null,
+   "text": "It's all available."
+  },
+  {
+   "start": 557.27,
+   "end": 558.19,
+   "speaker": null,
+   "text": "You get it overnight."
+  },
+  {
+   "start": 558.99,
+   "end": 562.15,
+   "speaker": null,
+   "text": "The other thing that's changed is just computing processing power."
+  },
+  {
+   "start": 562.89,
+   "end": 567.15,
+   "speaker": null,
+   "text": "I mean, God, I was, you know, coding stuff on a DEC mini-frame,"
+  },
+  {
+   "start": 567.81,
+   "end": 569.85,
+   "speaker": null,
+   "text": "and that'll take some of you viewers back,"
+  },
+  {
+   "start": 569.89,
+   "end": 571.95,
+   "speaker": null,
+   "text": "and others will have no idea what I'm talking about."
+  },
+  {
+   "start": 572.67,
+   "end": 574.25,
+   "speaker": null,
+   "text": "But, you know, you'd code it."
+  },
+  {
+   "start": 574.63,
+   "end": 577.81,
+   "speaker": null,
+   "text": "It wasn't quite card punch, but it wasn't far from that."
+  },
+  {
+   "start": 577.81,
+   "end": 582.93,
+   "speaker": null,
+   "text": "And you have to wait till the next day to get the computational power"
+  },
+  {
+   "start": 582.93,
+   "end": 584.45,
+   "speaker": null,
+   "text": "that's in my iPhone today."
+  },
+  {
+   "start": 584.67,
+   "end": 587.39,
+   "speaker": null,
+   "text": "I'm dating myself, but my dad, who was a PhD instructor here,"
+  },
+  {
+   "start": 587.39,
+   "end": 589.01,
+   "speaker": null,
+   "text": "used to bring me the punch cards."
+  },
+  {
+   "start": 589.13,
+   "end": 589.59,
+   "speaker": null,
+   "text": "The punch cards."
+  },
+  {
+   "start": 589.67,
+   "end": 592.79,
+   "speaker": null,
+   "text": "And I used to do, like, math and draw on the punch cards."
+  },
+  {
+   "start": 593.93,
+   "end": 597.13,
+   "speaker": null,
+   "text": "It's really insane because the math we do here,"
+  },
+  {
+   "start": 597.31,
+   "end": 600.79,
+   "speaker": null,
+   "text": "it's not fancy math, right?"
+  },
+  {
+   "start": 600.89,
+   "end": 603.77,
+   "speaker": null,
+   "text": "It's a little bit different from typical math"
+  },
+  {
+   "start": 603.77,
+   "end": 605.95,
+   "speaker": null,
+   "text": "that we deal in our normal world."
+  },
+  {
+   "start": 606.15,
+   "end": 608.17,
+   "speaker": null,
+   "text": "It's kind of network math, matrices."
+  },
+  {
+   "start": 609.07,
+   "end": 609.89,
+   "speaker": null,
+   "text": "That's not important."
+  },
+  {
+   "start": 610.69,
+   "end": 612.07,
+   "speaker": null,
+   "text": "What's important is it's not complicated."
+  },
+  {
+   "start": 612.45,
+   "end": 613.95,
+   "speaker": null,
+   "text": "You just have to do it at massive scale."
+  },
+  {
+   "start": 614.33,
+   "end": 616.89,
+   "speaker": null,
+   "text": "Because what you're trying to find out are the connections"
+  },
+  {
+   "start": 616.89,
+   "end": 621.01,
+   "speaker": null,
+   "text": "between words and ideas on just a crazy scale."
+  },
+  {
+   "start": 621.77,
+   "end": 625.67,
+   "speaker": null,
+   "text": "And so, you know, the computational power that's available today,"
+  },
+  {
+   "start": 626.21,
+   "end": 629.43,
+   "speaker": null,
+   "text": "I mean, we're a small company, there are 11, 12 of us,"
+  },
+  {
+   "start": 629.43,
+   "end": 634.61,
+   "speaker": null,
+   "text": "but we've processed over 500 billion tokens"
+  },
+  {
+   "start": 634.61,
+   "end": 636.83,
+   "speaker": null,
+   "text": "just in the last couple of months."
+  },
+  {
+   "start": 637.19,
+   "end": 637.81,
+   "speaker": null,
+   "text": "It's crazy."
+  },
+  {
+   "start": 637.95,
+   "end": 640.81,
+   "speaker": null,
+   "text": "I mean, OpenAI sends you a little medallion"
+  },
+  {
+   "start": 640.81,
+   "end": 642.81,
+   "speaker": null,
+   "text": "for every 100 billion tokens you process."
+  },
+  {
+   "start": 643.17,
+   "end": 646.41,
+   "speaker": null,
+   "text": "And so availability of data in a crazy degree"
+  },
+  {
+   "start": 646.41,
+   "end": 654.57,
+   "speaker": null,
+   "text": "availability processing power and the third one is llms because we were doing this stuff by hand"
+  },
+  {
+   "start": 654.57,
+   "end": 662.45,
+   "speaker": null,
+   "text": "and now it's just all there you can just plug into the wall and use so take a step back obviously"
+  },
+  {
+   "start": 662.45,
+   "end": 669.37,
+   "speaker": null,
+   "text": "that the computational ability the amount of information data available it makes complete"
+  },
+  {
+   "start": 669.37,
+   "end": 673.35,
+   "speaker": null,
+   "text": "sense you don't even have to have the exact right model right you can i mean obviously that matters"
+  },
+  {
+   "start": 673.35,
+   "end": 679.97,
+   "speaker": null,
+   "text": "i'm gonna get to why i'm saying that but let's go back to the models right you said truthy"
+  },
+  {
+   "start": 679.97,
+   "end": 685.35,
+   "speaker": null,
+   "text": "right uh there's a lot of gray in words there's a lot of mapping i would assume is hard and i"
+  },
+  {
+   "start": 685.35,
+   "end": 689.75,
+   "speaker": null,
+   "text": "don't want you to give away your secret sauce by any means no but at the same time like conceptually"
+  },
+  {
+   "start": 689.75,
+   "end": 700.23,
+   "speaker": null,
+   "text": "this is how does one take and map language and and and and uh the the truthiness of it and the"
+  },
+  {
+   "start": 700.23,
+   "end": 705.47,
+   "speaker": null,
+   "text": "connections you know you said the math hasn't changed in a sense yeah like what are those um"
+  },
+  {
+   "start": 705.47,
+   "end": 711.19,
+   "speaker": null,
+   "text": "those core ideas how do we conceptually think about them at least so the real secret to this"
+  },
+  {
+   "start": 711.19,
+   "end": 717.73,
+   "speaker": null,
+   "text": "yeah is you can't ask ai to do it yeah don't ask ai you ask one of the guys around here"
+  },
+  {
+   "start": 717.73,
+   "end": 726.49,
+   "speaker": null,
+   "text": "who's who's been trading something for 10 years ask you about you know s&p 500 there's something"
+  },
+  {
+   "start": 726.49,
+   "end": 727.89,
+   "speaker": null,
+   "text": "You have to have a sense of it, right?"
+  },
+  {
+   "start": 727.91,
+   "end": 731.43,
+   "speaker": null,
+   "text": "You have to have a sense of what are the stories in your experience?"
+  },
+  {
+   "start": 731.53,
+   "end": 732.23,
+   "speaker": null,
+   "text": "What are the stories?"
+  },
+  {
+   "start": 732.85,
+   "end": 734.41,
+   "speaker": null,
+   "text": "What are the ideas, the themes?"
+  },
+  {
+   "start": 734.53,
+   "end": 735.63,
+   "speaker": null,
+   "text": "They come and they go."
+  },
+  {
+   "start": 736.45,
+   "end": 741.15,
+   "speaker": null,
+   "text": "But you know all the stories because you've lived this for a long time."
+  },
+  {
+   "start": 741.57,
+   "end": 743.53,
+   "speaker": null,
+   "text": "So that's where you start."
+  },
+  {
+   "start": 744.61,
+   "end": 746.31,
+   "speaker": null,
+   "text": "How do you do that mathematically?"
+  },
+  {
+   "start": 747.43,
+   "end": 749.69,
+   "speaker": null,
+   "text": "Again, I'm not asking you to give up your secret sauce and how you do this,"
+  },
+  {
+   "start": 749.69,
+   "end": 752.29,
+   "speaker": null,
+   "text": "but just I want a better conception to understand it."
+  },
+  {
+   "start": 752.29,
+   "end": 755.65,
+   "speaker": null,
+   "text": "What are the starting points of mapping language?"
+  },
+  {
+   "start": 757.65,
+   "end": 764.59,
+   "speaker": null,
+   "text": "The first step is understanding that you're trying to get at meaning."
+  },
+  {
+   "start": 764.89,
+   "end": 766.45,
+   "speaker": null,
+   "text": "You're trying to get at the idea."
+  },
+  {
+   "start": 766.81,
+   "end": 766.97,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 767.27,
+   "end": 768.59,
+   "speaker": null,
+   "text": "I'll give you an example."
+  },
+  {
+   "start": 768.69,
+   "end": 768.85,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 769.01,
+   "end": 769.19,
+   "speaker": null,
+   "text": "Right?"
+  },
+  {
+   "start": 769.19,
+   "end": 781.19,
+   "speaker": null,
+   "text": "So a story that I'd like to track, and we track thousands of these, is I'm bullish on financial services."
+  },
+  {
+   "start": 781.49,
+   "end": 781.63,
+   "speaker": null,
+   "text": "You could."
+  },
+  {
+   "start": 781.79,
+   "end": 781.95,
+   "speaker": null,
+   "text": "Right?"
+  },
+  {
+   "start": 781.95,
+   "end": 804.63,
+   "speaker": null,
+   "text": "There's that story. Now, that's a story. There are a thousand different ways to say I'm bullish on financial services. And there are a couple of dozen of reasons why you might be bullish. And those reasons, they'll be duplicated. It's the same story."
+  },
+  {
+   "start": 804.63,
+   "end": 819.87,
+   "speaker": null,
+   "text": "There are a finite number of scripts for saying I'm bullish on financial services, I'm bullish on this company, I'm bullish on consumer discretionary, I'm bullish on, you know, boons, whatever the thing is."
+  },
+  {
+   "start": 820.15,
+   "end": 826.57,
+   "speaker": null,
+   "text": "There are a finite number of ways to say that, to communicate that meaning of bullishness."
+  },
+  {
+   "start": 826.57,
+   "end": 837.39,
+   "speaker": null,
+   "text": "Now, what we used to do is we would try to deterministically construct all those different ways you could say bullishness."
+  },
+  {
+   "start": 837.59,
+   "end": 843.87,
+   "speaker": null,
+   "text": "And it ends up being this vast model, language model."
+  },
+  {
+   "start": 845.09,
+   "end": 853.83,
+   "speaker": null,
+   "text": "And it's actually pretty good at then going through everything that's published in the world and saying, oh, here's a hit for that."
+  },
+  {
+   "start": 853.83,
+   "end": 858.45,
+   "speaker": null,
+   "text": "And you track how these stories are waxing and waning over time."
+  },
+  {
+   "start": 859.53,
+   "end": 870.91,
+   "speaker": null,
+   "text": "The problem with that, though, is that there are more ways to say, to promote that meaning than I could figure out or you could figure out by writing something down."
+  },
+  {
+   "start": 870.91,
+   "end": 885.97,
+   "speaker": null,
+   "text": "And that's why these language models are so powerful, because they have a probabilistic embeddings, the probability of any word or group of words of being associated with what we're talking about."
+  },
+  {
+   "start": 887.09,
+   "end": 888.93,
+   "speaker": null,
+   "text": "You get all the greys as well, basically."
+  },
+  {
+   "start": 889.05,
+   "end": 890.15,
+   "speaker": null,
+   "text": "You get all the greys."
+  },
+  {
+   "start": 890.21,
+   "end": 892.73,
+   "speaker": null,
+   "text": "So you cast a much wider net."
+  },
+  {
+   "start": 892.87,
+   "end": 897.57,
+   "speaker": null,
+   "text": "And actually, the net is actually a much better net than something you construct yourself."
+  },
+  {
+   "start": 897.61,
+   "end": 899.19,
+   "speaker": null,
+   "text": "Just like options are, right?"
+  },
+  {
+   "start": 899.19,
+   "end": 901.57,
+   "speaker": null,
+   "text": "100%, right?"
+  },
+  {
+   "start": 901.99,
+   "end": 909.85,
+   "speaker": null,
+   "text": "So what it allows you to do is it lets you use LLMs as an operating system."
+  },
+  {
+   "start": 909.85,
+   "end": 918.27,
+   "speaker": null,
+   "text": "And I can't tell the viewers how important it is not to ask open-ended questions of AI."
+  },
+  {
+   "start": 919.13,
+   "end": 920.69,
+   "speaker": null,
+   "text": "Because they'll give you an answer."
+  },
+  {
+   "start": 921.27,
+   "end": 925.47,
+   "speaker": null,
+   "text": "But the answer is going to be they're going to tell you basically what you think you want to hear."
+  },
+  {
+   "start": 925.47,
+   "end": 934.69,
+   "speaker": null,
+   "text": "What you must do is you must, it's called context engineering, and this was true 30 years ago, and it's true today."
+  },
+  {
+   "start": 935.19,
+   "end": 947.61,
+   "speaker": null,
+   "text": "You have to think of AI, LLMs as an operating system, and you have to not just dole out little bits at a time what it's reading and looking at."
+  },
+  {
+   "start": 948.45,
+   "end": 951.43,
+   "speaker": null,
+   "text": "You have to do all that indexing and stuff yourself."
+  },
+  {
+   "start": 951.43,
+   "end": 956.37,
+   "speaker": null,
+   "text": "The most important thing is you have to tell it what it's allowed to think about."
+  },
+  {
+   "start": 956.91,
+   "end": 963.25,
+   "speaker": null,
+   "text": "So you only let it think about those stories that you want it to look at."
+  },
+  {
+   "start": 963.63,
+   "end": 980.41,
+   "speaker": null,
+   "text": "And if you do that, and then there are other steps too, it's an amazing tool for not just getting at word choice, not just getting at like Google search, how many times do they talk about this?"
+  },
+  {
+   "start": 980.41,
+   "end": 994.67,
+   "speaker": null,
+   "text": "But really getting at the heart of this bullishness story, when did it start? How's it peaked? How's it changing? And where is it going?"
+  },
+  {
+   "start": 994.67,
+   "end": 1000.53,
+   "speaker": null,
+   "text": "so we had breakfast before we sat down today and one of the things you mentioned when we were"
+  },
+  {
+   "start": 1000.53,
+   "end": 1005.75,
+   "speaker": null,
+   "text": "talking before was that you know you used to manage money in several different hedge funds"
+  },
+  {
+   "start": 1005.75,
+   "end": 1012.47,
+   "speaker": null,
+   "text": "and use some of these tools but you've returned money and the reason largely is because these"
+  },
+  {
+   "start": 1012.47,
+   "end": 1019.47,
+   "speaker": null,
+   "text": "models are so powerful and useful in so many places across yeah not just markets yeah yeah"
+  },
+  {
+   "start": 1019.47,
+   "end": 1023.57,
+   "speaker": null,
+   "text": "really is this concept that you started with it's just playing the players the game theory piece"
+  },
+  {
+   "start": 1023.57,
+   "end": 1031.05,
+   "speaker": null,
+   "text": "in every decision we're making so much of our decision is not just what are the uh just"
+  },
+  {
+   "start": 1031.05,
+   "end": 1034.53,
+   "speaker": null,
+   "text": "mathematical odds of things happening is what is the other person thinking and how does that"
+  },
+  {
+   "start": 1034.53,
+   "end": 1039.31,
+   "speaker": null,
+   "text": "change the probabilities yeah or what is the other party doing so speak a little bit about"
+  },
+  {
+   "start": 1039.31,
+   "end": 1043.35,
+   "speaker": null,
+   "text": "the other types of things that you're doing and how this fits into broad decision making and then"
+  },
+  {
+   "start": 1043.35,
+   "end": 1048.01,
+   "speaker": null,
+   "text": "we can come back to well and this is if i've got one piece of advice for all the people you know"
+  },
+  {
+   "start": 1048.01,
+   "end": 1055.93,
+   "speaker": null,
+   "text": "kind of starting out with managing money, right, is in what you're doing, and you'll"
+  },
+  {
+   "start": 1055.93,
+   "end": 1062.17,
+   "speaker": null,
+   "text": "know, if how you're managing money isn't working, you should give the money back before you"
+  },
+  {
+   "start": 1062.17,
+   "end": 1063.09,
+   "speaker": null,
+   "text": "start losing money."
+  },
+  {
+   "start": 1063.71,
+   "end": 1068.93,
+   "speaker": null,
+   "text": "Because, I mean, our business, it's like, I'm a big Godfather fan, right?"
+  },
+  {
+   "start": 1069.03,
+   "end": 1076.51,
+   "speaker": null,
+   "text": "So in Godfather 2, you know, that is this great line, you know, he always made money"
+  },
+  {
+   "start": 1076.51,
+   "end": 1077.13,
+   "speaker": null,
+   "text": "for his partners."
+  },
+  {
+   "start": 1077.13,
+   "end": 1077.91,
+   "speaker": null,
+   "text": "You gotta say it in the voice."
+  },
+  {
+   "start": 1077.91,
+   "end": 1079.03,
+   "speaker": null,
+   "text": "Yeah, you gotta say it in the voice."
+  },
+  {
+   "start": 1079.03,
+   "end": 1088.27,
+   "speaker": null,
+   "text": "but that's when you're managing other people's money a that has to be your only focus and b"
+  },
+  {
+   "start": 1088.27,
+   "end": 1095.77,
+   "speaker": null,
+   "text": "you just you always have to make money for your partners so the the hedge fund we had um the first"
+  },
+  {
+   "start": 1095.77,
+   "end": 1100.25,
+   "speaker": null,
+   "text": "time i gave money back you know it's a lot of money it's a little over a billion dollars right"
+  },
+  {
+   "start": 1100.25,
+   "end": 1107.89,
+   "speaker": null,
+   "text": "long short equity we've been running it for about eight years did great in 05 of 6 of 7 and we had"
+  },
+  {
+   "start": 1107.89,
+   "end": 1115.89,
+   "speaker": null,
+   "text": "a great year in 08. Great year in 08. That's when money came flowing in. But in March of 09,"
+  },
+  {
+   "start": 1116.51,
+   "end": 1122.69,
+   "speaker": null,
+   "text": "when the Fed moved to forward guidance and intervention, it's like you flip the switch"
+  },
+  {
+   "start": 1122.69,
+   "end": 1129.81,
+   "speaker": null,
+   "text": "in our returns. And we were, you know, long short, equity, value with a catalyst, kind of all these"
+  },
+  {
+   "start": 1129.81,
+   "end": 1136.77,
+   "speaker": null,
+   "text": "kind of typical things, right? But even then, I was really focused on stories. And what changed"
+  },
+  {
+   "start": 1136.77,
+   "end": 1140.01,
+   "speaker": null,
+   "text": "was that the stories we had about fundamentals"
+  },
+  {
+   "start": 1140.01,
+   "end": 1141.83,
+   "speaker": null,
+   "text": "didn't matter anymore."
+  },
+  {
+   "start": 1142.31,
+   "end": 1143.37,
+   "speaker": null,
+   "text": "It didn't matter anymore."
+  },
+  {
+   "start": 1143.57,
+   "end": 1146.69,
+   "speaker": null,
+   "text": "It was the story that the central banks were telling."
+  },
+  {
+   "start": 1147.33,
+   "end": 1151.75,
+   "speaker": null,
+   "text": "It was the influx of CEOs who tell a story,"
+  },
+  {
+   "start": 1152.05,
+   "end": 1154.67,
+   "speaker": null,
+   "text": "tell the right kind of narrative about their company."
+  },
+  {
+   "start": 1155.47,
+   "end": 1158.23,
+   "speaker": null,
+   "text": "Didn't matter what reality was."
+  },
+  {
+   "start": 1158.77,
+   "end": 1160.37,
+   "speaker": null,
+   "text": "So our returns flatlined."
+  },
+  {
+   "start": 1160.51,
+   "end": 1162.21,
+   "speaker": null,
+   "text": "We never lost money for our clients."
+  },
+  {
+   "start": 1162.21,
+   "end": 1164.51,
+   "speaker": null,
+   "text": "But I could tell, you know, what we were doing,"
+  },
+  {
+   "start": 1164.93,
+   "end": 1166.13,
+   "speaker": null,
+   "text": "it just wasn't working."
+  },
+  {
+   "start": 1166.77,
+   "end": 1178.35,
+   "speaker": null,
+   "text": "So we gave all the money back in 2012, and that's when I started writing Epsilon Theory about figuring out, well, how do you manage other people's money when the fundamentals don't matter?"
+  },
+  {
+   "start": 1178.75,
+   "end": 1184.57,
+   "speaker": null,
+   "text": "When it's not reality, and your knowledge of reality, but it's about how is reality being presented?"
+  },
+  {
+   "start": 1185.71,
+   "end": 1187.17,
+   "speaker": null,
+   "text": "Yeah, the perception of reality."
+  },
+  {
+   "start": 1187.69,
+   "end": 1195.99,
+   "speaker": null,
+   "text": "So that took me back to all the academic days, the software company I had started, and that's when I started writing Epsilon Theory."
+  },
+  {
+   "start": 1195.99,
+   "end": 1202.63,
+   "speaker": null,
+   "text": "was about this. How do we understand the structure of unstructured data? How do we"
+  },
+  {
+   "start": 1202.63,
+   "end": 1210.35,
+   "speaker": null,
+   "text": "understand stories and the stories of markets? So that's been this effort, you know, since then"
+  },
+  {
+   "start": 1210.35,
+   "end": 1222.43,
+   "speaker": null,
+   "text": "to figure that shit out. And we made some real advances in 2020. We made some more advances in"
+  },
+  {
+   "start": 1222.43,
+   "end": 1229.23,
+   "speaker": null,
+   "text": "2022. It was like, oh, man, you know, we should, you know, get the gang back together again and"
+  },
+  {
+   "start": 1229.23,
+   "end": 1234.57,
+   "speaker": null,
+   "text": "put together a fund to trade on this. And so we did. I mean, we started off with a couple hundred"
+  },
+  {
+   "start": 1234.57,
+   "end": 1242.67,
+   "speaker": null,
+   "text": "million, and it was a good thing. Performance was good. But then we had another big advance"
+  },
+  {
+   "start": 1242.67,
+   "end": 1250.35,
+   "speaker": null,
+   "text": "in the technology. And at that point, it was, the technology here is so..."
+  },
+  {
+   "start": 1250.35,
+   "end": 1267.31,
+   "speaker": null,
+   "text": "It touches everything and it's so powerful. It's like you invented the microscope to really see at a high degree of magnification these invisible things, these stories that we know are really important, but are invisible."
+  },
+  {
+   "start": 1268.09,
+   "end": 1274.31,
+   "speaker": null,
+   "text": "Yeah. So we gave all that money back again so we could really focus on the technology. And that's what we're doing now."
+  },
+  {
+   "start": 1274.31,
+   "end": 1281.71,
+   "speaker": null,
+   "text": "Yeah. So cool. A couple of different stories. What are the types of things, if you're at liberty to talk about it?"
+  },
+  {
+   "start": 1281.71,
+   "end": 1289.57,
+   "speaker": null,
+   "text": "Sure. You know, what other what other types of things are you using this in just to kind of paint that around a picture of a real life kind of application other than market?"
+  },
+  {
+   "start": 1289.57,
+   "end": 1294.75,
+   "speaker": null,
+   "text": "Oh, well, I mean, like we just we just signed a deal with a major league baseball team."
+  },
+  {
+   "start": 1295.87,
+   "end": 1299.73,
+   "speaker": null,
+   "text": "So the MLB draft is coming up."
+  },
+  {
+   "start": 1300.21,
+   "end": 1304.17,
+   "speaker": null,
+   "text": "And again, there's this whole notion of, you know, you don't just play the cards, you play the players."
+  },
+  {
+   "start": 1304.17,
+   "end": 1311.17,
+   "speaker": null,
+   "text": "And so what we can pick up is what are the draft tendencies of this team?"
+  },
+  {
+   "start": 1311.79,
+   "end": 1314.61,
+   "speaker": null,
+   "text": "What are the draft tendencies of every other team?"
+  },
+  {
+   "start": 1315.17,
+   "end": 1325.47,
+   "speaker": null,
+   "text": "So that when this MLB team is doing the draft and they know that, you know, different rounds of the draft, you've got three teams ahead of you, you know what their tendencies are."
+  },
+  {
+   "start": 1325.59,
+   "end": 1325.91,
+   "speaker": null,
+   "text": "Right."
+  },
+  {
+   "start": 1326.09,
+   "end": 1330.09,
+   "speaker": null,
+   "text": "And then it, anyway, we're really excited about it."
+  },
+  {
+   "start": 1330.11,
+   "end": 1332.35,
+   "speaker": null,
+   "text": "We think it can totally change the game on us."
+  },
+  {
+   "start": 1332.35,
+   "end": 1339.73,
+   "speaker": null,
+   "text": "Yeah, especially when you have that many participants with each having probably distinct personalities, that's like a perfect application."
+  },
+  {
+   "start": 1339.73,
+   "end": 1364.35,
+   "speaker": null,
+   "text": "So working with a defense department group for looking at, and this is my political science patent from way back when, right, which is looking at domestic media and other countries as they're trying to tell the story to get there to drum up popular support for either police action at home or for aggressive action otherwise."
+  },
+  {
+   "start": 1364.35,
+   "end": 1385.67,
+   "speaker": null,
+   "text": "So, like, we ran this on Russian domestic media before the Ukraine invasion, wrote about it on Epsilon Theory, because when you look at, again, the stories they were telling in Russian domestic media to their own people, forget about what they're saying internationally. That's not it. You need to look at what they're telling their own people."
+  },
+  {
+   "start": 1385.67,
+   "end": 1397.01,
+   "speaker": null,
+   "text": "And the stories they're telling was about the threat of NATO, how Ukraine was this front, how, and our conclusion was, this isn't a faint, this isn't a limited anything."
+  },
+  {
+   "start": 1397.47,
+   "end": 1399.25,
+   "speaker": null,
+   "text": "They're going in full force."
+  },
+  {
+   "start": 1399.55,
+   "end": 1402.31,
+   "speaker": null,
+   "text": "And we're able to write about that before they actually did."
+  },
+  {
+   "start": 1402.65,
+   "end": 1404.81,
+   "speaker": null,
+   "text": "It's those kind of things we're able to do for markets too."
+  },
+  {
+   "start": 1404.83,
+   "end": 1405.75,
+   "speaker": null,
+   "text": "I remember reading about that at the time."
+  },
+  {
+   "start": 1405.91,
+   "end": 1406.61,
+   "speaker": null,
+   "text": "Amazing, yeah."
+  },
+  {
+   "start": 1407.17,
+   "end": 1417.3,
+   "speaker": null,
+   "text": "So on that note, now let's take, you have this political science background."
+  },
+  {
+   "start": 1417.7,
+   "end": 1417.9,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 1417.9,
+   "end": 1421.22,
+   "speaker": null,
+   "text": "You have this incredible tool that you've kind of developed"
+  },
+  {
+   "start": 1421.22,
+   "end": 1422.98,
+   "speaker": null,
+   "text": "and this way of thinking about decision-making"
+  },
+  {
+   "start": 1422.98,
+   "end": 1424.34,
+   "speaker": null,
+   "text": "and how you can use that to your benefit."
+  },
+  {
+   "start": 1424.56,
+   "end": 1424.78,
+   "speaker": null,
+   "text": "Right."
+  },
+  {
+   "start": 1426.84,
+   "end": 1430.02,
+   "speaker": null,
+   "text": "What are the big narratives that are going on now"
+  },
+  {
+   "start": 1430.02,
+   "end": 1432.68,
+   "speaker": null,
+   "text": "and all facets of kind of..."
+  },
+  {
+   "start": 1432.68,
+   "end": 1433.32,
+   "speaker": null,
+   "text": "I'll give you two."
+  },
+  {
+   "start": 1433.42,
+   "end": 1433.56,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 1433.96,
+   "end": 1434.88,
+   "speaker": null,
+   "text": "I'll give you two."
+  },
+  {
+   "start": 1434.88,
+   "end": 1438.36,
+   "speaker": null,
+   "text": "And one important thing to know is that the stories we tell,"
+  },
+  {
+   "start": 1438.9,
+   "end": 1440.02,
+   "speaker": null,
+   "text": "and I'm going to talk about markets,"
+  },
+  {
+   "start": 1441.02,
+   "end": 1444.36,
+   "speaker": null,
+   "text": "there are three kind of big categories of stories that we tell."
+  },
+  {
+   "start": 1444.36,
+   "end": 1451.86,
+   "speaker": null,
+   "text": "The first story that we tell is, what is, what's happening now, right?"
+  },
+  {
+   "start": 1452.48,
+   "end": 1456.36,
+   "speaker": null,
+   "text": "The Fed is hawkish, let's say."
+  },
+  {
+   "start": 1456.62,
+   "end": 1457.98,
+   "speaker": null,
+   "text": "That could be a story."
+  },
+  {
+   "start": 1458.7,
+   "end": 1461.94,
+   "speaker": null,
+   "text": "Another type of story is, well, what happened in the past?"
+  },
+  {
+   "start": 1462.56,
+   "end": 1470.0,
+   "speaker": null,
+   "text": "Which is actually kind of interesting because oftentimes we kind of retcon the past to tell you something about the current future."
+  },
+  {
+   "start": 1470.0,
+   "end": 1480.4,
+   "speaker": null,
+   "text": "And so there's a set of stories that will be about, well, the Fed was dovish in the past because X, Y, Z."
+  },
+  {
+   "start": 1480.78,
+   "end": 1482.82,
+   "speaker": null,
+   "text": "And those can be interesting, right?"
+  },
+  {
+   "start": 1482.94,
+   "end": 1488.94,
+   "speaker": null,
+   "text": "Because when we're kind of changing the way, like, say, retconning the past, that can be interesting."
+  },
+  {
+   "start": 1489.84,
+   "end": 1496.84,
+   "speaker": null,
+   "text": "But I think the most interesting ones, and you see these a lot in markets, because markets are forward-looking creatures."
+  },
+  {
+   "start": 1496.84,
+   "end": 1506.08,
+   "speaker": null,
+   "text": "what do we expect the fed or whoever to be right what are the expectations there are stories about"
+  },
+  {
+   "start": 1506.08,
+   "end": 1514.74,
+   "speaker": null,
+   "text": "what's what's coming down the pike and it's those i'll call them forward-looking stories it's like"
+  },
+  {
+   "start": 1514.74,
+   "end": 1521.1,
+   "speaker": null,
+   "text": "it's like i don't know we have uh the pmi survey right where they they ask the purchasing managers"
+  },
+  {
+   "start": 1521.1,
+   "end": 1525.84,
+   "speaker": null,
+   "text": "what are the current conditions and what are your expectations of future conditions right"
+  },
+  {
+   "start": 1525.84,
+   "end": 1534.66,
+   "speaker": null,
+   "text": "It's those expectations that get the most play and have the most impact because that's how markets work, right?"
+  },
+  {
+   "start": 1535.12,
+   "end": 1552.9,
+   "speaker": null,
+   "text": "So what I will tell you is that right now, in the description of what is with the American consumer, it's as bad, I'll say negative sentiment, use that word, as we've ever measured."
+  },
+  {
+   "start": 1552.9,
+   "end": 1558.76,
+   "speaker": null,
+   "text": "And for all of this, we've got 10, 12, 15 years of data going back here."
+  },
+  {
+   "start": 1560.18,
+   "end": 1567.9,
+   "speaker": null,
+   "text": "Off the charts for the consumer is afraid to spend, household credit overextended."
+  },
+  {
+   "start": 1568.38,
+   "end": 1579.2,
+   "speaker": null,
+   "text": "These are stories that you would get in not necessarily just in financial media, but just in general media about what is the current experience of the U.S. consumer."
+  },
+  {
+   "start": 1579.2,
+   "end": 1579.72,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 1579.72,
+   "end": 1587.78,
+   "speaker": null,
+   "text": "Right. Now, contrast that with the stories you get in financial media about expectations of consumer spending."
+  },
+  {
+   "start": 1587.92,
+   "end": 1589.2,
+   "speaker": null,
+   "text": "But the future expectations."
+  },
+  {
+   "start": 1590.08,
+   "end": 1597.54,
+   "speaker": null,
+   "text": "We're crazy positive. I mean, the stories, the volume, and that's the way to think of it."
+  },
+  {
+   "start": 1597.54,
+   "end": 1609.16,
+   "speaker": null,
+   "text": "It's not, like I say, it's not word search, right? It's the story that the U.S. consumer is going to rebound, spend more."
+  },
+  {
+   "start": 1609.16,
+   "end": 1616.14,
+   "speaker": null,
+   "text": "there's a bottom formed all these different ways of saying it the density of these stories is off"
+  },
+  {
+   "start": 1616.14,
+   "end": 1622.2,
+   "speaker": null,
+   "text": "the chart you haven't seen this density of stories saying loud story the loudness the volume of"
+  },
+  {
+   "start": 1622.2,
+   "end": 1627.84,
+   "speaker": null,
+   "text": "stories saying consumer spending is going to surprise to the upside you haven't seen this"
+  },
+  {
+   "start": 1627.84,
+   "end": 1638.68,
+   "speaker": null,
+   "text": "volume of stories since um since a we were coming out of covid and so it's like 2021 since you've"
+  },
+  {
+   "start": 1638.68,
+   "end": 1642.88,
+   "speaker": null,
+   "text": "this level of volume for these stories."
+  },
+  {
+   "start": 1642.88,
+   "end": 1649.66,
+   "speaker": null,
+   "text": "At the same time, even though the stories about what is the consumer being really weak"
+  },
+  {
+   "start": 1649.66,
+   "end": 1657.96,
+   "speaker": null,
+   "text": "are very loud, stories of we expect the consumer to be weak are incredibly low and soft."
+  },
+  {
+   "start": 1659.32,
+   "end": 1660.32,
+   "speaker": null,
+   "text": "That's why, right?"
+  },
+  {
+   "start": 1660.4,
+   "end": 1663.14,
+   "speaker": null,
+   "text": "So look at a chart of, I don't know, I'll pull up something."
+  },
+  {
+   "start": 1663.24,
+   "end": 1667.12,
+   "speaker": null,
+   "text": "So, you know, the dollar, so, you know, Dollar Tree, Dollar General."
+  },
+  {
+   "start": 1667.4,
+   "end": 1669.3,
+   "speaker": null,
+   "text": "Those stocks have killed it this year."
+  },
+  {
+   "start": 1670.44,
+   "end": 1672.32,
+   "speaker": null,
+   "text": "Subprime finance companies this year."
+  },
+  {
+   "start": 1673.7,
+   "end": 1677.24,
+   "speaker": null,
+   "text": "Year to date, these guys are up 10%, 15%."
+  },
+  {
+   "start": 1677.24,
+   "end": 1678.18,
+   "speaker": null,
+   "text": "Right. Easy."
+  },
+  {
+   "start": 1678.62,
+   "end": 1679.36,
+   "speaker": null,
+   "text": "Easy, easy."
+  },
+  {
+   "start": 1680.24,
+   "end": 1683.36,
+   "speaker": null,
+   "text": "Because expectations are it's going to be great."
+  },
+  {
+   "start": 1683.48,
+   "end": 1686.68,
+   "speaker": null,
+   "text": "Now, I'm a long volatility guy at heart."
+  },
+  {
+   "start": 1687.92,
+   "end": 1694.46,
+   "speaker": null,
+   "text": "And so when I look at this, my take is the market has gotten ahead of itself in its expectations."
+  },
+  {
+   "start": 1694.46,
+   "end": 1714.28,
+   "speaker": null,
+   "text": "And that the asymmetric risk-reward is actually that there can be a news event, either a scheduled macro event, earnings event, where we go, oh, crap, you know, the consumer is not rebounding the way we've gotten so bulled up about it."
+  },
+  {
+   "start": 1714.5,
+   "end": 1720.02,
+   "speaker": null,
+   "text": "The market has gotten incredibly bulled up on consumer spending going into Q1."
+  },
+  {
+   "start": 1720.02,
+   "end": 1725.58,
+   "speaker": null,
+   "text": "My personal sense, and this isn't for my personal sense, is the consumer is actually really weak."
+  },
+  {
+   "start": 1725.98,
+   "end": 1730.16,
+   "speaker": null,
+   "text": "Certainly the bottom slice of the K-shaped economy is."
+  },
+  {
+   "start": 1730.74,
+   "end": 1732.16,
+   "speaker": null,
+   "text": "Maybe that doesn't matter."
+  },
+  {
+   "start": 1732.74,
+   "end": 1733.58,
+   "speaker": null,
+   "text": "Maybe I'm wrong."
+  },
+  {
+   "start": 1733.68,
+   "end": 1739.0,
+   "speaker": null,
+   "text": "But we're all familiar with what these stories are about to bull us up on consumer spending."
+  },
+  {
+   "start": 1740.34,
+   "end": 1742.74,
+   "speaker": null,
+   "text": "Refunds, the tariffs are going to be reversed."
+  },
+  {
+   "start": 1743.72,
+   "end": 1746.82,
+   "speaker": null,
+   "text": "You know, just tune in."
+  },
+  {
+   "start": 1746.9,
+   "end": 1747.94,
+   "speaker": null,
+   "text": "You'll hear those stories."
+  },
+  {
+   "start": 1747.94,
+   "end": 1761.94,
+   "speaker": null,
+   "text": "And so just a signal now, does the market, let's say the news conflicts with that current story and now moves that story, right?"
+  },
+  {
+   "start": 1762.12,
+   "end": 1762.94,
+   "speaker": null,
+   "text": "You'll see it roll over."
+  },
+  {
+   "start": 1763.08,
+   "end": 1763.72,
+   "speaker": null,
+   "text": "You'll see it roll over."
+  },
+  {
+   "start": 1763.92,
+   "end": 1768.84,
+   "speaker": null,
+   "text": "So we see the expectation story roll over, and it has not, right?"
+  },
+  {
+   "start": 1768.92,
+   "end": 1771.56,
+   "speaker": null,
+   "text": "So this expectation story has been going straight up."
+  },
+  {
+   "start": 1771.58,
+   "end": 1776.08,
+   "speaker": null,
+   "text": "Do you make the bets before it rolls over, or do you wait for the signal that it's rolling over?"
+  },
+  {
+   "start": 1776.28,
+   "end": 1776.94,
+   "speaker": null,
+   "text": "That's the thing."
+  },
+  {
+   "start": 1776.94,
+   "end": 1785.58,
+   "speaker": null,
+   "text": "I'm not going to put this on, because I'm not going to get in front of this, because I don't have to, and this can run."
+  },
+  {
+   "start": 1786.24,
+   "end": 1801.92,
+   "speaker": null,
+   "text": "So there's got to be, and this is why I've always wanted to think and talk about pairing this with options, where you've got an opinion on timing, and you've got these scheduled events where maybe the news happens, maybe it doesn't."
+  },
+  {
+   "start": 1801.92,
+   "end": 1804.06,
+   "speaker": null,
+   "text": "You know how the news is being priced."
+  },
+  {
+   "start": 1804.3,
+   "end": 1806.92,
+   "speaker": null,
+   "text": "What I'm telling you is the story is being overpriced."
+  },
+  {
+   "start": 1806.92,
+   "end": 1811.0,
+   "speaker": null,
+   "text": "You know where the likely convex outcomes could be."
+  },
+  {
+   "start": 1811.14,
+   "end": 1811.9,
+   "speaker": null,
+   "text": "You can highlight them."
+  },
+  {
+   "start": 1811.9,
+   "end": 1812.06,
+   "speaker": null,
+   "text": "That's it."
+  },
+  {
+   "start": 1812.56,
+   "end": 1820.36,
+   "speaker": null,
+   "text": "And then you can kind of take a small, a high-impact kind of lowest."
+  },
+  {
+   "start": 1821.52,
+   "end": 1825.72,
+   "speaker": null,
+   "text": "But I'm sure as hell I'm not going to set it up until I see the story start to roll up."
+  },
+  {
+   "start": 1825.8,
+   "end": 1826.06,
+   "speaker": null,
+   "text": "Interesting."
+  },
+  {
+   "start": 1826.2,
+   "end": 1826.96,
+   "speaker": null,
+   "text": "Yeah, that's what I would think."
+  },
+  {
+   "start": 1827.02,
+   "end": 1827.6,
+   "speaker": null,
+   "text": "That makes sense."
+  },
+  {
+   "start": 1828.0,
+   "end": 1828.56,
+   "speaker": null,
+   "text": "Very interesting."
+  },
+  {
+   "start": 1829.24,
+   "end": 1831.08,
+   "speaker": null,
+   "text": "So that's on a maybe more micro level."
+  },
+  {
+   "start": 1831.08,
+   "end": 1836.0,
+   "speaker": null,
+   "text": "Actually, let me add one more question here on the micro level before we get to a bigger macro conversation as well tied to that."
+  },
+  {
+   "start": 1836.02,
+   "end": 1837.1,
+   "speaker": null,
+   "text": "I got one for you on that, too."
+  },
+  {
+   "start": 1837.2,
+   "end": 1838.68,
+   "speaker": null,
+   "text": "I loved that. That's that's the fun."
+  },
+  {
+   "start": 1838.74,
+   "end": 1839.72,
+   "speaker": null,
+   "text": "So I just talked to Neil Howe."
+  },
+  {
+   "start": 1839.84,
+   "end": 1840.68,
+   "speaker": null,
+   "text": "So, oh, yeah, yeah."
+  },
+  {
+   "start": 1840.68,
+   "end": 1841.34,
+   "speaker": null,
+   "text": "Macro is like going."
+  },
+  {
+   "start": 1841.38,
+   "end": 1842.82,
+   "speaker": null,
+   "text": "Neil's great. Yeah, we're all friends."
+  },
+  {
+   "start": 1843.38,
+   "end": 1849.3,
+   "speaker": null,
+   "text": "So but any any signal on things like inflation and other broader macro."
+  },
+  {
+   "start": 1849.48,
+   "end": 1852.22,
+   "speaker": null,
+   "text": "I mean, you're talking about growth and demand, which is important, obviously."
+  },
+  {
+   "start": 1852.92,
+   "end": 1858.92,
+   "speaker": null,
+   "text": "But obviously, in this world, you know, interest rates and inflation, bigger kind of macro signal."
+  },
+  {
+   "start": 1858.92,
+   "end": 1861.4,
+   "speaker": null,
+   "text": "Other things like that that you're seeing or thinking about?"
+  },
+  {
+   "start": 1861.7,
+   "end": 1862.04,
+   "speaker": null,
+   "text": "Oh, yeah."
+  },
+  {
+   "start": 1862.16,
+   "end": 1871.26,
+   "speaker": null,
+   "text": "So I think one of the real values of what we do is that we show the volume of the story on both sides of the coin."
+  },
+  {
+   "start": 1871.96,
+   "end": 1878.16,
+   "speaker": null,
+   "text": "Usually, and we're all human like this, like maybe you've got a view on inflation, I've got a view."
+  },
+  {
+   "start": 1878.68,
+   "end": 1885.32,
+   "speaker": null,
+   "text": "And so when I'm listening to the news, I'm keen to hear when people are agreeing with me."
+  },
+  {
+   "start": 1885.32,
+   "end": 1893.68,
+   "speaker": null,
+   "text": "Right? And I'll say, oh, everybody's talking, you know, everybody's agreeing with me. I get excited. I get, I get bulled up because I get the confirmation from it."
+  },
+  {
+   "start": 1893.68,
+   "end": 1915.3,
+   "speaker": null,
+   "text": "And I don't pay attention to the volume of the story on the other side. So for a lot of issues, AI CapEx built, there's enormous volume on both sides of that coin that, oh my God, this is a bubble that's going to burst or nothing stops this train."
+  },
+  {
+   "start": 1915.32,
+   "end": 1916.34,
+   "speaker": null,
+   "text": "Right, right, right."
+  },
+  {
+   "start": 1916.56,
+   "end": 1918.78,
+   "speaker": null,
+   "text": "There's enormous volume on both sides of that."
+  },
+  {
+   "start": 1918.78,
+   "end": 1919.08,
+   "speaker": null,
+   "text": "Interesting."
+  },
+  {
+   "start": 1919.34,
+   "end": 1919.56,
+   "speaker": null,
+   "text": "Right?"
+  },
+  {
+   "start": 1919.9,
+   "end": 1926.1,
+   "speaker": null,
+   "text": "Which, honestly, when there's a lot of volume, story volume on both sides, I don't think there's a lot to be done with it."
+  },
+  {
+   "start": 1926.14,
+   "end": 1926.34,
+   "speaker": null,
+   "text": "Sure."
+  },
+  {
+   "start": 1926.64,
+   "end": 1927.1,
+   "speaker": null,
+   "text": "Yeah, it makes sense."
+  },
+  {
+   "start": 1927.2,
+   "end": 1929.9,
+   "speaker": null,
+   "text": "But it does tell you that's what the market cares about."
+  },
+  {
+   "start": 1930.06,
+   "end": 1936.04,
+   "speaker": null,
+   "text": "So if you have your own information, your own view on it, the market cares."
+  },
+  {
+   "start": 1936.22,
+   "end": 1936.52,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 1937.06,
+   "end": 1939.84,
+   "speaker": null,
+   "text": "Bring you back to inflation, bring you back to recession."
+  },
+  {
+   "start": 1940.7,
+   "end": 1943.28,
+   "speaker": null,
+   "text": "Market doesn't care about either of those topics."
+  },
+  {
+   "start": 1943.28,
+   "end": 1956.2,
+   "speaker": null,
+   "text": "The level of volume on both sides of that coin, both sides of the inflation coin, both sides of the recession coin, is way below average."
+  },
+  {
+   "start": 1956.2,
+   "end": 1962.4,
+   "speaker": null,
+   "text": "So by vol, right? Because it's going to be one or the other, and people are going to be surprised."
+  },
+  {
+   "start": 1962.9,
+   "end": 1963.76,
+   "speaker": null,
+   "text": "It's going to be one or the other."
+  },
+  {
+   "start": 1964.4,
+   "end": 1967.82,
+   "speaker": null,
+   "text": "Or, right, by vol when the story starts to turn."
+  },
+  {
+   "start": 1967.82,
+   "end": 1969.44,
+   "speaker": null,
+   "text": "Starts to turn. That's right. That's the signal."
+  },
+  {
+   "start": 1969.44,
+   "end": 1975.54,
+   "speaker": null,
+   "text": "Because stories can be dormant and muted for a long time."
+  },
+  {
+   "start": 1975.56,
+   "end": 1978.24,
+   "speaker": null,
+   "text": "Because it's supposed to be complacency at large, right?"
+  },
+  {
+   "start": 1978.24,
+   "end": 1978.86,
+   "speaker": null,
+   "text": "Nobody cares."
+  },
+  {
+   "start": 1979.0,
+   "end": 1982.28,
+   "speaker": null,
+   "text": "What you're looking for are the inflection points on the story."
+  },
+  {
+   "start": 1982.36,
+   "end": 1989.08,
+   "speaker": null,
+   "text": "That's super interesting, yeah, because you can use it for direction, but you can also use it for distribution, right?"
+  },
+  {
+   "start": 1990.04,
+   "end": 1990.76,
+   "speaker": null,
+   "text": "Yeah, exactly."
+  },
+  {
+   "start": 1990.76,
+   "end": 2002.74,
+   "speaker": null,
+   "text": "So the easiest use of what we do is look for a story that's dormant, that you think, and be prepared and be watching for it."
+  },
+  {
+   "start": 2002.84,
+   "end": 2009.64,
+   "speaker": null,
+   "text": "And when the dormant story starts to get undormant, then we get involved because it hasn't been discovered yet."
+  },
+  {
+   "start": 2010.68,
+   "end": 2012.84,
+   "speaker": null,
+   "text": "And that's where you make your easy returns."
+  },
+  {
+   "start": 2012.84,
+   "end": 2017.0,
+   "speaker": null,
+   "text": "When the market discovers a story, we just say, oh, yeah, that's a problem."
+  },
+  {
+   "start": 2017.0,
+   "end": 2018.62,
+   "speaker": null,
+   "text": "Oh, yeah, that's an opportunity."
+  },
+  {
+   "start": 2018.62,
+   "end": 2022.56,
+   "speaker": null,
+   "text": "Just a little tick in whether it's in dormancy or whether it's conflict to signal."
+  },
+  {
+   "start": 2023.14,
+   "end": 2024.0,
+   "speaker": null,
+   "text": "And that's really the key."
+  },
+  {
+   "start": 2024.18,
+   "end": 2029.34,
+   "speaker": null,
+   "text": "And it's going to be cheap on vol terms because it's been dormant for so long."
+  },
+  {
+   "start": 2029.4,
+   "end": 2029.74,
+   "speaker": null,
+   "text": "Incredible."
+  },
+  {
+   "start": 2029.92,
+   "end": 2030.3,
+   "speaker": null,
+   "text": "I love it."
+  },
+  {
+   "start": 2030.48,
+   "end": 2030.84,
+   "speaker": null,
+   "text": "I love it."
+  },
+  {
+   "start": 2031.2,
+   "end": 2032.54,
+   "speaker": null,
+   "text": "So let's shift to kind of a bigger now."
+  },
+  {
+   "start": 2032.62,
+   "end": 2037.7,
+   "speaker": null,
+   "text": "Let's use the same tools and the same lens and talk a little bit bigger picture."
+  },
+  {
+   "start": 2037.7,
+   "end": 2045.16,
+   "speaker": null,
+   "text": "So politics and things that aren't just markets that will affect markets, but global conflicts."
+  },
+  {
+   "start": 2045.54,
+   "end": 2047.5,
+   "speaker": null,
+   "text": "What is the administration doing?"
+  },
+  {
+   "start": 2047.5,
+   "end": 2051.98,
+   "speaker": null,
+   "text": "what is it what does the people think it's doing versus maybe what it is do you have any thoughts"
+  },
+  {
+   "start": 2051.98,
+   "end": 2056.78,
+   "speaker": null,
+   "text": "or any signal on yeah i'm gonna i'm gonna give you one specifically and again not sure when this"
+  },
+  {
+   "start": 2056.78,
+   "end": 2062.88,
+   "speaker": null,
+   "text": "yeah right which i love but but but right now as we're talking we're in the middle of the"
+  },
+  {
+   "start": 2062.88,
+   "end": 2071.22,
+   "speaker": null,
+   "text": "greenland thing right and um you know there was an article yesterday about a small danish fund"
+  },
+  {
+   "start": 2071.22,
+   "end": 2077.02,
+   "speaker": null,
+   "text": "getting rid of its treasuries today there's an article about a somewhat larger swedish pension"
+  },
+  {
+   "start": 2077.02,
+   "end": 2083.98,
+   "speaker": null,
+   "text": "fund saying, we're out. So it's this, I'll call it, it's the sell America trade, right? Which"
+  },
+  {
+   "start": 2083.98,
+   "end": 2092.68,
+   "speaker": null,
+   "text": "was a prominent narrative after Liberation Day, after April of last year. What we're seeing,"
+  },
+  {
+   "start": 2092.76,
+   "end": 2102.04,
+   "speaker": null,
+   "text": "so we've got a whole set, we call them semantic signatures, which sounds complicated, but what"
+  },
+  {
+   "start": 2102.04,
+   "end": 2107.88,
+   "speaker": null,
+   "text": "we mean is, it's a story. It's an idea. It's a theme. There are lots of ways to think about"
+  },
+  {
+   "start": 2107.88,
+   "end": 2115.68,
+   "speaker": null,
+   "text": "sell America. There's, is it foreign central banks looking for alternatives to"
+  },
+  {
+   "start": 2115.68,
+   "end": 2126.4,
+   "speaker": null,
+   "text": "U.S. treasuries? Right? That's one. Is it foreign asset owners pulling money out of U.S."
+  },
+  {
+   "start": 2126.4,
+   "end": 2136.92,
+   "speaker": null,
+   "text": "equity markets, right? Is it U.S. asset owners moving assets abroad, right? So what we've seen"
+  },
+  {
+   "start": 2136.92,
+   "end": 2145.02,
+   "speaker": null,
+   "text": "just in the last week is an enormous spike in all of these repatriation merits. It's not where it"
+  },
+  {
+   "start": 2145.02,
+   "end": 2154.94,
+   "speaker": null,
+   "text": "was for April, but it is growing with a bullet, with an absolute bullet. And the really interesting"
+  },
+  {
+   "start": 2154.94,
+   "end": 2167.7,
+   "speaker": null,
+   "text": "part of this is that look it's the thing i'd argue that has driven u.s home bias and u.s outperformance"
+  },
+  {
+   "start": 2167.7,
+   "end": 2176.9,
+   "speaker": null,
+   "text": "for the last whatever 15 years has been inflow of capital to u.s markets in every way you want"
+  },
+  {
+   "start": 2176.9,
+   "end": 2185.96,
+   "speaker": null,
+   "text": "expressed that. That tide is changing. Now, this is a melting iceberg, right? This is not an,"
+  },
+  {
+   "start": 2186.12,
+   "end": 2193.0,
+   "speaker": null,
+   "text": "oh my God, overnight thing. But like any melting iceberg, this is important. This can go on for a"
+  },
+  {
+   "start": 2193.0,
+   "end": 2200.7,
+   "speaker": null,
+   "text": "long time. That is absolutely happening. Foreign asset owners moving money back home. That's"
+  },
+  {
+   "start": 2200.7,
+   "end": 2214.0,
+   "speaker": null,
+   "text": "happening again. Where it becomes a crisis is if U.S. money managers start moving money out of the"
+  },
+  {
+   "start": 2214.0,
+   "end": 2222.12,
+   "speaker": null,
+   "text": "U.S. You never saw that narrative start in April, in May, and June of last year. That narrative"
+  },
+  {
+   "start": 2222.12,
+   "end": 2228.82,
+   "speaker": null,
+   "text": "stayed dormant, even though you had these big spikes in foreign central banks doing this,"
+  },
+  {
+   "start": 2228.82,
+   "end": 2239.66,
+   "speaker": null,
+   "text": "foreign asset owners doing that u.s home bias you know is being questioned u.s losing dollar"
+  },
+  {
+   "start": 2239.66,
+   "end": 2246.46,
+   "speaker": null,
+   "text": "dominance as a you know this is a reserve currency all those stories spiked but the u.s"
+  },
+  {
+   "start": 2246.46,
+   "end": 2255.6,
+   "speaker": null,
+   "text": "asset owner leaving never really even budged that story is starting to move now it's it's not at a"
+  },
+  {
+   "start": 2255.6,
+   "end": 2262.86,
+   "speaker": null,
+   "text": "anywhere near kind of alarm bells yet but you know i was mentioning about a long dormant story"
+  },
+  {
+   "start": 2262.86,
+   "end": 2268.74,
+   "speaker": null,
+   "text": "that's starting to pick up yeah this is a story i don't know that we've seen in 30 years and it's"
+  },
+  {
+   "start": 2268.74,
+   "end": 2272.72,
+   "speaker": null,
+   "text": "starting to pick up well the incredibly important part about how you can fit this in when we're"
+  },
+  {
+   "start": 2272.72,
+   "end": 2279.14,
+   "speaker": null,
+   "text": "talking macro or something big like this too is is the the reflexivity of it right because if people"
+  },
+  {
+   "start": 2279.14,
+   "end": 2293.04,
+   "speaker": null,
+   "text": "And that creates a belief, all broadly, that, for example, in a big picture, that maybe the currency is overvalued or that, you know, things are over the privilege of the dollar, the Fed's losing control."
+  },
+  {
+   "start": 2293.5,
+   "end": 2296.92,
+   "speaker": null,
+   "text": "That can lead reflexively to those outcomes."
+  },
+  {
+   "start": 2297.6,
+   "end": 2303.48,
+   "speaker": null,
+   "text": "So I'm often asked, right, do narratives drive price or does price drive narrative?"
+  },
+  {
+   "start": 2303.8,
+   "end": 2304.08,
+   "speaker": null,
+   "text": "Both."
+  },
+  {
+   "start": 2304.18,
+   "end": 2305.12,
+   "speaker": null,
+   "text": "And the answer is yes."
+  },
+  {
+   "start": 2305.22,
+   "end": 2305.54,
+   "speaker": null,
+   "text": "Yes."
+  },
+  {
+   "start": 2305.74,
+   "end": 2306.74,
+   "speaker": null,
+   "text": "The answer is yes."
+  },
+  {
+   "start": 2306.74,
+   "end": 2307.88,
+   "speaker": null,
+   "text": "The answer is yes."
+  },
+  {
+   "start": 2307.88,
+   "end": 2318.02,
+   "speaker": null,
+   "text": "So what you're describing is exactly what gives story, narrative, a momentum quality to it."
+  },
+  {
+   "start": 2318.02,
+   "end": 2327.5,
+   "speaker": null,
+   "text": "however because there is all this orthogonal stuff happening and it has a dynamic of its own"
+  },
+  {
+   "start": 2327.5,
+   "end": 2336.88,
+   "speaker": null,
+   "text": "the momentum quality of story is you know ten dollar word alert orthogonal to the momentum"
+  },
+  {
+   "start": 2336.88,
+   "end": 2345.16,
+   "speaker": null,
+   "text": "aspect of price right and that's pretty freaking cool that is cool and and uh it's super interesting"
+  },
+  {
+   "start": 2345.16,
+   "end": 2347.58,
+   "speaker": null,
+   "text": "how it goes on"
+  },
+  {
+   "start": 2347.58,
+   "end": 2349.5,
+   "speaker": null,
+   "text": "for a long time when that narrative"
+  },
+  {
+   "start": 2349.5,
+   "end": 2350.92,
+   "speaker": null,
+   "text": "is right, but when it starts to turn"
+  },
+  {
+   "start": 2350.92,
+   "end": 2353.92,
+   "speaker": null,
+   "text": "it can be a dramatic"
+  },
+  {
+   "start": 2353.92,
+   "end": 2355.64,
+   "speaker": null,
+   "text": "kind of move. And again"
+  },
+  {
+   "start": 2355.64,
+   "end": 2357.64,
+   "speaker": null,
+   "text": "great place to use options"
+  },
+  {
+   "start": 2357.64,
+   "end": 2359.58,
+   "speaker": null,
+   "text": "great time and way to"
+  },
+  {
+   "start": 2359.58,
+   "end": 2361.5,
+   "speaker": null,
+   "text": "Phenomenal! I mean, like I say"
+  },
+  {
+   "start": 2361.5,
+   "end": 2363.56,
+   "speaker": null,
+   "text": "this has always been my dream is to"
+  },
+  {
+   "start": 2363.56,
+   "end": 2365.62,
+   "speaker": null,
+   "text": "try to share this with people"
+  },
+  {
+   "start": 2365.62,
+   "end": 2367.34,
+   "speaker": null,
+   "text": "who know, who have"
+  },
+  {
+   "start": 2367.34,
+   "end": 2369.56,
+   "speaker": null,
+   "text": "forgotten more about options than I will ever know"
+  },
+  {
+   "start": 2369.56,
+   "end": 2370.62,
+   "speaker": null,
+   "text": "right?"
+  },
+  {
+   "start": 2370.96,
+   "end": 2373.28,
+   "speaker": null,
+   "text": "But that is exactly the opportunity"
+  },
+  {
+   "start": 2373.28,
+   "end": 2374.5,
+   "speaker": null,
+   "text": "and there are"
+  },
+  {
+   "start": 2374.5,
+   "end": 2376.94,
+   "speaker": null,
+   "text": "the dynamic of"
+  },
+  {
+   "start": 2376.94,
+   "end": 2378.98,
+   "speaker": null,
+   "text": "when, what I'll"
+  },
+  {
+   "start": 2378.98,
+   "end": 2381.02,
+   "speaker": null,
+   "text": "call it, so there's a name for it, it's called"
+  },
+  {
+   "start": 2381.02,
+   "end": 2382.92,
+   "speaker": null,
+   "text": "Common Knowledge. And"
+  },
+  {
+   "start": 2382.92,
+   "end": 2385.32,
+   "speaker": null,
+   "text": "Keynes wrote about this back in the 30s."
+  },
+  {
+   "start": 2385.66,
+   "end": 2386.92,
+   "speaker": null,
+   "text": "This is at the heart of his newspaper"
+  },
+  {
+   "start": 2386.92,
+   "end": 2388.98,
+   "speaker": null,
+   "text": "beauty contest, and, you know, it's not"
+  },
+  {
+   "start": 2388.98,
+   "end": 2389.66,
+   "speaker": null,
+   "text": "what you know,"
+  },
+  {
+   "start": 2390.66,
+   "end": 2392.94,
+   "speaker": null,
+   "text": "it's not what you think, it's not even what you think that"
+  },
+  {
+   "start": 2392.94,
+   "end": 2394.68,
+   "speaker": null,
+   "text": "other people think, it's what"
+  },
+  {
+   "start": 2394.68,
+   "end": 2396.48,
+   "speaker": null,
+   "text": "we all think that we all think."
+  },
+  {
+   "start": 2397.04,
+   "end": 2397.8,
+   "speaker": null,
+   "text": "That's what"
+  },
+  {
+   "start": 2397.8,
+   "end": 2400.88,
+   "speaker": null,
+   "text": "common knowledge is, and that's what drives"
+  },
+  {
+   "start": 2400.88,
+   "end": 2401.92,
+   "speaker": null,
+   "text": "the outcome of"
+  },
+  {
+   "start": 2401.92,
+   "end": 2404.9,
+   "speaker": null,
+   "text": "newspaper beauty contests, which are markets."
+  },
+  {
+   "start": 2405.94,
+   "end": 2412.76,
+   "speaker": null,
+   "text": "So the dynamic of that is you're looking for these common knowledge moments, which is a"
+  },
+  {
+   "start": 2412.76,
+   "end": 2416.48,
+   "speaker": null,
+   "text": "variation of the emperor has no clothes."
+  },
+  {
+   "start": 2417.24,
+   "end": 2421.42,
+   "speaker": null,
+   "text": "So easy example was Biden's debate performance."
+  },
+  {
+   "start": 2421.66,
+   "end": 2426.44,
+   "speaker": null,
+   "text": "That was a common knowledge moment where we all saw what we all saw."
+  },
+  {
+   "start": 2426.44,
+   "end": 2436.22,
+   "speaker": null,
+   "text": "Right. And there's no amount of, you know, the party functionary saying, oh, no, he's actually quite sharp when you get him back."
+  },
+  {
+   "start": 2436.52,
+   "end": 2439.64,
+   "speaker": null,
+   "text": "No, we all saw it. We all saw it with our own eyes."
+  },
+  {
+   "start": 2440.1,
+   "end": 2442.14,
+   "speaker": null,
+   "text": "We just didn't know if everybody else saw it or if that was the common."
+  },
+  {
+   "start": 2442.22,
+   "end": 2448.96,
+   "speaker": null,
+   "text": "But because it was we know that everybody was watching, that's what becomes a common knowledge human."
+  },
+  {
+   "start": 2450.16,
+   "end": 2452.32,
+   "speaker": null,
+   "text": "So you can measure that."
+  },
+  {
+   "start": 2452.32,
+   "end": 2459.7,
+   "speaker": null,
+   "text": "You can measure the half-life of stories and whether they begin to be amplified through a common knowledge effect."
+  },
+  {
+   "start": 2460.6,
+   "end": 2462.04,
+   "speaker": null,
+   "text": "That's exactly what we do."
+  },
+  {
+   "start": 2462.98,
+   "end": 2471.86,
+   "speaker": null,
+   "text": "And no bigger common knowledge problem or thing than the U.S. Federal Reserve is dominant and there's exorbitant privilege of the U.S. dollar."
+  },
+  {
+   "start": 2472.14,
+   "end": 2476.4,
+   "speaker": null,
+   "text": "So that, of all things, to be watching a shift in that, obviously."
+  },
+  {
+   "start": 2476.66,
+   "end": 2480.18,
+   "speaker": null,
+   "text": "The idea of fiscal dominance, again, these are other narratives that we track."
+  },
+  {
+   "start": 2480.18,
+   "end": 2480.36,
+   "speaker": null,
+   "text": "Right."
+  },
+  {
+   "start": 2480.36,
+   "end": 2488.06,
+   "speaker": null,
+   "text": "Right. It's hugely important. Mostly it's hugely important because all of your models that you've"
+  },
+  {
+   "start": 2488.06,
+   "end": 2493.22,
+   "speaker": null,
+   "text": "got, and a lot of people have got, I'll call them linguistic models. They're basically looking at"
+  },
+  {
+   "start": 2493.22,
+   "end": 2497.98,
+   "speaker": null,
+   "text": "a Fed statement to see if this word changed or that word changed or what happened to the dot"
+  },
+  {
+   "start": 2497.98,
+   "end": 2506.26,
+   "speaker": null,
+   "text": "plots, right? If fiscal dominance is what matters, then the efficacy of those models you've built on"
+  },
+  {
+   "start": 2506.26,
+   "end": 2512.42,
+   "speaker": null,
+   "text": "dot plots and Fed statements, they're much less impactful. They won't work the way you thought"
+  },
+  {
+   "start": 2512.42,
+   "end": 2516.34,
+   "speaker": null,
+   "text": "they would work. No, 100%. Just read Arthur Burns. Yeah. Exactly right. I couldn't agree more."
+  },
+  {
+   "start": 2517.44,
+   "end": 2521.08,
+   "speaker": null,
+   "text": "And that is, by the way, a story we've been talking about for a while, but that hasn't been"
+  },
+  {
+   "start": 2521.08,
+   "end": 2526.38,
+   "speaker": null,
+   "text": "central narrative. And I am, even though I don't use your models, there is a lot more tuning into"
+  },
+  {
+   "start": 2526.38,
+   "end": 2531.08,
+   "speaker": null,
+   "text": "that. And you're seeing it work, importantly. Again, this is what I meant about how"
+  },
+  {
+   "start": 2531.08,
+   "end": 2535.88,
+   "speaker": null,
+   "text": "traitors, right, immediately get what I'm at."
+  },
+  {
+   "start": 2535.98,
+   "end": 2539.56,
+   "speaker": null,
+   "text": "Because you are immersed in news flow all the time."
+  },
+  {
+   "start": 2539.6,
+   "end": 2539.8,
+   "speaker": null,
+   "text": "Right."
+  },
+  {
+   "start": 2540.14,
+   "end": 2543.8,
+   "speaker": null,
+   "text": "And you may have your own view of things, I'm sure you do,"
+  },
+  {
+   "start": 2543.88,
+   "end": 2546.3,
+   "speaker": null,
+   "text": "but what you know is that your view doesn't really matter."
+  },
+  {
+   "start": 2546.3,
+   "end": 2547.94,
+   "speaker": null,
+   "text": "It doesn't matter till, right."
+  },
+  {
+   "start": 2548.5,
+   "end": 2551.14,
+   "speaker": null,
+   "text": "Until the rest of the world comes around to it."
+  },
+  {
+   "start": 2551.98,
+   "end": 2554.26,
+   "speaker": null,
+   "text": "I guess to kind of put a bow on this,"
+  },
+  {
+   "start": 2554.9,
+   "end": 2560.74,
+   "speaker": null,
+   "text": "obviously, you know, game theory and playing the players is critical."
+  },
+  {
+   "start": 2561.08,
+   "end": 2569.58,
+   "speaker": null,
+   "text": "um uh colorabilities are not just what you think uh in a kind of blank slate world based on the"
+  },
+  {
+   "start": 2569.58,
+   "end": 2574.36,
+   "speaker": null,
+   "text": "numbers you see is happening it's also a matter of what others think and and how they might move"
+  },
+  {
+   "start": 2574.36,
+   "end": 2580.76,
+   "speaker": null,
+   "text": "and their sentiment like you talked about um if we start deploying that using options as we talked"
+  },
+  {
+   "start": 2580.76,
+   "end": 2586.74,
+   "speaker": null,
+   "text": "about is an incredible way to take something that is not conventional wisdom that is may start to"
+  },
+  {
+   "start": 2586.74,
+   "end": 2592.68,
+   "speaker": null,
+   "text": "turn and may see an incredible shift. Like you're getting signal that, that, that, um, that's a"
+  },
+  {
+   "start": 2592.68,
+   "end": 2599.76,
+   "speaker": null,
+   "text": "vulnerable sentiment, maybe that's turning. So incredibly powerful in that sense. Um, but,"
+  },
+  {
+   "start": 2600.32,
+   "end": 2607.4,
+   "speaker": null,
+   "text": "but how do you locate what those items are? Is that all qualitative? Is that all like just a"
+  },
+  {
+   "start": 2607.4,
+   "end": 2612.24,
+   "speaker": null,
+   "text": "sense of what's important? Um, you know, how do you, how do you know what to look at and what"
+  },
+  {
+   "start": 2612.24,
+   "end": 2616.08,
+   "speaker": null,
+   "text": "opinions matter the most? And where are the things that might be driving the next sentiment?"
+  },
+  {
+   "start": 2616.74,
+   "end": 2624.96,
+   "speaker": null,
+   "text": "Um, so the way to use this, the way to use this, and this is why we decided, you know, we're not going to do a little hedge fund on this."
+  },
+  {
+   "start": 2625.08,
+   "end": 2641.0,
+   "speaker": null,
+   "text": "We want to make the data available to everyone involved in this because I think I know, I think I, I think I've got a good view of what's important with AI technology."
+  },
+  {
+   "start": 2641.0,
+   "end": 2657.8,
+   "speaker": null,
+   "text": "I've been doing this for 35 years. I think I actually have deep, substantive knowledge of this area. I also think I've got deep, substantive knowledge of the companies and the trading dynamics, at least in equity world. That's been my field."
+  },
+  {
+   "start": 2657.8,
+   "end": 2665.82,
+   "speaker": null,
+   "text": "i don't know a damn thing about fx right i don't know a damn thing about consumer discretionary"
+  },
+  {
+   "start": 2665.82,
+   "end": 2672.72,
+   "speaker": null,
+   "text": "right i don't know i don't know a damn thing about so much right the way to use this is"
+  },
+  {
+   "start": 2672.72,
+   "end": 2679.82,
+   "speaker": null,
+   "text": "what do you really know what do you really know and that could be flow data that could be i know"
+  },
+  {
+   "start": 2679.82,
+   "end": 2688.24,
+   "speaker": null,
+   "text": "structured data. I know market dynamics of this particular trade. It could be, oh, I know the"
+  },
+  {
+   "start": 2688.24,
+   "end": 2695.2,
+   "speaker": null,
+   "text": "fundamentals of this space really well. And way to use this is to figure out when does my"
+  },
+  {
+   "start": 2695.2,
+   "end": 2701.87,
+   "speaker": null,
+   "text": "substantive knowledge, my deep knowledge, when does it freaking matter? And you just set off"
+  },
+  {
+   "start": 2701.87,
+   "end": 2704.79,
+   "speaker": null,
+   "text": "like a big light bulb in my head as you're talking. And I'm just going to find this"
+  },
+  {
+   "start": 2704.79,
+   "end": 2710.99,
+   "speaker": null,
+   "text": "something interesting. And I think the listeners will as well. I've talked about before, have you"
+  },
+  {
+   "start": 2710.99,
+   "end": 2719.19,
+   "speaker": null,
+   "text": "look at historic data when we see period broadly like we're seeing now right um uh like the 60s"
+  },
+  {
+   "start": 2719.19,
+   "end": 2728.19,
+   "speaker": null,
+   "text": "and 70s or maybe like the 30s 40s in a sense where there's less um control from federal reserve and"
+  },
+  {
+   "start": 2728.19,
+   "end": 2735.35,
+   "speaker": null,
+   "text": "dominance in a sense of of one entity who has clear power or more kind of placid time with less"
+  },
+  {
+   "start": 2735.35,
+   "end": 2740.39,
+   "speaker": null,
+   "text": "kind of conflict i get into why we're kind of similar there but when you enter these periods"
+  },
+  {
+   "start": 2740.39,
+   "end": 2749.13,
+   "speaker": null,
+   "text": "you have a dramatic departure in how things move regime change truly is a"
+  },
+  {
+   "start": 2749.13,
+   "end": 2755.05,
+   "speaker": null,
+   "text": "a change dramatic change in the distribution of not just one thing but of everything"
+  },
+  {
+   "start": 2755.05,
+   "end": 2761.53,
+   "speaker": null,
+   "text": "in these periods i'll give the 60s and 70s as the the most near yeah kind of example"
+  },
+  {
+   "start": 2761.53,
+   "end": 2768.37,
+   "speaker": null,
+   "text": "we see incredible fx movement you mentioned fx obviously interest rate volatility and"
+  },
+  {
+   "start": 2768.37,
+   "end": 2773.67,
+   "speaker": null,
+   "text": "distribution go through the roof precious metals things like that commodities well they start to"
+  },
+  {
+   "start": 2773.67,
+   "end": 2777.91,
+   "speaker": null,
+   "text": "move in ways that are completely different right but equities themselves you would think oh those"
+  },
+  {
+   "start": 2777.91,
+   "end": 2783.39,
+   "speaker": null,
+   "text": "would be more volatile in some strange ways become less volatile um nominal assets you know in that"
+  },
+  {
+   "start": 2783.39,
+   "end": 2790.57,
+   "speaker": null,
+   "text": "sense that are a push pull become less volatile on there's certain assets that dramatically change"
+  },
+  {
+   "start": 2790.57,
+   "end": 2795.77,
+   "speaker": null,
+   "text": "their distribution it's not just everything that becomes more volatile and can i tell you why that"
+  },
+  {
+   "start": 2795.77,
+   "end": 2797.87,
+   "speaker": null,
+   "text": "is? Sure. The reason"
+  },
+  {
+   "start": 2797.87,
+   "end": 2799.77,
+   "speaker": null,
+   "text": "why that is, and you put your finger on it"
+  },
+  {
+   "start": 2799.77,
+   "end": 2801.71,
+   "speaker": null,
+   "text": "and say there's a regime change, right?"
+  },
+  {
+   "start": 2802.19,
+   "end": 2803.53,
+   "speaker": null,
+   "text": "So when you move towards"
+  },
+  {
+   "start": 2803.53,
+   "end": 2805.71,
+   "speaker": null,
+   "text": "what you want to call it, multipolar, when you call it"
+  },
+  {
+   "start": 2805.71,
+   "end": 2807.75,
+   "speaker": null,
+   "text": "more independent policy, there"
+  },
+  {
+   "start": 2807.75,
+   "end": 2809.73,
+   "speaker": null,
+   "text": "is, after the great"
+  },
+  {
+   "start": 2809.73,
+   "end": 2811.75,
+   "speaker": null,
+   "text": "financial crisis, there was"
+  },
+  {
+   "start": 2811.75,
+   "end": 2814.09,
+   "speaker": null,
+   "text": "no difference between"
+  },
+  {
+   "start": 2814.09,
+   "end": 2815.95,
+   "speaker": null,
+   "text": "central bank policy"
+  },
+  {
+   "start": 2815.95,
+   "end": 2817.27,
+   "speaker": null,
+   "text": "and the developed world."
+  },
+  {
+   "start": 2817.65,
+   "end": 2820.15,
+   "speaker": null,
+   "text": "They were all singing from the same"
+  },
+  {
+   "start": 2820.15,
+   "end": 2821.97,
+   "speaker": null,
+   "text": "hymnal,"
+  },
+  {
+   "start": 2822.13,
+   "end": 2823.49,
+   "speaker": null,
+   "text": "the same choir book, right?"
+  },
+  {
+   "start": 2823.65,
+   "end": 2825.09,
+   "speaker": null,
+   "text": "There was no difference"
+  },
+  {
+   "start": 2825.09,
+   "end": 2836.67,
+   "speaker": null,
+   "text": "To make money, whether it's FX, whether it's rates, rates and FX are the two best examples of this, you need difference."
+  },
+  {
+   "start": 2836.95,
+   "end": 2839.89,
+   "speaker": null,
+   "text": "You need difference between national policies."
+  },
+  {
+   "start": 2840.25,
+   "end": 2844.75,
+   "speaker": null,
+   "text": "Today, we have that difference because, as you put it, the regime has changed."
+  },
+  {
+   "start": 2844.75,
+   "end": 2851.65,
+   "speaker": null,
+   "text": "put it another way i completely agree we're in a room and there's one giant uh strong person with"
+  },
+  {
+   "start": 2851.65,
+   "end": 2859.11,
+   "speaker": null,
+   "text": "all the weapons piece to control exactly but the second there starts to be for any reason"
+  },
+  {
+   "start": 2859.11,
+   "end": 2863.05,
+   "speaker": null,
+   "text": "a lack of control i'm not saying that person is not powerful anymore but there are others"
+  },
+  {
+   "start": 2863.05,
+   "end": 2872.41,
+   "speaker": null,
+   "text": "uh it becomes a multi-polar uh much more you don't go from just uh you know slightly volatile"
+  },
+  {
+   "start": 2872.41,
+   "end": 2874.43,
+   "speaker": null,
+   "text": "but more volatile or whatever you have"
+  },
+  {
+   "start": 2874.43,
+   "end": 2874.97,
+   "speaker": null,
+   "text": "a complete"
+  },
+  {
+   "start": 2874.97,
+   "end": 2877.97,
+   "speaker": null,
+   "text": "the dimensions of volatility"
+  },
+  {
+   "start": 2877.97,
+   "end": 2880.05,
+   "speaker": null,
+   "text": "go from two to"
+  },
+  {
+   "start": 2880.05,
+   "end": 2881.65,
+   "speaker": null,
+   "text": "infinite"
+  },
+  {
+   "start": 2881.65,
+   "end": 2884.59,
+   "speaker": null,
+   "text": "global macro is"
+  },
+  {
+   "start": 2884.59,
+   "end": 2886.23,
+   "speaker": null,
+   "text": "trading rates and effects"
+  },
+  {
+   "start": 2886.23,
+   "end": 2888.21,
+   "speaker": null,
+   "text": "that's what it is, that's global macro"
+  },
+  {
+   "start": 2888.21,
+   "end": 2890.47,
+   "speaker": null,
+   "text": "and to make money with that"
+  },
+  {
+   "start": 2890.47,
+   "end": 2892.21,
+   "speaker": null,
+   "text": "it only requires"
+  },
+  {
+   "start": 2892.21,
+   "end": 2892.89,
+   "speaker": null,
+   "text": "difference"
+  },
+  {
+   "start": 2892.89,
+   "end": 2895.33,
+   "speaker": null,
+   "text": "and that's what we've got to do"
+  },
+  {
+   "start": 2895.33,
+   "end": 2897.93,
+   "speaker": null,
+   "text": "and so critically now tying this into what you were talking about"
+  },
+  {
+   "start": 2897.93,
+   "end": 2899.17,
+   "speaker": null,
+   "text": "not to go off on a tangent"
+  },
+  {
+   "start": 2899.17,
+   "end": 2901.91,
+   "speaker": null,
+   "text": "the more untethered"
+  },
+  {
+   "start": 2901.91,
+   "end": 2910.77,
+   "speaker": null,
+   "text": "markets may be to a certain kind of fixed system with certain fixed rules um the more"
+  },
+  {
+   "start": 2910.77,
+   "end": 2919.47,
+   "speaker": null,
+   "text": "narratives can amount the more uh because we don't know a change it's easy to see hurting and"
+  },
+  {
+   "start": 2919.47,
+   "end": 2923.89,
+   "speaker": null,
+   "text": "um because there's less constraint the possibilities are greater i would think"
+  },
+  {
+   "start": 2923.89,
+   "end": 2929.21,
+   "speaker": null,
+   "text": "i don't know do you agree with that or do you oh no so there have been three structural changes"
+  },
+  {
+   "start": 2929.21,
+   "end": 2934.55,
+   "speaker": null,
+   "text": "that submit the role of narrative telling"
+  },
+  {
+   "start": 2934.55,
+   "end": 2937.59,
+   "speaker": null,
+   "text": "and the efficacy of narrative telling in our lives."
+  },
+  {
+   "start": 2938.19,
+   "end": 2941.35,
+   "speaker": null,
+   "text": "So the first one is there's a structural change"
+  },
+  {
+   "start": 2941.35,
+   "end": 2943.65,
+   "speaker": null,
+   "text": "in the way news is delivered."
+  },
+  {
+   "start": 2944.29,
+   "end": 2946.97,
+   "speaker": null,
+   "text": "To 24-7, you see it here,"
+  },
+  {
+   "start": 2947.75,
+   "end": 2950.69,
+   "speaker": null,
+   "text": "the financial, and I'm using air quotes here,"
+  },
+  {
+   "start": 2950.79,
+   "end": 2952.27,
+   "speaker": null,
+   "text": "the financial news channels."
+  },
+  {
+   "start": 2952.39,
+   "end": 2959.05,
+   "speaker": null,
+   "text": "I'm using air quotes because there's not enough hard news"
+  },
+  {
+   "start": 2959.05,
+   "end": 2967.81,
+   "speaker": null,
+   "text": "to fill the time. So on all of the financial news stations, the time is filled by people"
+  },
+  {
+   "start": 2967.81,
+   "end": 2975.43,
+   "speaker": null,
+   "text": "presenting story, by people giving their opinion. That's what fills the time. So that's structural"
+  },
+  {
+   "start": 2975.43,
+   "end": 2982.29,
+   "speaker": null,
+   "text": "change number one. Structural change number two is these little things we carry around with"
+  },
+  {
+   "start": 2982.29,
+   "end": 2988.65,
+   "speaker": null,
+   "text": "ourselves all the time, a little dopamine machine. We immerse ourselves in constant messaging,"
+  },
+  {
+   "start": 2989.65,
+   "end": 2994.41,
+   "speaker": null,
+   "text": "right? We do it to ourselves. We give ourselves over to the constant messaging."
+  },
+  {
+   "start": 2995.13,
+   "end": 3003.39,
+   "speaker": null,
+   "text": "Third structural change, and it really was the GFC that did this, where central bankers said,"
+  },
+  {
+   "start": 3003.81,
+   "end": 3010.71,
+   "speaker": null,
+   "text": "we're going to start using our words for effect, not for what we really think,"
+  },
+  {
+   "start": 3010.71,
+   "end": 3016.25,
+   "speaker": null,
+   "text": "Not that we're lying, but we're using them intentionally to try to change investor behavior."
+  },
+  {
+   "start": 3017.41,
+   "end": 3022.39,
+   "speaker": null,
+   "text": "And the enormous success of that was picked up by every CEO."
+  },
+  {
+   "start": 3023.63,
+   "end": 3029.47,
+   "speaker": null,
+   "text": "Today's CEO, you're not being evaluated on, can I get an additional turn of operating leverage?"
+  },
+  {
+   "start": 3029.97,
+   "end": 3033.95,
+   "speaker": null,
+   "text": "Or, you know, what's my capacity utilization in the Des Moines factory?"
+  },
+  {
+   "start": 3034.47,
+   "end": 3037.43,
+   "speaker": null,
+   "text": "It's, can I tell a story that gets a multiple?"
+  },
+  {
+   "start": 3037.77,
+   "end": 3038.07,
+   "speaker": null,
+   "text": "That's right."
+  },
+  {
+   "start": 3038.47,
+   "end": 3038.69,
+   "speaker": null,
+   "text": "Right?"
+  },
+  {
+   "start": 3038.69,
+   "end": 3040.19,
+   "speaker": null,
+   "text": "Because multiple is story."
+  },
+  {
+   "start": 3040.19,
+   "end": 3041.59,
+   "speaker": null,
+   "text": "Elon Musk is the wealthiest man in the world."
+  },
+  {
+   "start": 3042.51,
+   "end": 3042.95,
+   "speaker": null,
+   "text": "Absolutely."
+  },
+  {
+   "start": 3043.31,
+   "end": 3046.07,
+   "speaker": null,
+   "text": "It doesn't matter what Tesla's deliveries were."
+  },
+  {
+   "start": 3046.13,
+   "end": 3046.91,
+   "speaker": null,
+   "text": "It doesn't matter."
+  },
+  {
+   "start": 3047.31,
+   "end": 3053.77,
+   "speaker": null,
+   "text": "What matters is, can he tell a story about robots in space 20 years from now?"
+  },
+  {
+   "start": 3053.85,
+   "end": 3054.71,
+   "speaker": null,
+   "text": "I couldn't agree more."
+  },
+  {
+   "start": 3054.79,
+   "end": 3055.71,
+   "speaker": null,
+   "text": "I think that's so true."
+  },
+  {
+   "start": 3056.49,
+   "end": 3060.53,
+   "speaker": null,
+   "text": "So all of this stuff cements the role of narrative in our lives."
+  },
+  {
+   "start": 3061.17,
+   "end": 3062.35,
+   "speaker": null,
+   "text": "We've done it to ourselves."
+  },
+  {
+   "start": 3062.35,
+   "end": 3067.21,
+   "speaker": null,
+   "text": "It's embedded in the structure of our technology and our media systems."
+  },
+  {
+   "start": 3067.67,
+   "end": 3069.15,
+   "speaker": null,
+   "text": "And it works."
+  },
+  {
+   "start": 3069.15,
+   "end": 3079.32,
+   "speaker": null,
+   "text": "all right the last piece here which i think is we talk about playing the players but now"
+  },
+  {
+   "start": 3079.32,
+   "end": 3083.02,
+   "speaker": null,
+   "text": "what about playing the system that plays the players as we grow right because"
+  },
+  {
+   "start": 3083.02,
+   "end": 3088.26,
+   "speaker": null,
+   "text": "we talk about reflexivity you know ai is going to become omnipresent in some way"
+  },
+  {
+   "start": 3088.26,
+   "end": 3093.28,
+   "speaker": null,
+   "text": "you are on a cutting edge on the front edge of something that i think will"
+  },
+  {
+   "start": 3093.28,
+   "end": 3100.1,
+   "speaker": null,
+   "text": "transformational and critical it's a huge part of the power of ai is bringing it i uh i often"
+  },
+  {
+   "start": 3100.1,
+   "end": 3106.5,
+   "speaker": null,
+   "text": "to talk about this concept of knowledge is vol dampening right the more we learn and the better"
+  },
+  {
+   "start": 3106.5,
+   "end": 3112.6,
+   "speaker": null,
+   "text": "that we get at doing these things the more reflexively it uh it reverses the outcomes"
+  },
+  {
+   "start": 3112.6,
+   "end": 3118.42,
+   "speaker": null,
+   "text": "obviously uh that that that is it is it knowledge is vol dampening or the spread of knowledge is"
+  },
+  {
+   "start": 3118.42,
+   "end": 3122.2,
+   "speaker": null,
+   "text": "vol dampening well yeah i mean universal not not a single person's knowledge right right because"
+  },
+  {
+   "start": 3122.2,
+   "end": 3128.9,
+   "speaker": null,
+   "text": "private information is what drives alpha right yeah yeah yeah yeah yeah yeah yeah yeah but 100"
+  },
+  {
+   "start": 3128.9,
+   "end": 3136.46,
+   "speaker": null,
+   "text": "percent so um and so like my next question is kind of a two-part question would be one how do"
+  },
+  {
+   "start": 3136.46,
+   "end": 3142.8,
+   "speaker": null,
+   "text": "you think ai and narrative are going to begin to i know how you can use it now but how is it more"
+  },
+  {
+   "start": 3142.8,
+   "end": 3150.1,
+   "speaker": null,
+   "text": "university going to be shape how we are how markets trade and and and and not you can talk"
+  },
+  {
+   "start": 3150.1,
+   "end": 3155.9,
+   "speaker": null,
+   "text": "about it in time frame is like in your mind like sure the next one two five years the next 10 years"
+  },
+  {
+   "start": 3155.9,
+   "end": 3160.5,
+   "speaker": null,
+   "text": "next 20 years what is their thought i mean yeah who knows yeah yeah well so if anybody would have"
+  },
+  {
+   "start": 3160.5,
+   "end": 3166.4,
+   "speaker": null,
+   "text": "a sense yeah i mean one enormous dynamic is what all the pod shops are doing right is there's trying"
+  },
+  {
+   "start": 3166.4,
+   "end": 3173.28,
+   "speaker": null,
+   "text": "to look to you know it's this idea of agentics right you're trying to to create an ai agent"
+  },
+  {
+   "start": 3173.28,
+   "end": 3181.34,
+   "speaker": null,
+   "text": "that can replace your consumer discretionary pod yep you know so you know izzy and blaine that"
+  },
+  {
+   "start": 3181.34,
+   "end": 3188.62,
+   "speaker": null,
+   "text": "whole crew right i mean what they would love to do is replace their very expensive people with"
+  },
+  {
+   "start": 3188.62,
+   "end": 3196.46,
+   "speaker": null,
+   "text": "ai agents that would do the same thing i said everyone involved in this space of ai and markets"
+  },
+  {
+   "start": 3196.46,
+   "end": 3204.08,
+   "speaker": null,
+   "text": "has been gunning for that yeah and we're still a million miles from yeah we're still a million"
+  },
+  {
+   "start": 3204.08,
+   "end": 3210.1,
+   "speaker": null,
+   "text": "freaking miles right and my uh and then the narrative is as much clues the closer than"
+  },
+  {
+   "start": 3210.1,
+   "end": 3211.76,
+   "speaker": null,
+   "text": "people think, which probably should be out there."
+  },
+  {
+   "start": 3212.04,
+   "end": 3213.08,
+   "speaker": null,
+   "text": "Well, and that's the other side."
+  },
+  {
+   "start": 3213.18,
+   "end": 3220.24,
+   "speaker": null,
+   "text": "So the way that AI is being used very effectively today is for AI slop, right?"
+  },
+  {
+   "start": 3220.24,
+   "end": 3231.86,
+   "speaker": null,
+   "text": "It's for the generation of content and stories to magnify the nudge that we would get from"
+  },
+  {
+   "start": 3231.86,
+   "end": 3237.72,
+   "speaker": null,
+   "text": "a political party, that we would get from a corporation, that we'd get from a central"
+  },
+  {
+   "start": 3237.72,
+   "end": 3238.14,
+   "speaker": null,
+   "text": "bank."
+  },
+  {
+   "start": 3239.14,
+   "end": 3241.64,
+   "speaker": null,
+   "text": "That's totally happening now."
+  },
+  {
+   "start": 3242.02,
+   "end": 3247.2,
+   "speaker": null,
+   "text": "Now, personally, for what we do, I don't care, right?"
+  },
+  {
+   "start": 3247.2,
+   "end": 3253.12,
+   "speaker": null,
+   "text": "Because I often get that question, well, is the story that you're picking up on, is it right?"
+  },
+  {
+   "start": 3254.18,
+   "end": 3255.74,
+   "speaker": null,
+   "text": "And I say, I don't know."
+  },
+  {
+   "start": 3256.08,
+   "end": 3257.66,
+   "speaker": null,
+   "text": "And I don't care, right?"
+  },
+  {
+   "start": 3257.7,
+   "end": 3264.38,
+   "speaker": null,
+   "text": "Because that's your job, right, honestly, to have that view of what reality actually is."
+  },
+  {
+   "start": 3265.0,
+   "end": 3267.22,
+   "speaker": null,
+   "text": "All I can tell you is how reality is being presented."
+  },
+  {
+   "start": 3267.22,
+   "end": 3279.66,
+   "speaker": null,
+   "text": "And the two trends we see are, A, there's been a fragmentation of storytelling, meaning there are a lot of discrete stories that are being told in markets all the time."
+  },
+  {
+   "start": 3280.1,
+   "end": 3286.22,
+   "speaker": null,
+   "text": "But the firepower behind those stories has grown significantly."
+  },
+  {
+   "start": 3288.22,
+   "end": 3291.96,
+   "speaker": null,
+   "text": "So I don't see any spread of knowledge."
+  },
+  {
+   "start": 3291.96,
+   "end": 3301.44,
+   "speaker": null,
+   "text": "what i see is the spread of truthiness of stories that sound were accurate right so um"
+  },
+  {
+   "start": 3301.44,
+   "end": 3305.98,
+   "speaker": null,
+   "text": "it's like people out there who realize the power of this that are then trying to minute like move"
+  },
+  {
+   "start": 3305.98,
+   "end": 3312.0,
+   "speaker": null,
+   "text": "the the the center not sentiment but the the stories yeah and look and we track this stuff"
+  },
+  {
+   "start": 3312.0,
+   "end": 3316.48,
+   "speaker": null,
+   "text": "too we've published a couple pieces on it so i mean you can basically you're tracking like"
+  },
+  {
+   "start": 3316.48,
+   "end": 3322.18,
+   "speaker": null,
+   "text": "patient zero and the the easiest place to track this is on some of the reddit in the subreddit"
+  },
+  {
+   "start": 3322.18,
+   "end": 3329.72,
+   "speaker": null,
+   "text": "boards where you can actually trace where where it started and and the way it works is you'll get"
+  },
+  {
+   "start": 3329.72,
+   "end": 3336.8,
+   "speaker": null,
+   "text": "somebody with a position and you can i call it snowballs right you start like a dozen different"
+  },
+  {
+   "start": 3336.8,
+   "end": 3343.6,
+   "speaker": null,
+   "text": "snowballs at the top of the hill in hopes that one of them picks up traction and starts being"
+  },
+  {
+   "start": 3343.6,
+   "end": 3350.9,
+   "speaker": null,
+   "text": "organically amplified so it becomes an avalanche because you're positioned to profit from the"
+  },
+  {
+   "start": 3350.9,
+   "end": 3353.64,
+   "speaker": null,
+   "text": "avalanche. That's the wrong point."
+  },
+  {
+   "start": 3353.66,
+   "end": 3356.16,
+   "speaker": null,
+   "text": "It's like a new form of activist investing, in a sense."
+  },
+  {
+   "start": 3356.22,
+   "end": 3363.54,
+   "speaker": null,
+   "text": "It is. In the same way that the job of any S&P 500 CEO is to tell a story that generates a"
+  },
+  {
+   "start": 3363.54,
+   "end": 3375.5,
+   "speaker": null,
+   "text": "Multiple activists and, you know, it's the names we know around the meme stocks we know."
+  },
+  {
+   "start": 3376.22,
+   "end": 3380.22,
+   "speaker": null,
+   "text": "The whole game is to start that snowball rolling down the hill."
+  },
+  {
+   "start": 3380.92,
+   "end": 3382.9,
+   "speaker": null,
+   "text": "That's how you make your money with activists."
+  },
+  {
+   "start": 3383.42,
+   "end": 3391.54,
+   "speaker": null,
+   "text": "Do you have clients that don't need names, but that don't just use it in the original way we're talking about,"
+  },
+  {
+   "start": 3391.54,
+   "end": 3400.34,
+   "speaker": null,
+   "text": "But really to find out where there's vulnerability and where they can actually themselves drive stories to create better outcomes for themselves?"
+  },
+  {
+   "start": 3400.44,
+   "end": 3403.08,
+   "speaker": null,
+   "text": "Because I would think that's also a place where this ultimately goes, right?"
+  },
+  {
+   "start": 3403.4,
+   "end": 3405.44,
+   "speaker": null,
+   "text": "Not in markets."
+  },
+  {
+   "start": 3405.6,
+   "end": 3405.76,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 3406.0,
+   "end": 3406.22,
+   "speaker": null,
+   "text": "Right?"
+  },
+  {
+   "start": 3406.3,
+   "end": 3407.06,
+   "speaker": null,
+   "text": "Not in markets."
+  },
+  {
+   "start": 3408.54,
+   "end": 3409.06,
+   "speaker": null,
+   "text": "Politically?"
+  },
+  {
+   "start": 3409.92,
+   "end": 3411.78,
+   "speaker": null,
+   "text": "Because it also applies to politics, right?"
+  },
+  {
+   "start": 3411.78,
+   "end": 3427.36,
+   "speaker": null,
+   "text": "It applies to a million percent politics where we've had some conversations, let's say, has been within consumer brands because brand awareness and brand creation."
+  },
+  {
+   "start": 3427.84,
+   "end": 3428.84,
+   "speaker": null,
+   "text": "The original nudge, right?"
+  },
+  {
+   "start": 3428.92,
+   "end": 3429.86,
+   "speaker": null,
+   "text": "It's all story."
+  },
+  {
+   "start": 3429.98,
+   "end": 3430.78,
+   "speaker": null,
+   "text": "It's all nudge."
+  },
+  {
+   "start": 3430.78,
+   "end": 3449.2,
+   "speaker": null,
+   "text": "And to date, it hasn't been, although you could do it, say, where is fertile ground for creating a brand that applies to this rising self-perception of identity of a consumer demographic, as a consumer demographic?"
+  },
+  {
+   "start": 3450.5,
+   "end": 3455.28,
+   "speaker": null,
+   "text": "Where we see it now mostly is with some, because they say, how's my brand working?"
+  },
+  {
+   "start": 3457.08,
+   "end": 3459.44,
+   "speaker": null,
+   "text": "Because that's a little story about your marketing dollars."
+  },
+  {
+   "start": 3459.44,
+   "end": 3461.3,
+   "speaker": null,
+   "text": "You know half of it is wasted."
+  },
+  {
+   "start": 3461.42,
+   "end": 3462.44,
+   "speaker": null,
+   "text": "You just don't know which half."
+  },
+  {
+   "start": 3463.34,
+   "end": 3472.7,
+   "speaker": null,
+   "text": "And so we're actually able to track what are these ideas that you're trying to drive into markets actually didn't track you."
+  },
+  {
+   "start": 3473.6,
+   "end": 3477.88,
+   "speaker": null,
+   "text": "Well, one thing's for clear, incredibly powerful stuff, whether in markets or otherwise."
+  },
+  {
+   "start": 3478.2,
+   "end": 3479.44,
+   "speaker": null,
+   "text": "And also, I mean—"
+  },
+  {
+   "start": 3480.1,
+   "end": 3480.7,
+   "speaker": null,
+   "text": "It's just fun."
+  },
+  {
+   "start": 3480.96,
+   "end": 3482.08,
+   "speaker": null,
+   "text": "Oh, it's definitely fun."
+  },
+  {
+   "start": 3482.28,
+   "end": 3483.86,
+   "speaker": null,
+   "text": "We could talk about this for hours."
+  },
+  {
+   "start": 3484.08,
+   "end": 3485.58,
+   "speaker": null,
+   "text": "I'm sure we will again."
+  },
+  {
+   "start": 3485.58,
+   "end": 3488.92,
+   "speaker": null,
+   "text": "But wow, what incredible, powerful stuff."
+  },
+  {
+   "start": 3488.92,
+   "end": 3490.8,
+   "speaker": null,
+   "text": "and a brave new world, I will say."
+  },
+  {
+   "start": 3490.96,
+   "end": 3495.42,
+   "speaker": null,
+   "text": "I think, you know, we talked 10 years ago at the TRP."
+  },
+  {
+   "start": 3496.1,
+   "end": 3497.98,
+   "speaker": null,
+   "text": "I can only imagine what 10 years from now,"
+  },
+  {
+   "start": 3498.08,
+   "end": 3499.64,
+   "speaker": null,
+   "text": "given the advancements, you know,"
+  },
+  {
+   "start": 3499.66,
+   "end": 3501.06,
+   "speaker": null,
+   "text": "what those conversations would be like."
+  },
+  {
+   "start": 3501.06,
+   "end": 3504.24,
+   "speaker": null,
+   "text": "My hope, my strongest hope is that we get"
+  },
+  {
+   "start": 3504.24,
+   "end": 3507.84,
+   "speaker": null,
+   "text": "decentralized, distributed AI."
+  },
+  {
+   "start": 3509.14,
+   "end": 3511.12,
+   "speaker": null,
+   "text": "We need open source AI in the worst."
+  },
+  {
+   "start": 3511.42,
+   "end": 3513.6,
+   "speaker": null,
+   "text": "I mean, open source AI just means that the weights are,"
+  },
+  {
+   "start": 3513.6,
+   "end": 3515.42,
+   "speaker": null,
+   "text": "and you could run it on a local machine."
+  },
+  {
+   "start": 3517.72,
+   "end": 3518.12,
+   "speaker": null,
+   "text": "Right."
+  },
+  {
+   "start": 3518.48,
+   "end": 3519.76,
+   "speaker": null,
+   "text": "That's going to tell the tale."
+  },
+  {
+   "start": 3519.92,
+   "end": 3520.08,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 3520.22,
+   "end": 3524.14,
+   "speaker": null,
+   "text": "The risk is that we get centralized, controlled AI."
+  },
+  {
+   "start": 3524.72,
+   "end": 3529.68,
+   "speaker": null,
+   "text": "Especially with these types of tools and this ability to nudge in a very analytical way."
+  },
+  {
+   "start": 3530.0,
+   "end": 3530.58,
+   "speaker": null,
+   "text": "Exactly right."
+  },
+  {
+   "start": 3531.22,
+   "end": 3533.98,
+   "speaker": null,
+   "text": "Ben, thank you so much for sitting down with me."
+  },
+  {
+   "start": 3534.04,
+   "end": 3534.6,
+   "speaker": null,
+   "text": "One incredible conversation."
+  },
+  {
+   "start": 3534.6,
+   "end": 3535.28,
+   "speaker": null,
+   "text": "Thanks for having me."
+  },
+  {
+   "start": 3535.36,
+   "end": 3536.16,
+   "speaker": null,
+   "text": "Thanks for having me."
+  },
+  {
+   "start": 3536.18,
+   "end": 3537.84,
+   "speaker": null,
+   "text": "Hopefully, we'll do it again in a year or two."
+  },
+  {
+   "start": 3538.02,
+   "end": 3538.52,
+   "speaker": null,
+   "text": "I'd love that."
+  },
+  {
+   "start": 3538.64,
+   "end": 3538.82,
+   "speaker": null,
+   "text": "All right."
+  },
+  {
+   "start": 3538.9,
+   "end": 3539.36,
+   "speaker": null,
+   "text": "Take care, Ben."
+  },
+  {
+   "start": 3539.48,
+   "end": 3547.44,
+   "speaker": null,
+   "text": "Thanks for listening to Top Traders Unplugged."
+  },
+  {
+   "start": 3547.44,
+   "end": 3552.34,
+   "speaker": null,
+   "text": "If you feel you learned something of value from today's episode, the best way to stay updated is"
+  },
+  {
+   "start": 3552.34,
+   "end": 3556.76,
+   "speaker": null,
+   "text": "to go on over to your favorite podcast platform and follow the show so that you'll be sure to"
+  },
+  {
+   "start": 3556.76,
+   "end": 3561.0,
+   "speaker": null,
+   "text": "get all the new episodes as they're released. We have some amazing guests lined up for you,"
+  },
+  {
+   "start": 3561.16,
+   "end": 3564.88,
+   "speaker": null,
+   "text": "and to ensure our show continues to grow, please leave us an honest rating and review."
+  },
+  {
+   "start": 3565.28,
+   "end": 3568.8,
+   "speaker": null,
+   "text": "It only takes a minute, and it's the best way to show us you love the podcast."
+  },
+  {
+   "start": 3569.28,
+   "end": 3574.3,
+   "speaker": null,
+   "text": "We'll see you next time on Top Traders Unplugged. But before we go, we just need to remind you that"
+  },
+  {
+   "start": 3574.3,
+   "end": 3578.54,
+   "speaker": null,
+   "text": "This podcast expresses the view of Kinexus LLC and the guests appearing on the podcast"
+  },
+  {
+   "start": 3578.54,
+   "end": 3582.06,
+   "speaker": null,
+   "text": "as of the date of its recording, and such views are subject to change without notice."
+  },
+  {
+   "start": 3582.24,
+   "end": 3586.1,
+   "speaker": null,
+   "text": "Kinexus LLC and Top Traders Unplugged do not have any duty or obligation to update the"
+  },
+  {
+   "start": 3586.1,
+   "end": 3590.12,
+   "speaker": null,
+   "text": "information contained herein. Furthermore, Kinexus LLC and Top Traders Unplugged make"
+  },
+  {
+   "start": 3590.12,
+   "end": 3593.7,
+   "speaker": null,
+   "text": "no representation to its accuracy, and it shall not be assumed that past investment"
+  },
+  {
+   "start": 3593.7,
+   "end": 3597.42,
+   "speaker": null,
+   "text": "performance is an indication of future results. Moreover, wherever there is a potential for"
+  },
+  {
+   "start": 3597.42,
+   "end": 3601.0,
+   "speaker": null,
+   "text": "profit, there is also the possibility of loss. This content is made available for educational"
+  },
+  {
+   "start": 3601.0,
+   "end": 3604.64,
+   "speaker": null,
+   "text": "purposes only and should not be used for any other purpose. The information contained in this"
+  },
+  {
+   "start": 3604.64,
+   "end": 3608.34,
+   "speaker": null,
+   "text": "podcast does not constitute and should not be construed as investment advice or an offering of"
+  },
+  {
+   "start": 3608.34,
+   "end": 3612.5,
+   "speaker": null,
+   "text": "advisory services or an offer to sell or a solicitation to buy any securities or related"
+  },
+  {
+   "start": 3612.5,
+   "end": 3616.7,
+   "speaker": null,
+   "text": "financial instruments in any jurisdiction. Certain information contained herein concerning economic"
+  },
+  {
+   "start": 3616.7,
+   "end": 3620.86,
+   "speaker": null,
+   "text": "trends, performance, and other data is based on or derived from information provided by independent"
+  },
+  {
+   "start": 3620.86,
+   "end": 3625.16,
+   "speaker": null,
+   "text": "third-party sources. Kinexus LLC and Top Traders Unplugged may believe that the sources from which"
+  },
+  {
+   "start": 3625.16,
+   "end": 3629.08,
+   "speaker": null,
+   "text": "such information are obtained are reliable. However, each of Kinexus LLC and Top Traders"
+  },
+  {
+   "start": 3629.08,
+   "end": 3633.06,
+   "speaker": null,
+   "text": "Unplugged cannot guarantee the accuracy of such information and has not independently verified"
+  },
+  {
+   "start": 3633.06,
+   "end": 3637.14,
+   "speaker": null,
+   "text": "the accuracy or completeness of such information or the assumptions on which such information is"
+  },
+  {
+   "start": 3637.14,
+   "end": 3640.9,
+   "speaker": null,
+   "text": "based. This podcast, including the information contained herein, may not be reproduced, copied,"
+  },
+  {
+   "start": 3641.04,
+   "end": 3644.92,
+   "speaker": null,
+   "text": "republished, or posted in whole or in part in any form without the prior written consent of"
+  },
+  {
+   "start": 3644.92,
+   "end": 3646.98,
+   "speaker": null,
+   "text": "Kinexus LLC and Top Traders Unplugged."
+  }
+ ]
+}
