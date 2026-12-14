@@ -50,7 +50,7 @@ Phase 0 is RSS → transcripts → chunks → ChromaDB → command-line search. 
 - **Transcripts use `filename`** (not the slides' `slug`), and SRT transcripts have `source` `feed_srt`.
 - **Long VTT cues (Heart Rate Variability: up to 7 minutes) are split into ≤300-character sentences with times estimated by character position.** The feed only times the whole cue.
 - **s3 also reads SRT** (commas in timestamps, cues wrapped over several lines, no speakers), joining the fragments into sentences (≤300 characters) and keeping the first cue's start and the last cue's end. No podcast uses SRT now.
-- **PyAV must stay below 19** (`requirements.txt`): PyAV 19 removed an option that faster-whisper 1.2.1 uses, and every audio file fails.
+- **PyAV is pinned to 15.1.0** (`requirements.txt`, from the course's Whisper setup guide). Newer PyAV breaks faster-whisper 1.2.1: PyAV 19 removed an option it uses, and every audio file fails.
 - **Whisper device:** the slides' `device="mps"` is Apple-only. s3 uses `large-v3-turbo` on an NVIDIA GPU and `small.en` on a CPU (as the slides' notes say), and checks that cuBLAS loads before choosing the GPU; `--device` overrides it.
 
 ## Environment and secrets

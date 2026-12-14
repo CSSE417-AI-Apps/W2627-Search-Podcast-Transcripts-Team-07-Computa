@@ -1,7 +1,6 @@
 # Python dependencies for this project. Install with: pip install -r requirements.txt
 # s1_discover.py and s2_download.py use only the standard library.
 
-# s3_transcribe.py: Whisper speech-to-text (only needed to transcribe audio, not to convert VTT/SRT)
+# Whisper speech-to-text: check_whisper.py, and s3_transcribe.py for audio (converting VTT/SRT doesn't need it)
 faster-whisper==1.2.1
-# PyAV 19 removed an option faster-whisper 1.2.1 still uses ("metadata_errors"), so stay below 19.
-av>=11,<19
+av==15.1.0 # faster-whisper 1.2.1 currently breaks with av>=16 so use an older version
