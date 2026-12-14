@@ -22,7 +22,7 @@ Not every episode is used (see `CLAUDE.md`). Fixed date ranges, so new episodes 
 | Option | What it does |
 |---|---|
 | *(podcast name)* | Only this podcast, by its `folder_name` in `podcasts.json`. A wrong name prints the valid ones. |
-| `--audio` | Also download audio for episodes with no transcript. Use it only for **your own** podcast. |
+| `--audio` | Also download audio for episodes with no transcript (and for every Top Traders Unplugged episode). Use it only for **your own** podcast. |
 | `--limit N` | Download at most N episodes in total, spread across the podcasts. |
 | `--force` | Download again even if the file (or the transcript) is already there. |
 
@@ -74,7 +74,7 @@ Turns each downloaded file into `data/<podcast>/transcripts/<filename>.json`, wh
 Every transcript starts with **header lines** at 0:00 (speaker `Episode info`): the episode's title and description, so searches for a title or a guest find the episode.
 
 - **VTT:** one segment per cue, with the speaker if the feed names one (`SPEAKER_00`). A cue over 300 characters is split into sentences. The feed only times the whole cue, so each sentence's time is **estimated** from where it sits in the cue. (Heart Rate Variability's cues can be 7 minutes long.)
-- **SRT:** Top Traders Unplugged's cues are fragments of a sentence, so they are **joined into sentences** (up to 300 characters), keeping exact times. No speakers.
+- **SRT:** cues that are fragments of a sentence are **joined into sentences** (up to 300 characters), keeping exact times. No speakers. No podcast uses SRT now (Top Traders Unplugged's SRT timestamps are wrong, so it goes through Whisper).
 - **Whisper:** `faster-whisper`, with `large-v3-turbo` on an NVIDIA GPU or `small.en` on a CPU. No speakers. If a GPU is found but its CUDA library (cuBLAS) isn't installed, s3 says so and uses the CPU, without downloading the GPU model first.
 
 Whisper only runs on audio you downloaded with `s2_download.py <podcast> --audio`, so teammates without audio only convert. Install it with `pip install -r requirements.txt`.
@@ -101,3 +101,42 @@ python phase_0_command_line_search/s3_transcribe.py chat-with-traders           
 The summary shows, per podcast: converted, Whisper, skipped (transcript already there), not downloaded (run s2 first) and failed.
 
 **Ctrl-C** finishes the current episode and stops; press it again to stop right away. Rerun the same command to continue. The long-run advice for s2 above applies here too (log to `data/logs/s3_transcribe.log`).
+
+## Whisper on the Rose GPU cluster
+
+This is how our 380 Whisper transcripts were made (Chat With Traders and Top Traders Unplugged, about 6 GPU-hours at roughly 72x realtime). The cluster uses Slurm; the `gpu` partition has NVIDIA L40S and Quadro RTX 6000 cards. It has no CUDA modules, so NVIDIA's libraries come from pip.
+
+**Once, on the login node** (`ssh <username>@slurm.csse.rose-hulman.edu`):
+
+```bash
+git clone https://github.com/CSSE417-AI-Apps/W2627-Search-Podcast-Transcripts-Team-07-Computa.git computa
+cd computa
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt nvidia-cublas-cu12 "nvidia-cudnn-cu12==9.*"
+mkdir -p data/logs
+```
+
+**A job script**, `run_cwt.sbatch` in `computa/` (change the podcast name for another one):
+
+```bash
+#!/bin/bash
+#SBATCH -J cwt-whisper
+#SBATCH -p gpu
+#SBATCH --gres=gpu:1
+#SBATCH -c 4
+#SBATCH --mem=16G
+#SBATCH -t 8:00:00
+#SBATCH -o data/logs/cwt-%j.log
+cd ~/computa
+source .venv/bin/activate
+export LD_LIBRARY_PATH=$(echo $VIRTUAL_ENV/lib/python3.11/site-packages/nvidia/{cublas,cudnn}/lib | tr " " ":")
+python -u phase_0_command_line_search/s2_download.py chat-with-traders --audio
+python -u phase_0_command_line_search/s3_transcribe.py chat-with-traders
+```
+
+- `sbatch run_cwt.sbatch` submits it; you can log out while it runs. `squeue -u $USER` shows it, `tail -f data/logs/cwt-*.log` follows it, `scancel <job>` stops it. A rerun skips finished episodes.
+- `LD_LIBRARY_PATH` points at the pip-installed cuBLAS and cuDNN. Without it, s3 falls back to the CPU. (`python3.11` in the path is the cluster's Python version.)
+- `--mem=16G` matters: with Slurm's default memory, loading `large-v3-turbo` is killed (out of memory). Add it to `srun` too.
+- The GPU nodes can reach the internet, so the job downloads the audio and the model itself.
+- Copy the transcripts back to your computer to commit them, for example in PowerShell: `scp -r <username>@slurm.csse.rose-hulman.edu:~/computa/data/chat-with-traders/transcripts data/chat-with-traders/`
