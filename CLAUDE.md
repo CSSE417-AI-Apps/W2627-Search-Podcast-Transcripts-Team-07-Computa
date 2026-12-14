@@ -23,7 +23,15 @@ Phase 0 is RSS → transcripts → chunks → ChromaDB → command-line search. 
 | Tech Won't Save Us (`tech-wont-save-us`) | 375 | 374 **VTT** | 375 | 374 VTT, 1 Whisper |
 | **Total** | | | **861** | 382 Whisper, 479 VTT |
 
-- **All 861 transcripts are committed** in `data/<podcast>/transcripts/`. Nobody needs to rerun s2 or s3 for them; Whisper ran on the Rose GPU cluster (`large-v3-turbo`, about 6 GPU-hours). How to run it there: `phase_0_command_line_search/README.md`.
+- **These 861 transcripts are committed** in `data/<podcast>/transcripts/` (Whisper by rhit-mclemoew on the Rose GPU cluster, `large-v3-turbo`, about 6 GPU-hours). How to run Whisper there: `phase_0_command_line_search/README.md`.
+- **Whisper owners.** Lab 1 requires each of us to download the audio, run Whisper and merge the transcripts for our own share. Only the owner downloads a block's audio and runs Whisper on it; each owner moves their podcast's start date in `DATE_RANGES` and merges the transcripts in their own PR:
+
+  | Owner | Episodes |
+  |---|---|
+  | rhit-mclemoew | The 861 above |
+  | John-p-Webster | CWT #139–#188 (2017-08-24 to 2020-02-12) |
+  | aadev151 | TTU 2024-04-13 to 2024-10-02 |
+  | rhit-wellsdm | TTU 2023-10-21 to 2024-04-10 |
 - One Heart Rate Variability episode is `audio/x-m4a`. Take the file extension from `audio_type`, as the slides say.
 - Every episode in all four feeds has a unique `<guid>`.
 
