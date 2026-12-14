@@ -1,0 +1,2616 @@
+{
+ "filename": "f7085b5b3d6808cb",
+ "source": "feed_vtt",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: Stephanie White Invites Us to Partner on the Future of HRV"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: In this episode, Matt Bennett talks to Stephanie White about her work to create an HRV database to guide future research and HRV interventions. As always, Stephanie brings her expertise and passion to the show!"
+  },
+  {
+   "start": 0.0,
+   "end": 17.58,
+   "speaker": "Speaker A",
+   "text": "Welcome to the Heart Rate Variability Podcast. Each week we talk about heart rate variability and how it can be used to improve your overall health and wellness. Please consider the information in this podcast for your informational use and not medical advice."
+  },
+  {
+   "start": 17.58,
+   "end": 37.73,
+   "speaker": "Speaker A",
+   "text": "Please see your medical provider to apply any of the strategies outlined in this episode. Heart Rate Variability Podcast is a production of Optimal LLC and Optimal HRV. Check us out at optimalhrv.com Please enjoy the show. Welcome, friends, to the Heart Rate Variability Podcast. I am Matt Bennett."
+  },
+  {
+   "start": 37.73,
+   "end": 43.41,
+   "speaker": "Speaker A",
+   "text": "I am back here with great friend of the show, great friend of mine, Stephanie White."
+  },
+  {
+   "start": 43.41,
+   "end": 59.77,
+   "speaker": "Speaker A",
+   "text": "If you I Stephanie, I think you've is this episode five or six, something like that now, I mean, besides Ina, you're really, I think maybe number two on the list of most frequent guests and we'll make you a co host if you're not careful here."
+  },
+  {
+   "start": 59.77,
+   "end": 77.63,
+   "speaker": "Speaker A",
+   "text": "So as if you've been with us for any of Stephanie's previous episodes, she does bring slides, which really helps with, you know, what she presents, which is always really, really good stuff. So just if you're listening to us, you might want to look at the YouTube."
+  },
+  {
+   "start": 77.63,
+   "end": 97.44,
+   "speaker": "Speaker A",
+   "text": "Stephanie does a good job of verbally describing things. So if you're in the car and you just want to keep listening, keep listening. But you know, we are also on YouTube as well, so if you want to go back this and we'll put links to everything in show notes as well, so you can have that too."
+  },
+  {
+   "start": 97.44,
+   "end": 109.0,
+   "speaker": "Speaker A",
+   "text": "So, Stephanie, welcome back, my friend. Maybe before we dive in, just for those who may not have seen the past episodes, a quick introduction of yourself for the audience."
+  },
+  {
+   "start": 109.0,
+   "end": 128.9,
+   "speaker": "Speaker B",
+   "text": "Okie dokie. I'm Stephanie White. I live in Richmond, Virginia. I'm 60 years young. Congratulations. I got really sick in 2016. Cancer, breast cancer. Double mastectomy, immediately got pneumonia, turned into chronic fatigue and POTS and lymphedema."
+  },
+  {
+   "start": 128.9,
+   "end": 139.41,
+   "speaker": "Speaker B",
+   "text": "And so all of a sudden I found myself and a lazy boy four hours a day hooked up to a pneumatic pump. Didn't have a whole lot to do."
+  },
+  {
+   "start": 139.41,
+   "end": 161.0,
+   "speaker": "Speaker B",
+   "text": "So while I was doing it, I watched everything I could on YouTube that Dick Everts and Paul Lair ever published and Roland McCready and Art Math so I could learn HRV biofeedback because I put on a Garmin watch that had stress and recovery metrics that said I was orange."
+  },
+  {
+   "start": 161.0,
+   "end": 162.0,
+   "speaker": "Speaker C",
+   "text": "All day long."
+  },
+  {
+   "start": 162.0,
+   "end": 179.03,
+   "speaker": "Speaker B",
+   "text": "All I had was stress. I had no recovery. And it took me four months of breathing to get in the blue. And I just thought at the time if, if I had a coach, if I knew what I was doing, I probably could have gotten those results in less than four months."
+  },
+  {
+   "start": 179.03,
+   "end": 196.0,
+   "speaker": "Speaker B",
+   "text": "So I kind of took off on a educational and equipment journey to figure out, you know, how do you teach it, how do you get results faster, what are the right tools, all those kinds of things. So that's kind of where I've been to get me to where I am."
+  },
+  {
+   "start": 196.0,
+   "end": 202.0,
+   "speaker": "Speaker A",
+   "text": "Now and where you're going, which is exciting to talk about today as well."
+  },
+  {
+   "start": 202.0,
+   "end": 229.0,
+   "speaker": "Speaker B",
+   "text": "So yeah, so for today, I'm going to go ahead and share my slides. We're going to call this Lab Front HRV Research and a free HRV Masterclass. I am creating a sandbox to play."
+  },
+  {
+   "start": 229.0,
+   "end": 234.0,
+   "speaker": "Speaker C",
+   "text": "With wearable HRV data through Lab Fronts functionality."
+  },
+  {
+   "start": 234.0,
+   "end": 238.0,
+   "speaker": "Speaker B",
+   "text": "So I want to share what they've made available. So anybody wants to play with me."
+  },
+  {
+   "start": 238.0,
+   "end": 241.0,
+   "speaker": "Speaker C",
+   "text": "And try different ideas, bounce ideas off."
+  },
+  {
+   "start": 241.0,
+   "end": 248.0,
+   "speaker": "Speaker B",
+   "text": "Of each other, you know, we've got a data set we can play with to see what works and what doesn't. So yeah."
+  },
+  {
+   "start": 248.0,
+   "end": 271.59,
+   "speaker": "Speaker C",
+   "text": "Let me introduce Lab Front to you. So Lab Front came from an endowed Osher Integrated Health center at Harvard University. Through their work they created a nonprofit physio Q and A for profit Lab Front. And the Lab Front makes wearable data three different flavors."
+  },
+  {
+   "start": 271.59,
+   "end": 296.43,
+   "speaker": "Speaker C",
+   "text": "Cgm, movesense and Garmin available to researchers for lots of different reasons, but HRV is definitely one of them. And so like I mentioned, there's three sensor options. The Garmin watch, the Dexcom CGM and the Movesense, which has two flavors. A consumer HR2 or medical device."
+  },
+  {
+   "start": 296.43,
+   "end": 307.34,
+   "speaker": "Speaker C",
+   "text": "Medical is approved in Europe right now. It's supposed to be through the FDA approval process in the US by the end of 2026."
+  },
+  {
+   "start": 307.34,
+   "end": 333.24,
+   "speaker": "Speaker C",
+   "text": "But they also make a smartphone app available that allows the synchronization of the data from the different sources as well as pushing surveys and questionnaires to the participant so that if you need additional data or you need symptomology and things at different times of the day, you can"
+  },
+  {
+   "start": 333.24,
+   "end": 343.0,
+   "speaker": "Speaker C",
+   "text": "definitely get that back from the user. So it's kind of a comprehensive system that builds a database for you."
+  },
+  {
+   "start": 343.0,
+   "end": 357.11,
+   "speaker": "Speaker B",
+   "text": "And not only gives you access to what the user can see on the consumer app that came with the device that they're using, it gives you access to a whole host of behind the scenes data. That's great."
+  },
+  {
+   "start": 357.11,
+   "end": 372.72,
+   "speaker": "Speaker B",
+   "text": "And so for Garmin devices that are enhanced IBI compatible, you get every single heartbeat so that you can, you know, upload to kubios to do to run heart rate variability analysis, but you also get a confidence marker."
+  },
+  {
+   "start": 372.72,
+   "end": 394.2,
+   "speaker": "Speaker B",
+   "text": "So if movement or something else is causing noise, it marks it that this is probably not the highest confidence beat we've got. And so what people quickly find out is nighttime's golden. Almost 100% confidence all the time. But as different things happen throughout the day, the confidence goes down."
+  },
+  {
+   "start": 394.2,
+   "end": 412.96,
+   "speaker": "Speaker B",
+   "text": "So if they're meditating or they're doing a breathing exercise, it's high confidence information. But if they're running or swimming, it's probably going to be low confidence information. So it's a really awesome way to get 24.7x365 data. That includes wet data."
+  },
+  {
+   "start": 412.96,
+   "end": 431.0,
+   "speaker": "Speaker B",
+   "text": "You know, I love First Beat devices and Bodyguard Threes, but they can't get wet. And so it's nice having the watch data because I can get it all the time. They don't have to wear electrodes and it can get wet. It just checks off a lot of boxes for me."
+  },
+  {
+   "start": 431.0,
+   "end": 432.0,
+   "speaker": "Speaker A",
+   "text": "Awesome."
+  },
+  {
+   "start": 432.0,
+   "end": 451.34,
+   "speaker": "Speaker B",
+   "text": "That the traditional First Speed device can't do. And so if I'm able to, to get anybody excited about this, it's really easy to sign up for a free account that comes with five users and just about all the functionality is turned on."
+  },
+  {
+   "start": 451.34,
+   "end": 471.52,
+   "speaker": "Speaker B",
+   "text": "There's a few exceptions, but I signed up for lab front February 2, 2025. This is my one year anniversary. So I've just passed my one year anniversary with my five users and things have been going really well. There's a lot of Garmin options."
+  },
+  {
+   "start": 471.52,
+   "end": 479.78,
+   "speaker": "Speaker B",
+   "text": "I'm going to focus on the cheapest four and I'm going to exclude the very cheapest and explain why."
+  },
+  {
+   "start": 479.78,
+   "end": 497.7,
+   "speaker": "Speaker B",
+   "text": "But at the lower end of the price range, we're talking models like the Forerunner 165 which looks more masculine, the Vivoactive 6 which looks more feminine, the Forerunner 570 and the Venue X1 which is on steroids."
+  },
+  {
+   "start": 497.7,
+   "end": 519.46,
+   "speaker": "Speaker B",
+   "text": "So the price ranges start at $249.99 and go up to $600 for the ones that'll work best with the system. Why Garmin? Why didn't they pick Polar or Aura or any of the others? This was funded by the Bernard Osher foundation and he has a real interest in resilience."
+  },
+  {
+   "start": 519.46,
+   "end": 539.22,
+   "speaker": "Speaker B",
+   "text": "Garmin has exclusive, not only exclusive access to First Speed analytics, they bought out the consumer division in 2020. And so that makes them very unique. First Beats known for having some of the best stress algorithms in the universe."
+  },
+  {
+   "start": 539.22,
+   "end": 561.9,
+   "speaker": "Speaker B",
+   "text": "So it helps that those algorithms are available within the device, but it also offers a migratable research platform. You can start out on the wearable and if you want to take it, full research grade ECG quality data for First Beat backs it up with the Bodyguard 3 device."
+  },
+  {
+   "start": 561.9,
+   "end": 582.33,
+   "speaker": "Speaker B",
+   "text": "And so you can do both types of research and get the same kinds of information, which is pretty exciting. For those watch choices, there's features that may make one willing to pay more. For example, the two most expensive have skin temperature."
+  },
+  {
+   "start": 582.33,
+   "end": 589.0,
+   "speaker": "Speaker B",
+   "text": "And so when the skin temperature features available, that's a level five sensor."
+  },
+  {
+   "start": 589.0,
+   "end": 601.0,
+   "speaker": "Speaker C",
+   "text": "It's the newest, latest, greatest. If the watch has HRV status feature, it's a level four device. So it's one level back than the level five device."
+  },
+  {
+   "start": 601.0,
+   "end": 603.0,
+   "speaker": "Speaker B",
+   "text": "The one I'm going to exclude from."
+  },
+  {
+   "start": 603.0,
+   "end": 612.0,
+   "speaker": "Speaker C",
+   "text": "The running is 2018 technology. I haven't been able to determine if it's level two or three, but I'll show you why it won't work."
+  },
+  {
+   "start": 612.0,
+   "end": 615.0,
+   "speaker": "Speaker B",
+   "text": "The coherent feature means the watch will."
+  },
+  {
+   "start": 615.0,
+   "end": 621.79,
+   "speaker": "Speaker C",
+   "text": "Facilitate breathing at six breaths per minute, equal inhales and equal exhales for a 15 minute session."
+  },
+  {
+   "start": 621.79,
+   "end": 640.12,
+   "speaker": "Speaker C",
+   "text": "So if your HRV, your optimal HRV smartphone app and your phone's not available and you're running around and you just want to do it off your phone or your watch, your watch will facilitate a coherent breathing session up to 15, 15 minutes. The QR band. QR stands for quick release."
+  },
+  {
+   "start": 640.12,
+   "end": 656.3,
+   "speaker": "Speaker C",
+   "text": "A lot of my clients are sensitive to the materials. So QR means not only does Garmin have a variety of bands that you can choose from, there's third party bands that you can choose from. Don't require any equipment or tools to be able to change it."
+  },
+  {
+   "start": 656.3,
+   "end": 673.0,
+   "speaker": "Speaker C",
+   "text": "So if you need leather or you need silicone or whatever, nylon, there's every kind of band imaginable, which is important for a lot of my users. And so enhanced BBI is what you need from Lab Front in order to be able to run the analytics we're going to do."
+  },
+  {
+   "start": 673.0,
+   "end": 681.0,
+   "speaker": "Speaker A",
+   "text": "So do you know the sampling rate on these by chance?"
+  },
+  {
+   "start": 681.0,
+   "end": 683.0,
+   "speaker": "Speaker B",
+   "text": "Let me answer that in a different way."
+  },
+  {
+   "start": 683.0,
+   "end": 687.0,
+   "speaker": "Speaker A",
+   "text": "Okay."
+  },
+  {
+   "start": 687.0,
+   "end": 706.45,
+   "speaker": "Speaker B",
+   "text": "Let me tell you about the Viva Smart and then we'll talk about that. So the Viva Smart says on Lab Front's website that it works if you run a point care plot. It looks like a battleship grid. Come to find out it's good down to the 128th of a millisecond."
+  },
+  {
+   "start": 706.45,
+   "end": 727.9,
+   "speaker": "Speaker B",
+   "text": "And so the data, if you look at it and you rank order it, you know it goes in 8 millimeter millisecond steps. It can't get accuracy down to 1 millisecond. And so while I can't tell you the sampling rate, I can tell you the lowest priced option is only good down to 8 milliseconds."
+  },
+  {
+   "start": 727.9,
+   "end": 740.0,
+   "speaker": "Speaker B",
+   "text": "And so I've excluded it from the running. All of the others can give you accuracy down to 1 millisecond. So does that answer that question in a different way."
+  },
+  {
+   "start": 740.0,
+   "end": 743.0,
+   "speaker": "Speaker A",
+   "text": "Yeah. So we got pretty high degree of accuracy."
+  },
+  {
+   "start": 743.0,
+   "end": 761.82,
+   "speaker": "Speaker B",
+   "text": "Yes, yes, yes. We're good down to 1 millisecond. And so, yeah, while lab front says Viva Smart 5 works, I don't recommend it because it's not accurate down to one millisecond. They have a pricing webpage that includes three options. Starting out with the free."
+  },
+  {
+   "start": 761.82,
+   "end": 772.9,
+   "speaker": "Speaker B",
+   "text": "People that do our kind of work are going to want the most advanced plan, because that's the only one that the individual beat intervals is available on."
+  },
+  {
+   "start": 772.9,
+   "end": 788.75,
+   "speaker": "Speaker B",
+   "text": "But when you go with the advanced plan, which is $1,000 for the first 20 users and $20 for each additional user for a whole year, and the year starts from the date that individual signs up, that's really cost effective."
+  },
+  {
+   "start": 788.75,
+   "end": 806.2,
+   "speaker": "Speaker B",
+   "text": "And so signing up for the advanced plan gives you everything in the last two columns, the things in the middle come with a table that starts off with Garmin connect. The things on the right come with the table that starts with Garmin device."
+  },
+  {
+   "start": 806.2,
+   "end": 824.37,
+   "speaker": "Speaker B",
+   "text": "But it gives you a wide range of options of how small a time increment you're willing to deal with or need for whatever question you're asking. So there's, there's lots of great options all the way down to each interp interval, which is quite helpful."
+  },
+  {
+   "start": 824.37,
+   "end": 829.0,
+   "speaker": "Speaker B",
+   "text": "I'm going to hush and see if you have any questions. So far, no."
+  },
+  {
+   "start": 829.0,
+   "end": 831.0,
+   "speaker": "Speaker A",
+   "text": "So far so good."
+  },
+  {
+   "start": 831.0,
+   "end": 850.15,
+   "speaker": "Speaker B",
+   "text": "Cool. All of this information is available on their pricing page. You just scroll down to see the detail and so what are we going to do with this? Measurable resilience is going to create a functional heart rate variability and stress assessment."
+  },
+  {
+   "start": 850.15,
+   "end": 870.7,
+   "speaker": "Speaker B",
+   "text": "And so a lot of the traditional statistics are going to be done overnight because that's when the data quality is the highest. RMSSD is typically what all wearables that do HRV report. And you and I have talked on past episodes, while RMSSD is not always accurate."
+  },
+  {
+   "start": 870.7,
+   "end": 878.87,
+   "speaker": "Speaker B",
+   "text": "And so if that's all you know, you don't know if that's good data or bad data. That's not enough to tell."
+  },
+  {
+   "start": 878.87,
+   "end": 901.98,
+   "speaker": "Speaker B",
+   "text": "And so we're going to provide sdnn, which is the standard deviation of the normals to normals, cvnn, which is a derivative of taking SDNN and divide it by the median nn, which gives you the percent change in the data. And we're also going to provide pss, which is a heart rate fragmentation index."
+  },
+  {
+   "start": 901.98,
+   "end": 906.89,
+   "speaker": "Speaker B",
+   "text": "And I'll talk more about exactly what that is in just a second."
+  },
+  {
+   "start": 906.89,
+   "end": 927.59,
+   "speaker": "Speaker B",
+   "text": "But by reporting all four simultaneously, the user's going to know if they've got good data or if this data suggests a situation in which the recommendations they're using weren't based on, because most HRV decision making processes are based on healthy individuals."
+  },
+  {
+   "start": 927.59,
+   "end": 941.29,
+   "speaker": "Speaker B",
+   "text": "And so if you've got variance in data, you may not be able to use those recommendations right out of the box. You may need some modifications. And that's what I want to get at."
+  },
+  {
+   "start": 941.29,
+   "end": 964.25,
+   "speaker": "Speaker B",
+   "text": "You know, know who needs what modifications and how do we customize it for each individual based on all four, not just rmssd. Because I think that's a significant place of misunderstanding among everyone right now is RMSSD is not the final answer and it's not enough to know if it's good or not."
+  },
+  {
+   "start": 964.25,
+   "end": 969.0,
+   "speaker": "Speaker B",
+   "text": "So we're going to report all four. And so on a 24 hour basis."
+  },
+  {
+   "start": 969.0,
+   "end": 991.84,
+   "speaker": "Speaker C",
+   "text": "We'Re also going to provide a new functional cost assessment. And so it's going to be heart rate based, but it's going to be very different from intensity minutes and heart rate zones. Why? In individuals with pots, for example, their heart rate inappropriately increases upon standing."
+  },
+  {
+   "start": 991.84,
+   "end": 1012.45,
+   "speaker": "Speaker C",
+   "text": "And so the heart rate while they're standing is, isn't about energy cost or load, it's about compensation for low blood volume or other things that are preventing oxygenation to the brain. And the heart rate response is to keep the oxygen going to the brain."
+  },
+  {
+   "start": 1012.45,
+   "end": 1019.0,
+   "speaker": "Speaker C",
+   "text": "And so in those situations, I've got clients who, if you report intensity minutes."
+  },
+  {
+   "start": 1019.0,
+   "end": 1021.0,
+   "speaker": "Speaker B",
+   "text": "They'Re getting a week's worth of intensity."
+  },
+  {
+   "start": 1021.0,
+   "end": 1029.0,
+   "speaker": "Speaker C",
+   "text": "Minutes in a single day. And so, number one, it makes that metric unuseful."
+  },
+  {
+   "start": 1029.0,
+   "end": 1030.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 1030.0,
+   "end": 1034.0,
+   "speaker": "Speaker C",
+   "text": "And number two, it really does explain why it's so damn fatiguing."
+  },
+  {
+   "start": 1034.0,
+   "end": 1035.0,
+   "speaker": "Speaker B",
+   "text": "Yeah."
+  },
+  {
+   "start": 1035.0,
+   "end": 1040.0,
+   "speaker": "Speaker C",
+   "text": "Because while it's not the workload other people are up against, it is definitely."
+  },
+  {
+   "start": 1040.0,
+   "end": 1041.0,
+   "speaker": "Speaker B",
+   "text": "A load and a source of stress."
+  },
+  {
+   "start": 1041.0,
+   "end": 1058.0,
+   "speaker": "Speaker C",
+   "text": "In the body that we need to try to avoid. So this is definitely something I see with a lot of my people and it's something we're trying to get our arms around so we can help them with it."
+  },
+  {
+   "start": 1058.0,
+   "end": 1075.51,
+   "speaker": "Speaker B",
+   "text": "And so once we start to get data and we can make better decisions, it's going to answer the question where to start low level individuals and where to stop high level individuals. Now that makes no sense. So let me word it another way."
+  },
+  {
+   "start": 1075.51,
+   "end": 1096.0,
+   "speaker": "Speaker B",
+   "text": "When I was my sickest in 2016 and they recommended pool therapy, at that point in my life, the act of getting dressed, getting in the car, driving to the pool, getting out of the car, walking to the women's locker room, going to the bathroom, I knew at that point I was done."
+  },
+  {
+   "start": 1096.0,
+   "end": 1097.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 1096.0,
+   "end": 1101.0,
+   "speaker": "Speaker B",
+   "text": "And I turned around and I walked right back to the car. I drove back home and I went to bed."
+  },
+  {
+   "start": 1101.0,
+   "end": 1102.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 1101.0,
+   "end": 1121.42,
+   "speaker": "Speaker B",
+   "text": "And I was exhausted. So it's not unusual for Doctors to recommend 45 minute physical therapy appointments. And right now the person might look great in the office, but they're not aware a 45 minute physical therapy appointment is not in that person's capability zone right now."
+  },
+  {
+   "start": 1121.42,
+   "end": 1142.07,
+   "speaker": "Speaker B",
+   "text": "So I hope by doing this, we're going to come up with a better way of assessing who needs to start even lower than a basic 45 minute physical therapy session. And if that's where they are, where do they start? It may be in the bed doing simple exercises while completely recumbent."
+  },
+  {
+   "start": 1142.07,
+   "end": 1149.0,
+   "speaker": "Speaker B",
+   "text": "But I think we can dial in the answer to that question better than what we're currently doing."
+  },
+  {
+   "start": 1149.0,
+   "end": 1162.76,
+   "speaker": "Speaker A",
+   "text": "I'd love to add a little bit of a tangent maybe, but I would love to know when I think about pots, for example, I. The first thing that comes to mind would not be physical therapy."
+  },
+  {
+   "start": 1162.76,
+   "end": 1185.0,
+   "speaker": "Speaker A",
+   "text": "I would love to, just for folks out there like me who don't have your expertise in this, what would physical, like physical therapy look like? And maybe what you mentioned, something like doing things in the bed. What do you think it should maybe look like to better support that population?"
+  },
+  {
+   "start": 1185.0,
+   "end": 1204.39,
+   "speaker": "Speaker B",
+   "text": "So there's been a lot of research in this area. And so there are published protocols, the CHOP protocol, the Dallas protocol, the Levine protocol. There's a lot of protocols in existence, but they tend to treat it as something you do once a day."
+  },
+  {
+   "start": 1204.39,
+   "end": 1215.0,
+   "speaker": "Speaker B",
+   "text": "And something I think having this data is going to prove is it's more beneficial to do a little teeny bit every 30 minutes to an hour."
+  },
+  {
+   "start": 1215.0,
+   "end": 1216.0,
+   "speaker": "Speaker A",
+   "text": "Okay."
+  },
+  {
+   "start": 1216.0,
+   "end": 1219.0,
+   "speaker": "Speaker B",
+   "text": "As opposed to thinking about it as something you do once a day."
+  },
+  {
+   "start": 1219.0,
+   "end": 1220.0,
+   "speaker": "Speaker A",
+   "text": "Gotcha."
+  },
+  {
+   "start": 1220.0,
+   "end": 1236.0,
+   "speaker": "Speaker B",
+   "text": "And so that's the other thing I think that's going to come out of this is that let's break it down to something you can successfully do every 30 minutes to an hour and build up to a certain level before you tackle the kinds of things that might be done once a day with special equipment."
+  },
+  {
+   "start": 1236.0,
+   "end": 1238.0,
+   "speaker": "Speaker A",
+   "text": "Thank you for that."
+  },
+  {
+   "start": 1238.0,
+   "end": 1255.44,
+   "speaker": "Speaker B",
+   "text": "Yeah. So we're gonna, we're gonna take the current research and go farther back to even smaller steps. Great. That that's part of what I think will really come out of this. But for the people who are interested, there's three really good protocols out there right now."
+  },
+  {
+   "start": 1255.44,
+   "end": 1273.28,
+   "speaker": "Speaker B",
+   "text": "The chop, the Dallas and the Levine approach to POTS exercise. And we're going to go back further. The high level individuals. You and I've talked about this before. There's a lot of optimal health people, you know, optimal hrv, optimal health people are interested in this."
+  },
+  {
+   "start": 1273.28,
+   "end": 1290.14,
+   "speaker": "Speaker B",
+   "text": "And so when they go to a functional health Provider, they're telling them, you know, we're going to do lab work on you, but we're not going to use the lab ranges that your doctor uses because they're based on Everybody in the U.S. 8 to 80, really wide margin."
+  },
+  {
+   "start": 1290.14,
+   "end": 1300.94,
+   "speaker": "Speaker B",
+   "text": "We're going to look at the lab values for 20 to 30 year old because that's when your physiology was its most optimum and that's what we're trying to take you back to."
+  },
+  {
+   "start": 1300.94,
+   "end": 1315.0,
+   "speaker": "Speaker B",
+   "text": "So a lot of people connect the dots and assume that means they, if they have optimal health, they can do what they did in their 20s and 30s. That's probably an inaccurate assumption. And so for those people that are."
+  },
+  {
+   "start": 1315.0,
+   "end": 1322.0,
+   "speaker": "Speaker C",
+   "text": "Still pushing real hard and, or possibly addicted to cortisol, they're doing a lot of crazy things."
+  },
+  {
+   "start": 1322.0,
+   "end": 1323.0,
+   "speaker": "Speaker B",
+   "text": "And so they need to know when."
+  },
+  {
+   "start": 1323.0,
+   "end": 1325.0,
+   "speaker": "Speaker C",
+   "text": "To stop, what's too much right now."
+  },
+  {
+   "start": 1325.0,
+   "end": 1326.0,
+   "speaker": "Speaker B",
+   "text": "Yeah."
+  },
+  {
+   "start": 1326.0,
+   "end": 1335.0,
+   "speaker": "Speaker C",
+   "text": "And if they don't like the answer of what too much is and they want to try to grow it, they need to know the steps to do that successfully. So we'll be able to answer that question too."
+  },
+  {
+   "start": 1335.0,
+   "end": 1338.0,
+   "speaker": "Speaker A",
+   "text": "Great."
+  },
+  {
+   "start": 1338.0,
+   "end": 1342.0,
+   "speaker": "Speaker C",
+   "text": "And we're also going to differentiate a."
+  },
+  {
+   "start": 1342.0,
+   "end": 1345.0,
+   "speaker": "Speaker B",
+   "text": "New mode called protection mode."
+  },
+  {
+   "start": 1345.0,
+   "end": 1366.79,
+   "speaker": "Speaker C",
+   "text": "And so this is very different from burnout, and it's very different from freeze, shutdown or functional freeze. You know, burnout People think in terms of Han Selye's work, the cortisol curve, adrenal functioning, that's one thing and it's real. But that's not what I'm talking about."
+  },
+  {
+   "start": 1366.79,
+   "end": 1376.0,
+   "speaker": "Speaker C",
+   "text": "And on the far other side, know people that use polyvagal theory, they're used to talking about shutdown and freeze and."
+  },
+  {
+   "start": 1376.0,
+   "end": 1389.75,
+   "speaker": "Speaker B",
+   "text": "Just dissociation and those things. We're not talking about that either. Protection is something new that I don't know anybody who's put their arms around it yet. So let me define what I mean by that."
+  },
+  {
+   "start": 1389.75,
+   "end": 1401.37,
+   "speaker": "Speaker B",
+   "text": "Your body enters protection mode when there's been allostatic physiological adjustments and they didn't occur in minutes or hours. It took weeks and months to get there."
+  },
+  {
+   "start": 1401.37,
+   "end": 1419.03,
+   "speaker": "Speaker B",
+   "text": "And so as a result of those adjustments, there's currently a mismatch between their physiology and their life, their body struggling to live the life that they're throwing at it. And so your physiology is the source of stress because your body's struggling."
+  },
+  {
+   "start": 1419.03,
+   "end": 1435.19,
+   "speaker": "Speaker B",
+   "text": "And so when you look to the left and the right of you at other people doing similar things, you, you have a source of stress that they don't have. And it can be two to three times the stress that they have. It's a big source of stress."
+  },
+  {
+   "start": 1435.19,
+   "end": 1454.58,
+   "speaker": "Speaker B",
+   "text": "And so getting our arm around when it occurs and how to deal with it is really going to make a big difference for people. And it's going to make a difference for people that doctors are finding have very real symptoms that are hard to treat because all the lab tests come back fine."
+  },
+  {
+   "start": 1454.58,
+   "end": 1471.76,
+   "speaker": "Speaker B",
+   "text": "We'll talk about that just a minute. So when your body goes into protection mode, you can't think your way out of it. So traditional talk therapy and mindset is not going to be a total solution. It's going to help and it's going to solve some things."
+  },
+  {
+   "start": 1471.76,
+   "end": 1491.42,
+   "speaker": "Speaker B",
+   "text": "But if your body's had allostatic adjustments, talk and mindset are not going to change it. Your body has to allostatically adjust back in the right direction in order to be able to handle life the way you're throwing at it. And so pills and supplements have the same problem. It's not."
+  },
+  {
+   "start": 1491.42,
+   "end": 1508.13,
+   "speaker": "Speaker B",
+   "text": "A lot of my clients come to me with three baggies of supplements, and we're talking hundreds, sometimes thousands of dollars a month in supplements. They're taking crazy stuff. And so the exotic stuff isn't going to be what makes a difference."
+  },
+  {
+   "start": 1508.13,
+   "end": 1527.52,
+   "speaker": "Speaker B",
+   "text": "It's going to be the basic stuff that your body has to have to do the job. So we're thinking minerals. Calcium, magnesium, sodium, potassium, B12. We're talking the basics. Your body has to have this in order to be able to make energy and do all the things that you're asking to do."
+  },
+  {
+   "start": 1527.52,
+   "end": 1547.52,
+   "speaker": "Speaker B",
+   "text": "So we're talking basics. If those are missing, if your body doesn't have required resources to do the job, it's going to struggle, and it's only going to have. It's going to have to choose between bad options because the resources it needs aren't available, which causes part of the problem."
+  },
+  {
+   "start": 1547.52,
+   "end": 1562.71,
+   "speaker": "Speaker B",
+   "text": "And so your behavior probably got you into this over months, not days or weeks. And so behavior change is going to be what gets you out of it, which is a tough pill for some to swallow. But that's the truth of the matter."
+  },
+  {
+   "start": 1562.71,
+   "end": 1570.0,
+   "speaker": "Speaker B",
+   "text": "If you want to change your physiology, you're going to have to change your behavior to walk it back up to."
+  },
+  {
+   "start": 1570.0,
+   "end": 1572.0,
+   "speaker": "Speaker C",
+   "text": "Where you want it to be."
+  },
+  {
+   "start": 1572.0,
+   "end": 1589.14,
+   "speaker": "Speaker B",
+   "text": "And so you and I've talked about before, I'm growing an army of heart rate variability aware behavioral health coaches who can help people walk through this process and be able to tell if they're making progress or if they're slipping back."
+  },
+  {
+   "start": 1589.14,
+   "end": 1602.0,
+   "speaker": "Speaker B",
+   "text": "They'll be able to use this information to help the individual and custom tailor the approach to that individual's needs. So what kind of allostatic adjustments could be happening?"
+  },
+  {
+   "start": 1602.0,
+   "end": 1618.79,
+   "speaker": "Speaker B",
+   "text": "The big Levers I'm seeing are changes in blood volume, Changes in CO2 Tolerance, Changes in blood sugar levels, blood pressure and breathing habits. These are the biggies. And so blood volumes near and dear to my heart because of pots."
+  },
+  {
+   "start": 1618.79,
+   "end": 1637.93,
+   "speaker": "Speaker B",
+   "text": "But just to give you an example, astronauts that leave this earth and go into space experience zero gravity. When they come back, their blood volume is 15% or more below normal. They have pots, they have orthostatic static intolerance when they come back to the earth."
+  },
+  {
+   "start": 1637.93,
+   "end": 1651.0,
+   "speaker": "Speaker B",
+   "text": "And so it takes months, and the number of months depends on the duration of the spaceflight. The longer the space flight, the longer it takes to allostatically adjust back to gravity."
+  },
+  {
+   "start": 1651.0,
+   "end": 1653.0,
+   "speaker": "Speaker C",
+   "text": "And so we've, we've learned a lot."
+  },
+  {
+   "start": 1653.0,
+   "end": 1655.0,
+   "speaker": "Speaker B",
+   "text": "About heart rate variability and blood volume."
+  },
+  {
+   "start": 1655.0,
+   "end": 1658.0,
+   "speaker": "Speaker C",
+   "text": "From astronauts, which is kind of cool."
+  },
+  {
+   "start": 1658.0,
+   "end": 1659.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 1659.0,
+   "end": 1664.0,
+   "speaker": "Speaker B",
+   "text": "So different things you do or don't do on this earth can lead to."
+  },
+  {
+   "start": 1664.0,
+   "end": 1681.0,
+   "speaker": "Speaker C",
+   "text": "Low blood volume chronically. And you have to retrain and re educate your body to get back to normal so that you don't experience the symptoms that are associated with that. Same thing with CO2 tolerance. And I'll give you another example of that in just a minute."
+  },
+  {
+   "start": 1681.0,
+   "end": 1696.61,
+   "speaker": "Speaker B",
+   "text": "What kind of symptoms can occur because of protection mode? It's a huge laundry list. And I'll go ahead and say now there are legitimate medical reasons that are diagnosable by medical doctors that can generate these symptoms."
+  },
+  {
+   "start": 1696.61,
+   "end": 1705.72,
+   "speaker": "Speaker B",
+   "text": "But when all the tests are fine and normal, these symptoms can still occur and they can be debilitating without a medical diagnosis."
+  },
+  {
+   "start": 1705.72,
+   "end": 1725.95,
+   "speaker": "Speaker B",
+   "text": "So when you're in protection mode, it can cause you to be more hyper vigilant, an exaggerated startle response, anxiety and panic attacks, irritability, anger, outbursts, low frustration tolerance, sleep disturbance, which means you can't fall asleep and, or you can't stay asleep and, or it's"
+  },
+  {
+   "start": 1725.95,
+   "end": 1745.98,
+   "speaker": "Speaker B",
+   "text": "unrefreshing. You can have that fatigue wired, but tired feeling, brain fog and poor concentration because when blood volume is involved or CO2, your brain's not getting enough oxygen so it can't do its job. No surprise. There can be all kinds of sensitivities to lights, sounds and crowds."
+  },
+  {
+   "start": 1745.98,
+   "end": 1765.45,
+   "speaker": "Speaker B",
+   "text": "You can be restless, you can have muscle tension, you can have gastrointestinal upset and, or slow down in gut motility to where things don't transit through your body as fast as they should and you end up constipated because things aren't moving through. That's very uncomfortable."
+  },
+  {
+   "start": 1765.45,
+   "end": 1775.6,
+   "speaker": "Speaker B",
+   "text": "Palpitations, fast heart rate feel an amp. You can have shortness of breath or air hunger, which is a miserable feeling that's also panic inducing."
+  },
+  {
+   "start": 1775.6,
+   "end": 1794.11,
+   "speaker": "Speaker B",
+   "text": "You can be dizzy and lightheaded, especially upon standing or with position changes, you can definitely have reduced exercise tolerance and that reduced exercise tolerance. We're not talking running marathons, we're talking activities. Daily living can kick your butt."
+  },
+  {
+   "start": 1794.11,
+   "end": 1812.41,
+   "speaker": "Speaker B",
+   "text": "So it's debilitating, emotional numbing and detachment, social withdrawal, cravings for quick regulators like sugar, caffeine and nicotine. It can cause low mood and motivation. So some people find themselves asking themselves, am I depressed? I might be depressed."
+  },
+  {
+   "start": 1812.41,
+   "end": 1816.0,
+   "speaker": "Speaker B",
+   "text": "Protection mode can slow everything down, including."
+  },
+  {
+   "start": 1816.0,
+   "end": 1821.0,
+   "speaker": "Speaker C",
+   "text": "Your brain, so that mood and motivation are altered."
+  },
+  {
+   "start": 1821.0,
+   "end": 1823.0,
+   "speaker": "Speaker B",
+   "text": "All of these things are possible."
+  },
+  {
+   "start": 1823.0,
+   "end": 1828.0,
+   "speaker": "Speaker C",
+   "text": "So just to do the right thing, there needs to be a disclaimer."
+  },
+  {
+   "start": 1828.0,
+   "end": 1831.0,
+   "speaker": "Speaker B",
+   "text": "If you have any of those symptoms, see your doctor."
+  },
+  {
+   "start": 1831.0,
+   "end": 1848.0,
+   "speaker": "Speaker C",
+   "text": "Rule out medical conditions that need treatment first. But if the doctor tells you everything's fine, all your labs are normal, it might be time to educate yourself on how to partner with your physiology instead of fighting it. Because if you learn that and you re educate your body and get back."
+  },
+  {
+   "start": 1848.0,
+   "end": 1850.0,
+   "speaker": "Speaker B",
+   "text": "To normal, those symptoms will disappear."
+  },
+  {
+   "start": 1850.0,
+   "end": 1855.0,
+   "speaker": "Speaker C",
+   "text": "If they're a result of protection mode. I'm going to hush and see if you have a question."
+  },
+  {
+   "start": 1855.0,
+   "end": 1879.31,
+   "speaker": "Speaker A",
+   "text": "Yeah, I think the one that sticks out to me and it kind of goes back to the talk therapy and what you're doing with the coaches that you trust. Training. Is that that list of symptoms? You know, as I. I've done a gazillion trainings on trauma and trauma informed care."
+  },
+  {
+   "start": 1879.31,
+   "end": 1892.37,
+   "speaker": "Speaker A",
+   "text": "Over time, those all could be a result of childhood or even adulthood, traumatic experience, especially with complex or repeated intense trauma."
+  },
+  {
+   "start": 1892.37,
+   "end": 1919.04,
+   "speaker": "Speaker A",
+   "text": "So I'm curious how that sort of informs your thinking, because we know that certain aspects of talk therapy, usually ones with somatic additions to them, can really address a lot of these issues. And it's more not an argument that, you know, I think anything you've said is wrong at this point."
+  },
+  {
+   "start": 1919.04,
+   "end": 1935.0,
+   "speaker": "Speaker A",
+   "text": "I'm just curious how that if somebody comes, how does trauma inform your work? Knowing that a lot of these symptoms have also been connected to that body of literature as well."
+  },
+  {
+   "start": 1935.0,
+   "end": 1957.97,
+   "speaker": "Speaker B",
+   "text": "So let me first say that in the POTS patient population, there is like a 34 to 40% overlap between PTSD and high ACEs scores. Yeah. So when trauma is present, it doubles and triples the severity of all of this. Yeah."
+  },
+  {
+   "start": 1957.97,
+   "end": 1982.0,
+   "speaker": "Speaker B",
+   "text": "And so at that point, talk therapy needs to be a critical component alongside the approach that I'm laying out. You need both. And in a perfect world, that talk therapist is going to teach heart rate variability by a feedback."
+  },
+  {
+   "start": 1982.0,
+   "end": 1983.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 1983.0,
+   "end": 2001.49,
+   "speaker": "Speaker B",
+   "text": "And sitting on their desk is going to be a captography device and it's going to be CO2 informed heart rate variability. Because if CO2 tolerance has been lost, you can't talk the person out of the panic to attack that produces."
+  },
+  {
+   "start": 2001.49,
+   "end": 2011.92,
+   "speaker": "Speaker B",
+   "text": "The only way you can avoid the panic attack that produces is by raising the person's CO2 tolerance through breath work training."
+  },
+  {
+   "start": 2011.92,
+   "end": 2031.39,
+   "speaker": "Speaker B",
+   "text": "And so you teach the individual what parts of what you experience are attributable behavior and what parts of your experience are attributable to mindset and thought patterns. And so the person ends up with multiple tools in their toolbox."
+  },
+  {
+   "start": 2031.39,
+   "end": 2055.34,
+   "speaker": "Speaker B",
+   "text": "So using standing as an example, it's very relevant that people with POTS become afraid to stand and then they avoid standing and it makes them worse. And so at VCU they're experiencing with port for pots, they're using pain reprocessing theory to teach people how not to be afraid of to stand."
+  },
+  {
+   "start": 2055.34,
+   "end": 2063.0,
+   "speaker": "Speaker B",
+   "text": "That's really important work and it's absolutely necessary. But the other thing that could be."
+  },
+  {
+   "start": 2063.0,
+   "end": 2071.0,
+   "speaker": "Speaker C",
+   "text": "Going on simultaneously is people start to hyperventilate when they stand. And so if you're hyperventilating when you."
+  },
+  {
+   "start": 2071.0,
+   "end": 2073.0,
+   "speaker": "Speaker B",
+   "text": "Stand, you need to learn breath regulation."
+  },
+  {
+   "start": 2073.0,
+   "end": 2089.06,
+   "speaker": "Speaker C",
+   "text": "Techniques so you can regulate your physiology so your physiology doesn't exacerbate your symptoms. So people are going to need to be armed with both sets of information in order to adequately deal with the entire problem when both are involved."
+  },
+  {
+   "start": 2089.06,
+   "end": 2104.0,
+   "speaker": "Speaker C",
+   "text": "And so for example, the VCU port for pot study, the participants number top two recommendations are one, it wasn't long enough. It was an eight week program and they wanted to be longer. And the two number two recommendation is."
+  },
+  {
+   "start": 2104.0,
+   "end": 2106.0,
+   "speaker": "Speaker B",
+   "text": "If you have any kind of trauma."
+  },
+  {
+   "start": 2106.0,
+   "end": 2113.0,
+   "speaker": "Speaker C",
+   "text": "Or any kind of behavioral health issue, deal with that first before you take this because it's impossible to make progress."
+  },
+  {
+   "start": 2113.0,
+   "end": 2131.0,
+   "speaker": "Speaker B",
+   "text": "With this until you deal with that. So yes, at you know, knowing what a person aces score, what their trauma experiences have been is crazy critical and you either need to deal with that first or simultaneously."
+  },
+  {
+   "start": 2131.0,
+   "end": 2132.0,
+   "speaker": "Speaker A",
+   "text": "Gotcha."
+  },
+  {
+   "start": 2131.0,
+   "end": 2137.0,
+   "speaker": "Speaker B",
+   "text": "To doing these kinds of things. Absolutely. Great. Did that answer that? Okay."
+  },
+  {
+   "start": 2137.0,
+   "end": 2138.0,
+   "speaker": "Speaker A",
+   "text": "Yeah, absolutely. Thank you."
+  },
+  {
+   "start": 2138.0,
+   "end": 2161.34,
+   "speaker": "Speaker B",
+   "text": "Cool, cool. Yep, I hear you. And let me mention one other thing on the amazing behavioral health medical professionals who use capnography. It's a wired desk device. If you're helping somebody with pots, it's going to need to be a bluetooth device that can accommodate them standing and walking."
+  },
+  {
+   "start": 2161.34,
+   "end": 2174.63,
+   "speaker": "Speaker B",
+   "text": "And we'll talk about that in just a second. So the device needs change a little bit when they need to be mobile while you're getting readings. So yeah, see your doctor."
+  },
+  {
+   "start": 2174.63,
+   "end": 2187.85,
+   "speaker": "Speaker B",
+   "text": "And then you know, either while you're doing that and or seeing a behavioral therapist, educate yourself on how to Partner with your physiology instead of fighting it."
+  },
+  {
+   "start": 2187.85,
+   "end": 2211.59,
+   "speaker": "Speaker B",
+   "text": "And so some examples of interventions that work are movement hygiene, where you move every 30 to 60 minutes a day at an appropriate level to avoid physiological drift. And I'll talk more about that just a second. Resolve dysfunctional breathing patterns because they can definitely exacerbate things."
+  },
+  {
+   "start": 2211.59,
+   "end": 2232.0,
+   "speaker": "Speaker B",
+   "text": "I'm going to give you a wonderful example. This isn't just people with chronic health issues. Let's talk about US Special Forces. In 2014, the US Special Forces physical test pass rate was 12%. By 2017, it had gone down to 3%, which was a huge, huge problem."
+  },
+  {
+   "start": 2232.0,
+   "end": 2250.89,
+   "speaker": "Speaker C",
+   "text": "Basically, nobody was passing the test. And so they hired three individuals, one of which was Scott Son and which I've studied under. They used CO2 tolerance training and breath regulation to take the physical test pass rate from 3% up to 30% in one training class."
+  },
+  {
+   "start": 2250.89,
+   "end": 2271.0,
+   "speaker": "Speaker C",
+   "text": "So they determined the lungs were limiting these individuals, not their limbs. And by learning breath regulation and CO2 tolerance techniques, they removed the lungs as a limiting factor and were able to go the full extent that their limbs could take them. Any questions about that?"
+  },
+  {
+   "start": 2271.0,
+   "end": 2279.0,
+   "speaker": "Speaker A",
+   "text": "Yeah, I just kind of wonder too, if the breath work also help with stress regulation and resiliency and recovery at the same time."
+  },
+  {
+   "start": 2279.0,
+   "end": 2280.0,
+   "speaker": "Speaker C",
+   "text": "Of course."
+  },
+  {
+   "start": 2280.0,
+   "end": 2283.0,
+   "speaker": "Speaker A",
+   "text": "I love this study, though. This is a great one."
+  },
+  {
+   "start": 2283.0,
+   "end": 2286.0,
+   "speaker": "Speaker C",
+   "text": "I mean, these are people at the peak of performance."
+  },
+  {
+   "start": 2286.0,
+   "end": 2287.0,
+   "speaker": "Speaker A",
+   "text": "Oh, yeah."
+  },
+  {
+   "start": 2287.0,
+   "end": 2289.0,
+   "speaker": "Speaker C",
+   "text": "And breathing is limiting them."
+  },
+  {
+   "start": 2289.0,
+   "end": 2290.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 2290.0,
+   "end": 2293.0,
+   "speaker": "Speaker C",
+   "text": "So if it's limiting them, just what's."
+  },
+  {
+   "start": 2293.0,
+   "end": 2294.0,
+   "speaker": "Speaker A",
+   "text": "It doing for the rest of us?"
+  },
+  {
+   "start": 2294.0,
+   "end": 2296.0,
+   "speaker": "Speaker B",
+   "text": "How important it is for the average Joe."
+  },
+  {
+   "start": 2296.0,
+   "end": 2297.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 2297.0,
+   "end": 2301.0,
+   "speaker": "Speaker B",
+   "text": "And they don't even know it. They're just totally unaware of it."
+  },
+  {
+   "start": 2301.0,
+   "end": 2302.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 2302.0,
+   "end": 2318.81,
+   "speaker": "Speaker B",
+   "text": "It's a big deal. And it's an under, under recognized, absolute deal. There's all kinds of room for health improvement, including blood glucose regulation in getting this right. Because most people don't realize when you and hard to lose weight."
+  },
+  {
+   "start": 2318.81,
+   "end": 2339.07,
+   "speaker": "Speaker B",
+   "text": "People don't realize that when you lose weight, you're losing water and CO2. And so if you can't blow it off effectively, you're not going to be able to lose weight effectively. So breathing regulation and function is very basic to health. It's impossible to have it without it. So, yeah, it's."
+  },
+  {
+   "start": 2339.07,
+   "end": 2345.0,
+   "speaker": "Speaker B",
+   "text": "It's totally unrecognized and it's easy to fix with the right knowledge and equipment."
+  },
+  {
+   "start": 2345.0,
+   "end": 2349.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 2349.0,
+   "end": 2362.55,
+   "speaker": "Speaker B",
+   "text": "So we have two level of behavioral health coaches. We have the regular behavioral health coaches that use tools like optimal HRV to help people, but we also have master behavioral health coaches."
+  },
+  {
+   "start": 2362.55,
+   "end": 2377.62,
+   "speaker": "Speaker B",
+   "text": "They know how to use capnography and we do use Bluetooth captography so that we can Measure people not only while they're at the desk, but while they're standing and. Or walking or using exercise equipment at the gym."
+  },
+  {
+   "start": 2377.62,
+   "end": 2395.96,
+   "speaker": "Speaker B",
+   "text": "And if somebody's an elite athlete, we've got a more expensive device that they can wear in a vest with their cell phone and climb mountains and just fold it down and look at it and fold it back and get immediately immediate feedback as to what their CO2 is doing."
+  },
+  {
+   "start": 2395.96,
+   "end": 2409.86,
+   "speaker": "Speaker B",
+   "text": "So we've got scalable equipment for everybody. Very cool. At multiple price points if people want to take it further. So allostatic adjustments are new for people. They might not have heard it before."
+  },
+  {
+   "start": 2409.86,
+   "end": 2423.96,
+   "speaker": "Speaker B",
+   "text": "It's important when we start to talk about it that, you know, there's two things that can cause them. One is if there's a cost issue maintaining that physiological set point is too expensive, or there's."
+  },
+  {
+   "start": 2423.96,
+   "end": 2442.79,
+   "speaker": "Speaker B",
+   "text": "There's missing resources and it can't do what it wants to do, so it has to fall back to bad choices. The other is the utility rule. Allostatic processes are anticipatory. The bodybuilder is an excellent example. You can't just lift weight once and have your body change."
+  },
+  {
+   "start": 2442.79,
+   "end": 2461.69,
+   "speaker": "Speaker B",
+   "text": "But if you lift weights every consecutive day for X number of weeks, you're going to start to put on lean mass. But if you stop, it's going to very quickly fall back off. You know, you have to continue to use it as soon as your body determines you're not using it anymore."
+  },
+  {
+   "start": 2461.69,
+   "end": 2482.32,
+   "speaker": "Speaker B",
+   "text": "It's too expensive to maintain, so it'll get rid of it. So you can use allostatic adjusting in your favor or without understanding it. It can happen to you and make things not the way you want them to be. So we're going to use it in our favor. Come on. So some overlapping issues with modern life."
+  },
+  {
+   "start": 2482.32,
+   "end": 2495.11,
+   "speaker": "Speaker B",
+   "text": "People in general are overloaded. They're under resourced, they're under recovered, they lack vital reserve. And when we talk about lack of reserve, it's kind of a health bank account."
+  },
+  {
+   "start": 2495.11,
+   "end": 2509.0,
+   "speaker": "Speaker B",
+   "text": "If you think about your own bank account, a person was six months of monthly expenses sitting in a bank account somewhere. They have a lot less stress than a person who barely breaks even every month."
+  },
+  {
+   "start": 2509.0,
+   "end": 2510.0,
+   "speaker": "Speaker A",
+   "text": "I love that."
+  },
+  {
+   "start": 2510.0,
+   "end": 2522.86,
+   "speaker": "Speaker B",
+   "text": "Yeah. If your tires blow or the heating system malfunctions, if you have any kind of unplanned expense, it's going to cause a problem with your personal financial budget."
+  },
+  {
+   "start": 2522.86,
+   "end": 2537.0,
+   "speaker": "Speaker B",
+   "text": "People need to understand what their health reserve is and how to grow that account so that every little thing isn't wreaking havoc with their body. Yeah, a lot of people are overdrafted."
+  },
+  {
+   "start": 2537.0,
+   "end": 2538.0,
+   "speaker": "Speaker C",
+   "text": "When it comes to reserve."
+  },
+  {
+   "start": 2538.0,
+   "end": 2540.0,
+   "speaker": "Speaker B",
+   "text": "And when you're overdrafted, you can feel it."
+  },
+  {
+   "start": 2540.0,
+   "end": 2542.0,
+   "speaker": "Speaker C",
+   "text": "It is not pleasant experience."
+  },
+  {
+   "start": 2542.0,
+   "end": 2555.55,
+   "speaker": "Speaker B",
+   "text": "And so that's something people will learn in all of this. So as I said before, if your body's missing resources to do what it has to do, it can can only choose between bad options. We need to solve that."
+  },
+  {
+   "start": 2555.55,
+   "end": 2574.44,
+   "speaker": "Speaker B",
+   "text": "And so typically in a healthy body, it's okay to go slightly over because your liver, your kidneys can eliminate things. You don't want to go way over because that creates a new job for the body because all that crap builds up and has to go somewhere. So you don't want to overdo it."
+  },
+  {
+   "start": 2574.44,
+   "end": 2580.38,
+   "speaker": "Speaker B",
+   "text": "But just going over a little bit is better than not having it available when it's needed."
+  },
+  {
+   "start": 2580.38,
+   "end": 2600.13,
+   "speaker": "Speaker B",
+   "text": "So for the 24 hour functional cost assessment, I said we're going to learn how to start people off, where to stop people and what protection mode is, but we're also going to look, learn which interventions work for heart rate fragmentation, which we've covered what heart rate fragmentation is in"
+  },
+  {
+   "start": 2600.13,
+   "end": 2612.01,
+   "speaker": "Speaker B",
+   "text": "other episodes I've done with you. It is, and it can be a form of cardiopulmonary decoupling where the heart rate variability no longer follows a pattern that matches the breath."
+  },
+  {
+   "start": 2612.01,
+   "end": 2624.63,
+   "speaker": "Speaker B",
+   "text": "And so worst case scenario, it's an alternon pattern where every other beat you go from high, low, high, low, high, low, that's very inefficient. It works the heart way more than it has to."
+  },
+  {
+   "start": 2624.63,
+   "end": 2642.25,
+   "speaker": "Speaker B",
+   "text": "So understanding when this occurs and how to deal with it is going to become important because I'm seeing this happen in a lot of individuals with compromised health. Some possible reasons for it to happen is degrading in the timing and alignment of those systems."
+  },
+  {
+   "start": 2642.25,
+   "end": 2661.0,
+   "speaker": "Speaker B",
+   "text": "There can be noise or higher priority signals. There can be electrolyte and mineral inadequacies. It's a natural part of the aging process and a lot more. It's something I hope we've learned a lot more about. I've shared this study with you before in other episodes, but can I ask."
+  },
+  {
+   "start": 2661.0,
+   "end": 2683.96,
+   "speaker": "Speaker A",
+   "text": "You a question, my friend, out of interest? Electrolytes. I, they're, they're kind of, I, I laugh because we all thought when I was growing up, which was a long time ago, and when I was an athlete, which was a really long time ago, we were all drinking Gatorade and we needed electrolytes."
+  },
+  {
+   "start": 2683.96,
+   "end": 2705.09,
+   "speaker": "Speaker A",
+   "text": "I couldn't have defined that until probably, you know, well into my adulthoods where it didn't really matter. I, I'm seeing electrolytes making a huge comeback. And I think that GLP1s I believe are some of the reasons for that. But I, I'm, I'm curious your thoughts."
+  },
+  {
+   "start": 2705.09,
+   "end": 2724.32,
+   "speaker": "Speaker A",
+   "text": "I, I found it interesting on this bullet point line and if you're only listening, it's electrolytes and mineral inaccess on one line. Just, I'd love to, you know, here it is again. And just kind of your perspective on why those are important."
+  },
+  {
+   "start": 2724.32,
+   "end": 2741.0,
+   "speaker": "Speaker A",
+   "text": "Are we not getting enough of those to certain diets not provide the right kinds of them? Should we be drinking Gatorade again? Like just love to hear sort of your thinking around very hot topic topic right now."
+  },
+  {
+   "start": 2741.0,
+   "end": 2747.0,
+   "speaker": "Speaker B",
+   "text": "Okay, so Gatorade specifically typically has way."
+  },
+  {
+   "start": 2747.0,
+   "end": 2770.81,
+   "speaker": "Speaker C",
+   "text": "More calories in ratio to the electrolytes to make it effective for the body because it creates a, a high calorie, high sugar situation. So I'm not talking Gatorade. Let's just say we're not talking Gatorade grade. I'm going to recommend a free heart rate variability course from Dr."
+  },
+  {
+   "start": 2770.81,
+   "end": 2782.0,
+   "speaker": "Speaker C",
+   "text": "Ahn at LabFront and he's going to share a graphic that shows the sinoatrial node of the heart requires calcium, potassium and sodium."
+  },
+  {
+   "start": 2782.0,
+   "end": 2784.0,
+   "speaker": "Speaker B",
+   "text": "To do its job."
+  },
+  {
+   "start": 2784.0,
+   "end": 2802.44,
+   "speaker": "Speaker C",
+   "text": "And so we know in a high stressed body, you chew through those resources much faster than a person who's got normal like levels of stress. And so in my personal journey, I had to do hair tissue mental assessments to determine if my minerals were dialed in or not."
+  },
+  {
+   "start": 2802.44,
+   "end": 2811.0,
+   "speaker": "Speaker C",
+   "text": "I felt great when I went to the POTS treatment center and they put me on base minerals. I had never taken minerals before."
+  },
+  {
+   "start": 2811.0,
+   "end": 2812.0,
+   "speaker": "Speaker B",
+   "text": "Minerals are bulky."
+  },
+  {
+   "start": 2812.0,
+   "end": 2830.42,
+   "speaker": "Speaker C",
+   "text": "So that's the other thing you've got to understand. If you're taking a single multivitamin a day, minerals aren't in that vitamin. Because if you start to supplement with minerals, we're talking multiple capsules because they're bulky and as with all nutrition, whole food sources are best."
+  },
+  {
+   "start": 2830.42,
+   "end": 2847.0,
+   "speaker": "Speaker C",
+   "text": "But in a high stress body, it's almost impossible to get enough magnesium because you just chew through it so damn fast. Okay, so when I was the sickest and I did the hair tissue metal analysis, I needed magnesium at three times the recommended daily allowance."
+  },
+  {
+   "start": 2847.0,
+   "end": 2848.0,
+   "speaker": "Speaker A",
+   "text": "Oh, wow."
+  },
+  {
+   "start": 2848.0,
+   "end": 2866.36,
+   "speaker": "Speaker C",
+   "text": "To deal with the level of stress that was currently in my body. And so there's ways to dial in. Different bodies are wired differently. When some people are stressed, they chew through a certain set of things. When other people are stressed, they choose through a certain."
+  },
+  {
+   "start": 2866.36,
+   "end": 2885.81,
+   "speaker": "Speaker C",
+   "text": "So us functional health coaches believe in test, don't guess to see what your body needs to offset what your body's experiencing the way you're wired. But the sinoatrial node that controls the beat of the heart and the pace of the heart, it can misfire and cause heart rate fragmentation."
+  },
+  {
+   "start": 2885.81,
+   "end": 2901.0,
+   "speaker": "Speaker C",
+   "text": "That will not show up on a Holter monitor study that a cardiologist does to determine if you have APIB or any irregularity of the heart physically functioning. This is not a physical heart malfunction. This is a timing issue."
+  },
+  {
+   "start": 2901.0,
+   "end": 2902.0,
+   "speaker": "Speaker A",
+   "text": "Gotcha."
+  },
+  {
+   "start": 2902.0,
+   "end": 2907.0,
+   "speaker": "Speaker B",
+   "text": "And when that timing's off and doesn't align to other systems, the body gets confused."
+  },
+  {
+   "start": 2907.0,
+   "end": 2908.0,
+   "speaker": "Speaker A",
+   "text": "Gotcha."
+  },
+  {
+   "start": 2907.0,
+   "end": 2909.0,
+   "speaker": "Speaker B",
+   "text": "The autonomic nervous system gets confused."
+  },
+  {
+   "start": 2909.0,
+   "end": 2911.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 2911.0,
+   "end": 2920.0,
+   "speaker": "Speaker B",
+   "text": "And so restoring that timing and alignment can really make everything in the body a lot more efficient because it's just able to communicate a lot better."
+  },
+  {
+   "start": 2920.0,
+   "end": 2939.93,
+   "speaker": "Speaker A",
+   "text": "Yeah. So probably somebody who's eating healthy and not dealing with a chronic disease probably doesn't need. And I'll say probably on everything here, because what is eating healthy is a whole master class in above itself."
+  },
+  {
+   "start": 2939.93,
+   "end": 2953.96,
+   "speaker": "Speaker A",
+   "text": "But this is, you know, like you said, you had to do a hair sample to kind of get this level. But. But should be adequate. Getting the electrolytes, minerals."
+  },
+  {
+   "start": 2953.96,
+   "end": 2973.0,
+   "speaker": "Speaker A",
+   "text": "However, if we overstress and are eating those up quicker, whether it's out stressors in our lives or stressed by a chronic illness, then this is where we could become deficient in this and see the cardio problem."
+  },
+  {
+   "start": 2973.0,
+   "end": 2990.5,
+   "speaker": "Speaker B",
+   "text": "And I'll be honest with you, in the functional health space and the health optimization space, it is recognized that if you could only run one test, and it just happens to be one of the cheapest tests we have, the hair tissue mineral analysis gives you a lot of information because it not only tells"
+  },
+  {
+   "start": 2990.5,
+   "end": 2996.0,
+   "speaker": "Speaker B",
+   "text": "you how to dial in your minerals, it tells you if you are being exposed to any toxic elements."
+  },
+  {
+   "start": 2996.0,
+   "end": 2997.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 2997.0,
+   "end": 3011.0,
+   "speaker": "Speaker B",
+   "text": "And so there may be things you don't know about that you're exposed to that it's going to reveal these things could be helpful impacting your health. So when it comes to functional assessments."
+  },
+  {
+   "start": 3011.0,
+   "end": 3014.0,
+   "speaker": "Speaker C",
+   "text": "The hair tissue mineral analysis ranks really high."
+  },
+  {
+   "start": 3014.0,
+   "end": 3015.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 3015.0,
+   "end": 3019.0,
+   "speaker": "Speaker B",
+   "text": "Among the people my colleagues that are doing functional health coaching."
+  },
+  {
+   "start": 3019.0,
+   "end": 3021.0,
+   "speaker": "Speaker A",
+   "text": "Great."
+  },
+  {
+   "start": 3021.0,
+   "end": 3025.0,
+   "speaker": "Speaker B",
+   "text": "Because this is just so basic. If this isn't dialed in."
+  },
+  {
+   "start": 3025.0,
+   "end": 3026.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 3026.0,
+   "end": 3028.0,
+   "speaker": "Speaker B",
+   "text": "All kinds of things are going to happen."
+  },
+  {
+   "start": 3028.0,
+   "end": 3029.0,
+   "speaker": "Speaker A",
+   "text": "Absolutely."
+  },
+  {
+   "start": 3028.0,
+   "end": 3034.0,
+   "speaker": "Speaker B",
+   "text": "It's just important. So I highly recommend that test for folks."
+  },
+  {
+   "start": 3034.0,
+   "end": 3035.0,
+   "speaker": "Speaker A",
+   "text": "Thank you."
+  },
+  {
+   "start": 3035.0,
+   "end": 3052.34,
+   "speaker": "Speaker B",
+   "text": "You're welcome. So we shared this study before. It shows that from age 20 to 40, you basically lose half of your heart rate variability as measured by RMSD. But the crazy thing is from 60 to 100, you get it back. Why?"
+  },
+  {
+   "start": 3052.34,
+   "end": 3072.64,
+   "speaker": "Speaker B",
+   "text": "We've talked about VHF before for people who, who say, wait a minute, HF ends at 0.4. What we figured out is if you extend the power range past 0.4 into a range we're going to call very high frequency. Generally 0.4 to 0.9 is enough. Some people go to 1."
+  },
+  {
+   "start": 3072.64,
+   "end": 3087.43,
+   "speaker": "Speaker B",
+   "text": "The VHF range absolutely picks up heart rate fragmentation where you've got those irregular patterns where the heart rate is going from high to low every two beats or every three beats."
+  },
+  {
+   "start": 3087.43,
+   "end": 3108.77,
+   "speaker": "Speaker B",
+   "text": "And so from 60 to 100, heart rate fragmentation increases as you age because you lose the timing if you don't exercise it to try to maintain it. So we know that heart rate fragmentation is why RMSSD goes up after that point. And you and I have talked about it before."
+  },
+  {
+   "start": 3108.77,
+   "end": 3117.0,
+   "speaker": "Speaker B",
+   "text": "You've got some people that have contacted you that have astronomical RMSSD and they're so proud of it."
+  },
+  {
+   "start": 3117.0,
+   "end": 3119.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 3119.0,
+   "end": 3122.0,
+   "speaker": "Speaker B",
+   "text": "I know it's high, but it's."
+  },
+  {
+   "start": 3122.0,
+   "end": 3123.0,
+   "speaker": "Speaker C",
+   "text": "Not for the right reasons."
+  },
+  {
+   "start": 3123.0,
+   "end": 3124.0,
+   "speaker": "Speaker A",
+   "text": "Right."
+  },
+  {
+   "start": 3124.0,
+   "end": 3127.0,
+   "speaker": "Speaker B",
+   "text": "And people have no way of knowing that right now."
+  },
+  {
+   "start": 3127.0,
+   "end": 3128.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 3128.0,
+   "end": 3147.61,
+   "speaker": "Speaker B",
+   "text": "So I definitely want to provide a way for people to know whether that's going on. And so we're going to provide the four metrics. PSS is one of them. PSS stands for the percent of short segments. By definition, the way Costa originally proposed it, it was a three beat sequence."
+  },
+  {
+   "start": 3147.61,
+   "end": 3162.0,
+   "speaker": "Speaker B",
+   "text": "So you get the high, low and an in between. In between beat somewhere up or down. I'm probably going to report it as PSS2 and PSS3. So you know how often two beat sequences are happening and you know how."
+  },
+  {
+   "start": 3162.0,
+   "end": 3165.0,
+   "speaker": "Speaker C",
+   "text": "Often three beat sequences are happening because."
+  },
+  {
+   "start": 3165.0,
+   "end": 3169.0,
+   "speaker": "Speaker B",
+   "text": "That'S going to tell you whether the RMSSD is."
+  },
+  {
+   "start": 3169.0,
+   "end": 3186.0,
+   "speaker": "Speaker C",
+   "text": "Usable, helpful information or not. If this is going on, it's going to inflate it. And so interpreting Hiram SSD as good is going to be an erroneous assumption. Any questions about this."
+  },
+  {
+   "start": 3186.0,
+   "end": 3204.25,
+   "speaker": "Speaker A",
+   "text": "Now? I mean, I'm curious about, because I'm nerding out about hertz right now and going to the very high frequency frequency. Just kind of the, the accuracy of that measurement."
+  },
+  {
+   "start": 3204.25,
+   "end": 3219.0,
+   "speaker": "Speaker A",
+   "text": "Because I'm sure you're taking the sampling rate and the accuracy have to be really tuned in, I'm assuming to get accurate very high frequency."
+  },
+  {
+   "start": 3219.0,
+   "end": 3222.0,
+   "speaker": "Speaker C",
+   "text": "If you're getting data that's accurate to the mill, milliseconds, you're fine."
+  },
+  {
+   "start": 3222.0,
+   "end": 3225.0,
+   "speaker": "Speaker A",
+   "text": "Okay."
+  },
+  {
+   "start": 3225.0,
+   "end": 3237.0,
+   "speaker": "Speaker C",
+   "text": "And so at the point, you know, around the 0.28.3 range, your breath, if it's breathing related, it's hyperventilation. 21."
+  },
+  {
+   "start": 3237.0,
+   "end": 3238.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 3237.0,
+   "end": 3246.0,
+   "speaker": "Speaker C",
+   "text": "Or higher breaths per minute. When you get above 0.4, it's not breathing related or you'd be feeling horrible."
+  },
+  {
+   "start": 3246.0,
+   "end": 3248.0,
+   "speaker": "Speaker A",
+   "text": "Gotcha."
+  },
+  {
+   "start": 3248.0,
+   "end": 3251.0,
+   "speaker": "Speaker C",
+   "text": "And so a lot of people with heart rate fragmentation don't even know what's happening."
+  },
+  {
+   "start": 3251.0,
+   "end": 3252.0,
+   "speaker": "Speaker A",
+   "text": "Yeah, that makes sense."
+  },
+  {
+   "start": 3252.0,
+   "end": 3254.0,
+   "speaker": "Speaker C",
+   "text": "So it is not breath related."
+  },
+  {
+   "start": 3254.0,
+   "end": 3261.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 3261.0,
+   "end": 3279.0,
+   "speaker": "Speaker B",
+   "text": "And so the goals are, once we start measuring and report this, we can test interventions, HTMA testing, electrolyte supplementation, other things, rinse and repeat. We'll be able to learn how to deal with this, whereas right now we don't. People don't even know it's happening."
+  },
+  {
+   "start": 3279.0,
+   "end": 3280.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 3280.0,
+   "end": 3304.43,
+   "speaker": "Speaker B",
+   "text": "So we'll provide a way to measure and report it so people can, can start to experiment with how to prevent or resolve it. The other metric is cvnn, which is the coefficient of variance. It is the percent change that's happening. And so because it's the percent change, it scales with the heart rate."
+  },
+  {
+   "start": 3304.43,
+   "end": 3327.39,
+   "speaker": "Speaker B",
+   "text": "RMSSD means very different things at an average heart rate of 60 beats per minute versus an average heart rate of 100 beats per minute. So when you're dealing with a thousand millisecond interbeat intervals versus 500 millisecond intervals, that percent change is vastly different."
+  },
+  {
+   "start": 3327.39,
+   "end": 3330.0,
+   "speaker": "Speaker B",
+   "text": "And so I prefer CVNN because it."
+  },
+  {
+   "start": 3330.0,
+   "end": 3333.0,
+   "speaker": "Speaker A",
+   "text": "Does."
+  },
+  {
+   "start": 3333.0,
+   "end": 3353.18,
+   "speaker": "Speaker B",
+   "text": "Take out the impact of the average heart rate when the person comes in to work with us. Typically, morning heart rates for a lot of our people are 15 beats lower than the afternoon heart rates. So being able to adjust for average heart rate is important for the work that I do."
+  },
+  {
+   "start": 3353.18,
+   "end": 3365.49,
+   "speaker": "Speaker B",
+   "text": "So I find CVNN very useful, and we've covered that in other episodes so people can look at the CVNN episode. But what I've also found is A CVNN of 2 is fairly disabling."
+  },
+  {
+   "start": 3365.49,
+   "end": 3377.0,
+   "speaker": "Speaker B",
+   "text": "And so one day we might be able to use this to support disability applications or be able to measure fatigue severity in chronic fatigue and things like that."
+  },
+  {
+   "start": 3377.0,
+   "end": 3380.0,
+   "speaker": "Speaker C",
+   "text": "The research already shows that low RMSSD."
+  },
+  {
+   "start": 3380.0,
+   "end": 3385.0,
+   "speaker": "Speaker B",
+   "text": "Definitely is highly correlated with fatigue severity."
+  },
+  {
+   "start": 3385.0,
+   "end": 3403.27,
+   "speaker": "Speaker C",
+   "text": "I'm showing a chart that shows different curves where CVNN is on the left. And then I rank order things from lowest to highest across the entire day. And so some of the, the athletes that come to see me, their middle point of the day is around the heat range."
+  },
+  {
+   "start": 3403.27,
+   "end": 3414.0,
+   "speaker": "Speaker C",
+   "text": "And somebody in their 50s with average health might be in the 40s range. Someone with chronic fatigue who can't do activities daily living is 2 or less."
+  },
+  {
+   "start": 3414.0,
+   "end": 3418.0,
+   "speaker": "Speaker B",
+   "text": "So I definitely see these numbers really."
+  },
+  {
+   "start": 3418.0,
+   "end": 3424.0,
+   "speaker": "Speaker C",
+   "text": "Correlating well with the situation of the person that's coming to see me. And so I'd like to raise awareness."
+  },
+  {
+   "start": 3424.0,
+   "end": 3428.0,
+   "speaker": "Speaker B",
+   "text": "That this metric exists because, you know."
+  },
+  {
+   "start": 3428.0,
+   "end": 3445.0,
+   "speaker": "Speaker C",
+   "text": "We love Fred Schaefer, we love Jack Ginsburg, they wrote the wonderful article about HIV nor metrics, cvnn. And in that article, it's not in any HRV articles. So I definitely want to increase, increase people's understanding of how valuable this is. Any questions?"
+  },
+  {
+   "start": 3445.0,
+   "end": 3447.0,
+   "speaker": "Speaker A",
+   "text": "Nope."
+  },
+  {
+   "start": 3447.0,
+   "end": 3460.91,
+   "speaker": "Speaker B",
+   "text": "Yep. So cruising right along. Why do we need this? A lot of people are in love with their current wearable. I've got a people saying, I got a polar, I've got an aura, I've got an Apple watch."
+  },
+  {
+   "start": 3460.91,
+   "end": 3479.13,
+   "speaker": "Speaker B",
+   "text": "The reason why we need to do this, in addition to what you're already doing with your favorite device is because they're all reporting RMSSD and it can be inaccurate. And so continue to wear your favorite device, use it the way you've always used it."
+  },
+  {
+   "start": 3479.13,
+   "end": 3497.34,
+   "speaker": "Speaker B",
+   "text": "But if you wear a Garmin watch as a functional assessment to get this enhanced heart rate variability information, it's going to open up new doors. And so the reason why RMSSD isn't good enough is because it measures the difference between the beats."
+  },
+  {
+   "start": 3497.34,
+   "end": 3502.51,
+   "speaker": "Speaker B",
+   "text": "And so SDNN is better because it measures the difference from the mean."
+  },
+  {
+   "start": 3502.51,
+   "end": 3524.37,
+   "speaker": "Speaker B",
+   "text": "And so when you're trying to measure cardiopulmonary coupling, where the heart rate increases and decreases according to the inhale and exhale pattern with the breath, it's a much better measure of how responsive your heart rate is to your breathing because it should be when heart rate fragmentation"
+  },
+  {
+   "start": 3524.37,
+   "end": 3540.54,
+   "speaker": "Speaker B",
+   "text": "exists, because heart rate RMSSD is the difference between beats and you're dealing with extremes. Every other beat, high, low, high, low, RMSSD can be a hundred, it can be 60, it can be 80, where it's normally in the 20s."
+  },
+  {
+   "start": 3540.54,
+   "end": 3556.28,
+   "speaker": "Speaker B",
+   "text": "So it, it definitely throws it off and makes it much higher than it would otherwise be. If you're lucky enough to have a device that displays the RMSSD chart throughout the night, you're going to see wild variations."
+  },
+  {
+   "start": 3556.28,
+   "end": 3577.19,
+   "speaker": "Speaker B",
+   "text": "So if you're wondering why Your average is 20, but you see it up in the hundreds, 160s, crazy numbers this might be going on and you might need further information. So one of my doctors is telling people, you know, look at your device, if your RMSSD is at or above your average, do this."
+  },
+  {
+   "start": 3577.19,
+   "end": 3592.92,
+   "speaker": "Speaker B",
+   "text": "If it's not, do that. Well, there's two problems with that. First problem is what if your 30 day average was based on all bad days, that's not your base level of functioning that you should be trying to do every day."
+  },
+  {
+   "start": 3592.92,
+   "end": 3602.69,
+   "speaker": "Speaker B",
+   "text": "So first thing you got to figure out is are you using a baseline that's truly a good place to start or not? That's problem number one."
+  },
+  {
+   "start": 3602.69,
+   "end": 3624.47,
+   "speaker": "Speaker B",
+   "text": "And problem number two is if heart rate fragmentation can elevate it, then how do you know it's the right RMSSD and not elevated RMSSD because of heart rate fragmentation. So you can be making bad decisions off of RMSSD if you don't know the other values to know whether it's good RMSD or bad rmssd."
+  },
+  {
+   "start": 3624.47,
+   "end": 3626.0,
+   "speaker": "Speaker B",
+   "text": "Does that make sense?"
+  },
+  {
+   "start": 3626.0,
+   "end": 3648.65,
+   "speaker": "Speaker A",
+   "text": "Yeah, I guess. I mean it's. As somebody who's looked at a lot of people's HRV over the years, I always, always really see SDNN and RMSSD trend together with high frequency. So I mean it's kind of surprising that like, are we talking about just certain conditions where those don't?"
+  },
+  {
+   "start": 3648.65,
+   "end": 3662.03,
+   "speaker": "Speaker A",
+   "text": "Because I've always seen them trend and I see most of the research like leaning towards RMSSD because it takes account for some potential artifacts that might get in."
+  },
+  {
+   "start": 3662.03,
+   "end": 3685.49,
+   "speaker": "Speaker A",
+   "text": "So, so I'm just curious about like, I've always, when I look at HRV readouts, you know, and I'm not saying I've seen everybody in the world's HRV readouts, but like it always, those three always trend relatively together. I haven't done like, okay, is it 5% difference from day one, day two?"
+  },
+  {
+   "start": 3685.49,
+   "end": 3705.0,
+   "speaker": "Speaker A",
+   "text": "Like, you know, SDNN is a different metric than RMSSD so they, their numbers are different as long high frequency is a totally different, you know, numbering system. But just like, it's interesting because what I've always seen is that trend."
+  },
+  {
+   "start": 3705.0,
+   "end": 3706.0,
+   "speaker": "Speaker B",
+   "text": "You."
+  },
+  {
+   "start": 3705.0,
+   "end": 3716.0,
+   "speaker": "Speaker A",
+   "text": "Know, together in folks that I've done kind of assessments and stuff with over the years, they don't."
+  },
+  {
+   "start": 3716.0,
+   "end": 3730.0,
+   "speaker": "Speaker B",
+   "text": "And so for example, when someone's resonance frequency breathing and they've got a beautiful sine wave pattern, it's not uncommon."
+  },
+  {
+   "start": 3730.0,
+   "end": 3731.0,
+   "speaker": "Speaker C",
+   "text": "For."
+  },
+  {
+   "start": 3731.0,
+   "end": 3752.0,
+   "speaker": "Speaker B",
+   "text": "STN to be 1.5 to 2 times higher than RMSSD because RMSSD is measuring the difference between the beats and STNN is based off the difference from the median. And so in situations like the optimal HRV where you can't see the heart rate trace after the breathing session's completed."
+  },
+  {
+   "start": 3752.0,
+   "end": 3763.0,
+   "speaker": "Speaker A",
+   "text": "Oh, and just to be clear, I'm not. I mean as soon as you change your breathing rate, I don't think RMSSD or SDNN are okay worth much."
+  },
+  {
+   "start": 3763.0,
+   "end": 3764.0,
+   "speaker": "Speaker B",
+   "text": "One example."
+  },
+  {
+   "start": 3764.0,
+   "end": 3768.0,
+   "speaker": "Speaker A",
+   "text": "Yeah. On heart rate, I'm talking resting normal breathing."
+  },
+  {
+   "start": 3768.0,
+   "end": 3779.0,
+   "speaker": "Speaker B",
+   "text": "Okay, so resting normal breathing. The opposite can occur when RMSSD is twice stnin. You probably got heart rate fragmentation going on."
+  },
+  {
+   "start": 3779.0,
+   "end": 3787.0,
+   "speaker": "Speaker A",
+   "text": "Yeah, I like said I've never seen like, like that's just what I say. I see them always trending."
+  },
+  {
+   "start": 3787.0,
+   "end": 3790.0,
+   "speaker": "Speaker B",
+   "text": "In a healthy person, that's typically correct."
+  },
+  {
+   "start": 3790.0,
+   "end": 3791.0,
+   "speaker": "Speaker A",
+   "text": "Okay."
+  },
+  {
+   "start": 3791.0,
+   "end": 3796.0,
+   "speaker": "Speaker B",
+   "text": "But in the compromised population, you can't assume that."
+  },
+  {
+   "start": 3796.0,
+   "end": 3817.0,
+   "speaker": "Speaker A",
+   "text": "Okay, so that, that, but that's, I just, that that's a great distinction to be made to, you know, because one, it allows people to dig deeper into their data if, if they are coming to a heart rate variability for, you know, pots, for example."
+  },
+  {
+   "start": 3817.0,
+   "end": 3818.0,
+   "speaker": "Speaker B",
+   "text": "Right."
+  },
+  {
+   "start": 3818.0,
+   "end": 3836.76,
+   "speaker": "Speaker A",
+   "text": "You know the great information to get out there. However, somebody who's relatively healthy, you know, we, we may see RMSSD and sdnn, like, like I said, every like session that I've, I've seen those, those trend together over time."
+  },
+  {
+   "start": 3836.76,
+   "end": 3850.0,
+   "speaker": "Speaker A",
+   "text": "Again, with high frequency being the third metric that just always in my experiences flow together. But it does make sense to dig deeper if it's throwing that off."
+  },
+  {
+   "start": 3850.0,
+   "end": 3853.0,
+   "speaker": "Speaker B",
+   "text": "Yeah. And heart rate fragmentation starts to show."
+  },
+  {
+   "start": 3853.0,
+   "end": 3861.0,
+   "speaker": "Speaker C",
+   "text": "Up at like 0.28 and higher. So it's possible for it to show up in the high end of hf, but when it's in the VHF range."
+  },
+  {
+   "start": 3861.0,
+   "end": 3863.0,
+   "speaker": "Speaker B",
+   "text": "It'S almost always heart rate fragmentation."
+  },
+  {
+   "start": 3863.0,
+   "end": 3864.0,
+   "speaker": "Speaker A",
+   "text": "Okay."
+  },
+  {
+   "start": 3864.0,
+   "end": 3866.0,
+   "speaker": "Speaker B",
+   "text": "Because people just don't breathe that fast."
+  },
+  {
+   "start": 3866.0,
+   "end": 3868.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 3868.0,
+   "end": 3869.0,
+   "speaker": "Speaker C",
+   "text": "So."
+  },
+  {
+   "start": 3869.0,
+   "end": 3870.0,
+   "speaker": "Speaker B",
+   "text": "Yeah."
+  },
+  {
+   "start": 3870.0,
+   "end": 3875.0,
+   "speaker": "Speaker C",
+   "text": "And let me mention another thing."
+  },
+  {
+   "start": 3875.0,
+   "end": 3889.0,
+   "speaker": "Speaker B",
+   "text": "When protocols are created, there's always exclusions of people that aren't going to be included in the study. And so studies work best when people are sort of close to normal."
+  },
+  {
+   "start": 3889.0,
+   "end": 3890.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 3890.0,
+   "end": 3903.0,
+   "speaker": "Speaker B",
+   "text": "And so a lot of the people that this is happening with have been excluded from research studies. And so I'm specifically trying to draw attention to fact that this population is bigger than you think it is."
+  },
+  {
+   "start": 3903.0,
+   "end": 3905.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 3905.0,
+   "end": 3913.0,
+   "speaker": "Speaker B",
+   "text": "And so I think new lines of research questions will be asked if we understand how prevalent this is happening."
+  },
+  {
+   "start": 3913.0,
+   "end": 3915.0,
+   "speaker": "Speaker A",
+   "text": "Great."
+  },
+  {
+   "start": 3915.0,
+   "end": 3936.66,
+   "speaker": "Speaker B",
+   "text": "And so I am trying to raise people awareness that this is real and it's bigger than you think it is. And nobody's looking at it. So they don't know that this is happening, but it's definitely happening. And so as SDNN is less impacted by heart rate fragmentation, so that helps."
+  },
+  {
+   "start": 3936.66,
+   "end": 3956.29,
+   "speaker": "Speaker B",
+   "text": "So again, that's why we're doing all four. If you know all four, you can make reasonable assumptions. If you only know one, you can't. And that's part of the awareness I'm trying to erase. So by doing that, we'll initiate new lines of research inquiry."
+  },
+  {
+   "start": 3956.29,
+   "end": 3978.96,
+   "speaker": "Speaker B",
+   "text": "We'll go beyond rmssd, LF and hf, which is what you and I were just talking about. We need to stop vilifying the sympathetic nervous system. It's not a bad thing. It is an awesome thing. So knowing when I need to be, I want to be sympathetic. When I need to be, I want to be parasympathetic."
+  },
+  {
+   "start": 3978.96,
+   "end": 4001.25,
+   "speaker": "Speaker B",
+   "text": "And actually, when you've got this wonderful combination of both, it's what I call your heart singing. It's what layer causes calls. Shoot. Something. Augmentation. Your heart rate variability goes really high. Yeah. Accentuated antagonism. It really blooms your heart rate variability."
+  },
+  {
+   "start": 4001.25,
+   "end": 4006.0,
+   "speaker": "Speaker B",
+   "text": "I say your heart singing, or to me, that's the state of flow."
+  },
+  {
+   "start": 4006.0,
+   "end": 4007.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 4006.0,
+   "end": 4024.12,
+   "speaker": "Speaker B",
+   "text": "And I've shared with you. One of my people can get it when she curls up to her son and reads the bedtime story. Another one can get it when they're doing gentle movement with Tai Chi. So different people achieve it different ways, but it's really magical when it happens."
+  },
+  {
+   "start": 4024.12,
+   "end": 4029.0,
+   "speaker": "Speaker B",
+   "text": "And so we'll start to value resilience and the ability to quickly change."
+  },
+  {
+   "start": 4029.0,
+   "end": 4030.0,
+   "speaker": "Speaker A",
+   "text": "And."
+  },
+  {
+   "start": 4030.0,
+   "end": 4048.99,
+   "speaker": "Speaker B",
+   "text": "We'Ll achieve breakthroughs in what I call the software issues and what other people call the software issues. What on earth are software issues? In US medical schools they use the two volume Bradley's Neurology textbook. If you this is the older version on page 108."
+  },
+  {
+   "start": 4048.99,
+   "end": 4064.42,
+   "speaker": "Speaker B",
+   "text": "There started a chapter on the autonomic nervous system written by Tom and Giesla Chalimski. Awesome dynamic husband and wife team that just happened to be recruited to Richmond, Virginia to start an autonomic clinic."
+  },
+  {
+   "start": 4064.42,
+   "end": 4084.91,
+   "speaker": "Speaker B",
+   "text": "They in the chapter present autonomic issues as one of two types, structural and functional. So there's imaginary line down the middle if you have the opportunity to hear them talk about it live. They call the problems on the left hardware issues where something is not working correctly."
+  },
+  {
+   "start": 4084.91,
+   "end": 4096.0,
+   "speaker": "Speaker B",
+   "text": "But the ones on the right are software issues. Everything's working fine, but something else is throwing things off. And so these includes things like pots."
+  },
+  {
+   "start": 4096.0,
+   "end": 4112.9,
+   "speaker": "Speaker C",
+   "text": "Interstitial cystitis, Irritable Bowel Complex Regional pain, fibromyalgia, Gastrointestinal disorders, Renault's Migraine headaches, Chronic Fatigue syndrome. There's a software issue."
+  },
+  {
+   "start": 4112.9,
+   "end": 4132.0,
+   "speaker": "Speaker C",
+   "text": "And so I think understanding this protection mode and helping your body physically allostatic adjustments adjust in the direction you want it to is going to eliminate a lot of those symptoms that are a result."
+  },
+  {
+   "start": 4132.0,
+   "end": 4135.0,
+   "speaker": "Speaker B",
+   "text": "Just a protection mode."
+  },
+  {
+   "start": 4135.0,
+   "end": 4140.0,
+   "speaker": "Speaker C",
+   "text": "But again, see your doctor rule out the medical issues, deal with them appropriately."
+  },
+  {
+   "start": 4140.0,
+   "end": 4142.0,
+   "speaker": "Speaker B",
+   "text": "See your behavioral health professional deal with."
+  },
+  {
+   "start": 4142.0,
+   "end": 4160.27,
+   "speaker": "Speaker C",
+   "text": "Those issues because you need to either deal with one first or simultaneously. But how to follow up if any of this interests you? See the show Notes Email me if you'd like to discuss what I call pre search opportunities."
+  },
+  {
+   "start": 4160.27,
+   "end": 4167.0,
+   "speaker": "Speaker C",
+   "text": "My definition of pre search is proof of concept work that's done before research."
+  },
+  {
+   "start": 4167.0,
+   "end": 4179.0,
+   "speaker": "Speaker B",
+   "text": "And what makes it different is it's client patient funded. So they pay a fee for a functional assessment which makes the work possible. That's going to allow me to create a sandbox data set."
+  },
+  {
+   "start": 4179.0,
+   "end": 4190.94,
+   "speaker": "Speaker B",
+   "text": "So if a potential researcher has questions and they want to run it against my sandbox, you know, we can test some theories out before they write the research protocols and go their own way."
+  },
+  {
+   "start": 4190.94,
+   "end": 4208.37,
+   "speaker": "Speaker B",
+   "text": "And if anybody has any hard cases that they just can't get their arms around that they want to know what the background data is on a consistent daily basis. I can definitely help them with that to get, you know, try to provide some answers. I'd love to work with them on that."
+  },
+  {
+   "start": 4208.37,
+   "end": 4223.08,
+   "speaker": "Speaker B",
+   "text": "And so yeah, email me if you want to talk about pre search opportunities. Individuals who are interested can see the show notes to sign up for the functional system which is going to offer daily monitoring and weekly email reporting."
+  },
+  {
+   "start": 4223.08,
+   "end": 4240.45,
+   "speaker": "Speaker B",
+   "text": "And I want to get people excited about the free master HRV class that's available from lab front from doctor on the cardiologist. Matt and I have both taken it. I'll let Matt speak for himself. We both learned things and we're going to geek out about that on another episode."
+  },
+  {
+   "start": 4240.45,
+   "end": 4253.78,
+   "speaker": "Speaker B",
+   "text": "But just to give you a teaser to make you really want to watch the course. It's about a five hour course. It's broken down into three modules with wonderful topics. But the teaser is very early on in the course."
+  },
+  {
+   "start": 4253.78,
+   "end": 4269.69,
+   "speaker": "Speaker B",
+   "text": "He explains why cardiologists thinks heart rate variability is antiquated, but other people in the performance realm think it's indispensable. And I for the life of me would never have guessed in a million years why cardiologists think it's antiquated."
+  },
+  {
+   "start": 4269.69,
+   "end": 4275.0,
+   "speaker": "Speaker B",
+   "text": "But once you hear his story, you're going to be like, that makes all kinds of sense."
+  },
+  {
+   "start": 4275.0,
+   "end": 4277.0,
+   "speaker": "Speaker A",
+   "text": "It does. Really? Yes."
+  },
+  {
+   "start": 4277.0,
+   "end": 4281.0,
+   "speaker": "Speaker B",
+   "text": "And the reason cardiologists needed it and depended on it no longer exists."
+  },
+  {
+   "start": 4281.0,
+   "end": 4282.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 4282.0,
+   "end": 4288.0,
+   "speaker": "Speaker B",
+   "text": "And he's going to explain that really well. And so that's the teaser to make you want to watch. It's a really good course."
+  },
+  {
+   "start": 4288.0,
+   "end": 4290.0,
+   "speaker": "Speaker C",
+   "text": "Matt, what's your two cents on it?"
+  },
+  {
+   "start": 4290.0,
+   "end": 4304.0,
+   "speaker": "Speaker A",
+   "text": "Yeah, I think definitely I. The first, the first. There's three sections. The first one is must, must watch. I think if the second ones, if the topics are interesting to you."
+  },
+  {
+   "start": 4304.0,
+   "end": 4305.0,
+   "speaker": "Speaker B",
+   "text": "Right."
+  },
+  {
+   "start": 4305.0,
+   "end": 4327.0,
+   "speaker": "Speaker A",
+   "text": "Watch those. You know, I found them all interesting so I'm. But you know, you talk about this subject. I think that the first one I was surprised on how much new material, you know, we were talking about is like we really got new stuff to learn. Like I'm always looking for new stuff."
+  },
+  {
+   "start": 4327.0,
+   "end": 4331.0,
+   "speaker": "Speaker B",
+   "text": "You can teach me new stuff about hrv. I get excited."
+  },
+  {
+   "start": 4331.0,
+   "end": 4349.72,
+   "speaker": "Speaker A",
+   "text": "Yeah. A thousand research articles, you think you know it. And especially if like the essay node and how this all works in the heart itself, I've gone back and I need to watch it like three or four more times. It's, it's that, it's that good."
+  },
+  {
+   "start": 4349.72,
+   "end": 4367.98,
+   "speaker": "Speaker A",
+   "text": "And it really understands some of the mechanisms that are responsible for HRV that I don't think a lot of people really understand. So the first One, I think anybody that listens to this podcast is a must one. And then if the other two."
+  },
+  {
+   "start": 4367.98,
+   "end": 4386.0,
+   "speaker": "Speaker A",
+   "text": "Two, which kind of focuses a little bit more on cardiology, if those are interest to you, the nerds out there will love them as well. But the first one, you know, get, get. It's going to be worth the hour plus of your life, trust me."
+  },
+  {
+   "start": 4386.0,
+   "end": 4399.0,
+   "speaker": "Speaker B",
+   "text": "Yeah. So the next episode, Matt and I do, we're going to nerd out about what we learned and what we thought was amazing. Yes. So if you can watch, if you're going to watch the cast, if you can watch it before we nerd out, we can all nerd out together and you'll know what we're talking about."
+  },
+  {
+   "start": 4399.0,
+   "end": 4400.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 4399.0,
+   "end": 4404.0,
+   "speaker": "Speaker B",
+   "text": "But that is our next episode. We're going to go over the crazy things we learned."
+  },
+  {
+   "start": 4404.0,
+   "end": 4405.0,
+   "speaker": "Speaker A",
+   "text": "Yes."
+  },
+  {
+   "start": 4404.0,
+   "end": 4414.0,
+   "speaker": "Speaker B",
+   "text": "From the lab front course. Because I was pleasantly surprised that I learned, I learned quite a bit. And I found better ways to explain tough topics."
+  },
+  {
+   "start": 4414.0,
+   "end": 4415.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 4415.0,
+   "end": 4417.0,
+   "speaker": "Speaker B",
+   "text": "And that's always useful too."
+  },
+  {
+   "start": 4417.0,
+   "end": 4433.0,
+   "speaker": "Speaker A",
+   "text": "And why I have to explain to cardiologists why HRV is important. Which never made sense sense to me at all. Like I'm like, what's wrong with these people? Like haven't you googled it like in the last 30 years? And the answer is no, not necessarily."
+  },
+  {
+   "start": 4433.0,
+   "end": 4438.0,
+   "speaker": "Speaker B",
+   "text": "They, yeah, it's, it's old news. Been there, done that, don't need it anymore."
+  },
+  {
+   "start": 4438.0,
+   "end": 4442.62,
+   "speaker": "Speaker A",
+   "text": "So that, that alone was. Yeah, that, that alone was worth it."
+  },
+  {
+   "start": 4442.62,
+   "end": 4464.0,
+   "speaker": "Speaker A",
+   "text": "But it's like said just a lot of really good stuff about the fundamentals that you know, again, as somebody who understands this stuff quite a bit, like I watching it a couple times because I wanna, I wanna know it deep and that this course gives some really great, great stuff. So."
+  },
+  {
+   "start": 4464.0,
+   "end": 4468.0,
+   "speaker": "Speaker C",
+   "text": "Yeah, you and I talked before. There's a lot of people doing HRV."
+  },
+  {
+   "start": 4468.0,
+   "end": 4470.0,
+   "speaker": "Speaker B",
+   "text": "That don't understand hrv."
+  },
+  {
+   "start": 4470.0,
+   "end": 4475.0,
+   "speaker": "Speaker C",
+   "text": "His course goes a long way to improving understanding."
+  },
+  {
+   "start": 4475.0,
+   "end": 4495.45,
+   "speaker": "Speaker A",
+   "text": "Yeah. And there's a lot of people that I think understand. I think I. Again, you and I know more than 99 point something percent of the world. You know, we can distinguish BS from non BS. And yet there's so much more I know I'll speak for myself only here that I, I gotta figure out."
+  },
+  {
+   "start": 4495.45,
+   "end": 4510.92,
+   "speaker": "Speaker A",
+   "text": "Like you know, and his was a step in that, that direction to really. Okay, now, now we're getting down to the really nitty gritty. And if I understand the origins of this metric, I can understand the metric better."
+  },
+  {
+   "start": 4510.92,
+   "end": 4523.57,
+   "speaker": "Speaker A",
+   "text": "And you know, again, if you've listened to 100,000,000,000 episodes of this podcast, it is, it is new stuff that's that's really, really good. And again we're worth your time."
+  },
+  {
+   "start": 4523.57,
+   "end": 4544.24,
+   "speaker": "Speaker A",
+   "text": "And then I think if the topics of the other two courses, you know, if you're interested in that, it's, it's definitely worth a watch. And for those maybe you put it on as you walk the dog or something like that. You know, if you want to look at the graphic, great. But the first one is."
+  },
+  {
+   "start": 4544.24,
+   "end": 4554.0,
+   "speaker": "Speaker A",
+   "text": "Yeah, just a mind blowing what he puts in there. So yeah. And if you're HRV nerd, you're also to going and watch the other two as well."
+  },
+  {
+   "start": 4554.0,
+   "end": 4558.0,
+   "speaker": "Speaker B",
+   "text": "So yeah, yeah by the third it gets really deep and high level."
+  },
+  {
+   "start": 4558.0,
+   "end": 4559.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 4559.0,
+   "end": 4573.0,
+   "speaker": "Speaker B",
+   "text": "So even my head was hurting at that point. But yeah, I agree the first one's amazing. So yeah, that is what I wanted to share. Plus the little teaser that there's a free HRV course out there that's about five hours long if anybody wants to check it out."
+  },
+  {
+   "start": 4573.0,
+   "end": 4592.68,
+   "speaker": "Speaker A",
+   "text": "Yep. And we'll put links and everything in the show notes. Stephanie always does a good job of making sure sure you got all of this stuff at your fingertips, including the great PowerPoint presentation. All the links included. Stephanie's email. Stephanie, I want to thank you."
+  },
+  {
+   "start": 4592.68,
+   "end": 4610.44,
+   "speaker": "Speaker A",
+   "text": "You always bring great stuff to the podcast. You know, one of the reasons I went on my HRV journey was because certain populations were just being left out of this because of cost. You know, I think think those high end Garmins are a good example of."
+  },
+  {
+   "start": 4610.44,
+   "end": 4631.39,
+   "speaker": "Speaker A",
+   "text": "I don't know if I can afford one of those though I'd really like to because they're really cool devices and I love what Garmin's doing and the spotlight you bring and really your friends at BCU as well and the Richmond mafia of HRV that are doing such great work but you in particularly and your"
+  },
+  {
+   "start": 4631.39,
+   "end": 4651.5,
+   "speaker": "Speaker A",
+   "text": "coaches really bringing this and trying to problem solved around an underserved population when it comes to autonomic health. And you're right, the norms we have are kind of junk for a lot of reasons, but they're junk for. Because it's only a healthy population that's often studied."
+  },
+  {
+   "start": 4651.5,
+   "end": 4660.16,
+   "speaker": "Speaker A",
+   "text": "I don't think it even makes sense a lot of times for a healthy person to look at population norms more than once or twice."
+  },
+  {
+   "start": 4660.16,
+   "end": 4681.05,
+   "speaker": "Speaker A",
+   "text": "And this is where you're just, you're a gift to the world of bringing this into populations that you know, again we were talking ahead of time that often just get, I don't know, you're just being lazy or get up and get off the couch or other BS stuff or go do a vigorous swim class or whatever."
+  },
+  {
+   "start": 4681.05,
+   "end": 4695.11,
+   "speaker": "Speaker A",
+   "text": "It is like you said, and really understanding the reality under the skin that's going on. And hey, maybe it starts with electrolytes and minerals working our way up, addressing some of those issues."
+  },
+  {
+   "start": 4695.11,
+   "end": 4703.0,
+   "speaker": "Speaker A",
+   "text": "And like I said, you're a gift to the field in the world for that focus and I really appreciate you, my friend."
+  },
+  {
+   "start": 4703.0,
+   "end": 4718.11,
+   "speaker": "Speaker B",
+   "text": "Yeah. And I'll add one thing I didn't talk about. VCU would love to have a way to to measure metabolic issues in energy creation and they don't have it. They would love to have it in the functional health space. We do. But it's expensive. Yeah."
+  },
+  {
+   "start": 4718.11,
+   "end": 4735.39,
+   "speaker": "Speaker B",
+   "text": "So as people sign up for this, if budget permits, we're going to start running some of those metabolic screens for nutrient analysis. Awesome. To see if we can find patterns that other people can benefit from. But unfortunately that is expensive. But we will have that available."
+  },
+  {
+   "start": 4735.39,
+   "end": 4737.0,
+   "speaker": "Speaker B",
+   "text": "That will be part of this."
+  },
+  {
+   "start": 4737.0,
+   "end": 4739.0,
+   "speaker": "Speaker A",
+   "text": "Awesome."
+  },
+  {
+   "start": 4739.0,
+   "end": 4740.0,
+   "speaker": "Speaker B",
+   "text": "I appreciate you."
+  },
+  {
+   "start": 4740.0,
+   "end": 4755.0,
+   "speaker": "Speaker A",
+   "text": "And as always, you can find show notes, links, presentation, PowerPoint slides, everything else at optimalhrv. Com. Stephanie, again, thank you so much and we'll see you next week."
+  }
+ ]
+}

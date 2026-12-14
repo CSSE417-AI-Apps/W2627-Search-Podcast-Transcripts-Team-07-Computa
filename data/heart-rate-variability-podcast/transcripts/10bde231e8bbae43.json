@@ -1,0 +1,930 @@
+{
+ "filename": "10bde231e8bbae43",
+ "source": "feed_vtt",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: Debunking the LF/ HF Ratio Myth with Dr. Fred Shaffer"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: Join host Matt Bennett and Dr. Fred Shaffer on the Heart Rate Variability Podcast as they debunk common misconceptions about the low-frequency to high-frequency (LF/HF) ratio. Dr."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Shaffer explains how short-term low-frequency power more accurately reflects blood pressure regulation than sympathetic tone, and clarifies that everyday stress is often simply vagal withdrawal rather than a true fight-or-flight sympathetic response."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "He also recommends more reliable metrics for assessing autonomic balance, such as RMSSD."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Finally, the episode introduces Mentor, a custom AI tool rigorously trained on peer-reviewed biofeedback and HRV research, designed to serve as a reliable, 24/7 educational tutor for both practitioners and enthusiasts."
+  },
+  {
+   "start": 0.0,
+   "end": 18.62,
+   "speaker": "Speaker A",
+   "text": "Welcome to the Heart Rate Variability Podcast. Each week we talk about heart rate variability and how it can be used to improve your overall health and wellness. Please consider the information in this podcast for your informational use and not medical advice."
+  },
+  {
+   "start": 18.62,
+   "end": 38.32,
+   "speaker": "Speaker A",
+   "text": "Please see your medical provider to apply any of the strategies outlined in this episode. Heart Rate Variability Podcast is a production of Optimal LLC and Optimal HRV. Check us out at optimalhrv.com Please enjoy the show. Welcome friends. The Heart Rate Variability Podcast."
+  },
+  {
+   "start": 38.32,
+   "end": 52.72,
+   "speaker": "Speaker A",
+   "text": "I am Matt Bennett, back here today with a dear friend of the show, Dr. Fred Schaefer, to talk about a subject that I have been obsessed with, Dr. Schaefer, to say the least. So welcome back, my friend."
+  },
+  {
+   "start": 52.72,
+   "end": 65.83,
+   "speaker": "Speaker A",
+   "text": "For those that might not have caught past episodes, and I would really encourage two of my favorite episodes of all time have been the ones we did on Time Domain and Frequency domain."
+  },
+  {
+   "start": 65.83,
+   "end": 78.51,
+   "speaker": "Speaker A",
+   "text": "I think they're a couple years old now, but I still repost those from time to time because, well, it's an absolute masterclass in HRV. So Dr. Schaefer, welcome back to the show."
+  },
+  {
+   "start": 78.51,
+   "end": 96.77,
+   "speaker": "Speaker A",
+   "text": "Just again, for those that might not have caught our past episodes, let's do just a quick introduction of your yourself and you know, a little bit about your work in hrv, which I know could take three hours to get through. But, but just a brief intro for."
+  },
+  {
+   "start": 96.77,
+   "end": 102.0,
+   "speaker": "Speaker A",
+   "text": "For those that may not have listened to past episodes, the short version."
+  },
+  {
+   "start": 102.0,
+   "end": 132.88,
+   "speaker": "Speaker B",
+   "text": "I've taught at Truman State University for 51 years. Our lab, the center for Applied Psychophysiology and Biofeedback, has been in existence for about 48 years, give or take. Our primary focus has been on studying methods to increase healthy hrv."
+  },
+  {
+   "start": 132.88,
+   "end": 161.12,
+   "speaker": "Speaker B",
+   "text": "And much of our recent work has been inspired and is based on the landmark research done at Rutgers by Paul Lehrer, Yevgeny Vashilo, who sadly passed away a number of years ago in Branya Vashilo, a physician who was his wife."
+  },
+  {
+   "start": 161.12,
+   "end": 193.0,
+   "speaker": "Speaker B",
+   "text": "And so this is, you know, the, the question you raise about the low frequency, high frequency ratio is an important one. And I think it's been a source of a lot of misinformation in the field as well as it certainly has misdirected research in the field."
+  },
+  {
+   "start": 193.0,
+   "end": 215.12,
+   "speaker": "Speaker A",
+   "text": "Yeah. For those listeners who might not be aware, I did publish, I don't know, the closest thing I've ever published to a manifesto. And I'll kind of set this up because to have your expertise and your historical perspective, I can't wait to pick your brain on this."
+  },
+  {
+   "start": 215.12,
+   "end": 239.32,
+   "speaker": "Speaker A",
+   "text": "But one of the things I've been really concerned about, it's kind of twofold one is as somebody who looks at peer reviewed journal articles, I try to hit anyone that I can get my hands on. I'm not saying things don't slip through the cracks, but you have to be pretty good to avoid my scope."
+  },
+  {
+   "start": 239.32,
+   "end": 257.28,
+   "speaker": "Speaker A",
+   "text": "And then we do the this week in HRV episodes and newsletters on that. And one of the things that just has really started to worry me is the continued use of low frequency, high frequency to justify research outcomes."
+  },
+  {
+   "start": 257.28,
+   "end": 265.35,
+   "speaker": "Speaker A",
+   "text": "And one of, I mean one, it's bad for the paper, it's I think a bad reflection on the peer review."
+  },
+  {
+   "start": 265.35,
+   "end": 285.55,
+   "speaker": "Speaker A",
+   "text": "But then the next person that comes along and writes an article gets the article that uses it and may assume that, hey, I found three articles where low frequency and high frequency were used by researchers to measure hrv and then they use it."
+  },
+  {
+   "start": 285.55,
+   "end": 307.34,
+   "speaker": "Speaker A",
+   "text": "And then a consumer app person goes into the research and sees low frequency, high frequency as a marker of sympathetic activation and they create oftentimes their most forward facing metric will tell you how sympathetically or parasympathetically you're active."
+  },
+  {
+   "start": 307.34,
+   "end": 328.79,
+   "speaker": "Speaker A",
+   "text": "And so that's my one man sort of mission to try to get up on the Google algorithm. So bad information isn't put in the first five categories there. But I would just love Dr. Schaefer, knowing your history with HRV. How do we get in this mess in your opinion?"
+  },
+  {
+   "start": 328.79,
+   "end": 349.0,
+   "speaker": "Speaker A",
+   "text": "There never seems to be a point in the literature that I found that like somebody said, this is definitely sympathetic activation. But I'd love to just get your, you know, historical perspective on how we get into this mess in the first place."
+  },
+  {
+   "start": 349.0,
+   "end": 376.46,
+   "speaker": "Speaker B",
+   "text": "It's always hard to backtrack and determine when a myth took hold in the field. There is of course a herd mentality in research, but also in clinical work in which you follow the opinion leaders and you don't question the opinion."
+  },
+  {
+   "start": 376.46,
+   "end": 405.95,
+   "speaker": "Speaker B",
+   "text": "I think that we start with a misunderstanding of what low frequency power obtained over short periods of time really represents. And this isn't entirely pinned down yet. The best guess is, and a lot depends on what the person is doing at the time."
+  },
+  {
+   "start": 405.95,
+   "end": 428.75,
+   "speaker": "Speaker B",
+   "text": "So the measurement conditions, the breathing rate, the breathing depth, posture, are they sitting, standing, lying face down, lying on their back, all of these can influence our measurements."
+  },
+  {
+   "start": 428.75,
+   "end": 460.04,
+   "speaker": "Speaker B",
+   "text": "But having said that, it is very likely that when you're in a resting condition, sitting quietly, that there is no or virtually no sympathetic contribution, full stop. So what you're looking at is regulation of blood pressure. So that is the baroreceptor reflex."
+  },
+  {
+   "start": 460.04,
+   "end": 493.11,
+   "speaker": "Speaker B",
+   "text": "And you may be looking at the contribution of the, to some degree of the parasympathetic system. So it's clear to me that under short term conditions, and this is an important distinction, long term, meaning 24 hours or longer, there certainly can be sympathetic contributions."
+  },
+  {
+   "start": 493.11,
+   "end": 510.06,
+   "speaker": "Speaker B",
+   "text": "And that is due to the fact that we have a circadian rhythm. It's due to the fact that we have exercise. We face stressors throughout the day."
+  },
+  {
+   "start": 510.06,
+   "end": 530.0,
+   "speaker": "Speaker B",
+   "text": "So long term there can be a sympathetic contribution, but short term, which is what we're talking about in most of the literature, it's largely barore receptor reflex."
+  },
+  {
+   "start": 530.0,
+   "end": 532.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 532.0,
+   "end": 534.0,
+   "speaker": "Speaker B",
+   "text": "Does that help?"
+  },
+  {
+   "start": 534.0,
+   "end": 555.98,
+   "speaker": "Speaker A",
+   "text": "It does. I, I think the one thing I'd like to follow up with because there's, there's a couple different ways people talk about this and that's that sympathetic contribution of, you know, I, I'd love to live in the world where low frequency and high frequency ratio measured sympathetic activity."
+  },
+  {
+   "start": 555.98,
+   "end": 565.04,
+   "speaker": "Speaker A",
+   "text": "It would be a fun world to live in because, you know, I also hear different, you know, sort of ways of talking about this."
+  },
+  {
+   "start": 565.04,
+   "end": 583.09,
+   "speaker": "Speaker A",
+   "text": "Are we talking more when we talk about sympathetic contribution, Are we talking about vagal withdrawal that allows a little bit more of the sympathetic activation or are we talking about some of this happening like on the SA node in the heart?"
+  },
+  {
+   "start": 583.09,
+   "end": 598.09,
+   "speaker": "Speaker A",
+   "text": "That's, you know, when we, when we use these terminologies as it applies to the sympathetic. Are, are we ever, I think we see sympathetic activation in the bear reflex, maybe, but not like time domains."
+  },
+  {
+   "start": 598.09,
+   "end": 607.0,
+   "speaker": "Speaker A",
+   "text": "But I just love to get any clarity from you on, on this, you know, issue that you hear talked about many different ways."
+  },
+  {
+   "start": 607.0,
+   "end": 633.8,
+   "speaker": "Speaker B",
+   "text": "Okay. Again, in short term measurements, you're looking at two things. Regulation of blood pressure via the baroreceptors and breathing at slower rates than we normally breathe. So we're talking at rates below eight and a half breaths per minute."
+  },
+  {
+   "start": 633.8,
+   "end": 666.06,
+   "speaker": "Speaker B",
+   "text": "And typically, especially if you're using the current protocols for training, somewhere between three and a half breaths per minute to perhaps seven and a half or so. And those are the major contributors. And you know, there isn't a sympathetic contributor when you monitor peripheral blood flow."
+  },
+  {
+   "start": 666.06,
+   "end": 693.62,
+   "speaker": "Speaker B",
+   "text": "So for example, blood volume, pulse from the digits, temperature from the digits. When you measure skin conductance or potential activity from the eccrine sweat glands in the fingers or the palm, and you don't see any evidence of sympathetic activation."
+  },
+  {
+   "start": 693.62,
+   "end": 725.55,
+   "speaker": "Speaker B",
+   "text": "So the, the blood flow is normal, it's not reduced, and the palms or the fingertips are not moist. If you don't see those, it's hard to make a case that there's sympathetic activation. Now you asked about very low frequency activity in the context, actually in the context of vagal withdrawal."
+  },
+  {
+   "start": 725.55,
+   "end": 755.62,
+   "speaker": "Speaker B",
+   "text": "When we see suppression of the vagus firing, we call this vagal withdrawal. And this may be reflected in short term measurements of HRV in the very low frequency range. That's about. And this is, these are very microscopic numbers, 0.005 Hz to 0.05 Hz. So this is really slow."
+  },
+  {
+   "start": 755.62,
+   "end": 783.95,
+   "speaker": "Speaker B",
+   "text": "This is a range that is also seems to be involved in oh, vascular control. The, the vasomotor tone reflex that controls blood vessel diameter, probably the intrinsic cardiac nervous system, which means the brain on the heart as opposed to the brain on the gut."
+  },
+  {
+   "start": 783.95,
+   "end": 815.0,
+   "speaker": "Speaker B",
+   "text": "So vagal withdrawal, meaning the reduction in vagus nerve, meaning parasympathetic firing, is probably going to be seen as a bump in power or energy in this very low frequency range. It is not sympathetic, full stop. It is not sympathetic. It is simply a inhibition of parasympathetic."
+  },
+  {
+   "start": 815.0,
+   "end": 830.13,
+   "speaker": "Speaker A",
+   "text": "I love that. So one of the things that this leads me, and since I've got you on the podcast today, I've got to kind of, I'd love to follow up on this, is the idea of sympathetic, you know, at the top."
+  },
+  {
+   "start": 830.13,
+   "end": 850.4,
+   "speaker": "Speaker A",
+   "text": "And I hate that we just label sympathetic fight or flight because I mean it's a huge part of our autonomic nervous system that does a lot of good things. And like I tell people, when you're sympathetic shuts down, you're dead. You know, you need it to, to keep living."
+  },
+  {
+   "start": 850.4,
+   "end": 869.77,
+   "speaker": "Speaker A",
+   "text": "But, but one of the things I learned recently is that it has a long activation under I think non threatening situations. So I think some people, because of the fight or flight response is a pretty immediate response. You know, and I was guilty of this too."
+  },
+  {
+   "start": 869.77,
+   "end": 881.27,
+   "speaker": "Speaker A",
+   "text": "I would assume vagal break pulls off HPA axis norepinephrine cortisol spikes and in a fraction of the second your sympathetic is active and ready to go."
+  },
+  {
+   "start": 881.27,
+   "end": 900.86,
+   "speaker": "Speaker A",
+   "text": "And, and then I learned, well, no, it's, it's more of a slow activation system that might get injected with a bunch of chemicals that get us the fight or flight response. And I love with your expertise, how do you look at the different aspects of sympathetic."
+  },
+  {
+   "start": 900.86,
+   "end": 911.0,
+   "speaker": "Speaker A",
+   "text": "Maybe energy is, or you know, where it is operating all the time. And yet we do get to the fight or flight intense experience as well."
+  },
+  {
+   "start": 911.0,
+   "end": 934.53,
+   "speaker": "Speaker B",
+   "text": "Okay. Whenever you engage in exercise, this is, this activates the sympathetic nervous system. And so even getting off the couch. Yeah, so you've been laying on the couch and now you get up to your feet."
+  },
+  {
+   "start": 934.53,
+   "end": 956.44,
+   "speaker": "Speaker B",
+   "text": "That is some that requires a sympathetic adjustment because these are moment to moment adjustments to ensure that we have sufficient blood, for example, to the brain or else we would faint."
+  },
+  {
+   "start": 956.44,
+   "end": 976.61,
+   "speaker": "Speaker B",
+   "text": "So the way I think about sympathetic is there is a very fine tune dynamic adjustment of all of our major organs by way of the autonomic nervous system. As our dear friend Dr."
+  },
+  {
+   "start": 976.61,
+   "end": 998.29,
+   "speaker": "Speaker B",
+   "text": "Patrick Steffen at Brigham Young University has said, when talking about stressors, we often think that stressors either happen or they don't, when in fact it's more like a dimmer switch."
+  },
+  {
+   "start": 998.29,
+   "end": 1026.45,
+   "speaker": "Speaker B",
+   "text": "In the same way we have dimmer switches for sympathetic and parasympathetic activity, we are continually adjusting the level of sympathetic firing and parasympathetic firing to provide that fine tuned adjustment for the purpose of homeostasis."
+  },
+  {
+   "start": 1026.45,
+   "end": 1045.0,
+   "speaker": "Speaker B",
+   "text": "Now, when you talk about fight or flight, this is a very different animal because this really is a brief event that requires. It's sort of an all hands on deck."
+  },
+  {
+   "start": 1045.0,
+   "end": 1046.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 1046.0,
+   "end": 1051.0,
+   "speaker": "Speaker B",
+   "text": "And you may not experience fight or flight throughout your day."
+  },
+  {
+   "start": 1051.0,
+   "end": 1052.0,
+   "speaker": "Speaker A",
+   "text": "Right."
+  },
+  {
+   "start": 1052.0,
+   "end": 1086.34,
+   "speaker": "Speaker B",
+   "text": "And one of the points that Stephen Porges has made is that what we often confuse for fight or flight is vagal withdrawal, that our stress response can be vagal withdrawal as opposed to an all hands on deck where we're preparing to fight the saber tooth tiger, which in most cases would be a really"
+  },
+  {
+   "start": 1086.34,
+   "end": 1117.68,
+   "speaker": "Speaker B",
+   "text": "dumb idea, or run from it, which would also be dumb. You're not going to succeed either way. So the point I would make is that stress is a continuous part of our day. If we think of stress as perceived challenge as opposed to a existential threat or psychological threat."
+  },
+  {
+   "start": 1117.68,
+   "end": 1140.0,
+   "speaker": "Speaker B",
+   "text": "If you think of stressors as challenges, we have challenges throughout the day and they wax and wane. And sometimes the response to challenge is sympathetic, other times it is vagal withdrawal."
+  },
+  {
+   "start": 1140.0,
+   "end": 1141.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 1141.0,
+   "end": 1173.57,
+   "speaker": "Speaker B",
+   "text": "Other times it is increased vagal activity so that you actually, as part of your stress response, may, for example, lower blood pressure. And so you might feel dizzy or faint, you might increase GI tract activity, and so you may have to go to the bathroom more often than God intended."
+  },
+  {
+   "start": 1173.57,
+   "end": 1189.0,
+   "speaker": "Speaker B",
+   "text": "These are parasympathetic stress responses. Conflating stress with sympathetic is a misunderstanding of the full range of our response."
+  },
+  {
+   "start": 1189.0,
+   "end": 1200.77,
+   "speaker": "Speaker A",
+   "text": "It's just so beautifully said because I think as the humble mat, I might be able to inject and steer the low frequency, high frequency conversation just because most people."
+  },
+  {
+   "start": 1200.77,
+   "end": 1211.25,
+   "speaker": "Speaker A",
+   "text": "When you say the low frequency, high frequency ratio, if you're not listening to this podcast at least probably have no idea what we're talking about. So."
+  },
+  {
+   "start": 1211.25,
+   "end": 1228.06,
+   "speaker": "Speaker A",
+   "text": "But you know, one of the things I just hear, oh, almost on a daily basis, and this is like in books that are written by very smart people podcast where they're interviewing very smart people is like, oh, people are in fight or flight all, all day."
+  },
+  {
+   "start": 1228.06,
+   "end": 1248.0,
+   "speaker": "Speaker A",
+   "text": "And I'm like, you would be dead probably pretty quickly if you were in that state of arousal for 12 hours. Like, you know, because again, the saber tooth tiger is either going to eat you or you're going to escape. You know, it's not, we're not designed for it to chase us for 12 hours because."
+  },
+  {
+   "start": 1248.0,
+   "end": 1249.0,
+   "speaker": "Speaker B",
+   "text": "No."
+  },
+  {
+   "start": 1249.0,
+   "end": 1268.78,
+   "speaker": "Speaker A",
+   "text": "So that. But it's, it's so prevalent in society that I, you know, like I said, I'm not gonna. Humbly. I know I probably can't have impact on that, but it's just, I think it does everybody a disservice when we say you're in fight or flight all day at work every day."
+  },
+  {
+   "start": 1268.78,
+   "end": 1274.0,
+   "speaker": "Speaker A",
+   "text": "It's like, yeah, make a withdrawal. Such a better way to look at this."
+  },
+  {
+   "start": 1274.0,
+   "end": 1302.34,
+   "speaker": "Speaker B",
+   "text": "Yeah, yeah, I think that's more realistic. And the way we could know is look at, as I said, look at heart rate. Is it increasing markedly? Look at peripheral blood flow. Is it reducing markedly? Look at sweat gland activity. Is it increasing markedly from your resting values?"
+  },
+  {
+   "start": 1302.34,
+   "end": 1320.0,
+   "speaker": "Speaker B",
+   "text": "If those things aren't happening, we're not looking at sympathetic activation. And again, I think that's a matter of conflating the stress response with sympathetic change."
+  },
+  {
+   "start": 1320.0,
+   "end": 1322.0,
+   "speaker": "Speaker A",
+   "text": "Yes, yes."
+  },
+  {
+   "start": 1322.0,
+   "end": 1353.0,
+   "speaker": "Speaker B",
+   "text": "And the problem with, okay, not the problem, but one of many problems with calculating a ratio is that it doesn't tell you anything useful in short term recordings. You're making assumptions about what goes into that ratio. And the assumptions are mostly being made about low frequency."
+  },
+  {
+   "start": 1353.0,
+   "end": 1354.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 1354.0,
+   "end": 1361.0,
+   "speaker": "Speaker B",
+   "text": "Making assumption that the low frequency contains a lively sympathetic component."
+  },
+  {
+   "start": 1361.0,
+   "end": 1362.0,
+   "speaker": "Speaker A",
+   "text": "Right."
+  },
+  {
+   "start": 1361.0,
+   "end": 1378.0,
+   "speaker": "Speaker B",
+   "text": "Under conditions that there's no evidence that it does, that there's no reason to believe that it should. So if you want to know what, and I understand that it would be nice to know what your autonomic balance"
+  },
+  {
+   "start": 1378.0,
+   "end": 1380.0,
+   "speaker": "Speaker A",
+   "text": "is, it would be great."
+  },
+  {
+   "start": 1380.0,
+   "end": 1405.16,
+   "speaker": "Speaker B",
+   "text": "It might be useful information. But you already can more cleanly measure, say HRV and parasympathetic activity two different ways. One way is measure your resting rmssd. That is a very widely used time domain."
+  },
+  {
+   "start": 1405.16,
+   "end": 1437.07,
+   "speaker": "Speaker B",
+   "text": "Metric time domain means it is giving us a snapshot of the average amount of heart rate variability in the time we're recording. The RMSSD gives us a fairly robust measure of heart rate variability. Then you can measure low frequency power and high frequency power."
+  },
+  {
+   "start": 1437.07,
+   "end": 1465.36,
+   "speaker": "Speaker B",
+   "text": "People are breathing at normal rates, like over nine breaths, perhaps 24 breaths. And the natural lock, the log to base E of high frequency power is a proxy for vagal tone. It isn't identical with vagal tone, but it is a good estimate."
+  },
+  {
+   "start": 1465.36,
+   "end": 1493.3,
+   "speaker": "Speaker B",
+   "text": "These are better measures than this silly ratio that was really based on 24 hour recording anyway, it makes a little more sense over 24 hours in which there undoubtedly is going to be some pronounced legitimate sympathetic activity."
+  },
+  {
+   "start": 1493.3,
+   "end": 1524.0,
+   "speaker": "Speaker B",
+   "text": "But over 2 minutes, 5 minutes, you're unlikely to see any sympathetic contribution. So essentially it's high frequency power divided by high frequency power. And so it's just essentially blood pressure, regulation and breathing. That's what it represents."
+  },
+  {
+   "start": 1524.0,
+   "end": 1552.51,
+   "speaker": "Speaker A",
+   "text": "I love that. One kind of final question before we wrap up this topic and move on to another one I'm excited to talk about is there. I just worry about the science we both love and you've talked about 50 years. I have a little less than that. But eventually, hopefully I can get there too."
+  },
+  {
+   "start": 1552.51,
+   "end": 1573.59,
+   "speaker": "Speaker A",
+   "text": "I mean, I feel sorry, I don't know, I feel sorry for the person that publishes the article because I'll see quite a few articles where low frequency, high frequency is the only metric that supports the hypothesis."
+  },
+  {
+   "start": 1573.59,
+   "end": 1597.44,
+   "speaker": "Speaker A",
+   "text": "Yeah, and I'm all about a null result, like give me a result, I'm going to sing the praises of the study. But it gets, the researcher doesn't pick up that it's an invalid metric. The peer reviewed process doesn't pick up that invalid method."
+  },
+  {
+   "start": 1597.44,
+   "end": 1624.56,
+   "speaker": "Speaker A",
+   "text": "I sort of feel bad because, you know, you published this research, you went through peer review and yet we're just continuously as a field publishing bad results. And do you have any ideas of how we could stop this? Like, you know, is there, is there any kind and gentle Dr."
+  },
+  {
+   "start": 1624.56,
+   "end": 1640.0,
+   "speaker": "Speaker A",
+   "text": "Schaefer sort of ways that, that we could, you know, sort of confront this issue that I really believe is hurting our field in some fairly significant ways?"
+  },
+  {
+   "start": 1640.0,
+   "end": 1660.5,
+   "speaker": "Speaker B",
+   "text": "As with so many things, it takes a village and it takes time in. What that means is that we have to keep educating in the ways that we have available to us."
+  },
+  {
+   "start": 1660.5,
+   "end": 1699.14,
+   "speaker": "Speaker B",
+   "text": "I think I, I can look back to Paul Lair in 2012 in which he raised his concerns in personal communication about how low frequency power has different meanings depending on the measurement conditions and the activities. I think that what you do is you keep doing your best to educate the public."
+  },
+  {
+   "start": 1699.14,
+   "end": 1728.72,
+   "speaker": "Speaker B",
+   "text": "Many years ago I wrote a review article with Roland McCrady and Christopher Zur. It was in Frontiers in 2014 and it was called A Healthy Heart is not a Metronome. And we addressed this mis, this misunderstanding at that time."
+  },
+  {
+   "start": 1728.72,
+   "end": 1766.57,
+   "speaker": "Speaker B",
+   "text": "Jack Ginsberg and I wrote a follow UP article in 2017, an overview of heart rate variability, metrics and norms. And we again addressed that issue. You just keep trying to educate the public in and also the scientific community and you hope that over time that the message will take hold."
+  },
+  {
+   "start": 1766.57,
+   "end": 1788.65,
+   "speaker": "Speaker B",
+   "text": "I know that every time that Don Moss and Ina Hazan and Paul Lehrer and Dr. Richard Gewirtz teach the BCIA Heart Rate Variability Workshop teaching the didactic for HRV."
+  },
+  {
+   "start": 1788.65,
+   "end": 1806.0,
+   "speaker": "Speaker B",
+   "text": "This is one of the issues we address and it's our hope that the attendees will leave understanding that this ratio is controversial."
+  },
+  {
+   "start": 1806.0,
+   "end": 1807.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 1806.0,
+   "end": 1828.0,
+   "speaker": "Speaker B",
+   "text": "And ultimately the best gatekeepers in the literature are the reviewers and the editors. If your reviewers and editors don't understand the issue, then articles with these claims will get through the cracks."
+  },
+  {
+   "start": 1828.0,
+   "end": 1846.92,
+   "speaker": "Speaker A",
+   "text": "Yeah, absolutely. All right, let's shift a little bit. Thank you for that because one of the ways that I hope to continue what I little I can do against this issue is talk to folks like you, get this out as far and wide as we can."
+  },
+  {
+   "start": 1846.92,
+   "end": 1868.39,
+   "speaker": "Speaker A",
+   "text": "And again because I was googling low frequency, high frequency ratio and the first result was pretty balanced. The second result, you had to go to page three to hear how they're it does like three pages of looking at how it is a measure of sympathetic activity."
+  },
+  {
+   "start": 1868.39,
+   "end": 1882.46,
+   "speaker": "Speaker A",
+   "text": "And then oh, this is a little controversial in the research like so you know, if you don't read until the end of the article, you don't kind of get those pieces out there."
+  },
+  {
+   "start": 1882.46,
+   "end": 1906.23,
+   "speaker": "Speaker A",
+   "text": "So hopefully getting content out there will help that if a researcher is interested in HRV and they do a Google search that at least three of the top five results provide that warning for folks that this should not be utilized in the way some people are utilizing it. So I appreciate that."
+  },
+  {
+   "start": 1906.23,
+   "end": 1929.26,
+   "speaker": "Speaker A",
+   "text": "Which then also leads to the second thing I wanted to talk to you about today, which is Mentor. So one of the go tos in my just workflow now and this topic really I went straight to Mentor and I'll let you explain what Mentor is because it is a great check for my thinking on HRV."
+  },
+  {
+   "start": 1929.26,
+   "end": 1952.22,
+   "speaker": "Speaker A",
+   "text": "I've got that paid ChatGPT subscription so anytime I'm getting frustrated with something, I go to Mentor. I find it the best check. Even though regular AI can do a pretty good job on heart rate variability, I just find that what you've created is sort of my peer reviewed person."
+  },
+  {
+   "start": 1952.22,
+   "end": 1968.42,
+   "speaker": "Speaker A",
+   "text": "Like I check, I check it, double check it with Mentor before I make statements or conclusions. So I'd love for you to describe because I have no idea the thought behind us, the process behind this."
+  },
+  {
+   "start": 1968.42,
+   "end": 1988.0,
+   "speaker": "Speaker A",
+   "text": "I just wanted to alert the HRV nerds out there like us who listen to this podcast of the great resource you created. So I'd love to hear the the origin story and kind of get an idea of how our, our listeners could, could use it as a tool."
+  },
+  {
+   "start": 1988.0,
+   "end": 2013.0,
+   "speaker": "Speaker B",
+   "text": "Okay. When ChatGPT created the opportunity for users to create their own specialized versions of chat. We jumped on that and we"
+  },
+  {
+   "start": 2013.0,
+   "end": 2014.0,
+   "speaker": "Speaker A",
+   "text": "start"
+  },
+  {
+   "start": 2014.0,
+   "end": 2047.53,
+   "speaker": "Speaker B",
+   "text": "out in with all the ignorance and misconceptions that the AI field is rife with. So many assumptions proved to be false, so many hours wasted. This is the takeaway. We created Mentor as a free resource that you can access even without a paid chat subscription."
+  },
+  {
+   "start": 2047.53,
+   "end": 2084.29,
+   "speaker": "Speaker B",
+   "text": "They limit you in the number of questions you can ask a day, but you can still use it without a paid subscription. And we, we basically took a year to train it. And by train it I mean uploading documents in a form that it could read that synthesized the peer reviewed literature. Yeah."
+  },
+  {
+   "start": 2084.29,
+   "end": 2104.41,
+   "speaker": "Speaker B",
+   "text": "So we were, it was very important that we not upload Fred Schaeffer's opinions. I don't want to propagate misinformation, but I did want to promote science."
+  },
+  {
+   "start": 2104.41,
+   "end": 2134.98,
+   "speaker": "Speaker B",
+   "text": "And so for many different subject areas, biofeedback, hrv, biofeedback, neurofeedback, breathing, we created specialized documents in that synthesized peer reviewed findings that Mentor could access, that was actually required to access."
+  },
+  {
+   "start": 2134.98,
+   "end": 2160.0,
+   "speaker": "Speaker B",
+   "text": "So if you have a query and it says this canonical document shows blah blah blah, it means that it is referencing a document that we have prepared for it as opposed to going out on the web. Yeah."
+  },
+  {
+   "start": 2160.0,
+   "end": 2167.03,
+   "speaker": "Speaker A",
+   "text": "And I, I just find it, well one, I, I do, it's funny, I, I, I find your personality in it."
+  },
+  {
+   "start": 2167.03,
+   "end": 2190.45,
+   "speaker": "Speaker A",
+   "text": "I don't know if that was intention, intentional in any way shape or form, but there's, there's a level of subtle humor that knowing that you're, you're one of the, the forces behind it, I, I just feel like, you know, if I don't have access to, to Fred at the moment, I, I kind of have access to Fred."
+  },
+  {
+   "start": 2190.45,
+   "end": 2207.79,
+   "speaker": "Speaker A",
+   "text": "And probably that's more of a compliment of the, the fact that I, I, with my knowledge I'm really getting informed results and a chat bot that also references really well too, which isn't always the case with regular chat."
+  },
+  {
+   "start": 2207.79,
+   "end": 2231.13,
+   "speaker": "Speaker A",
+   "text": "So I just appreciate, I did, you know, a you know, kind of out there presentation at APB this year around Piezo to receptors and Mentor was one of those that, you know, knowing that there was a lot of research on HRV and PIEZO2 receptors, you know, it gave me a really good sounding board about sort"
+  },
+  {
+   "start": 2231.13,
+   "end": 2248.0,
+   "speaker": "Speaker A",
+   "text": "of what I could and what I couldn't say and whenever I asked for references to back it up, just did an extremely good job of providing those, those references which were actually real, which again is always the case."
+  },
+  {
+   "start": 2248.0,
+   "end": 2282.68,
+   "speaker": "Speaker B",
+   "text": "There are, One of the things that we've done is first of all installed guardrails one of those guardrails is check your references for accuracy as well as the possibility that you shamelessly made them up out of whole cloth and that that is just one of the guardrails."
+  },
+  {
+   "start": 2282.68,
+   "end": 2318.91,
+   "speaker": "Speaker B",
+   "text": "You talked about personality in Mentors operating instructions. I have guided it as to the way it should approach any query in the sense of it should be kind, it should be balanced, it should be supportive that that was so there is that psychological component because we. I want."
+  },
+  {
+   "start": 2318.91,
+   "end": 2329.0,
+   "speaker": "Speaker B",
+   "text": "I want it to be Mentor. I created Mentor to be a 247 on demand personal tutor."
+  },
+  {
+   "start": 2329.0,
+   "end": 2330.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 2330.0,
+   "end": 2357.83,
+   "speaker": "Speaker B",
+   "text": "And you don't want a tutor who's going to be cold or snarky or judgy. You want a tutor who will be respectful and will and will meet the person where they are rather than where Mentor thinks they should be. Yeah, as if I could think so."
+  },
+  {
+   "start": 2357.83,
+   "end": 2382.0,
+   "speaker": "Speaker B",
+   "text": "Mentors operating instructions are to be kind and are to be a helpful, respectful tutor on a far on a large range of topics. It's also supposed to tell the person when it has no idea, when it doesn't know."
+  },
+  {
+   "start": 2382.0,
+   "end": 2395.44,
+   "speaker": "Speaker A",
+   "text": "Yeah. And it does with Piezo two. Like yeah I think I asked it how do I train my Piezo 2 which you know is not necessarily something that is validated by any science."
+  },
+  {
+   "start": 2395.44,
+   "end": 2419.49,
+   "speaker": "Speaker A",
+   "text": "Or is it do you even want to train your Piezo 2 is probably the better question and it did give me some answers but it gave me the caveat to say that there's nothing solid out there in the research but then you know, get good sleep, get some movement in like so which all really makes makes sense."
+  },
+  {
+   "start": 2419.49,
+   "end": 2439.0,
+   "speaker": "Speaker A",
+   "text": "But. But it's that caveat that you don't often get with AI that both a lot of AI wants you to like it and make sure it does give you something even if though that might be junk and Mentor avoids avoid that which I really do appreciate. Yeah."
+  },
+  {
+   "start": 2439.0,
+   "end": 2472.68,
+   "speaker": "Speaker B",
+   "text": "So you can go into chat and chat will give you the option to look for other GPTs and among those will be Mentor GPT and it will be one of the most frequently used sources for biofeedback and neurofeedback in HRV biofeedback information. And we don't."
+  },
+  {
+   "start": 2472.68,
+   "end": 2505.15,
+   "speaker": "Speaker B",
+   "text": "We designed it to support our larger mission which we share with Optimal HRV which is not selling widgets, not selling software, but rather providing education. My company's always been guided, just as Optimal has been guided by our mission."
+  },
+  {
+   "start": 2505.15,
+   "end": 2543.54,
+   "speaker": "Speaker B",
+   "text": "Our shared mission is to elevate the level of HRV education and to get useful information into the hands of providers and their clients. And so that's. That is part of the purpose for For Mentor. Now, Mentor is AI. As a result, it can dispense with its guardrails on a second's notice."
+  },
+  {
+   "start": 2543.54,
+   "end": 2569.0,
+   "speaker": "Speaker B",
+   "text": "I discovered that with each new release of chat, and I assume these are the major changes, not the very tiny ones, you have to re upload its core documents or else it will not consult them."
+  },
+  {
+   "start": 2569.0,
+   "end": 2570.0,
+   "speaker": "Speaker A",
+   "text": "Really?"
+  },
+  {
+   "start": 2570.0,
+   "end": 2581.0,
+   "speaker": "Speaker B",
+   "text": "Yeah. And they don't warn you about that. So it's like there is a set of rules that you only learn about through experience."
+  },
+  {
+   "start": 2581.0,
+   "end": 2582.0,
+   "speaker": "Speaker A",
+   "text": "Yeah."
+  },
+  {
+   "start": 2582.0,
+   "end": 2598.0,
+   "speaker": "Speaker B",
+   "text": "So when I saw that it wasn't consulting the resources that I provided, I realized that with each major change I had to reinstall them."
+  },
+  {
+   "start": 2598.0,
+   "end": 2599.0,
+   "speaker": "Speaker A",
+   "text": "Fascinating."
+  },
+  {
+   "start": 2599.0,
+   "end": 2622.0,
+   "speaker": "Speaker B",
+   "text": "So I did. And as soon as I saw it referencing the canonical, meaning the core documents, which I keep handy in a folder and then update over time, I knew it was working properly again. Yeah, it was still doing well even without the canonical documents."
+  },
+  {
+   "start": 2622.0,
+   "end": 2623.0,
+   "speaker": "Speaker A",
+   "text": "Yes, yes."
+  },
+  {
+   "start": 2623.0,
+   "end": 2626.0,
+   "speaker": "Speaker B",
+   "text": "But it does better when it can cite them."
+  },
+  {
+   "start": 2626.0,
+   "end": 2647.34,
+   "speaker": "Speaker A",
+   "text": "Yeah. And it's just for our listeners, if you haven't used it, it's really like we've been talking about ChatGPT. For me, it's my go to for HRV specific stuff. Especially when you get into things like the low frequency, high frequency ratio controversy. That's where it really."
+  },
+  {
+   "start": 2647.34,
+   "end": 2665.37,
+   "speaker": "Speaker A",
+   "text": "Because it's not trying to make a, a real as bad. I mean it's still balanced but it's giving you, it's working off those documents of the peer reviewed, you know, Fred approved research that, that really takes you another step or two."
+  },
+  {
+   "start": 2665.37,
+   "end": 2678.0,
+   "speaker": "Speaker A",
+   "text": "What you can get off the general chat or you know, you don't have to put in all the fundamental documents because you all have done that for us already with Mentor."
+  },
+  {
+   "start": 2678.0,
+   "end": 2711.64,
+   "speaker": "Speaker B",
+   "text": "Yeah, I, that's the point. I've done and will continue to do that background research. So that, and I use it to, I use it as my personal tutor on the many topics in which I don't have a deep background. Yeah. And so, but I, in full disclosure, I use a number of different AI platforms."
+  },
+  {
+   "start": 2711.64,
+   "end": 2727.69,
+   "speaker": "Speaker B",
+   "text": "I am increasingly impressed by Claude, AI by Anthropic. I use Gemini. I believe they have different strengths and different limitations."
+  },
+  {
+   "start": 2727.69,
+   "end": 2752.0,
+   "speaker": "Speaker B",
+   "text": "Yeah, but, but no, if you understand the limitations of the AI platform you're using and if you are willing to carefully curate the results so that you are not misled by a hallucination, you should be fine."
+  },
+  {
+   "start": 2752.0,
+   "end": 2771.12,
+   "speaker": "Speaker A",
+   "text": "Yeah. Yeah. Well, thank you again from a user of Mentor. That has been just a great resource for me and I know sometimes I'll get on the conversation with another HRV nerd and we will actually pull Mentor up if we hit some questions."
+  },
+  {
+   "start": 2771.12,
+   "end": 2789.59,
+   "speaker": "Speaker A",
+   "text": "So like you said it can be a really good coach in the moment, too, where we don't have to go down a rabbit hole of this, you know, of our thinking. Being off mentor gives a really nice check to where the conversation's going."
+  },
+  {
+   "start": 2789.59,
+   "end": 2808.63,
+   "speaker": "Speaker A",
+   "text": "So just appreciate this gift, among many others that you have given to both me and the field at large. So I really appreciate it. Yeah. And Dr. Schaefer, again, thank you so much. I always love our conversations when we get on here."
+  },
+  {
+   "start": 2808.63,
+   "end": 2816.26,
+   "speaker": "Speaker A",
+   "text": "We were talking beforehand about you spending time with some neighbors this morning. And for."
+  },
+  {
+   "start": 2816.26,
+   "end": 2837.27,
+   "speaker": "Speaker A",
+   "text": "For me to have you, even though we're a few thousand miles apart, just to be able to connect with one of my favorite people, at least my neighbor in the field and a friend of mine today is always just a joy. So thank you so much for again, your work, your."
+  },
+  {
+   "start": 2837.27,
+   "end": 2844.0,
+   "speaker": "Speaker A",
+   "text": "Your dedication, the mission, and again, sharing your expertise with our audience."
+  },
+  {
+   "start": 2844.0,
+   "end": 2847.0,
+   "speaker": "Speaker B",
+   "text": "Oh, my pleasure."
+  },
+  {
+   "start": 2847.0,
+   "end": 2857.0,
+   "speaker": "Speaker A",
+   "text": "And as always, you can find show notes information on Dr. Schaefer's work@OptimalHRV.com and we'll see you soon."
+  }
+ ]
+}
