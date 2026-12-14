@@ -1,0 +1,4320 @@
+{
+ "filename": "d1e9e4741fd48bb3",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: 214: James King – The Principles that Drive Elite Performance"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: It was 2017 when I first spoke with James King [Ep 133], around the same time he’d left a London-based commodity trading firm, where he worked as Performance Director."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Since then, he’s continued advising to proprietary traders and fund managers, specialist military units and professional sports teams, as well as organisations. While also presenting case studies on elite performance at several ivy league universities."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "More recently, James has put the final touches on his first book Accelerating Excellence, in which he reveals four foundational principles that’ve been proven to drive elite performance (and serve as the focal point for our chat today…) Learn more about your ad choices. Visit megaphone.fm/adchoices"
+  },
+  {
+   "start": 0.98,
+   "end": 3.26,
+   "speaker": null,
+   "text": "This episode is brought to you by Google Chrome."
+  },
+  {
+   "start": 3.48,
+   "end": 6.48,
+   "speaker": null,
+   "text": "You think you know a browser, but Gemini and Chrome, that's new."
+  },
+  {
+   "start": 6.76,
+   "end": 8.7,
+   "speaker": null,
+   "text": "It can help you with practically anything on the web,"
+  },
+  {
+   "start": 8.98,
+   "end": 12.38,
+   "speaker": null,
+   "text": "like restoring a vintage motorcycle from a 50-page restoration block,"
+  },
+  {
+   "start": 12.48,
+   "end": 15.44,
+   "speaker": null,
+   "text": "or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 15.88,
+   "end": 17.22,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 17.5,
+   "end": 19.26,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 19.62,
+   "end": 20.94,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 21.24,
+   "end": 24.56,
+   "speaker": null,
+   "text": "Check responses set up required, compatibility and availability varies 18+."
+  },
+  {
+   "start": 24.56,
+   "end": 28.52,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed."
+  },
+  {
+   "start": 28.8,
+   "end": 30.7,
+   "speaker": null,
+   "text": "You're ready to level up your business,"
+  },
+  {
+   "start": 30.7,
+   "end": 36.36,
+   "speaker": null,
+   "text": "but the pressure to find the right person to make that happen is intense. Indeed Sponsored Jobs can"
+  },
+  {
+   "start": 36.36,
+   "end": 41.78,
+   "speaker": null,
+   "text": "help carry the load. It boosts your job post to help it reach quality talent fast. Cut through"
+  },
+  {
+   "start": 41.78,
+   "end": 48.14,
+   "speaker": null,
+   "text": "the chaos with Indeed Sponsored Jobs. Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 48.56,
+   "end": 53.54,
+   "speaker": null,
+   "text": "Terms and conditions apply. Hiring now? Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 54.04,
+   "end": 65.21,
+   "speaker": null,
+   "text": "Markets, speculation, and risk. This is the Chat with Traders podcast, hosted by Aaron"
+  },
+  {
+   "start": 65.21,
+   "end": 74.89,
+   "speaker": null,
+   "text": "Fifield. What's up, traders? Welcome to episode 214, featuring repeat guest, James King."
+  },
+  {
+   "start": 75.99,
+   "end": 83.63,
+   "speaker": null,
+   "text": "It was 2017 when I actually first spoke with James. That was on episode 133. And it was"
+  },
+  {
+   "start": 83.63,
+   "end": 90.29,
+   "speaker": null,
+   "text": "shortly after he had left a London-based commodity trading firm where he had worked as performance"
+  },
+  {
+   "start": 90.29,
+   "end": 96.67,
+   "speaker": null,
+   "text": "director. Since then, he has continued advising to proprietary traders and fund managers,"
+  },
+  {
+   "start": 97.35,
+   "end": 102.65,
+   "speaker": null,
+   "text": "specialist military units and professional sports teams, as well as a few exclusive"
+  },
+  {
+   "start": 102.65,
+   "end": 110.43,
+   "speaker": null,
+   "text": "organisations, while also presenting case studies on elite performance at various Ivy League"
+  },
+  {
+   "start": 110.43,
+   "end": 118.07,
+   "speaker": null,
+   "text": "universities. More recently though, James has put the final touches on his first published book"
+  },
+  {
+   "start": 118.07,
+   "end": 125.83,
+   "speaker": null,
+   "text": "titled Accelerating Excellence, in which he reveals four foundational principles that have"
+  },
+  {
+   "start": 125.83,
+   "end": 132.37,
+   "speaker": null,
+   "text": "been proven to drive elite performance. And it's these four principles that serve as the focal"
+  },
+  {
+   "start": 132.37,
+   "end": 139.41,
+   "speaker": null,
+   "text": "point for our chat today, as James takes time to carefully explain each one. I'm sure some of you"
+  },
+  {
+   "start": 139.41,
+   "end": 146.69,
+   "speaker": null,
+   "text": "will note, James is a rather fast talker at points. So I might suggest you give this a second"
+  },
+  {
+   "start": 146.69,
+   "end": 153.37,
+   "speaker": null,
+   "text": "listen as I'm sure you'll miss some gold the first time through. Now regarding James's book,"
+  },
+  {
+   "start": 153.49,
+   "end": 158.29,
+   "speaker": null,
+   "text": "if you're listening to this episode fresh, then you can pre-order. Or if you're listening to this"
+  },
+  {
+   "start": 158.29,
+   "end": 166.19,
+   "speaker": null,
+   "text": "episode at a later date, then you can purchase by going to chatwithtraders.com slash James."
+  },
+  {
+   "start": 166.75,
+   "end": 171.87,
+   "speaker": null,
+   "text": "This link will redirect you straight to Accelerating Excellence on Amazon."
+  },
+  {
+   "start": 172.87,
+   "end": 175.13,
+   "speaker": null,
+   "text": "All right, team, on with the show now."
+  },
+  {
+   "start": 175.39,
+   "end": 179.51,
+   "speaker": null,
+   "text": "I'm pleased to present to you for a second time, James King."
+  },
+  {
+   "start": 179.97,
+   "end": 185.0,
+   "speaker": null,
+   "text": "I don't know if this is a good question to start with."
+  },
+  {
+   "start": 185.62,
+   "end": 186.9,
+   "speaker": null,
+   "text": "It might be a silly question."
+  },
+  {
+   "start": 187.16,
+   "end": 189.26,
+   "speaker": null,
+   "text": "If it is, just tell me and we can move on."
+  },
+  {
+   "start": 189.78,
+   "end": 195.44,
+   "speaker": null,
+   "text": "But as it's obviously the main focus of our conversation"
+  },
+  {
+   "start": 195.44,
+   "end": 203.52,
+   "speaker": null,
+   "text": "and you've written an entire book on the subject I thought I'd just ask you off the bat what is"
+  },
+  {
+   "start": 203.52,
+   "end": 213.04,
+   "speaker": null,
+   "text": "excellence I would define excellence as the the quality of being outstanding and and I often use"
+  },
+  {
+   "start": 213.04,
+   "end": 220.44,
+   "speaker": null,
+   "text": "the phrase uh to describe what my objective accelerating excellence so by accelerating I mean"
+  },
+  {
+   "start": 220.44,
+   "end": 228.46,
+   "speaker": null,
+   "text": "to increase in rate amount or extent the quality of being outstanding where and i think it's a"
+  },
+  {
+   "start": 228.46,
+   "end": 234.24,
+   "speaker": null,
+   "text": "really good question you've asked there because so many people um are obsessed with performance"
+  },
+  {
+   "start": 234.24,
+   "end": 238.62,
+   "speaker": null,
+   "text": "enhancement but but not many of them actually define it i think it's really important to"
+  },
+  {
+   "start": 238.62,
+   "end": 243.56,
+   "speaker": null,
+   "text": "understand at a top level let's define the thing we want to improve and the word performance"
+  },
+  {
+   "start": 243.56,
+   "end": 249.98,
+   "speaker": null,
+   "text": "performance is another really important one and i break it down into three key areas so"
+  },
+  {
+   "start": 249.98,
+   "end": 257.78,
+   "speaker": null,
+   "text": "the first construct for me is quality or completeness so for instance um a gymnastic"
+  },
+  {
+   "start": 257.78,
+   "end": 262.16,
+   "speaker": null,
+   "text": "at the olympic game scoring 10 out of 10 is a more complete performance than scoring a nine"
+  },
+  {
+   "start": 262.16,
+   "end": 268.0,
+   "speaker": null,
+   "text": "um and that's traditionally where we where we focus when we talk about performance but then"
+  },
+  {
+   "start": 268.0,
+   "end": 275.42,
+   "speaker": null,
+   "text": "there's two other really important constructs to measure and the second one is cost so again cost"
+  },
+  {
+   "start": 275.42,
+   "end": 282.64,
+   "speaker": null,
+   "text": "there's there's that could come in a numerous forms so we've got uh time finances resources"
+  },
+  {
+   "start": 282.64,
+   "end": 290.38,
+   "speaker": null,
+   "text": "effort willpower you know if we can get that gymnast to get a perfect 10 with 3 000 hours"
+  },
+  {
+   "start": 290.38,
+   "end": 297.24,
+   "speaker": null,
+   "text": "worth of training versus 6 000 hours of training then we've um theoretically reduced cost and"
+  },
+  {
+   "start": 297.24,
+   "end": 303.06,
+   "speaker": null,
+   "text": "maintain performance and then the third construct which you think is again equally important is"
+  },
+  {
+   "start": 303.06,
+   "end": 312.92,
+   "speaker": null,
+   "text": "speed so speed is that time from initiating that completion of a given task to the actually"
+  },
+  {
+   "start": 312.92,
+   "end": 317.62,
+   "speaker": null,
+   "text": "accomplishment to the accomplishment of that and then within that speed dimension you might also"
+  },
+  {
+   "start": 317.62,
+   "end": 323.98,
+   "speaker": null,
+   "text": "look at repeatability so can I can I repeat that performance on demand that's a really important"
+  },
+  {
+   "start": 323.98,
+   "end": 330.0,
+   "speaker": null,
+   "text": "one so performance overall defined as uh the accomplishment of a given task whether that's"
+  },
+  {
+   "start": 330.0,
+   "end": 339.1,
+   "speaker": null,
+   "text": "making 50 million uh profit as a trader or winning x gold medals as a team gb athletic squad"
+  },
+  {
+   "start": 339.1,
+   "end": 345.8,
+   "speaker": null,
+   "text": "measured against uh you know across time and then another one i'll even normally chuck in there as"
+  },
+  {
+   "start": 345.8,
+   "end": 350.14,
+   "speaker": null,
+   "text": "well is the word human and you know i always talk about human performance because in the context of"
+  },
+  {
+   "start": 350.14,
+   "end": 356.8,
+   "speaker": null,
+   "text": "the work i do i'm not talking about the synthetic or technological aspects so for instance uh ai"
+  },
+  {
+   "start": 356.8,
+   "end": 362.82,
+   "speaker": null,
+   "text": "weapon systems um it's really on the human and where i'm working is on the psychological and"
+  },
+  {
+   "start": 362.82,
+   "end": 369.1,
+   "speaker": null,
+   "text": "biological factors that we all have control of and ultimately operates the weapon the technology"
+  },
+  {
+   "start": 369.1,
+   "end": 373.96,
+   "speaker": null,
+   "text": "or even designs it in the first place so i was sorry aaron that's probably quite a long-winded"
+  },
+  {
+   "start": 373.96,
+   "end": 379.62,
+   "speaker": null,
+   "text": "answer that's absolutely perfect it does answer my question and i think it's it's good just to"
+  },
+  {
+   "start": 379.62,
+   "end": 386.8,
+   "speaker": null,
+   "text": "clarify before we sort of delve into things too fast. So one of the first questions I wanted to"
+  },
+  {
+   "start": 386.8,
+   "end": 392.84,
+   "speaker": null,
+   "text": "ask you, besides that one I just did, in your book, you know, towards the beginning of it,"
+  },
+  {
+   "start": 392.84,
+   "end": 401.02,
+   "speaker": null,
+   "text": "one of the things you kind of go into is ambition, hard work, and talent is not necessarily the"
+  },
+  {
+   "start": 401.02,
+   "end": 406.54,
+   "speaker": null,
+   "text": "complete equation. So I'd like to ask you, like, where do we often go wrong when it comes to"
+  },
+  {
+   "start": 406.54,
+   "end": 413.96,
+   "speaker": null,
+   "text": "understanding what drives excellence yeah another great question i mean look in the majority of"
+  },
+  {
+   "start": 413.96,
+   "end": 422.42,
+   "speaker": null,
+   "text": "organizations or individuals i've worked with it's very very unusual that uh ambition talent"
+  },
+  {
+   "start": 422.42,
+   "end": 428.2,
+   "speaker": null,
+   "text": "or effort is the problem um you know humans have been striving to get better faster since the"
+  },
+  {
+   "start": 428.2,
+   "end": 432.9,
+   "speaker": null,
+   "text": "beginning of time whether that's like you know cavemen racing to light fires or scientists"
+  },
+  {
+   "start": 432.9,
+   "end": 438.86,
+   "speaker": null,
+   "text": "competing to create the first covid vaccine i think everyone has the drive to excel in in one"
+  },
+  {
+   "start": 438.86,
+   "end": 444.24,
+   "speaker": null,
+   "text": "area or another um and i think the one of the key issues is that whilst we're born with this"
+  },
+  {
+   "start": 444.24,
+   "end": 450.12,
+   "speaker": null,
+   "text": "incredible adaptable machine the human brain and body we aren't born with the software to channel"
+  },
+  {
+   "start": 450.12,
+   "end": 457.44,
+   "speaker": null,
+   "text": "um those resources we all possess optimally or and some of us also struggle activating those"
+  },
+  {
+   "start": 457.44,
+   "end": 463.56,
+   "speaker": null,
+   "text": "resources um so so the things we talk about with regard to confidence motivation resilience these"
+  },
+  {
+   "start": 463.56,
+   "end": 470.46,
+   "speaker": null,
+   "text": "these this psychological firepower exists within us all and i'd say the two two problems i see are"
+  },
+  {
+   "start": 470.46,
+   "end": 476.26,
+   "speaker": null,
+   "text": "that people struggle to activate it in the first place or they struggle to channel those resources"
+  },
+  {
+   "start": 476.26,
+   "end": 483.82,
+   "speaker": null,
+   "text": "in order to to return and um return on on their investment of effort talent time yeah i mean"
+  },
+  {
+   "start": 483.82,
+   "end": 487.5,
+   "speaker": null,
+   "text": "ultimately a lot of a big part of my role or anyone in a leadership role i think in any"
+  },
+  {
+   "start": 487.5,
+   "end": 493.86,
+   "speaker": null,
+   "text": "organization is that at certain points in time individuals or organizations are maximally"
+  },
+  {
+   "start": 493.86,
+   "end": 501.36,
+   "speaker": null,
+   "text": "responsive to certain types of training and we want to ensure that we're selecting and investing"
+  },
+  {
+   "start": 501.36,
+   "end": 507.32,
+   "speaker": null,
+   "text": "those resources in the areas or with the interventions that will generate that"
+  },
+  {
+   "start": 507.32,
+   "end": 515.1,
+   "speaker": null,
+   "text": "biggest return on investment um in terms of time and effort so so yeah it tends not to be ambition"
+  },
+  {
+   "start": 515.1,
+   "end": 523.26,
+   "speaker": null,
+   "text": "yeah so i mean where do we where do we kind of go wrong there because you know it's interesting"
+  },
+  {
+   "start": 523.26,
+   "end": 528.9,
+   "speaker": null,
+   "text": "actually because if i think about the traders i speak with or you know maybe someone who listens"
+  },
+  {
+   "start": 528.9,
+   "end": 536.44,
+   "speaker": null,
+   "text": "to the podcast who sends me an email sometime uh you know i think most of those people are naturally"
+  },
+  {
+   "start": 536.44,
+   "end": 541.82,
+   "speaker": null,
+   "text": "ambitious willing to put in the hard work i mean the talent i feel like is something which maybe"
+  },
+  {
+   "start": 541.82,
+   "end": 548.24,
+   "speaker": null,
+   "text": "they develop as they go on hopefully so yeah obviously there is kind of a missing"
+  },
+  {
+   "start": 548.24,
+   "end": 555.18,
+   "speaker": null,
+   "text": "piece to the equation there yeah do you think it's is there anything within our obviously we're"
+  },
+  {
+   "start": 555.18,
+   "end": 562.34,
+   "speaker": null,
+   "text": "going to go into some principles about how to move forward but is there something like mindset wise"
+  },
+  {
+   "start": 562.34,
+   "end": 569.16,
+   "speaker": null,
+   "text": "which we think about which you think is maybe flawed in some way i know you've got a bit of"
+  },
+  {
+   "start": 569.16,
+   "end": 574.56,
+   "speaker": null,
+   "text": "an issue with like the 10 000 hour rule and you kind of spoke about a bit of an issue yeah i've"
+  },
+  {
+   "start": 574.56,
+   "end": 579.54,
+   "speaker": null,
+   "text": "got severe issues with that but yeah no no you're bang on and again i'm really glad that we're"
+  },
+  {
+   "start": 579.54,
+   "end": 583.76,
+   "speaker": null,
+   "text": "actually sort of setting the foundations right by actually look let's look at how we look at this"
+  },
+  {
+   "start": 583.76,
+   "end": 590.54,
+   "speaker": null,
+   "text": "whole uh improvement process full stop from 30 000 feet and then we can sort of zero in on on some of"
+  },
+  {
+   "start": 590.54,
+   "end": 594.54,
+   "speaker": null,
+   "text": "of tangibles that you can actually do but yeah you're right i mean look trading and investing"
+  },
+  {
+   "start": 594.54,
+   "end": 601.24,
+   "speaker": null,
+   "text": "particularly you look at the uh the horsepower cognitively in terms of iq conscientiousness"
+  },
+  {
+   "start": 601.24,
+   "end": 605.72,
+   "speaker": null,
+   "text": "industriousness these are like psychological gold in terms of performance these traits"
+  },
+  {
+   "start": 605.72,
+   "end": 611.48,
+   "speaker": null,
+   "text": "and and the industry attracts some of the hardest working brightest people out there"
+  },
+  {
+   "start": 611.48,
+   "end": 618.12,
+   "speaker": null,
+   "text": "but there's a few problems that i see you know and i'll go through them um the first one is i"
+  },
+  {
+   "start": 618.12,
+   "end": 624.64,
+   "speaker": null,
+   "text": "think when with improvement where a lot of people go wrong is they reason by analogy so they attempt"
+  },
+  {
+   "start": 624.64,
+   "end": 630.66,
+   "speaker": null,
+   "text": "to innovate by copying the recipes of others falling for sales pitches or leaning on uh best"
+  },
+  {
+   "start": 630.66,
+   "end": 638.52,
+   "speaker": null,
+   "text": "practice that's approved by the majority um what we should do as elon musk is always preaching is"
+  },
+  {
+   "start": 638.52,
+   "end": 642.66,
+   "speaker": null,
+   "text": "reason by first principles so we need to break our problems down into their basic elements and"
+  },
+  {
+   "start": 642.66,
+   "end": 647.68,
+   "speaker": null,
+   "text": "then reassemble them from the ground up and this allows us to eliminate careless reasoning copy"
+  },
+  {
+   "start": 647.68,
+   "end": 654.38,
+   "speaker": null,
+   "text": "paste in and inadequate analogies to emerge with opportunities that others will miss and I think"
+  },
+  {
+   "start": 654.38,
+   "end": 661.36,
+   "speaker": null,
+   "text": "this is um the case in human performance now unlike physics or maths the foundational principles that"
+  },
+  {
+   "start": 661.36,
+   "end": 668.12,
+   "speaker": null,
+   "text": "drive elite performance aren't aren't popularized I mean we we know why as a human performance guy"
+  },
+  {
+   "start": 668.12,
+   "end": 671.8,
+   "speaker": null,
+   "text": "like we know why people excel we know the mechanisms we know the principles that drive that"
+  },
+  {
+   "start": 671.8,
+   "end": 679.82,
+   "speaker": null,
+   "text": "it's not a secret and it always amazes me at how um how almost secret or or reserved or"
+  },
+  {
+   "start": 679.82,
+   "end": 683.8,
+   "speaker": null,
+   "text": "these principles are and that's one of my objectives right in the book is to like look"
+  },
+  {
+   "start": 683.8,
+   "end": 687.86,
+   "speaker": null,
+   "text": "well i'm going to give people the foundational principles so that they can instead of just"
+  },
+  {
+   "start": 687.86,
+   "end": 692.44,
+   "speaker": null,
+   "text": "copy pasting other people can start to solve their own unique problems with their own bespoke"
+  },
+  {
+   "start": 692.44,
+   "end": 697.2,
+   "speaker": null,
+   "text": "solutions so that's that's a way that's where a lot of people go wrong i'd say the second thing"
+  },
+  {
+   "start": 697.2,
+   "end": 705.36,
+   "speaker": null,
+   "text": "i see that is cripples many people is that we are programmed or nature is to think"
+  },
+  {
+   "start": 705.36,
+   "end": 713.22,
+   "speaker": null,
+   "text": "in a linear fashion so we expect progress to be relatively constant with the effort we we invest"
+  },
+  {
+   "start": 713.22,
+   "end": 720.36,
+   "speaker": null,
+   "text": "almost a straight line from bottom left to top right with progress versus effort time money"
+  },
+  {
+   "start": 720.36,
+   "end": 727.14,
+   "speaker": null,
+   "text": "investment. And it's not, it's very much an exponential process. So when you expect it to"
+  },
+  {
+   "start": 727.14,
+   "end": 731.5,
+   "speaker": null,
+   "text": "be linear, and it turns out it's not, unsurprisingly, you know, so many people"
+  },
+  {
+   "start": 731.5,
+   "end": 736.26,
+   "speaker": null,
+   "text": "experience frustration and disappointment at how ineffective their effort seems to be. And"
+  },
+  {
+   "start": 736.26,
+   "end": 742.0,
+   "speaker": null,
+   "text": "inevitably, many people decide to give up. Also, you know, if you can't see a straight line to the"
+  },
+  {
+   "start": 742.0,
+   "end": 748.58,
+   "speaker": null,
+   "text": "top, some of us just don't bother to try. But the fact is that it takes one breakthrough to enable"
+  },
+  {
+   "start": 748.58,
+   "end": 754.52,
+   "speaker": null,
+   "text": "you to perceive the possibility of the next and you know there's a compounding effect with each"
+  },
+  {
+   "start": 754.52,
+   "end": 761.06,
+   "speaker": null,
+   "text": "bout of progress and you know our inability to sometimes think exponentially in terms of our"
+  },
+  {
+   "start": 761.06,
+   "end": 766.64,
+   "speaker": null,
+   "text": "progress is what causes so many people to stay blind to the what is essentially enormous amount"
+  },
+  {
+   "start": 766.64,
+   "end": 773.06,
+   "speaker": null,
+   "text": "of latent potential or opportunity that exists within within within us and yeah I think that"
+  },
+  {
+   "start": 773.06,
+   "end": 779.02,
+   "speaker": null,
+   "text": "perception of potential is a big issue when you don't perceive the there's much potential it"
+  },
+  {
+   "start": 779.02,
+   "end": 783.9,
+   "speaker": null,
+   "text": "inevitably affects the effort um the quality of the effort you put in and the quantity"
+  },
+  {
+   "start": 783.9,
+   "end": 789.18,
+   "speaker": null,
+   "text": "that obviously impacts results that then reinforces and it become it can become a negative"
+  },
+  {
+   "start": 789.18,
+   "end": 793.9,
+   "speaker": null,
+   "text": "spiral uh and then vice versa is when you perceive these like enormous perceptions of potential"
+  },
+  {
+   "start": 793.9,
+   "end": 800.08,
+   "speaker": null,
+   "text": "um the the effort with regards to quality and quantity again they just go through the roof"
+  },
+  {
+   "start": 800.08,
+   "end": 813.02,
+   "speaker": null,
+   "text": "And then, you know, so do results. And then again, we get that upward spiral. So that's another key one. I see a lot of people go wrong. And the last point I'll make there links a bit to the sort of reasoning by analogy."
+  },
+  {
+   "start": 813.02,
+   "end": 834.78,
+   "speaker": null,
+   "text": "But the reality is when we observe elite performance, we see it's DiCaprio on stage collecting his Oscar, it's Elon launching his new Cybertruck or Tesla Roadster, or the athlete on the podium, or it's Paul Tudor Jones just hit some ridiculous or insane profit target."
+  },
+  {
+   "start": 834.78,
+   "end": 840.7,
+   "speaker": null,
+   "text": "and and we just see we don't even see excellence when the expert's finished so we sort of grow up"
+  },
+  {
+   "start": 840.7,
+   "end": 846.32,
+   "speaker": null,
+   "text": "with this movie version of success not many of us go grow up or spend any time at all around"
+  },
+  {
+   "start": 846.32,
+   "end": 852.42,
+   "speaker": null,
+   "text": "around elite performance um through the through the journey uh so we only ever see a fraction of"
+  },
+  {
+   "start": 852.42,
+   "end": 858.3,
+   "speaker": null,
+   "text": "what excellence really entails and that's a problem and i so often use the iceberg metaphor"
+  },
+  {
+   "start": 858.3,
+   "end": 865.22,
+   "speaker": null,
+   "text": "there. So it's like the part of excellence that is visible is obviously smaller and less"
+  },
+  {
+   "start": 865.22,
+   "end": 871.02,
+   "speaker": null,
+   "text": "significant. And it's the bit we can't see beneath the surface, which makes the difference when it"
+  },
+  {
+   "start": 871.02,
+   "end": 877.04,
+   "speaker": null,
+   "text": "comes to enhancing your performance. And that's where I focus all my effort. Yeah, they're the"
+  },
+  {
+   "start": 877.04,
+   "end": 885.22,
+   "speaker": null,
+   "text": "three things that I think make things harder for people than they need to be. So when it comes to"
+  },
+  {
+   "start": 885.22,
+   "end": 892.08,
+   "speaker": null,
+   "text": "self-improvement continuous improvement innovation like like we're bombarded there's no shortage of"
+  },
+  {
+   "start": 892.08,
+   "end": 898.32,
+   "speaker": null,
+   "text": "people uh willing to fill fill our knowledge gap in that area with quick fixes um the personal"
+  },
+  {
+   "start": 898.32,
+   "end": 905.16,
+   "speaker": null,
+   "text": "development space for me as i was you know growing up reading reading around this area i mean it"
+  },
+  {
+   "start": 905.16,
+   "end": 910.68,
+   "speaker": null,
+   "text": "feels like a charged fire hose to the face uh we're bombarded with promises of easy change like"
+  },
+  {
+   "start": 910.68,
+   "end": 918.32,
+   "speaker": null,
+   "text": "you know god whoop bands aura rings meditation bulletproof coffee channeling you're in a navy"
+  },
+  {
+   "start": 918.32,
+   "end": 924.18,
+   "speaker": null,
+   "text": "seal lunchtime quidditch sessions ice baths it's just it's endless the amount of shit we're told"
+  },
+  {
+   "start": 924.18,
+   "end": 929.98,
+   "speaker": null,
+   "text": "to do but like elite performance isn't just a prescriptive to-do list of of of things these are"
+  },
+  {
+   "start": 929.98,
+   "end": 935.6,
+   "speaker": null,
+   "text": "these are all techniques um that sit at the tip of the iceberg and they're all potentially great"
+  },
+  {
+   "start": 935.6,
+   "end": 940.88,
+   "speaker": null,
+   "text": "habits to form but never at the expense of the principles beneath the surface the you know the"
+  },
+  {
+   "start": 940.88,
+   "end": 946.02,
+   "speaker": null,
+   "text": "fundamental principles proven to drive all elite performance which you know hopefully we'll get to"
+  },
+  {
+   "start": 946.02,
+   "end": 951.0,
+   "speaker": null,
+   "text": "talk about today um they simply don't have the power and then the other one there as well and"
+  },
+  {
+   "start": 951.0,
+   "end": 954.74,
+   "speaker": null,
+   "text": "this one kills me and it's a really there's a couple of popular buzzwords going around at the"
+  },
+  {
+   "start": 954.74,
+   "end": 959.98,
+   "speaker": null,
+   "text": "moment resilience is is a big one we've all been we're all sort of given the mindset advice from"
+  },
+  {
+   "start": 959.98,
+   "end": 964.88,
+   "speaker": null,
+   "text": "expert performers who at the top tend to advise us you know they're you know it's all about"
+  },
+  {
+   "start": 964.88,
+   "end": 971.64,
+   "speaker": null,
+   "text": "resilience never quit be positive no pain no gain and that advice just just it just kills me it's"
+  },
+  {
+   "start": 971.64,
+   "end": 977.66,
+   "speaker": null,
+   "text": "about as practical as being told to be taller um you know and while those who excel often exhibit"
+  },
+  {
+   "start": 977.66,
+   "end": 982.14,
+   "speaker": null,
+   "text": "these mindsets like yes we all know that it's that's not rocket science yes it takes resilience"
+  },
+  {
+   "start": 982.14,
+   "end": 987.36,
+   "speaker": null,
+   "text": "motivation and confidence they're they're the products or symptoms of something deeper again"
+  },
+  {
+   "start": 987.36,
+   "end": 993.06,
+   "speaker": null,
+   "text": "the fundamental principles that are generating these mindsets are where we need to focus so"
+  },
+  {
+   "start": 993.06,
+   "end": 998.16,
+   "speaker": null,
+   "text": "yeah take ice baths yeah like at times paint on a happy face yeah grit your teeth here and there"
+  },
+  {
+   "start": 998.16,
+   "end": 1004.86,
+   "speaker": null,
+   "text": "but those marginal gains and mindset advice and not why Elon Musk is is performs at the level he"
+  },
+  {
+   "start": 1004.86,
+   "end": 1009.04,
+   "speaker": null,
+   "text": "does or Cristiano Ronaldo performs at the level he does you know don't don't expect them to take"
+  },
+  {
+   "start": 1009.04,
+   "end": 1014.78,
+   "speaker": null,
+   "text": "you to the top they're really marginal gains one percenters so so so focus on them yeah but never"
+  },
+  {
+   "start": 1014.78,
+   "end": 1020.5,
+   "speaker": null,
+   "text": "at the expense of the foundational principles that I'm going to introduce you to shortly yeah I like"
+  },
+  {
+   "start": 1020.5,
+   "end": 1027.32,
+   "speaker": null,
+   "text": "that and this is something I picked up from early on in the book as well is that you know excellence"
+  },
+  {
+   "start": 1027.32,
+   "end": 1034.1,
+   "speaker": null,
+   "text": "is no one single thing in isolation which you kind of spoke about there absolutely as you hinted at"
+  },
+  {
+   "start": 1034.1,
+   "end": 1039.04,
+   "speaker": null,
+   "text": "the principles it's probably a good time to dive into those so there's four principles as I"
+  },
+  {
+   "start": 1039.04,
+   "end": 1045.3,
+   "speaker": null,
+   "text": "understand it to optimize performance from a strategic standpoint let's just go through those"
+  },
+  {
+   "start": 1045.3,
+   "end": 1047.08,
+   "speaker": null,
+   "text": "So I guess starting with number one."
+  },
+  {
+   "start": 1048.16,
+   "end": 1048.86,
+   "speaker": null,
+   "text": "Yeah, absolutely."
+  },
+  {
+   "start": 1049.08,
+   "end": 1054.2,
+   "speaker": null,
+   "text": "So having, you know, studied these outliers and, you know, identified those individuals"
+  },
+  {
+   "start": 1054.2,
+   "end": 1061.9,
+   "speaker": null,
+   "text": "that are performing, upper limits of human capability, you know, we've broken down the"
+  },
+  {
+   "start": 1061.9,
+   "end": 1064.84,
+   "speaker": null,
+   "text": "causal factors that generate such elite performance."
+  },
+  {
+   "start": 1065.84,
+   "end": 1068.54,
+   "speaker": null,
+   "text": "You know, there seems to be four key areas of focus."
+  },
+  {
+   "start": 1068.8,
+   "end": 1073.28,
+   "speaker": null,
+   "text": "One probably way more important than most, and that's where we'll start."
+  },
+  {
+   "start": 1073.28,
+   "end": 1074.6,
+   "speaker": null,
+   "text": "I'd say that's like the foundation."
+  },
+  {
+   "start": 1075.3,
+   "end": 1081.0,
+   "speaker": null,
+   "text": "of the um of almost this this this iceberg if you looked at the iceberg almost as a pyramid"
+  },
+  {
+   "start": 1081.0,
+   "end": 1085.84,
+   "speaker": null,
+   "text": "the foundational principles right at the bottom there's the outlier performers tend to align more"
+  },
+  {
+   "start": 1085.84,
+   "end": 1092.74,
+   "speaker": null,
+   "text": "closely with uh this one more than anything else um and i i would describe it as performing from"
+  },
+  {
+   "start": 1092.74,
+   "end": 1098.3,
+   "speaker": null,
+   "text": "your sweet spot and scientifically we'd describe this as self-concordance theory which is born out"
+  },
+  {
+   "start": 1098.3,
+   "end": 1103.22,
+   "speaker": null,
+   "text": "self-determination theory i'm just going to refer to as a sweet spot so so what's your sweet spot"
+  },
+  {
+   "start": 1103.22,
+   "end": 1115.58,
+   "speaker": null,
+   "text": "And just like a tennis racket has a point at which the ball is driven further and faster away with greater force than if struck at any other point, so do you."
+  },
+  {
+   "start": 1116.04,
+   "end": 1122.8,
+   "speaker": null,
+   "text": "You perform from your sweet spot when the goals that you're pursuing align with the qualities that make you unique."
+  },
+  {
+   "start": 1123.58,
+   "end": 1127.52,
+   "speaker": null,
+   "text": "And this is the essential foundation that all excellence is built from."
+  },
+  {
+   "start": 1127.64,
+   "end": 1129.28,
+   "speaker": null,
+   "text": "Like nothing comes before this."
+  },
+  {
+   "start": 1129.72,
+   "end": 1132.14,
+   "speaker": null,
+   "text": "Your sweet spot exists at the intersection of three things."
+  },
+  {
+   "start": 1132.14,
+   "end": 1141.22,
+   "speaker": null,
+   "text": "so your strengths your interests and your values um so in when we're talking about strengths"
+  },
+  {
+   "start": 1141.22,
+   "end": 1147.32,
+   "speaker": null,
+   "text": "we're talking about the things that come naturally to us so maybe that's that you you know you dust"
+  },
+  {
+   "start": 1147.32,
+   "end": 1153.12,
+   "speaker": null,
+   "text": "people in 1500 meters some athletic ability or it could be a cognitive ability like your ability"
+  },
+  {
+   "start": 1153.12,
+   "end": 1158.94,
+   "speaker": null,
+   "text": "to perhaps tell a tell a story with a swelling dialogue or perhaps you've got laser-like attention"
+  },
+  {
+   "start": 1158.94,
+   "end": 1165.02,
+   "speaker": null,
+   "text": "to detail now um your strengths are going to dictate the role you pursue so so for instance"
+  },
+  {
+   "start": 1165.02,
+   "end": 1171.24,
+   "speaker": null,
+   "text": "you want to excel in trading well the problem with that is that trading is a big i mean it's"
+  },
+  {
+   "start": 1171.24,
+   "end": 1175.58,
+   "speaker": null,
+   "text": "like saying i want to excel in sport right it's like what sport and the metaphor here would be"
+  },
+  {
+   "start": 1175.58,
+   "end": 1182.98,
+   "speaker": null,
+   "text": "like look if you've got um a ridiculous hip to knee ratio and lung a vo2 max of like 80 90 which"
+  },
+  {
+   "start": 1182.98,
+   "end": 1189.82,
+   "speaker": null,
+   "text": "is basically like an absolute engine uh and you're six foot four then you've got that you've got you've"
+  },
+  {
+   "start": 1189.82,
+   "end": 1195.98,
+   "speaker": null,
+   "text": "got some strengths that um you know are highly uh causally linked with um elite performance in"
+  },
+  {
+   "start": 1195.98,
+   "end": 1202.16,
+   "speaker": null,
+   "text": "rowing therefore you know versus say uh table tennis so we can optimize the goals you pursue"
+  },
+  {
+   "start": 1202.16,
+   "end": 1208.88,
+   "speaker": null,
+   "text": "in terms of strengths and strengths are so important because they dictate your trajectory"
+  },
+  {
+   "start": 1208.88,
+   "end": 1214.72,
+   "speaker": null,
+   "text": "so your responsiveness to training so when we pursue goals that use our strengths we use we"
+  },
+  {
+   "start": 1214.72,
+   "end": 1220.04,
+   "speaker": null,
+   "text": "um we experience more eureka moments or like those breakthrough through moments so if i'm using my"
+  },
+  {
+   "start": 1220.04,
+   "end": 1225.32,
+   "speaker": null,
+   "text": "strengths more so than maybe um or you're using your strengths are more so than me and you're"
+  },
+  {
+   "start": 1225.32,
+   "end": 1229.72,
+   "speaker": null,
+   "text": "having two breakthrough moments a day and i'm having one two three months down the line you're"
+  },
+  {
+   "start": 1229.72,
+   "end": 1233.86,
+   "speaker": null,
+   "text": "going to be so far ahead of me i'm just never going to catch you up no matter how hard i work"
+  },
+  {
+   "start": 1233.86,
+   "end": 1237.02,
+   "speaker": null,
+   "text": "or how long I try or how ambitious I am."
+  },
+  {
+   "start": 1238.18,
+   "end": 1239.74,
+   "speaker": null,
+   "text": "So when it comes to using your strengths,"
+  },
+  {
+   "start": 1239.74,
+   "end": 1241.72,
+   "speaker": null,
+   "text": "it really is a case of the best get better."
+  },
+  {
+   "start": 1242.32,
+   "end": 1244.42,
+   "speaker": null,
+   "text": "And of course, the reality is that we can"
+  },
+  {
+   "start": 1244.42,
+   "end": 1246.34,
+   "speaker": null,
+   "text": "and should try anything we wish to try,"
+  },
+  {
+   "start": 1246.74,
+   "end": 1248.66,
+   "speaker": null,
+   "text": "but real excellence will elude us"
+  },
+  {
+   "start": 1248.66,
+   "end": 1252.14,
+   "speaker": null,
+   "text": "unless we determine early on those things"
+  },
+  {
+   "start": 1252.14,
+   "end": 1253.54,
+   "speaker": null,
+   "text": "we have pre-existing strengths for"
+  },
+  {
+   "start": 1253.54,
+   "end": 1256.4,
+   "speaker": null,
+   "text": "and then leverage them in our goal pursuits."
+  },
+  {
+   "start": 1256.76,
+   "end": 1258.22,
+   "speaker": null,
+   "text": "And that's really important as a trader."
+  },
+  {
+   "start": 1258.86,
+   "end": 1260.38,
+   "speaker": null,
+   "text": "I've seen in the past, you know,"
+  },
+  {
+   "start": 1260.56,
+   "end": 1262.86,
+   "speaker": null,
+   "text": "people that are born to be physical traders,"
+  },
+  {
+   "start": 1262.86,
+   "end": 1269.32,
+   "speaker": null,
+   "text": "great communicators organized incredible attention to detail um but they're trying to make it as"
+  },
+  {
+   "start": 1269.32,
+   "end": 1272.86,
+   "speaker": null,
+   "text": "market makers and it's just painful to watch because they don't have that sort of pattern"
+  },
+  {
+   "start": 1272.86,
+   "end": 1278.26,
+   "speaker": null,
+   "text": "recognition perhaps so from cognitive abilities it's really important to map where you you excel"
+  },
+  {
+   "start": 1278.26,
+   "end": 1283.96,
+   "speaker": null,
+   "text": "versus the rest uh in in those areas and then think well actually where where's that what what"
+  },
+  {
+   "start": 1283.96,
+   "end": 1288.26,
+   "speaker": null,
+   "text": "style of trading would that be a real asset in just like an athlete would does does that make"
+  },
+  {
+   "start": 1288.26,
+   "end": 1293.74,
+   "speaker": null,
+   "text": "sense it does make sense i guess if we could just maybe delve into that part a little more"
+  },
+  {
+   "start": 1293.74,
+   "end": 1299.48,
+   "speaker": null,
+   "text": "thinking about this if there's someone listening to the podcast right now and let's say they've"
+  },
+  {
+   "start": 1299.48,
+   "end": 1305.14,
+   "speaker": null,
+   "text": "been trading two years they're still fairly new to the game you know what would that what would"
+  },
+  {
+   "start": 1305.14,
+   "end": 1311.38,
+   "speaker": null,
+   "text": "their discovery process of identifying their sweet spot look like like could you give someone"
+  },
+  {
+   "start": 1311.38,
+   "end": 1317.78,
+   "speaker": null,
+   "text": "in that position a couple pointers to you know identify their strengths their interests their"
+  },
+  {
+   "start": 1317.78,
+   "end": 1324.66,
+   "speaker": null,
+   "text": "values yeah so the strengths in terms of strengths the first question to ask is is a reflection one"
+  },
+  {
+   "start": 1324.66,
+   "end": 1330.26,
+   "speaker": null,
+   "text": "a reflective one look where historically have you excelled versus the rest uh you know throughout"
+  },
+  {
+   "start": 1330.26,
+   "end": 1335.54,
+   "speaker": null,
+   "text": "throughout your life um that's an important question to reflect on the second one would be"
+  },
+  {
+   "start": 1335.54,
+   "end": 1340.22,
+   "speaker": null,
+   "text": "where have you where have you been highly responsive to training and also where haven't"
+  },
+  {
+   "start": 1340.22,
+   "end": 1345.94,
+   "speaker": null,
+   "text": "you been and what's the opposite of that um that'll point you in certain areas and then your"
+  },
+  {
+   "start": 1345.94,
+   "end": 1351.68,
+   "speaker": null,
+   "text": "Your aim is to look for where themes emerge and marry them up."
+  },
+  {
+   "start": 1351.88,
+   "end": 1354.92,
+   "speaker": null,
+   "text": "The other thing I would recommend is you've got two types of strengths, right?"
+  },
+  {
+   "start": 1354.92,
+   "end": 1356.96,
+   "speaker": null,
+   "text": "If you're an athlete, you've obviously got the physical aspect."
+  },
+  {
+   "start": 1357.14,
+   "end": 1361.9,
+   "speaker": null,
+   "text": "And if you're a trader, you've obviously got the cognitive aspect or working in the knowledge working space."
+  },
+  {
+   "start": 1362.46,
+   "end": 1364.64,
+   "speaker": null,
+   "text": "But then we all have the personality aspect."
+  },
+  {
+   "start": 1365.42,
+   "end": 1372.3,
+   "speaker": null,
+   "text": "So just like an athlete can go and do what we call like an anthropometric assessment to see which sports they're suited to,"
+  },
+  {
+   "start": 1372.3,
+   "end": 1377.22,
+   "speaker": null,
+   "text": "you can go online and do i've got links in the book and i can forward some to you and for readers"
+  },
+  {
+   "start": 1377.22,
+   "end": 1382.78,
+   "speaker": null,
+   "text": "at the end of like uh free cognitive testing sites where you can just go on complete a test"
+  },
+  {
+   "start": 1382.78,
+   "end": 1387.3,
+   "speaker": null,
+   "text": "battery and it'll say look you know versus normal desk just based on the normal distribution curve"
+  },
+  {
+   "start": 1387.3,
+   "end": 1391.94,
+   "speaker": null,
+   "text": "here's where you fall and it will point you in areas so that's a good feedback tool and then"
+  },
+  {
+   "start": 1391.94,
+   "end": 1398.98,
+   "speaker": null,
+   "text": "and then the other aspect we all share is this personality uh aspects where again i would i would"
+  },
+  {
+   "start": 1398.98,
+   "end": 1404.4,
+   "speaker": null,
+   "text": "encourage people to just, again, there's free online tools. Myers-Briggs, I like it. It gets"
+  },
+  {
+   "start": 1404.4,
+   "end": 1408.88,
+   "speaker": null,
+   "text": "criticized by a lot of psychologists. However, I find it very useful for giving people quick"
+  },
+  {
+   "start": 1408.88,
+   "end": 1412.94,
+   "speaker": null,
+   "text": "insight that they can leverage and put to work quick. Again, you're going to get a bunch of"
+  },
+  {
+   "start": 1412.94,
+   "end": 1417.3,
+   "speaker": null,
+   "text": "questions, 40, 50 questions. And to what extent do you agree with the following question? It will"
+  },
+  {
+   "start": 1417.3,
+   "end": 1425.1,
+   "speaker": null,
+   "text": "spit you out. You'll fall into one of 16 personality types and the report will show you"
+  },
+  {
+   "start": 1425.1,
+   "end": 1429.96,
+   "speaker": null,
+   "text": "your strengths and weaknesses. And you really need to make sure you're pursuing goals that"
+  },
+  {
+   "start": 1429.96,
+   "end": 1435.6,
+   "speaker": null,
+   "text": "leverage your strengths and mitigate your weaknesses. So where your strengths are an"
+  },
+  {
+   "start": 1435.6,
+   "end": 1439.02,
+   "speaker": null,
+   "text": "asset and your weaknesses just don't matter, that's the aim when it comes to strengths."
+  },
+  {
+   "start": 1439.66,
+   "end": 1444.1,
+   "speaker": null,
+   "text": "Moving on to the second component of your sweet spot, when we're talking about your interests,"
+  },
+  {
+   "start": 1444.76,
+   "end": 1448.5,
+   "speaker": null,
+   "text": "your interests, that's a bit more simple and it should be a reflective one because"
+  },
+  {
+   "start": 1448.5,
+   "end": 1455.02,
+   "speaker": null,
+   "text": "the interests are things that you're drawn to like a magnet. And the essence there is you don't"
+  },
+  {
+   "start": 1455.02,
+   "end": 1460.32,
+   "speaker": null,
+   "text": "need to motivate a child to play and that's where interests come in in this sweet spot so strengths"
+  },
+  {
+   "start": 1460.32,
+   "end": 1466.3,
+   "speaker": null,
+   "text": "have given us that nice responsiveness to training and our interests will dictate our ability to"
+  },
+  {
+   "start": 1466.3,
+   "end": 1473.14,
+   "speaker": null,
+   "text": "engage and put the time in um that that you know to to disguise the repetition that is required"
+  },
+  {
+   "start": 1473.14,
+   "end": 1479.44,
+   "speaker": null,
+   "text": "to excel um and they you know when you're pursuing goals that align with your interest they enable"
+  },
+  {
+   "start": 1479.44,
+   "end": 1483.64,
+   "speaker": null,
+   "text": "you to become the gym rat you're first in last out and you and and you don't you're not even"
+  },
+  {
+   "start": 1483.64,
+   "end": 1489.58,
+   "speaker": null,
+   "text": "thinking about it so in terms of trading again this is where your strengths might influence the"
+  },
+  {
+   "start": 1489.58,
+   "end": 1493.42,
+   "speaker": null,
+   "text": "role or the style of trading you're going to engage in so you're going to be a swing trader"
+  },
+  {
+   "start": 1493.42,
+   "end": 1498.6,
+   "speaker": null,
+   "text": "a market trader directional trader a broker perhaps you're going to work in research perhaps"
+  },
+  {
+   "start": 1498.6,
+   "end": 1503.08,
+   "speaker": null,
+   "text": "you're going to be a physical trader but your interest might dictate which asset class you work"
+  },
+  {
+   "start": 1503.08,
+   "end": 1511.42,
+   "speaker": null,
+   "text": "in whether that's fx commodities um biofuels i mean i don't know there's yeah you know equities"
+  },
+  {
+   "start": 1511.42,
+   "end": 1519.32,
+   "speaker": null,
+   "text": "depending on what your interests are drawn to then we go on to values um so values will dictate"
+  },
+  {
+   "start": 1519.32,
+   "end": 1527.08,
+   "speaker": null,
+   "text": "um the intensity you bring you know you you you bleed sweat and cry to achieve your goals because"
+  },
+  {
+   "start": 1527.08,
+   "end": 1533.78,
+   "speaker": null,
+   "text": "doing so fulfills your values so the the things that in the context of your career are most"
+  },
+  {
+   "start": 1533.78,
+   "end": 1539.2,
+   "speaker": null,
+   "text": "important to you and that's a simple question you need to reflect on is is that what in the context"
+  },
+  {
+   "start": 1539.2,
+   "end": 1545.32,
+   "speaker": null,
+   "text": "of your career now as a trader what's most important to you and based on what comes up there"
+  },
+  {
+   "start": 1545.32,
+   "end": 1552.22,
+   "speaker": null,
+   "text": "will dictate perhaps where you work so again strengths will dictate the role interest perhaps"
+  },
+  {
+   "start": 1552.22,
+   "end": 1561.26,
+   "speaker": null,
+   "text": "the domain or the asset class but your values will dictate the um the the company so are your"
+  },
+  {
+   "start": 1561.26,
+   "end": 1567.8,
+   "speaker": null,
+   "text": "values aligned with a company like a glencore or goldman sachs or a small startup or maybe"
+  },
+  {
+   "start": 1567.8,
+   "end": 1573.12,
+   "speaker": null,
+   "text": "working independently and you need to get those things right because there's that synergistic"
+  },
+  {
+   "start": 1573.12,
+   "end": 1576.94,
+   "speaker": null,
+   "text": "compounding effect again between that high responsiveness to training that ability to put"
+  },
+  {
+   "start": 1576.94,
+   "end": 1583.64,
+   "speaker": null,
+   "text": "the time in and then that um that third component that that ability to bring the bring the intensity"
+  },
+  {
+   "start": 1583.64,
+   "end": 1590.74,
+   "speaker": null,
+   "text": "um and and when you get in that sweet spot and you're pursuing goals that leverage your strengths"
+  },
+  {
+   "start": 1590.74,
+   "end": 1595.66,
+   "speaker": null,
+   "text": "in areas that interest you where there's that opportunity to align with your values what"
+  },
+  {
+   "start": 1595.66,
+   "end": 1602.5,
+   "speaker": null,
+   "text": "happens psychologically is we unleash um what we call our predatory um predatory circuitry in our"
+  },
+  {
+   "start": 1602.5,
+   "end": 1608.24,
+   "speaker": null,
+   "text": "brain so this is this is this is psychological firepower that that you know we all know again"
+  },
+  {
+   "start": 1608.24,
+   "end": 1612.3,
+   "speaker": null,
+   "text": "uh it's not that people lack resilience confidence or motivation a lot of people are just pursuing"
+  },
+  {
+   "start": 1612.3,
+   "end": 1618.46,
+   "speaker": null,
+   "text": "goals that fail to ignite these things that exist within them in the first place and consequently"
+  },
+  {
+   "start": 1618.46,
+   "end": 1623.6,
+   "speaker": null,
+   "text": "they stay dormant so again that's that's the key thing that that makes this uh sweet spot piece"
+  },
+  {
+   "start": 1623.6,
+   "end": 1630.92,
+   "speaker": null,
+   "text": "so important um and your sweet spot will be as unique to you as your fingerprints uh and it's"
+  },
+  {
+   "start": 1630.92,
+   "end": 1635.62,
+   "speaker": null,
+   "text": "your job to do that research spend some time there if you really want to excel and and find out who"
+  },
+  {
+   "start": 1635.62,
+   "end": 1639.32,
+   "speaker": null,
+   "text": "you are and then make sure you go out there and be it so this requires shifting from the"
+  },
+  {
+   "start": 1639.32,
+   "end": 1645.24,
+   "speaker": null,
+   "text": "this bullshit you can be anything you want to be to the more accurate you can be a hell of a lot"
+  },
+  {
+   "start": 1645.24,
+   "end": 1650.28,
+   "speaker": null,
+   "text": "more of who you already are and i love the poker analogy here that you know the greatest poker"
+  },
+  {
+   "start": 1650.28,
+   "end": 1654.16,
+   "speaker": null,
+   "text": "players aren't the ones with the best hands, but the ones who can leverage the hands they have been"
+  },
+  {
+   "start": 1654.16,
+   "end": 1661.34,
+   "speaker": null,
+   "text": "dealt best. And that's stage one. That comes before everything else. That's going to be your"
+  },
+  {
+   "start": 1661.34,
+   "end": 1666.2,
+   "speaker": null,
+   "text": "biggest lever in terms of maximizing your progress. So that's principle one. And I appreciate"
+  },
+  {
+   "start": 1666.2,
+   "end": 1669.56,
+   "speaker": null,
+   "text": "I've taken some time to go into that, but it's so important so I don't feel guilty."
+  },
+  {
+   "start": 1680.28,
+   "end": 1683.42,
+   "speaker": null,
+   "text": "restoring a vintage motorcycle from a 50-page restoration block,"
+  },
+  {
+   "start": 1683.6,
+   "end": 1686.48,
+   "speaker": null,
+   "text": "or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 1686.9,
+   "end": 1688.26,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 1688.54,
+   "end": 1690.28,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 1690.64,
+   "end": 1691.96,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 1692.28,
+   "end": 1695.58,
+   "speaker": null,
+   "text": "Check responses set up required compatibility and availability varies 18+."
+  },
+  {
+   "start": 1695.58,
+   "end": 1699.47,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed."
+  },
+  {
+   "start": 1699.99,
+   "end": 1701.73,
+   "speaker": null,
+   "text": "You're ready to level up your business,"
+  },
+  {
+   "start": 1701.73,
+   "end": 1705.73,
+   "speaker": null,
+   "text": "but the pressure to find the right person to make that happen is intense."
+  },
+  {
+   "start": 1706.25,
+   "end": 1708.41,
+   "speaker": null,
+   "text": "Indeed-sponsored jobs can help carry the load."
+  },
+  {
+   "start": 1708.41,
+   "end": 1712.01,
+   "speaker": null,
+   "text": "It boosts your job post to help it reach quality talent fast."
+  },
+  {
+   "start": 1712.47,
+   "end": 1714.69,
+   "speaker": null,
+   "text": "Cut through the chaos with Indeed Sponsored Jobs."
+  },
+  {
+   "start": 1715.07,
+   "end": 1719.17,
+   "speaker": null,
+   "text": "Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 1719.61,
+   "end": 1720.69,
+   "speaker": null,
+   "text": "Terms and conditions apply."
+  },
+  {
+   "start": 1721.33,
+   "end": 1721.93,
+   "speaker": null,
+   "text": "Hiring now?"
+  },
+  {
+   "start": 1722.21,
+   "end": 1724.53,
+   "speaker": null,
+   "text": "Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 1725.07,
+   "end": 1730.64,
+   "speaker": null,
+   "text": "I was just going to ask you on the point about values there."
+  },
+  {
+   "start": 1731.34,
+   "end": 1736.74,
+   "speaker": null,
+   "text": "You know, someone who's an independent trader, maybe self-funded at home, or maybe even a"
+  },
+  {
+   "start": 1736.74,
+   "end": 1744.06,
+   "speaker": null,
+   "text": "prop trader within a firm what would you expect someone in that position to say their values"
+  },
+  {
+   "start": 1744.06,
+   "end": 1749.68,
+   "speaker": null,
+   "text": "obviously you know like you said everyone's values are going to be different but just generally"
+  },
+  {
+   "start": 1749.68,
+   "end": 1755.88,
+   "speaker": null,
+   "text": "speaking someone who's optimized to be working independently will probably say things like you"
+  },
+  {
+   "start": 1755.88,
+   "end": 1765.46,
+   "speaker": null,
+   "text": "know what autonomy freedom um you know control over my um control over my strategy my risk"
+  },
+  {
+   "start": 1765.46,
+   "end": 1770.04,
+   "speaker": null,
+   "text": "management those things might be important um it could be a bit of strength stuff going on as well"
+  },
+  {
+   "start": 1770.04,
+   "end": 1774.68,
+   "speaker": null,
+   "text": "it could be like look i'm really introverted and i like i don't like interruption i don't like loud"
+  },
+  {
+   "start": 1774.68,
+   "end": 1780.62,
+   "speaker": null,
+   "text": "trade trade like trading floors um you know the nightmare situation there is actually if you're"
+  },
+  {
+   "start": 1780.62,
+   "end": 1786.14,
+   "speaker": null,
+   "text": "naturally maybe a bit more extroverted and you actually learn i'm a person who learns through"
+  },
+  {
+   "start": 1786.14,
+   "end": 1791.02,
+   "speaker": null,
+   "text": "discussion conversation so knowing that i know that or working in isolation on my own"
+  },
+  {
+   "start": 1791.02,
+   "end": 1796.44,
+   "speaker": null,
+   "text": "um as i experienced writing this damn book is not optimal for me it's painful especially during this"
+  },
+  {
+   "start": 1796.44,
+   "end": 1801.84,
+   "speaker": null,
+   "text": "horrendous lockdown we've had in the uk i'm much more effective when i'm in an environment where"
+  },
+  {
+   "start": 1801.84,
+   "end": 1806.52,
+   "speaker": null,
+   "text": "i have the opportunity to sample my ideas of someone so therefore you know that that's that's"
+  },
+  {
+   "start": 1806.52,
+   "end": 1812.8,
+   "speaker": null,
+   "text": "going to shape the environment or the organization i might opt to work working working or with um"
+  },
+  {
+   "start": 1812.8,
+   "end": 1817.84,
+   "speaker": null,
+   "text": "does does that make sense yeah 100 that's that's really good actually i think that clears"
+  },
+  {
+   "start": 1817.84,
+   "end": 1823.22,
+   "speaker": null,
+   "text": "clears that up i i just i swear to god like the amount of money and time we spend looking for"
+  },
+  {
+   "start": 1823.22,
+   "end": 1828.98,
+   "speaker": null,
+   "text": "quick wins if people can reflect you know spend a good hour maybe reflecting on those questions"
+  },
+  {
+   "start": 1828.98,
+   "end": 1834.12,
+   "speaker": null,
+   "text": "engaging in those test batteries and and then just coming back to it each week you know your"
+  },
+  {
+   "start": 1834.12,
+   "end": 1840.22,
+   "speaker": null,
+   "text": "sweet spots this you know it's not it's not panacea like you know you can it's not an indefinite route"
+  },
+  {
+   "start": 1840.22,
+   "end": 1848.18,
+   "speaker": null,
+   "text": "to ultimate virtue but it's the the biggest um the biggest factor i think that the biggest"
+  },
+  {
+   "start": 1848.18,
+   "end": 1854.02,
+   "speaker": null,
+   "text": "multiplier for progress and and and it's hard to get perfect and and the message here that i want"
+  },
+  {
+   "start": 1854.02,
+   "end": 1860.22,
+   "speaker": null,
+   "text": "to make clear is that look don't don't wait to get it perfect just have an idea of where it is"
+  },
+  {
+   "start": 1860.22,
+   "end": 1865.72,
+   "speaker": null,
+   "text": "or an area to optimize one of those dimensions if something jumps up and you're like actually"
+  },
+  {
+   "start": 1865.72,
+   "end": 1871.58,
+   "speaker": null,
+   "text": "that's definitely a key point just go with that and and your sweet spot sort of zeros you win as"
+  },
+  {
+   "start": 1871.58,
+   "end": 1876.9,
+   "speaker": null,
+   "text": "you go so as you sort of again take that one step and you move sort of a bit closer in towards your"
+  },
+  {
+   "start": 1876.9,
+   "end": 1880.86,
+   "speaker": null,
+   "text": "sweet spot you'll start to see another opportunity and then we can start to leverage that compounding"
+  },
+  {
+   "start": 1880.86,
+   "end": 1886.72,
+   "speaker": null,
+   "text": "effect you sort of galvanize your instinct your your definition improves and you get more feedback"
+  },
+  {
+   "start": 1886.72,
+   "end": 1892.9,
+   "speaker": null,
+   "text": "so don't worry about getting it perfect just get an idea of of where it might be then go out and"
+  },
+  {
+   "start": 1892.9,
+   "end": 1899.88,
+   "speaker": null,
+   "text": "test it that's my advice in terms of sweet spot excellent should we jump on to phase two we should"
+  },
+  {
+   "start": 1899.88,
+   "end": 1905.94,
+   "speaker": null,
+   "text": "let's go into that i believe it has something to do with technical preparation or maybe skill"
+  },
+  {
+   "start": 1905.94,
+   "end": 1911.0,
+   "speaker": null,
+   "text": "acquisition so yeah let's hear that yeah so so so sweet spot right we're working with a hardware"
+  },
+  {
+   "start": 1911.0,
+   "end": 1915.6,
+   "speaker": null,
+   "text": "we're working out what is our hardware these are the things that are relatively consistent about us"
+  },
+  {
+   "start": 1915.6,
+   "end": 1921.48,
+   "speaker": null,
+   "text": "our strengths interest values so once we've optimized the goals we're pursuing in that"
+  },
+  {
+   "start": 1921.48,
+   "end": 1928.8,
+   "speaker": null,
+   "text": "respect we theoretically got this technology with it with bursting with potential the challenge now"
+  },
+  {
+   "start": 1928.8,
+   "end": 1935.84,
+   "speaker": null,
+   "text": "is to upload skill so think of it as like if you're if you're you know the sweet spot's a bit"
+  },
+  {
+   "start": 1935.84,
+   "end": 1941.56,
+   "speaker": null,
+   "text": "like finding the most functional technology or the latest and greatest smartphone well the"
+  },
+  {
+   "start": 1941.56,
+   "end": 1946.74,
+   "speaker": null,
+   "text": "the skill acquisition or technical preparation phase is about right what apps do i need and"
+  },
+  {
+   "start": 1946.74,
+   "end": 1951.46,
+   "speaker": null,
+   "text": "how do i get the most high performing functional software onto that so that i can start to perform"
+  },
+  {
+   "start": 1951.46,
+   "end": 1956.88,
+   "speaker": null,
+   "text": "and be effective so this is where i'm going to start dispel that 10 000 hours myth that i detest"
+  },
+  {
+   "start": 1956.88,
+   "end": 1962.28,
+   "speaker": null,
+   "text": "because it was just really bad bad science like i i love some of these books written by journalists"
+  },
+  {
+   "start": 1962.28,
+   "end": 1966.3,
+   "speaker": null,
+   "text": "are just you know they're they're amazing and i think they're really good gateway into human"
+  },
+  {
+   "start": 1966.3,
+   "end": 1971.44,
+   "speaker": null,
+   "text": "performance but one of the flaws is that when you have journalists writing books about human"
+  },
+  {
+   "start": 1971.44,
+   "end": 1976.94,
+   "speaker": null,
+   "text": "performance that they inevitably are going to be focusing on like attention grabbing headlines"
+  },
+  {
+   "start": 1976.94,
+   "end": 1983.54,
+   "speaker": null,
+   "text": "versus you know that the the reality or the true picture um and this is a classic example of that"
+  },
+  {
+   "start": 1983.54,
+   "end": 1989.62,
+   "speaker": null,
+   "text": "so the study that that statement sort of came from and was popularized was actually on one set"
+  },
+  {
+   "start": 1989.62,
+   "end": 1995.42,
+   "speaker": null,
+   "text": "of performers um one individual i think there are only about 12 or 14 of them so one of them"
+  },
+  {
+   "start": 1995.42,
+   "end": 2002.92,
+   "speaker": null,
+   "text": "actually their time to acquire expert status was 2 700 hours another one was like 27 and a half"
+  },
+  {
+   "start": 2002.92,
+   "end": 2011.02,
+   "speaker": null,
+   "text": "thousand hours the mean time was actually around 11 and a half thousand hours so the 10 000 hours"
+  },
+  {
+   "start": 2011.02,
+   "end": 2018.14,
+   "speaker": null,
+   "text": "thing's a load of bullshit in that respect because what we would do in human performance is go to the"
+  },
+  {
+   "start": 2018.14,
+   "end": 2023.68,
+   "speaker": null,
+   "text": "individual that did that in 2700 hours and be like what the hell is going on there was it just"
+  },
+  {
+   "start": 2023.68,
+   "end": 2030.4,
+   "speaker": null,
+   "text": "genetics was it the guy was in his sweet spot or was it there were certain mechanisms with the"
+  },
+  {
+   "start": 2030.4,
+   "end": 2034.26,
+   "speaker": null,
+   "text": "training that they were exposed to that others were and and that's what we've done and that's"
+  },
+  {
+   "start": 2034.26,
+   "end": 2037.88,
+   "speaker": null,
+   "text": "how they should look at that so i think it's a really negative message because that the reality"
+  },
+  {
+   "start": 2037.88,
+   "end": 2043.12,
+   "speaker": null,
+   "text": "is if it takes you 10 000 hours to excel um you've you've got a really shit methodology and you're"
+  },
+  {
+   "start": 2043.12,
+   "end": 2046.48,
+   "speaker": null,
+   "text": "definitely not performing in your sweet spot and you're definitely aligned with the principles i'm"
+  },
+  {
+   "start": 2046.48,
+   "end": 2051.04,
+   "speaker": null,
+   "text": "about to talk to you about in terms of your training so it's not the time spent training"
+  },
+  {
+   "start": 2051.04,
+   "end": 2056.78,
+   "speaker": null,
+   "text": "that matters it's the time spent training under the principles of what i'd call three-dimensional"
+  },
+  {
+   "start": 2056.78,
+   "end": 2061.7,
+   "speaker": null,
+   "text": "training that's the most important predictor of your development trajectory trajectory so"
+  },
+  {
+   "start": 2061.7,
+   "end": 2065.62,
+   "speaker": null,
+   "text": "mate if it's all right with you i'm just going to crack through those and people what would be"
+  },
+  {
+   "start": 2065.62,
+   "end": 2070.32,
+   "speaker": null,
+   "text": "useful i think is as i go through them if people sort of uh reflect on like to what extent am i"
+  },
+  {
+   "start": 2070.32,
+   "end": 2078.12,
+   "speaker": null,
+   "text": "aligned with with said principle of course yeah so principle one start with the comprehensive"
+  },
+  {
+   "start": 2078.12,
+   "end": 2084.92,
+   "speaker": null,
+   "text": "foundations and you know to be successful you don't have to do extraordinary things you have"
+  },
+  {
+   "start": 2084.92,
+   "end": 2092.08,
+   "speaker": null,
+   "text": "to do ordinary things extraordinarily well. So for example, I'm going to use a sport example here"
+  },
+  {
+   "start": 2092.08,
+   "end": 2098.14,
+   "speaker": null,
+   "text": "because I just, I think it hits the point and that's that in tennis over, I think it's over"
+  },
+  {
+   "start": 2098.14,
+   "end": 2106.94,
+   "speaker": null,
+   "text": "85% of points are won through the first serve, return serve and second serve. So if that's the"
+  },
+  {
+   "start": 2106.94,
+   "end": 2112.44,
+   "speaker": null,
+   "text": "case, then you'd better make damn sure that your training in terms of resources and effort is"
+  },
+  {
+   "start": 2112.44,
+   "end": 2119.16,
+   "speaker": null,
+   "text": "focused on those three huge levers but the irony is well when you go to most academies and i know"
+  },
+  {
+   "start": 2119.16,
+   "end": 2125.6,
+   "speaker": null,
+   "text": "this happened um i think at the lta when they did this assessment they're like we spend about a"
+  },
+  {
+   "start": 2125.6,
+   "end": 2131.6,
+   "speaker": null,
+   "text": "quarter of our time training on the on the things that deliver 85 percent of our results so again"
+  },
+  {
+   "start": 2131.6,
+   "end": 2135.36,
+   "speaker": null,
+   "text": "it links to pareto's law and i think people listening to this podcast will know what that is"
+  },
+  {
+   "start": 2135.36,
+   "end": 2142.16,
+   "speaker": null,
+   "text": "but the message is like what what does it take to win understand where the your big levers are"
+  },
+  {
+   "start": 2142.16,
+   "end": 2144.66,
+   "speaker": null,
+   "text": "in terms of creating a winning trading strategy"
+  },
+  {
+   "start": 2144.66,
+   "end": 2146.24,
+   "speaker": null,
+   "text": "and make sure you're focusing there"
+  },
+  {
+   "start": 2146.24,
+   "end": 2148.44,
+   "speaker": null,
+   "text": "and you're not focusing on marginal gains,"
+  },
+  {
+   "start": 2148.52,
+   "end": 2149.2,
+   "speaker": null,
+   "text": "bits and pieces."
+  },
+  {
+   "start": 2150.22,
+   "end": 2151.4,
+   "speaker": null,
+   "text": "So that's number one."
+  },
+  {
+   "start": 2152.02,
+   "end": 2152.9,
+   "speaker": null,
+   "text": "Once you've got that right,"
+  },
+  {
+   "start": 2153.0,
+   "end": 2153.4,
+   "speaker": null,
+   "text": "we're going to,"
+  },
+  {
+   "start": 2153.48,
+   "end": 2155.14,
+   "speaker": null,
+   "text": "we go on to principle two,"
+  },
+  {
+   "start": 2155.26,
+   "end": 2157.8,
+   "speaker": null,
+   "text": "which is essentially practice over theory."
+  },
+  {
+   "start": 2158.04,
+   "end": 2160.24,
+   "speaker": null,
+   "text": "So again, like knowing a lot about pianos"
+  },
+  {
+   "start": 2160.24,
+   "end": 2161.38,
+   "speaker": null,
+   "text": "doesn't mean you can play one."
+  },
+  {
+   "start": 2161.66,
+   "end": 2162.64,
+   "speaker": null,
+   "text": "It's what you can do,"
+  },
+  {
+   "start": 2162.68,
+   "end": 2164.3,
+   "speaker": null,
+   "text": "not what you know that sets you apart."
+  },
+  {
+   "start": 2164.3,
+   "end": 2167.36,
+   "speaker": null,
+   "text": "So try and make your training or learning,"
+  },
+  {
+   "start": 2167.58,
+   "end": 2169.92,
+   "speaker": null,
+   "text": "especially if you are a theoretical person"
+  },
+  {
+   "start": 2169.92,
+   "end": 2171.92,
+   "speaker": null,
+   "text": "and you enjoy reading,"
+  },
+  {
+   "start": 2171.92,
+   "end": 2175.78,
+   "speaker": null,
+   "text": "if you want to excel as a trader then you know you need to be putting that theory to practice"
+  },
+  {
+   "start": 2175.78,
+   "end": 2181.38,
+   "speaker": null,
+   "text": "as quick as possible um so you need to swap that recite repeat regurgitate and you see this a lot"
+  },
+  {
+   "start": 2181.38,
+   "end": 2189.54,
+   "speaker": null,
+   "text": "of like trading floors where it's just memorize or recite repeat a a certain strategy and we need"
+  },
+  {
+   "start": 2189.54,
+   "end": 2194.52,
+   "speaker": null,
+   "text": "to swap that for like think do and produce so again using a different example if we go to like"
+  },
+  {
+   "start": 2194.52,
+   "end": 2200.56,
+   "speaker": null,
+   "text": "chess now instead of having the chess player memorizing opening moves play them simplified"
+  },
+  {
+   "start": 2200.56,
+   "end": 2207.98,
+   "speaker": null,
+   "text": "simulations in problem areas you know pausing to engage uh have you know discuss what's going on"
+  },
+  {
+   "start": 2207.98,
+   "end": 2213.16,
+   "speaker": null,
+   "text": "forcing thinking forcing the the performer to perceive the market or the chessboard in this"
+  },
+  {
+   "start": 2213.16,
+   "end": 2219.42,
+   "speaker": null,
+   "text": "context um and then have you know articulate your understanding of what's going on and that's what's"
+  },
+  {
+   "start": 2219.42,
+   "end": 2224.3,
+   "speaker": null,
+   "text": "going to fuse those neural structures in your brain that ultimately skills built built up on"
+  },
+  {
+   "start": 2224.3,
+   "end": 2228.98,
+   "speaker": null,
+   "text": "and you'll start sparking and locking that learning."
+  },
+  {
+   "start": 2229.98,
+   "end": 2231.74,
+   "speaker": null,
+   "text": "Then we sort of move on to principle three"
+  },
+  {
+   "start": 2231.74,
+   "end": 2235.22,
+   "speaker": null,
+   "text": "and this is a really important one."
+  },
+  {
+   "start": 2235.4,
+   "end": 2236.18,
+   "speaker": null,
+   "text": "It's on you."
+  },
+  {
+   "start": 2236.68,
+   "end": 2238.42,
+   "speaker": null,
+   "text": "It's your future, your responsibility."
+  },
+  {
+   "start": 2239.08,
+   "end": 2240.62,
+   "speaker": null,
+   "text": "Therefore, you take the lead in it all."
+  },
+  {
+   "start": 2241.74,
+   "end": 2243.32,
+   "speaker": null,
+   "text": "And imagine if people are working independently,"
+  },
+  {
+   "start": 2243.32,
+   "end": 2245.16,
+   "speaker": null,
+   "text": "they're probably already quite good at this."
+  },
+  {
+   "start": 2245.86,
+   "end": 2247.74,
+   "speaker": null,
+   "text": "But if you're in an organization,"
+  },
+  {
+   "start": 2248.0,
+   "end": 2249.14,
+   "speaker": null,
+   "text": "you want to excel as a trader,"
+  },
+  {
+   "start": 2249.28,
+   "end": 2252.48,
+   "speaker": null,
+   "text": "then don't expect to just be given the solutions."
+  },
+  {
+   "start": 2252.64,
+   "end": 2253.98,
+   "speaker": null,
+   "text": "You need to go out there and find them."
+  },
+  {
+   "start": 2254.3,
+   "end": 2260.82,
+   "speaker": null,
+   "text": "When you're fed the answers and given solutions, there's fewer breakthrough moments that fire"
+  },
+  {
+   "start": 2260.82,
+   "end": 2266.0,
+   "speaker": null,
+   "text": "and wire our mental structures, which is how our skills are stored in our brain."
+  },
+  {
+   "start": 2267.18,
+   "end": 2271.86,
+   "speaker": null,
+   "text": "Coaches, trainers on courses, so on and so forth, they can explain it to you, but they"
+  },
+  {
+   "start": 2271.86,
+   "end": 2273.18,
+   "speaker": null,
+   "text": "can't understand it for you."
+  },
+  {
+   "start": 2273.62,
+   "end": 2275.42,
+   "speaker": null,
+   "text": "So you have to do that hard work."
+  },
+  {
+   "start": 2275.56,
+   "end": 2280.34,
+   "speaker": null,
+   "text": "You have to spend that time, you know, your eyebrows squishing together, your blood pressure"
+  },
+  {
+   "start": 2280.34,
+   "end": 2284.14,
+   "speaker": null,
+   "text": "is going up, you're squinting your eyes, trying to sort of work out and internalize"
+  },
+  {
+   "start": 2284.14,
+   "end": 2290.72,
+   "speaker": null,
+   "text": "what's going on um when you when you summon your own solutions the practice changes you um yeah"
+  },
+  {
+   "start": 2290.72,
+   "end": 2296.66,
+   "speaker": null,
+   "text": "and ultimately advanced skills can't be taught they must just be discovered by you principle four"
+  },
+  {
+   "start": 2296.66,
+   "end": 2303.02,
+   "speaker": null,
+   "text": "we need challenge to change so look when you increase your demands beyond your current"
+  },
+  {
+   "start": 2303.02,
+   "end": 2309.12,
+   "speaker": null,
+   "text": "abilities we create um what we call a performance gap and it's exposure to this gap there's a"
+  },
+  {
+   "start": 2309.12,
+   "end": 2314.84,
+   "speaker": null,
+   "text": "stimulus to adapt to a higher level so we call this like the adaptive zone um and you need to"
+  },
+  {
+   "start": 2314.84,
+   "end": 2320.2,
+   "speaker": null,
+   "text": "spend as much time as far into that adaptive zone as you can that's the spark that's going to"
+  },
+  {
+   "start": 2320.2,
+   "end": 2329.5,
+   "speaker": null,
+   "text": "activate your genetic potential to uh essentially expand your capacity and have you adapt to a"
+  },
+  {
+   "start": 2329.5,
+   "end": 2334.22,
+   "speaker": null,
+   "text": "superior level obviously if you're going to the point where you're hyperventilating then you're"
+  },
+  {
+   "start": 2334.22,
+   "end": 2339.48,
+   "speaker": null,
+   "text": "in the panic zone and you've gone a bit too far so come back but if you're you know if you're"
+  },
+  {
+   "start": 2339.48,
+   "end": 2343.24,
+   "speaker": null,
+   "text": "you're training or you're listening to a lecture of you're listening to this podcast even but"
+  },
+  {
+   "start": 2343.24,
+   "end": 2346.74,
+   "speaker": null,
+   "text": "you're thinking about what you're gonna have for dinner or what you're gonna watch on tv tonight"
+  },
+  {
+   "start": 2346.74,
+   "end": 2356.28,
+   "speaker": null,
+   "text": "like it's not making you better so just end it that's a key point principle five if it doesn't"
+  },
+  {
+   "start": 2356.28,
+   "end": 2361.74,
+   "speaker": null,
+   "text": "happen on the pitch then it doesn't happen in practice so again unless your training reflects"
+  },
+  {
+   "start": 2361.74,
+   "end": 2367.4,
+   "speaker": null,
+   "text": "the specific skills that are breaking down during live performance, then it just won't make you"
+  },
+  {
+   "start": 2367.4,
+   "end": 2374.26,
+   "speaker": null,
+   "text": "better no matter how long you do it for and how hard you try. So you must identify the problem"
+  },
+  {
+   "start": 2374.26,
+   "end": 2378.88,
+   "speaker": null,
+   "text": "areas in your strategy or in your performance on a daily basis, depending on what style of"
+  },
+  {
+   "start": 2378.88,
+   "end": 2385.14,
+   "speaker": null,
+   "text": "training you're engaged in. Um, and then you got to focus your areas there. Um, some people like"
+  },
+  {
+   "start": 2385.14,
+   "end": 2389.96,
+   "speaker": null,
+   "text": "to, they get excited about certain areas. Like the classic one in sport is, is, um, the soccer"
+  },
+  {
+   "start": 2389.96,
+   "end": 2394.06,
+   "speaker": null,
+   "text": "a player who likes to go in the garden and practice tricks it's like the problem is tricks don't win"
+  },
+  {
+   "start": 2394.06,
+   "end": 2399.18,
+   "speaker": null,
+   "text": "you matches so again it's that linking it back to all what what's winning matches and then where are"
+  },
+  {
+   "start": 2399.18,
+   "end": 2403.78,
+   "speaker": null,
+   "text": "my obstacles there where are my skills breaking down in the market uh and there's so many amazing"
+  },
+  {
+   "start": 2403.78,
+   "end": 2409.2,
+   "speaker": null,
+   "text": "metrics platforms you can use in trading to get that that the athletes or other people in the"
+  },
+  {
+   "start": 2409.2,
+   "end": 2414.88,
+   "speaker": null,
+   "text": "working world don't have access to so that's a really important one um nearly there mate"
+  },
+  {
+   "start": 2414.88,
+   "end": 2422.34,
+   "speaker": null,
+   "text": "principle six uh yeah create uncertainty so in most fields elite performance is full of potential"
+  },
+  {
+   "start": 2422.34,
+   "end": 2428.5,
+   "speaker": null,
+   "text": "minefields uh you know the and the question here is and i see this is again perhaps more relevant"
+  },
+  {
+   "start": 2428.5,
+   "end": 2435.6,
+   "speaker": null,
+   "text": "to individuals in um a fund or trading house but like is it reasonable for your to expect your"
+  },
+  {
+   "start": 2435.6,
+   "end": 2441.88,
+   "speaker": null,
+   "text": "traders to handle um huge market moves in or or positions run against them in a competitive"
+  },
+  {
+   "start": 2441.88,
+   "end": 2448.7,
+   "speaker": null,
+   "text": "environment if they never experienced them in training you know of course it's not so we need"
+  },
+  {
+   "start": 2448.7,
+   "end": 2453.48,
+   "speaker": null,
+   "text": "to prepare and train in extreme conditions that the force failure in safe controlled environments"
+  },
+  {
+   "start": 2453.48,
+   "end": 2459.14,
+   "speaker": null,
+   "text": "so that we teach ourselves or the people where we're responsible for coaching to deal with those"
+  },
+  {
+   "start": 2459.14,
+   "end": 2463.98,
+   "speaker": null,
+   "text": "emotions and challenges and failure that you know guarantee you're guaranteed to experience in"
+  },
+  {
+   "start": 2463.98,
+   "end": 2470.02,
+   "speaker": null,
+   "text": "reality and Jesus Christ in training more than most areas and the product of that is that you're"
+  },
+  {
+   "start": 2470.02,
+   "end": 2473.74,
+   "speaker": null,
+   "text": "obviously less intimidated when you encounter them in the real world so that's another really"
+  },
+  {
+   "start": 2473.74,
+   "end": 2477.34,
+   "speaker": null,
+   "text": "important one I understand that's harder to structure if you're an independent trader"
+  },
+  {
+   "start": 2477.34,
+   "end": 2486.28,
+   "speaker": null,
+   "text": "but it's certainly not in terms of perhaps running through a what you call it a I don't know if you"
+  },
+  {
+   "start": 2486.28,
+   "end": 2490.84,
+   "speaker": null,
+   "text": "are running through certain scenarios or you're historically looking back at events if you're"
+  },
+  {
+   "start": 2490.84,
+   "end": 2498.04,
+   "speaker": null,
+   "text": "engaged in event trading for example go hard go extreme and create pressure last principle before"
+  },
+  {
+   "start": 2498.04,
+   "end": 2506.0,
+   "speaker": null,
+   "text": "i take a breath is variability and this is a key point but learning is not mindlessly repeating"
+  },
+  {
+   "start": 2506.0,
+   "end": 2511.22,
+   "speaker": null,
+   "text": "solutions it's it's the mindful search for solutions repeated over and again so the aim is"
+  },
+  {
+   "start": 2511.22,
+   "end": 2516.42,
+   "speaker": null,
+   "text": "get it right and move on adapt the problem as soon as you found a solution change the problem"
+  },
+  {
+   "start": 2516.42,
+   "end": 2523.32,
+   "speaker": null,
+   "text": "and this forces you to adjust your skill to the changing uh situation uh force you to perceive"
+  },
+  {
+   "start": 2523.32,
+   "end": 2528.74,
+   "speaker": null,
+   "text": "the environment the market it forces you to to make decisions engage in pattern recognition look"
+  },
+  {
+   "start": 2528.74,
+   "end": 2534.1,
+   "speaker": null,
+   "text": "for opportunities decide you know again make decisions under and under restricted time frames"
+  },
+  {
+   "start": 2534.1,
+   "end": 2539.16,
+   "speaker": null,
+   "text": "and the and honing these um vital components of your skills and perception and decision making"
+  },
+  {
+   "start": 2539.16,
+   "end": 2547.82,
+   "speaker": null,
+   "text": "aspects is is so important and i think a good example for this is um i i when i have my my uh"
+  },
+  {
+   "start": 2547.82,
+   "end": 2552.94,
+   "speaker": null,
+   "text": "old iphone when i was setting it up you know the thumb recognition you know when you put your thumb"
+  },
+  {
+   "start": 2552.94,
+   "end": 2558.32,
+   "speaker": null,
+   "text": "on it you've got to like it swirls around on the screen and it's like well if you try to marry it"
+  },
+  {
+   "start": 2558.32,
+   "end": 2563.82,
+   "speaker": null,
+   "text": "if you just did it once and you had to marry up your um your your thumbprint exactly every time"
+  },
+  {
+   "start": 2563.82,
+   "end": 2570.1,
+   "speaker": null,
+   "text": "to open your screen like you just wouldn't be able to deploy that technique in reality it wouldn't"
+  },
+  {
+   "start": 2570.1,
+   "end": 2574.3,
+   "speaker": null,
+   "text": "work and it's the same way when we just memorize repeat and we don't have enough variability in"
+  },
+  {
+   "start": 2574.3,
+   "end": 2578.44,
+   "speaker": null,
+   "text": "our training we have a very specific solution for a very specific problem and the reality is the"
+  },
+  {
+   "start": 2578.44,
+   "end": 2584.28,
+   "speaker": null,
+   "text": "market never presents in those exact conditions so you must like that thumbprint what your iphone"
+  },
+  {
+   "start": 2584.28,
+   "end": 2588.36,
+   "speaker": null,
+   "text": "had you do was sort of adjust your thumbprint take it off put it back and it would sort of"
+  },
+  {
+   "start": 2588.36,
+   "end": 2593.5,
+   "speaker": null,
+   "text": "these red swirls on the screen and and what that was was your phone was always mapping your thumb"
+  },
+  {
+   "start": 2593.5,
+   "end": 2599.14,
+   "speaker": null,
+   "text": "as a skill um therefore whatever angle it comes at you um whether that's a trade in the market or"
+  },
+  {
+   "start": 2599.14,
+   "end": 2607.62,
+   "speaker": null,
+   "text": "your thumb on that uh phone you're able to unlock it and and engage to to create a result there's a"
+  },
+  {
+   "start": 2607.62,
+   "end": 2614.24,
+   "speaker": null,
+   "text": "obviously a lot of really awesome tips in there uh one of the things which really stood out to me"
+  },
+  {
+   "start": 2614.24,
+   "end": 2620.1,
+   "speaker": null,
+   "text": "and i quite liked was the tennis statistic you gave right at the start there yeah can you just"
+  },
+  {
+   "start": 2620.1,
+   "end": 2626.0,
+   "speaker": null,
+   "text": "repeat that do you have that handy yeah so so this is approximately this is approximation but i think"
+  },
+  {
+   "start": 2626.0,
+   "end": 2633.28,
+   "speaker": null,
+   "text": "it's it's roughly that in tennis over i think it's over 85 percent at least 80 percent of points are"
+  },
+  {
+   "start": 2633.28,
+   "end": 2640.58,
+   "speaker": null,
+   "text": "one through the first serve the return serve and the second serve and the message is that if 86"
+  },
+  {
+   "start": 2640.58,
+   "end": 2644.68,
+   "speaker": null,
+   "text": "percent of the results are coming from those things then you know approximately you're going"
+  },
+  {
+   "start": 2644.68,
+   "end": 2648.16,
+   "speaker": null,
+   "text": "to want to you want to you don't want to like if i'm going in and i'm assessing someone's skill"
+  },
+  {
+   "start": 2648.16,
+   "end": 2652.18,
+   "speaker": null,
+   "text": "acquisition program one of the things i'm going to look at is like okay well are you spending your"
+  },
+  {
+   "start": 2652.18,
+   "end": 2659.52,
+   "speaker": null,
+   "text": "time and resources on those things that win you win your results exactly yeah so is it your entry"
+  },
+  {
+   "start": 2659.52,
+   "end": 2664.82,
+   "speaker": null,
+   "text": "is it your exit is it your trade craft like what depending on your style of uh trading there'll be"
+  },
+  {
+   "start": 2664.82,
+   "end": 2670.86,
+   "speaker": null,
+   "text": "certain parts of your trade flow process that are break that have a disproportionate effect on the"
+  },
+  {
+   "start": 2670.86,
+   "end": 2675.16,
+   "speaker": null,
+   "text": "ability you know if you maybe perhaps for you it might be if you get your entry right then it's just"
+  },
+  {
+   "start": 2675.16,
+   "end": 2680.96,
+   "speaker": null,
+   "text": "no worries from then so then god make sure you get that right for other people it might be about"
+  },
+  {
+   "start": 2680.96,
+   "end": 2686.46,
+   "speaker": null,
+   "text": "take profits it'll vary obviously depending on strategy yeah it kind of reminds me of like this"
+  },
+  {
+   "start": 2686.46,
+   "end": 2693.52,
+   "speaker": null,
+   "text": "idea that it's like we find something which kind of works and we have some success and"
+  },
+  {
+   "start": 2693.52,
+   "end": 2700.02,
+   "speaker": null,
+   "text": "and i think it's like almost a natural human tendency to then want to find something else"
+  },
+  {
+   "start": 2700.02,
+   "end": 2706.96,
+   "speaker": null,
+   "text": "yes instead of just doubling down and trying to see how you can do that that thing that you've"
+  },
+  {
+   "start": 2706.96,
+   "end": 2711.68,
+   "speaker": null,
+   "text": "discovered how you can do that even better whatever you're into i mean i've seen it in"
+  },
+  {
+   "start": 2711.68,
+   "end": 2720.1,
+   "speaker": null,
+   "text": "trading so much of this like it's very very rare that a trader's success is built on on one or two"
+  },
+  {
+   "start": 2720.1,
+   "end": 2725.28,
+   "speaker": null,
+   "text": "extraordinary things i swear to god the majority of successful traders whether that's like you know"
+  },
+  {
+   "start": 2725.28,
+   "end": 2733.88,
+   "speaker": null,
+   "text": "hedge fund world or like um a derivatives trading world most most people that excel at the top that"
+  },
+  {
+   "start": 2733.88,
+   "end": 2738.82,
+   "speaker": null,
+   "text": "i've met or worked with are the people that master the basics and don't make big errors"
+  },
+  {
+   "start": 2738.82,
+   "end": 2746.02,
+   "speaker": null,
+   "text": "it's the errors that kill you and you're into football or like rugby again the best team the"
+  },
+  {
+   "start": 2746.02,
+   "end": 2750.26,
+   "speaker": null,
+   "text": "teams that win tend to win world cups or six nations it's not the ones that have that one"
+  },
+  {
+   "start": 2750.26,
+   "end": 2756.68,
+   "speaker": null,
+   "text": "moment of genius it's it's often the one that doesn't make that one big fuck up um with regard"
+  },
+  {
+   "start": 2756.68,
+   "end": 2765.0,
+   "speaker": null,
+   "text": "to the the foundational uh principles of that craft yeah so let's step forward again uh principle"
+  },
+  {
+   "start": 2765.0,
+   "end": 2770.64,
+   "speaker": null,
+   "text": "number three so three yeah i'll be quicker with this one i know people are busy so"
+  },
+  {
+   "start": 2770.64,
+   "end": 2776.48,
+   "speaker": null,
+   "text": "so theoretically right now in our journey we've done this right we've got this individual burst"
+  },
+  {
+   "start": 2776.48,
+   "end": 2781.72,
+   "speaker": null,
+   "text": "of potential and then we've had their technical preparations second to none you know they've"
+  },
+  {
+   "start": 2781.72,
+   "end": 2784.72,
+   "speaker": null,
+   "text": "been lined with all those principles we've just been talking about like they're ready to deploy"
+  },
+  {
+   "start": 2784.72,
+   "end": 2792.86,
+   "speaker": null,
+   "text": "their technical ability right now the next thing that can come a cropper here is our ability to"
+  },
+  {
+   "start": 2792.86,
+   "end": 2799.06,
+   "speaker": null,
+   "text": "access our technical ability when it counts now essentially at this stage it's time to deliver on"
+  },
+  {
+   "start": 2799.06,
+   "end": 2805.1,
+   "speaker": null,
+   "text": "your sweet spot and all your skill acquisition and in trading like most elite performance"
+  },
+  {
+   "start": 2805.1,
+   "end": 2809.86,
+   "speaker": null,
+   "text": "environments you need to do that on demand and under pressure you you know you can't predict"
+  },
+  {
+   "start": 2809.86,
+   "end": 2814.1,
+   "speaker": null,
+   "text": "when things are just going to crash or move or that opportunity that's there and then gone forever"
+  },
+  {
+   "start": 2814.1,
+   "end": 2817.48,
+   "speaker": null,
+   "text": "is going to come you just got to be able to deliver everything you've got in the tank in"
+  },
+  {
+   "start": 2817.48,
+   "end": 2823.34,
+   "speaker": null,
+   "text": "that moment. So that 10 years of work can come down to 10 seconds. So we're not focusing on"
+  },
+  {
+   "start": 2823.34,
+   "end": 2828.0,
+   "speaker": null,
+   "text": "getting better anymore, but just delivering on what we've got. And one of the things that"
+  },
+  {
+   "start": 2828.0,
+   "end": 2834.54,
+   "speaker": null,
+   "text": "outliers do is flick the switch, regulate their emotion and fight the urge to panic."
+  },
+  {
+   "start": 2835.64,
+   "end": 2840.84,
+   "speaker": null,
+   "text": "So the good news here is that you can control your emotions because you create your emotions."
+  },
+  {
+   "start": 2840.84,
+   "end": 2847.74,
+   "speaker": null,
+   "text": "uh your emotions are built by you not built into you and in essence you can develop performance"
+  },
+  {
+   "start": 2847.74,
+   "end": 2854.84,
+   "speaker": null,
+   "text": "routines that that act as these switches we can uh we we can flick and the simple formula there"
+  },
+  {
+   "start": 2854.84,
+   "end": 2859.9,
+   "speaker": null,
+   "text": "is really that your thoughts plus your actions equals an emotional state so if you can manipulate"
+  },
+  {
+   "start": 2859.9,
+   "end": 2866.76,
+   "speaker": null,
+   "text": "your thoughts and the actions you engage in you can um you can dictate the emotion you experience"
+  },
+  {
+   "start": 2866.76,
+   "end": 2875.92,
+   "speaker": null,
+   "text": "Now, obviously, when it's time to deliver on demand under pressure, I would describe that as, well, in sports psychology, we'd call it a bluehead state, a flow state."
+  },
+  {
+   "start": 2876.26,
+   "end": 2877.36,
+   "speaker": null,
+   "text": "So you want to feel confident."
+  },
+  {
+   "start": 2877.84,
+   "end": 2883.56,
+   "speaker": null,
+   "text": "You want your brain flooded with a super six, so like an antonyed serotonin, oxytocin."
+  },
+  {
+   "start": 2883.92,
+   "end": 2891.3,
+   "speaker": null,
+   "text": "You know, the brain just giving you all those good chemicals that create this like chemical symphony of indestructibility."
+  },
+  {
+   "start": 2892.0,
+   "end": 2895.0,
+   "speaker": null,
+   "text": "And that's where you access absolutely everything you've got in the tank."
+  },
+  {
+   "start": 2895.0,
+   "end": 2900.62,
+   "speaker": null,
+   "text": "and that's when you sort of get lost in the moment uh and and and just it's it's that to"
+  },
+  {
+   "start": 2900.62,
+   "end": 2904.66,
+   "speaker": null,
+   "text": "be honest is almost what elite performance is all about like trying to get into that state"
+  },
+  {
+   "start": 2904.66,
+   "end": 2910.86,
+   "speaker": null,
+   "text": "so i guess the message here is that emotional control is a skill and like any skill you must"
+  },
+  {
+   "start": 2910.86,
+   "end": 2914.92,
+   "speaker": null,
+   "text": "invest methodology time and energy to develop and maintain it and i go into a lot of depth about"
+  },
+  {
+   "start": 2914.92,
+   "end": 2920.76,
+   "speaker": null,
+   "text": "this in the book because it is it is a more complicated subject but in essence it's also"
+  },
+  {
+   "start": 2920.76,
+   "end": 2925.66,
+   "speaker": null,
+   "text": "not rocket science it's you manipulate those thoughts you manipulate those actions thoughts"
+  },
+  {
+   "start": 2925.66,
+   "end": 2931.82,
+   "speaker": null,
+   "text": "plus actions equals emotion so if you're in a in an emotional state that suboptimal for your"
+  },
+  {
+   "start": 2931.82,
+   "end": 2936.64,
+   "speaker": null,
+   "text": "decision making in a trading environment then just write that formula down and go through what's"
+  },
+  {
+   "start": 2936.64,
+   "end": 2940.5,
+   "speaker": null,
+   "text": "going through my head there what am I thinking what am I doing and and this is where you look"
+  },
+  {
+   "start": 2940.5,
+   "end": 2946.04,
+   "speaker": null,
+   "text": "at things like your body language your breathing pattern um and there's certain sports that master"
+  },
+  {
+   "start": 2946.04,
+   "end": 2957.12,
+   "speaker": null,
+   "text": "this um but yeah you and then you can by learning about those um how you work here in terms of well"
+  },
+  {
+   "start": 2957.12,
+   "end": 2960.44,
+   "speaker": null,
+   "text": "look where are those moments where you do keep it together and you're great well what are the"
+  },
+  {
+   "start": 2960.44,
+   "end": 2966.62,
+   "speaker": null,
+   "text": "thoughts and actions going on there and then how can you create that routine um so that you've got"
+  },
+  {
+   "start": 2966.62,
+   "end": 2972.68,
+   "speaker": null,
+   "text": "this steps series of steps that act as uh each one acts as like a small win and the great thing"
+  },
+  {
+   "start": 2972.68,
+   "end": 2978.62,
+   "speaker": null,
+   "text": "about routines, they leave no time for you to get caught up in the moment. Because as soon as you"
+  },
+  {
+   "start": 2978.62,
+   "end": 2982.7,
+   "speaker": null,
+   "text": "become aware that you're in a suboptimal state, a strategy could be as simple as three, two, one,"
+  },
+  {
+   "start": 2983.02,
+   "end": 2989.1,
+   "speaker": null,
+   "text": "like a distraction countdown, I'd call that. It could be slam the table, state change, stand up,"
+  },
+  {
+   "start": 2989.22,
+   "end": 2994.68,
+   "speaker": null,
+   "text": "check my posture. So shoulders back, chin high, eyes up, take a few deep breaths, and then go"
+  },
+  {
+   "start": 2994.68,
+   "end": 2997.8,
+   "speaker": null,
+   "text": "back to the problem. It could be as simple as that. It could be go for a walk. It could just"
+  },
+  {
+   "start": 2997.8,
+   "end": 3003.74,
+   "speaker": null,
+   "text": "be ring a fret like you can make these as um deliberate or vague as you like again based on"
+  },
+  {
+   "start": 3003.74,
+   "end": 3009.92,
+   "speaker": null,
+   "text": "your personality and what works for you but the key thing is you can control it um and you have"
+  },
+  {
+   "start": 3009.92,
+   "end": 3016.5,
+   "speaker": null,
+   "text": "the option to and that's what outliers performers do and a lot of them not consciously but the good"
+  },
+  {
+   "start": 3016.5,
+   "end": 3021.54,
+   "speaker": null,
+   "text": "news is you can consciously intervene and take control of that and build that skill we just tend"
+  },
+  {
+   "start": 3021.54,
+   "end": 3027.7,
+   "speaker": null,
+   "text": "not to focus our effort on building that um emotional control skill like we might uh a"
+  },
+  {
+   "start": 3027.7,
+   "end": 3036.02,
+   "speaker": null,
+   "text": "technical skill so one of the aspects of this principle you've outlined here uh is executing"
+  },
+  {
+   "start": 3036.02,
+   "end": 3043.14,
+   "speaker": null,
+   "text": "right under pressure in the heat of the moment this is probably something a lot of a lot of"
+  },
+  {
+   "start": 3043.14,
+   "end": 3049.68,
+   "speaker": null,
+   "text": "traders uh i guess maybe newer traders struggle with more than experienced traders but maybe still"
+  },
+  {
+   "start": 3049.68,
+   "end": 3054.58,
+   "speaker": null,
+   "text": "to a certain extent and when they they see something build a robot if you can"
+  },
+  {
+   "start": 3054.58,
+   "end": 3063.66,
+   "speaker": null,
+   "text": "they see something they sort of know they should act on it uh but hesitate and kind of miss that"
+  },
+  {
+   "start": 3063.66,
+   "end": 3071.06,
+   "speaker": null,
+   "text": "opportunity yeah you know they struggle to execute is really what it comes down to yes how would you"
+  },
+  {
+   "start": 3071.06,
+   "end": 3075.82,
+   "speaker": null,
+   "text": "what are some tips you'd give to someone obviously it's something you could work on over time but"
+  },
+  {
+   "start": 3075.82,
+   "end": 3081.98,
+   "speaker": null,
+   "text": "like where would you start absolutely so i would start at the foundation of our of our pyramid or"
+  },
+  {
+   "start": 3081.98,
+   "end": 3087.52,
+   "speaker": null,
+   "text": "iceberg with concordance because again there's a reason this comes third and that that reason is"
+  },
+  {
+   "start": 3087.52,
+   "end": 3091.84,
+   "speaker": null,
+   "text": "that if you are performing um goals that are leveraging your strengths you're sincerely"
+  },
+  {
+   "start": 3091.84,
+   "end": 3097.22,
+   "speaker": null,
+   "text": "interested and they're aligning with your values and you've had you've had the adequate technical"
+  },
+  {
+   "start": 3097.22,
+   "end": 3103.4,
+   "speaker": null,
+   "text": "preparation it's very unlikely that this is going to be a big issue and this is almost we're getting"
+  },
+  {
+   "start": 3103.4,
+   "end": 3107.76,
+   "speaker": null,
+   "text": "towards the marginal end marginal gains but we're all we're not quite at the surface of the iceberg"
+  },
+  {
+   "start": 3107.76,
+   "end": 3113.14,
+   "speaker": null,
+   "text": "yet but we're getting closer so if you do those two things well if your training's designed to"
+  },
+  {
+   "start": 3113.14,
+   "end": 3119.56,
+   "speaker": null,
+   "text": "expose you to those situations you should be inoculated to them the most simple way to deal"
+  },
+  {
+   "start": 3119.56,
+   "end": 3125.24,
+   "speaker": null,
+   "text": "with this is like look if you perceive that if the challenge is taking you into that panic state"
+  },
+  {
+   "start": 3125.24,
+   "end": 3129.94,
+   "speaker": null,
+   "text": "or i'd maybe call is like a redhead and you and you're feeling starting to feel frustrated or"
+  },
+  {
+   "start": 3129.94,
+   "end": 3138.24,
+   "speaker": null,
+   "text": "anxious frustrated or anxious or even angry um the best thing to do is just break the problem down"
+  },
+  {
+   "start": 3138.24,
+   "end": 3144.56,
+   "speaker": null,
+   "text": "just literally whether that's reducing your size giving yourself more time um changing your"
+  },
+  {
+   "start": 3144.56,
+   "end": 3151.96,
+   "speaker": null,
+   "text": "expectations reducing them but deconstruct the challenge you know break break what's a one big"
+  },
+  {
+   "start": 3151.96,
+   "end": 3156.72,
+   "speaker": null,
+   "text": "overwhelming thing down into a much smaller thing if it's because you've got seven positions on just"
+  },
+  {
+   "start": 3156.72,
+   "end": 3162.02,
+   "speaker": null,
+   "text": "have one or two if it's because you've just started applying the same strategy but within a"
+  },
+  {
+   "start": 3162.02,
+   "end": 3168.16,
+   "speaker": null,
+   "text": "different asset class or derivative that you don't understand as well then reduce your size"
+  },
+  {
+   "start": 3168.16,
+   "end": 3174.22,
+   "speaker": null,
+   "text": "I think position sizing is really important there that would be my top one does that help Aaron or"
+  },
+  {
+   "start": 3174.22,
+   "end": 3178.16,
+   "speaker": null,
+   "text": "is there anything anything more specific I could add there no I think that's fairly specific"
+  },
+  {
+   "start": 3178.16,
+   "end": 3185.34,
+   "speaker": null,
+   "text": "I guess the next part is the tip of the iceberg so principle number four well I'm not going to"
+  },
+  {
+   "start": 3185.34,
+   "end": 3188.76,
+   "speaker": null,
+   "text": "get at the tip of the iceberg because the tip of the iceberg is just all that be positive be"
+  },
+  {
+   "start": 3188.76,
+   "end": 3193.52,
+   "speaker": null,
+   "text": "motivated no pain no gain wake up at four o'clock stuff so we already know that you guys are you"
+  },
+  {
+   "start": 3193.52,
+   "end": 3199.36,
+   "speaker": null,
+   "text": "know whoop bands all that stuff which is again is great but only never at the expense of what"
+  },
+  {
+   "start": 3199.36,
+   "end": 3204.64,
+   "speaker": null,
+   "text": "i'm talking about here so the last one before we hit the iceberg is again you could just describe"
+  },
+  {
+   "start": 3204.64,
+   "end": 3209.98,
+   "speaker": null,
+   "text": "this as continuous improvement slash innovation and and this one for me is really important like"
+  },
+  {
+   "start": 3209.98,
+   "end": 3214.92,
+   "speaker": null,
+   "text": "the reality again so we think of our journey we've we're pursuing the right goals we're"
+  },
+  {
+   "start": 3214.92,
+   "end": 3221.38,
+   "speaker": null,
+   "text": "technically we've been technically prepared to deliver we're psychologically prepared to access"
+  },
+  {
+   "start": 3221.38,
+   "end": 3227.46,
+   "speaker": null,
+   "text": "our technical ability on demand under pressure we do those three things right we would have had"
+  },
+  {
+   "start": 3227.46,
+   "end": 3234.16,
+   "speaker": null,
+   "text": "some success like no danger that the issue then becomes we've worked so hard to achieve success"
+  },
+  {
+   "start": 3234.16,
+   "end": 3238.94,
+   "speaker": null,
+   "text": "let's make sure we sustain it once we finally have it like no one wants to be the one hit wonder"
+  },
+  {
+   "start": 3238.94,
+   "end": 3245.86,
+   "speaker": null,
+   "text": "but so many are and and that's because we have these inherent biases that once we almost get to"
+  },
+  {
+   "start": 3245.86,
+   "end": 3254.14,
+   "speaker": null,
+   "text": "the top of the mountain um set in and they can be destructive for us and and in you know it's"
+  },
+  {
+   "start": 3254.14,
+   "end": 3259.06,
+   "speaker": null,
+   "text": "often referred to as what we call like post-summit peril so uh again when it comes to death rates on"
+  },
+  {
+   "start": 3259.06,
+   "end": 3264.66,
+   "speaker": null,
+   "text": "everest the vast majority occur on the way down and the point there is that by the time we summit"
+  },
+  {
+   "start": 3264.66,
+   "end": 3270.56,
+   "speaker": null,
+   "text": "we're exhausted the temptation is there to just bask in our glory and taking the view at the top"
+  },
+  {
+   "start": 3270.56,
+   "end": 3276.2,
+   "speaker": null,
+   "text": "and the risk is we switch off mentally we start to take shortcuts cut corners and as a consequence"
+  },
+  {
+   "start": 3276.2,
+   "end": 3283.4,
+   "speaker": null,
+   "text": "in climbing more people die coming down than going up and there's two biases in particular"
+  },
+  {
+   "start": 3283.4,
+   "end": 3288.9,
+   "speaker": null,
+   "text": "that make this difficult for us the first one is what we call like continuity bias so this causes"
+  },
+  {
+   "start": 3288.9,
+   "end": 3294.6,
+   "speaker": null,
+   "text": "us to assume that the future will resemble the present and the effect of this is that we downplay"
+  },
+  {
+   "start": 3294.6,
+   "end": 3299.78,
+   "speaker": null,
+   "text": "the real risk we face um when threats what threats exist when they might strike and how"
+  },
+  {
+   "start": 3299.78,
+   "end": 3303.98,
+   "speaker": null,
+   "text": "significant they can be and and jesus christ we've had a few of those in the last few years"
+  },
+  {
+   "start": 3303.98,
+   "end": 3309.04,
+   "speaker": null,
+   "text": "whether that's like you know did it did the us predict trump did the eu predict brexit did any"
+  },
+  {
+   "start": 3309.04,
+   "end": 3315.36,
+   "speaker": null,
+   "text": "of us predict covid oil below zero yeah and the reason we didn't is is because of this continuity"
+  },
+  {
+   "start": 3315.36,
+   "end": 3322.9,
+   "speaker": null,
+   "text": "bias um so that can be a killer at the top um and then the next one that compounds is the illusion"
+  },
+  {
+   "start": 3322.9,
+   "end": 3328.54,
+   "speaker": null,
+   "text": "of personal control and where so many people go wrong and i think it's sad to say but i think"
+  },
+  {
+   "start": 3328.54,
+   "end": 3334.08,
+   "speaker": null,
+   "text": "there is a lot of this in particularly in the hedge fund space there's this we downplay the"
+  },
+  {
+   "start": 3334.08,
+   "end": 3340.4,
+   "speaker": null,
+   "text": "role of randomness in our success and we end up thinking that you know we've achieved success and"
+  },
+  {
+   "start": 3340.4,
+   "end": 3346.92,
+   "speaker": null,
+   "text": "it's all down to our pure genius and we sort of ignore that 50 tailwind we had because the market"
+  },
+  {
+   "start": 3346.92,
+   "end": 3353.04,
+   "speaker": null,
+   "text": "it was just perfect then and and the problem is that again just like the continuity bias it makes"
+  },
+  {
+   "start": 3353.04,
+   "end": 3356.9,
+   "speaker": null,
+   "text": "us complacent and when we're complacent we're vulnerable like we're there for the taking"
+  },
+  {
+   "start": 3356.9,
+   "end": 3364.94,
+   "speaker": null,
+   "text": "um so we need to do something about that i guess a key point there as well is also that"
+  },
+  {
+   "start": 3364.94,
+   "end": 3369.34,
+   "speaker": null,
+   "text": "with these biases the damage is slow and silent like you get to the top everything's going well"
+  },
+  {
+   "start": 3369.34,
+   "end": 3374.12,
+   "speaker": null,
+   "text": "and then when these biases set in and they start impacting our behavior it's not like it affects"
+  },
+  {
+   "start": 3374.12,
+   "end": 3379.94,
+   "speaker": null,
+   "text": "us overnight it's again sort of that exponential progress where that or that exponential breakthrough"
+  },
+  {
+   "start": 3379.94,
+   "end": 3385.98,
+   "speaker": null,
+   "text": "or that takes us to the top can sort of spit us out the bottom just as exponentially it's like a"
+  },
+  {
+   "start": 3385.98,
+   "end": 3392.5,
+   "speaker": null,
+   "text": "drop of arsenic a day and then suddenly over a year two years whack we just suddenly crash and"
+  },
+  {
+   "start": 3392.5,
+   "end": 3400.86,
+   "speaker": null,
+   "text": "the results aren't there anymore and then we panic and bring in a an improvement consultant or start"
+  },
+  {
+   "start": 3400.86,
+   "end": 3406.02,
+   "speaker": null,
+   "text": "waking up early or working harder for longer or just sack someone. The reality is that those"
+  },
+  {
+   "start": 3406.02,
+   "end": 3412.12,
+   "speaker": null,
+   "text": "problems were symptomatic of stuff that happened years ago. So what we do about it, I think the"
+  },
+  {
+   "start": 3412.12,
+   "end": 3417.58,
+   "speaker": null,
+   "text": "best mentality here, there's four sort of things or principles we can align with or especially"
+  },
+  {
+   "start": 3417.58,
+   "end": 3423.7,
+   "speaker": null,
+   "text": "our mindset at least anyway, align our mindset with. The first one is that although we must"
+  },
+  {
+   "start": 3423.7,
+   "end": 3430.46,
+   "speaker": null,
+   "text": "strive to be number one, never let ourselves get there. So I think what good organizations do or"
+  },
+  {
+   "start": 3430.46,
+   "end": 3435.42,
+   "speaker": null,
+   "text": "individuals they have a sort of a clear vision that even when they're at the top will keep them"
+  },
+  {
+   "start": 3435.42,
+   "end": 3443.0,
+   "speaker": null,
+   "text": "in second place um and the vision sort of my favorite one here is probably um gb rowing so"
+  },
+  {
+   "start": 3443.0,
+   "end": 3448.78,
+   "speaker": null,
+   "text": "the great british olympic team rowing teams make the boat go faster i mean that acted as a brilliant"
+  },
+  {
+   "start": 3448.78,
+   "end": 3455.88,
+   "speaker": null,
+   "text": "vision it's not something you can achieve um it's you can always make the boat go faster so that's"
+  },
+  {
+   "start": 3455.88,
+   "end": 3460.82,
+   "speaker": null,
+   "text": "that's sort of how a vision might keep you in second place it acts as that north star"
+  },
+  {
+   "start": 3460.82,
+   "end": 3467.22,
+   "speaker": null,
+   "text": "so the closer you get to it the higher in the sky it looks and that's is that's when you know when"
+  },
+  {
+   "start": 3467.22,
+   "end": 3471.98,
+   "speaker": null,
+   "text": "we're in second place we've got that hunger that drive that adversity and and it stimulates that"
+  },
+  {
+   "start": 3471.98,
+   "end": 3477.44,
+   "speaker": null,
+   "text": "that pressure we need to to drive continued progress so i think a clear vision is a really"
+  },
+  {
+   "start": 3477.44,
+   "end": 3483.66,
+   "speaker": null,
+   "text": "good one um that's like personally i like for me you know my job is to accelerate excellence"
+  },
+  {
+   "start": 3483.66,
+   "end": 3487.46,
+   "speaker": null,
+   "text": "you know that's not something i can achieve there's always ways to optimize how i do that"
+  },
+  {
+   "start": 3487.46,
+   "end": 3493.94,
+   "speaker": null,
+   "text": "step two i would say is to and this is where so many people go wrong i think we again it's another"
+  },
+  {
+   "start": 3493.94,
+   "end": 3499.96,
+   "speaker": null,
+   "text": "bias we have but it's we like to jump to solutions and this is why the reason to reasoning by analogy"
+  },
+  {
+   "start": 3499.96,
+   "end": 3506.02,
+   "speaker": null,
+   "text": "such a problem we have a problem and then we see the advert oh wow like bulletproof coffee will"
+  },
+  {
+   "start": 3506.02,
+   "end": 3511.24,
+   "speaker": null,
+   "text": "solve all my problems so then we jump to that and we're always looking for that silver bullet that"
+  },
+  {
+   "start": 3511.24,
+   "end": 3518.14,
+   "speaker": null,
+   "text": "wish away our problems instead what's really important is to develop a comprehensive"
+  },
+  {
+   "start": 3518.14,
+   "end": 3524.2,
+   "speaker": null,
+   "text": "understanding of that what it takes to win and then constantly evaluate where where you are in"
+  },
+  {
+   "start": 3524.2,
+   "end": 3531.02,
+   "speaker": null,
+   "text": "relation to that and before you start engaging in techniques and you know development interventions"
+  },
+  {
+   "start": 3531.02,
+   "end": 3538.3,
+   "speaker": null,
+   "text": "which you know any organization in the world there's always a million and one things you"
+  },
+  {
+   "start": 3538.3,
+   "end": 3542.6,
+   "speaker": null,
+   "text": "could do to make it better the key is again to be maximally responsive to change and pick the right"
+  },
+  {
+   "start": 3542.6,
+   "end": 3551.06,
+   "speaker": null,
+   "text": "thing and this is why that firm understanding of where you are now in terms of what it takes to"
+  },
+  {
+   "start": 3551.06,
+   "end": 3556.44,
+   "speaker": null,
+   "text": "win and what generates results for you is so important because the rule then becomes well"
+  },
+  {
+   "start": 3556.44,
+   "end": 3562.78,
+   "speaker": null,
+   "text": "look if what we need to do to innovate and stay ahead of the rest isn't obvious then the rule"
+  },
+  {
+   "start": 3562.78,
+   "end": 3568.88,
+   "speaker": null,
+   "text": "there is that we don't understand the problem well enough and it's way better to say i don't know"
+  },
+  {
+   "start": 3568.88,
+   "end": 3576.0,
+   "speaker": null,
+   "text": "and spend time doing this uh understand piece than it is to just jump to solutions we need to"
+  },
+  {
+   "start": 3576.0,
+   "end": 3581.36,
+   "speaker": null,
+   "text": "understand the the problems and what holds us back so well that the solutions fall in our laps"
+  },
+  {
+   "start": 3581.36,
+   "end": 3589.32,
+   "speaker": null,
+   "text": "so that's the second thing and then thirdly it's like setting a target we need to constantly set"
+  },
+  {
+   "start": 3589.32,
+   "end": 3594.78,
+   "speaker": null,
+   "text": "targets that the end of the improvement cycle isn't goal achievement the end of the improvement"
+  },
+  {
+   "start": 3594.78,
+   "end": 3601.1,
+   "speaker": null,
+   "text": "cycle should be setting the next goal because we set that next goal um and even if you're at the"
+  },
+  {
+   "start": 3601.1,
+   "end": 3606.46,
+   "speaker": null,
+   "text": "top you got you know you reflect hard raise the bar and and that might mean fighting to find"
+  },
+  {
+   "start": 3606.46,
+   "end": 3612.64,
+   "speaker": null,
+   "text": "competition at some times and you've seen in elite sport how teams like the all blacks or the british"
+  },
+  {
+   "start": 3612.64,
+   "end": 3619.3,
+   "speaker": null,
+   "text": "Olympic team um particularly maybe the the cycling team that's dominated you know they're not"
+  },
+  {
+   "start": 3619.3,
+   "end": 3623.0,
+   "speaker": null,
+   "text": "comparing themselves to other cycling teams or the All Blacks aren't necessarily comparing"
+  },
+  {
+   "start": 3623.0,
+   "end": 3627.62,
+   "speaker": null,
+   "text": "themselves to other rugby teams they're comparing themselves to other to the win percentages of"
+  },
+  {
+   "start": 3627.62,
+   "end": 3632.44,
+   "speaker": null,
+   "text": "other elite sports teams in different sports altogether so they're no longer like are we the"
+  },
+  {
+   "start": 3632.44,
+   "end": 3636.32,
+   "speaker": null,
+   "text": "best rugby team in the world we're like well where are we in the terms of our win rate as a sports"
+  },
+  {
+   "start": 3636.32,
+   "end": 3642.3,
+   "speaker": null,
+   "text": "team um and I think that's another good mindset to have so we need to swap out that if it ain't"
+  },
+  {
+   "start": 3642.3,
+   "end": 3648.16,
+   "speaker": null,
+   "text": "broke don't fix it for if it ain't broke here with a sledgehammer set a goal so this stretches us"
+  },
+  {
+   "start": 3648.16,
+   "end": 3652.54,
+   "speaker": null,
+   "text": "um that will uncover obstacles establishing that performance gap we talked about in the"
+  },
+  {
+   "start": 3652.54,
+   "end": 3657.62,
+   "speaker": null,
+   "text": "in the skill acquisition moves us into the adaptive zone um again switches on our psychological"
+  },
+  {
+   "start": 3657.62,
+   "end": 3664.38,
+   "speaker": null,
+   "text": "firepower and we can drive drive innovation that way and then finally the final step there is like"
+  },
+  {
+   "start": 3664.38,
+   "end": 3669.9,
+   "speaker": null,
+   "text": "we've got to run experiments just experimentation so once we've got a target we need to sort of"
+  },
+  {
+   "start": 3669.9,
+   "end": 3676.16,
+   "speaker": null,
+   "text": "start experimenting our way to success. So there's a lot of certainty. We can set our vision with"
+  },
+  {
+   "start": 3676.16,
+   "end": 3680.32,
+   "speaker": null,
+   "text": "certainty. We can understand our problem with a lot of certainty. We can set a target with a lot"
+  },
+  {
+   "start": 3680.32,
+   "end": 3685.74,
+   "speaker": null,
+   "text": "of certainty. But when it comes to that experimentation phase, suddenly it's like"
+  },
+  {
+   "start": 3685.74,
+   "end": 3691.96,
+   "speaker": null,
+   "text": "we're working in the realms of uncertainty. We're working in the dark. And this means that essentially"
+  },
+  {
+   "start": 3691.96,
+   "end": 3698.6,
+   "speaker": null,
+   "text": "we need to make a plan. And again, the rule is, as the saying goes, a good plan today is better"
+  },
+  {
+   "start": 3698.6,
+   "end": 3703.62,
+   "speaker": null,
+   "text": "then a perfect plan tomorrow and the reason is that as soon as we start experimenting and taking"
+  },
+  {
+   "start": 3703.62,
+   "end": 3708.18,
+   "speaker": null,
+   "text": "action according to the plan the learning or innovation process whatever you want to call it"
+  },
+  {
+   "start": 3708.18,
+   "end": 3714.22,
+   "speaker": null,
+   "text": "begins and that action we take provides us with a reaction and that means we can stop telling"
+  },
+  {
+   "start": 3714.22,
+   "end": 3719.96,
+   "speaker": null,
+   "text": "people about our plans and start showing them our results and this stage will mean failing"
+  },
+  {
+   "start": 3719.96,
+   "end": 3724.76,
+   "speaker": null,
+   "text": "and you know that's not good or bad it's just data that helps guide the innovation"
+  },
+  {
+   "start": 3724.76,
+   "end": 3730.08,
+   "speaker": null,
+   "text": "innovation so the message there is just learn from it uh if the experiment's successful then"
+  },
+  {
+   "start": 3730.08,
+   "end": 3735.54,
+   "speaker": null,
+   "text": "wicked celebrate for a moment um but just remember that the the end of the improvement cycle"
+  },
+  {
+   "start": 3735.54,
+   "end": 3741.66,
+   "speaker": null,
+   "text": "is um is not success but that transitional period to the next improvement plan there's no"
+  },
+  {
+   "start": 3741.66,
+   "end": 3746.98,
+   "speaker": null,
+   "text": "single point where learning ends and we're left with just excellence it's a fluid continual process"
+  },
+  {
+   "start": 3746.98,
+   "end": 3753.92,
+   "speaker": null,
+   "text": "with no finish line and uh yeah we just need to keep at it and there we go Aaron so if you did"
+  },
+  {
+   "start": 3753.92,
+   "end": 3760.42,
+   "speaker": null,
+   "text": "do those four things then you get a the probability uh you know the more more you align with the"
+  },
+  {
+   "start": 3760.42,
+   "end": 3766.2,
+   "speaker": null,
+   "text": "principles we've discussed there the higher your probability is going to be of um success over time"
+  },
+  {
+   "start": 3766.2,
+   "end": 3772.22,
+   "speaker": null,
+   "text": "right and i mean there's of course other areas we could go into but i think just running through"
+  },
+  {
+   "start": 3772.22,
+   "end": 3778.24,
+   "speaker": null,
+   "text": "these four principles which you've outlined is just hugely beneficial so i think we'll leave it"
+  },
+  {
+   "start": 3778.24,
+   "end": 3785.78,
+   "speaker": null,
+   "text": "there and not overwhelm the audience with uh any further information so to wrap this up you do have"
+  },
+  {
+   "start": 3785.78,
+   "end": 3791.62,
+   "speaker": null,
+   "text": "a book coming out which i've uh sort of referenced a couple times throughout our chat here um when is"
+  },
+  {
+   "start": 3791.62,
+   "end": 3797.22,
+   "speaker": null,
+   "text": "the release date when's that actually coming out so the book is um available for pre-order"
+  },
+  {
+   "start": 3797.22,
+   "end": 3804.66,
+   "speaker": null,
+   "text": "in the next 24 hours so by the time you're hearing this podcast yeah if you listen to this podcast"
+  },
+  {
+   "start": 3804.66,
+   "end": 3810.0,
+   "speaker": null,
+   "text": "the book is available for pre-order and it goes into obviously a lot more depth of the principles"
+  },
+  {
+   "start": 3810.0,
+   "end": 3816.92,
+   "speaker": null,
+   "text": "we've talked about along with a lot of other aspects that that really do drive um elite"
+  },
+  {
+   "start": 3816.92,
+   "end": 3822.96,
+   "speaker": null,
+   "text": "performance so yeah that you you can order that at your local bookstore amazon so on so forth the"
+  },
+  {
+   "start": 3822.96,
+   "end": 3831.58,
+   "speaker": null,
+   "text": "title is accelerating excellence and my website is jamesaking.com okay and do you have a is the"
+  },
+  {
+   "start": 3831.58,
+   "end": 3837.32,
+   "speaker": null,
+   "text": "release date scheduled like it'll it's up for um a pre-order yes it's up for pre-order and it will"
+  },
+  {
+   "start": 3837.32,
+   "end": 3845.22,
+   "speaker": null,
+   "text": "be released in uh inside two months okay so what are we march now so march april may so beginning"
+  },
+  {
+   "start": 3845.22,
+   "end": 3853.68,
+   "speaker": null,
+   "text": "okay brilliant um and just folks listening i'll put uh if you just want a direct link to that"
+  },
+  {
+   "start": 3853.68,
+   "end": 3860.5,
+   "speaker": null,
+   "text": "book on amazon just for your convenience just go chatwithtraders.com slash james that'll redirect"
+  },
+  {
+   "start": 3860.5,
+   "end": 3868.58,
+   "speaker": null,
+   "text": "you straight to accelerating excellence on amazon uh james if you know folks listening want to find"
+  },
+  {
+   "start": 3868.58,
+   "end": 3873.68,
+   "speaker": null,
+   "text": "out a bit more about yourself or follow along uh with things you're doing or just uh connect with"
+  },
+  {
+   "start": 3873.68,
+   "end": 3882.14,
+   "speaker": null,
+   "text": "you online some somewhere is um where's the best place to go jamesaking.com is my website james"
+  },
+  {
+   "start": 3882.14,
+   "end": 3890.58,
+   "speaker": null,
+   "text": "king on linkedin instagram at james a king underscore also if there are uh any talented"
+  },
+  {
+   "start": 3890.58,
+   "end": 3896.34,
+   "speaker": null,
+   "text": "traders out there who have a three-year track record and are interested in professionalizing"
+  },
+  {
+   "start": 3896.34,
+   "end": 3900.7,
+   "speaker": null,
+   "text": "their approach to trading i'm still working closely with claimable strategies on project"
+  },
+  {
+   "start": 3900.7,
+   "end": 3908.26,
+   "speaker": null,
+   "text": "thor where we're looking to identify uh talented traders um so if anyone has uh is interested in"
+  },
+  {
+   "start": 3908.26,
+   "end": 3917.18,
+   "speaker": null,
+   "text": "that uh feel free to get in touch there at um info at projectthor.co.uk okay and i'll also throw"
+  },
+  {
+   "start": 3917.18,
+   "end": 3925.46,
+   "speaker": null,
+   "text": "in the mix here uh we've previously done a podcast a couple years back uh episode 133 uh well worth"
+  },
+  {
+   "start": 3925.46,
+   "end": 3930.74,
+   "speaker": null,
+   "text": "your time to go back and listen to that and uh james i appreciate your time thank you for coming"
+  },
+  {
+   "start": 3930.74,
+   "end": 3936.36,
+   "speaker": null,
+   "text": "on the podcast thank you aaron it's great chatting um i i appreciate i've bombarded people with"
+  },
+  {
+   "start": 3936.36,
+   "end": 3942.68,
+   "speaker": null,
+   "text": "information here but i hope it's useful you've reached the end of this episode of chat with"
+  },
+  {
+   "start": 3942.68,
+   "end": 3949.06,
+   "speaker": null,
+   "text": "traders but rest assured there are more episodes loaded with real market insight and zero hype"
+  },
+  {
+   "start": 3949.06,
+   "end": 3955.18,
+   "speaker": null,
+   "text": "on the way soon so to stay updated with each great new release subscribe to the podcast and"
+  },
+  {
+   "start": 3955.18,
+   "end": 3960.74,
+   "speaker": null,
+   "text": "itunes and we'd love it if you'd leave a rating and review we'll catch you next time on chat with"
+  },
+  {
+   "start": 3960.74,
+   "end": 4005.94,
+   "speaker": null,
+   "text": "Traders. Close your eyes, exhale, feel your body relax, and let go of whatever you're carrying"
+  },
+  {
+   "start": 4005.94,
+   "end": 4010.72,
+   "speaker": null,
+   "text": "today. Well, I'm letting go of the worry that I wouldn't get my new contacts in time for this"
+  },
+  {
+   "start": 4010.72,
+   "end": 4016.82,
+   "speaker": null,
+   "text": "class. I got them delivered free from 1-800-CONTACTS. Oh my gosh, they're so fast. And breathe. Oh,"
+  },
+  {
+   "start": 4016.88,
+   "end": 4021.22,
+   "speaker": null,
+   "text": "sorry. I almost couldn't breathe when I saw the discount they gave me on my first order."
+  },
+  {
+   "start": 4021.22,
+   "end": 4027.64,
+   "speaker": null,
+   "text": "Oh, sorry. Namaste. Visit 1-800-CONTACTS.COM today to save on your first order."
+  },
+  {
+   "start": 4028.24,
+   "end": 4031.24,
+   "speaker": null,
+   "text": "contacts"
+  }
+ ]
+}

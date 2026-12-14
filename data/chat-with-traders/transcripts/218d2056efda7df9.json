@@ -1,0 +1,4818 @@
+{
+ "filename": "218d2056efda7df9",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: 243: Moritz Seibert – Extreme Edge: Exploiting a Structural Inefficiency"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: This episode won’t be for everyone… It contains no chatter about how to read charts, how to pick the direction of stocks, or even, how to handle your trading psyche. However, for some, this episode will spin minds and bend preconceived notions about trading."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "It shines a spotlight on what happens should you uncover a structural inefficiency that can be exploited, as was the case with today’s guest Moritz Seibert."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Many know of Moritz as a trend following guy and someone with vested interests in the crypto market, but (almost) no one knows he was once arbitraging warrants on Germany’s DAX. It was an extreme edge, and he traded it rigorously for three years."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Moritz has never publicly spoken about the arbitrage, until now! Over the course of this recap, he details all aspects: the market, the inefficiency, the trade, and the—inevitable—decay. To read the assisting article by Moritz: Click here Learn more about your ad choices."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Visit megaphone.fm/adchoices"
+  },
+  {
+   "start": 0.98,
+   "end": 3.26,
+   "speaker": null,
+   "text": "This episode is brought to you by Google Chrome."
+  },
+  {
+   "start": 3.48,
+   "end": 6.48,
+   "speaker": null,
+   "text": "You think you know a browser, but Gemini and Chrome, that's new."
+  },
+  {
+   "start": 6.76,
+   "end": 8.7,
+   "speaker": null,
+   "text": "It can help you with practically anything on the web,"
+  },
+  {
+   "start": 8.98,
+   "end": 12.38,
+   "speaker": null,
+   "text": "like restoring a vintage motorcycle from a 50-page restoration block,"
+  },
+  {
+   "start": 12.48,
+   "end": 15.44,
+   "speaker": null,
+   "text": "or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 15.88,
+   "end": 17.22,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 17.5,
+   "end": 19.26,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 19.62,
+   "end": 20.94,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 21.24,
+   "end": 24.56,
+   "speaker": null,
+   "text": "Check responses set up required, compatibility and availability varies 18+."
+  },
+  {
+   "start": 24.56,
+   "end": 28.44,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed."
+  },
+  {
+   "start": 28.8,
+   "end": 30.7,
+   "speaker": null,
+   "text": "You're ready to level up your business,"
+  },
+  {
+   "start": 30.7,
+   "end": 36.36,
+   "speaker": null,
+   "text": "but the pressure to find the right person to make that happen is intense. Indeed Sponsored Jobs can"
+  },
+  {
+   "start": 36.36,
+   "end": 41.78,
+   "speaker": null,
+   "text": "help carry the load. It boosts your job post to help it reach quality talent fast. Cut through"
+  },
+  {
+   "start": 41.78,
+   "end": 48.14,
+   "speaker": null,
+   "text": "the chaos with Indeed Sponsored Jobs. Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 48.56,
+   "end": 53.54,
+   "speaker": null,
+   "text": "Terms and conditions apply. Hiring now? Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 58.87,
+   "end": 63.69,
+   "speaker": null,
+   "text": "Markets, speculation, and risk. This is the Chat with Traders podcast."
+  },
+  {
+   "start": 64.37,
+   "end": 72.89,
+   "speaker": null,
+   "text": "You're listening to episode 243. I'm Tessa, co-host of Chat with Traders."
+  },
+  {
+   "start": 73.39,
+   "end": 78.31,
+   "speaker": null,
+   "text": "This is a special episode with Aaron hosting alone with our guest. It doesn't contain"
+  },
+  {
+   "start": 78.31,
+   "end": 84.07,
+   "speaker": null,
+   "text": "talk on how to read charts, how to pick the direction of stocks, or how to handle your"
+  },
+  {
+   "start": 84.07,
+   "end": 91.13,
+   "speaker": null,
+   "text": "trading psyche. But for some of you, this episode will spin your mind and bend any preconceived"
+  },
+  {
+   "start": 91.13,
+   "end": 98.19,
+   "speaker": null,
+   "text": "notions that you might have about trading because it shines a spotlight on what happens if you were"
+  },
+  {
+   "start": 98.19,
+   "end": 105.27,
+   "speaker": null,
+   "text": "to uncover a structural inefficiency that can be exploited. The featured guest on this episode is"
+  },
+  {
+   "start": 105.27,
+   "end": 111.45,
+   "speaker": null,
+   "text": "Moritz Siebert. A few of you may already know Moritz and if so, you probably know him as the"
+  },
+  {
+   "start": 111.45,
+   "end": 116.65,
+   "speaker": null,
+   "text": "trend follower and for his crypto-related interests. But almost no one knows that he"
+  },
+  {
+   "start": 116.65,
+   "end": 123.61,
+   "speaker": null,
+   "text": "was actively arbitraging warrants on Germany's DAX for nearly three and a half years. He's never"
+  },
+  {
+   "start": 123.61,
+   "end": 129.63,
+   "speaker": null,
+   "text": "spoken about it publicly until now on this episode. You'll soon hear Aaron has Moritz"
+  },
+  {
+   "start": 129.63,
+   "end": 136.99,
+   "speaker": null,
+   "text": "detail out all aspects in his recap. The market, the efficiency, the trade, and the inevitable"
+  },
+  {
+   "start": 136.99,
+   "end": 143.05,
+   "speaker": null,
+   "text": "decay. Now we could be totally wrong, but this might be easier to digest for those who have"
+  },
+  {
+   "start": 143.05,
+   "end": 149.27,
+   "speaker": null,
+   "text": "basic knowledge about options and volatility. But regardless, it might be worth taking time"
+  },
+  {
+   "start": 149.27,
+   "end": 154.79,
+   "speaker": null,
+   "text": "to understand just from a high level, because many traders have launched their careers on the"
+  },
+  {
+   "start": 154.79,
+   "end": 160.35,
+   "speaker": null,
+   "text": "back of an obscure edge. To help with this, Moritz has also written an assisting article,"
+  },
+  {
+   "start": 160.75,
+   "end": 166.59,
+   "speaker": null,
+   "text": "which we've linked to in the show notes. Plus, in the show notes, you can view the incredibly smooth"
+  },
+  {
+   "start": 166.59,
+   "end": 173.03,
+   "speaker": null,
+   "text": "equity curve Moritz generated from trading this strategy. See the show notes at chatwithtraders"
+  },
+  {
+   "start": 173.03,
+   "end": 181.27,
+   "speaker": null,
+   "text": "dot com slash 243. Finally, as I alluded in the prior episode, this is Aaron's final episode"
+  },
+  {
+   "start": 181.27,
+   "end": 186.27,
+   "speaker": null,
+   "text": "hosting chat with traders. If you'd like to keep in touch with Aaron and stay connected,"
+  },
+  {
+   "start": 186.27,
+   "end": 193.41,
+   "speaker": null,
+   "text": "then the best way is to follow his personal Twitter account at Aaron Fifield. Aaron,"
+  },
+  {
+   "start": 194.11,
+   "end": 201.19,
+   "speaker": null,
+   "text": "on behalf of myself and our listeners, we thank you so much for all that you do with creating"
+  },
+  {
+   "start": 201.19,
+   "end": 208.11,
+   "speaker": null,
+   "text": "this podcast and bringing on such great guests to the show all these years. This podcast has"
+  },
+  {
+   "start": 208.11,
+   "end": 214.41,
+   "speaker": null,
+   "text": "been making a great impact and is a valuable contribution in the trading community. We've"
+  },
+  {
+   "start": 214.41,
+   "end": 219.55,
+   "speaker": null,
+   "text": "listened to you since episode one and witnessed you develop into one of the greatest interviewers"
+  },
+  {
+   "start": 219.55,
+   "end": 225.83,
+   "speaker": null,
+   "text": "in trading and you truly pioneered podcasting in the trading world. And we thank you again"
+  },
+  {
+   "start": 225.83,
+   "end": 228.87,
+   "speaker": null,
+   "text": "and wish you all the best in your next chapter."
+  },
+  {
+   "start": 229.93,
+   "end": 231.55,
+   "speaker": null,
+   "text": "Listeners, don't go anywhere."
+  },
+  {
+   "start": 231.91,
+   "end": 235.81,
+   "speaker": null,
+   "text": "As Chat with Traders continues to bring you more great episodes."
+  },
+  {
+   "start": 236.43,
+   "end": 238.63,
+   "speaker": null,
+   "text": "Again, this is episode 243."
+  },
+  {
+   "start": 239.27,
+   "end": 244.49,
+   "speaker": null,
+   "text": "Now, coming to you from Germany, here is Moritz Siebert."
+  },
+  {
+   "start": 244.97,
+   "end": 251.44,
+   "speaker": null,
+   "text": "Before we walk through the actual trade and its specifics,"
+  },
+  {
+   "start": 251.44,
+   "end": 254.08,
+   "speaker": null,
+   "text": "I think it'd be beneficial just to take a few moments"
+  },
+  {
+   "start": 254.08,
+   "end": 262.36,
+   "speaker": null,
+   "text": "to give some context of the product slash market of which you were trading. Now, I know this"
+  },
+  {
+   "start": 262.36,
+   "end": 271.06,
+   "speaker": null,
+   "text": "strategy or this trade used warrants. You were trading warrants. I understand that they share"
+  },
+  {
+   "start": 271.06,
+   "end": 277.16,
+   "speaker": null,
+   "text": "some similarities to options. In what ways are they the same? And in what ways do they differ?"
+  },
+  {
+   "start": 277.94,
+   "end": 280.3,
+   "speaker": null,
+   "text": "And just generally, what are warrants?"
+  },
+  {
+   "start": 281.52,
+   "end": 283.34,
+   "speaker": null,
+   "text": "So warrants are like options."
+  },
+  {
+   "start": 283.62,
+   "end": 286.16,
+   "speaker": null,
+   "text": "They have essentially the same economics."
+  },
+  {
+   "start": 286.56,
+   "end": 291.64,
+   "speaker": null,
+   "text": "An option is something that is quoted and traded on an exchange, such as, for instance,"
+  },
+  {
+   "start": 291.78,
+   "end": 293.56,
+   "speaker": null,
+   "text": "the Eurex exchange or the CME."
+  },
+  {
+   "start": 294.44,
+   "end": 300.9,
+   "speaker": null,
+   "text": "And a warrant is an option that is wrapped into a note or paper that's issued by a bank."
+  },
+  {
+   "start": 300.9,
+   "end": 309.46,
+   "speaker": null,
+   "text": "So we're talking about a bank such as say, you know, HSBC or Citibank or Goldman issuing a"
+  },
+  {
+   "start": 309.46,
+   "end": 315.26,
+   "speaker": null,
+   "text": "warrant. So they're essentially issuing an option that is wrapped into the bank's paper and they"
+  },
+  {
+   "start": 315.26,
+   "end": 321.34,
+   "speaker": null,
+   "text": "make that available to retail traders. That is essentially the key difference. Economics are the"
+  },
+  {
+   "start": 321.34,
+   "end": 325.86,
+   "speaker": null,
+   "text": "same. They're quoted a little bit different. I'll get into that in a bit, but essentially it's like"
+  },
+  {
+   "start": 325.86,
+   "end": 331.86,
+   "speaker": null,
+   "text": "option just issued by a bank okay so when you say it's issued by a bank i mean what does that"
+  },
+  {
+   "start": 331.86,
+   "end": 338.6,
+   "speaker": null,
+   "text": "mean and you use the term banks paper again like what what does this kind of refer to"
+  },
+  {
+   "start": 338.6,
+   "end": 344.74,
+   "speaker": null,
+   "text": "right let's start at the beginning so there's a big structured product market not only here in"
+  },
+  {
+   "start": 344.74,
+   "end": 349.92,
+   "speaker": null,
+   "text": "europe but i think it also exists in australia it definitely does exist in in the u.s but in"
+  },
+  {
+   "start": 349.92,
+   "end": 355.88,
+   "speaker": null,
+   "text": "in Asia as well. But Europe has a very large structure products market. That is a market where"
+  },
+  {
+   "start": 355.88,
+   "end": 363.8,
+   "speaker": null,
+   "text": "banks offer specific investment products to retail clients, sometimes professional traders as well,"
+  },
+  {
+   "start": 364.36,
+   "end": 369.64,
+   "speaker": null,
+   "text": "but mostly retail clients. And it's kind of like slicing and dicing, put options and call options"
+  },
+  {
+   "start": 369.64,
+   "end": 374.06,
+   "speaker": null,
+   "text": "and putting things together where you can have an upside participation, say, linked to the Eurostox"
+  },
+  {
+   "start": 374.06,
+   "end": 378.98,
+   "speaker": null,
+   "text": "50 index, but with less of a downside and it has all the callable features. So all these type of"
+  },
+  {
+   "start": 378.98,
+   "end": 384.98,
+   "speaker": null,
+   "text": "things that is a space that is dominated by the banks and the banks will issue the products now"
+  },
+  {
+   "start": 384.98,
+   "end": 389.38,
+   "speaker": null,
+   "text": "in order to make them tradable in order for these products to have an isin or a q-sip code"
+  },
+  {
+   "start": 389.38,
+   "end": 395.54,
+   "speaker": null,
+   "text": "they need to be wrapped or they need to be packaged into something that becomes a tradable"
+  },
+  {
+   "start": 395.54,
+   "end": 401.96,
+   "speaker": null,
+   "text": "product and that is usually a note and a note is a debt instrument that's issued by the bank"
+  },
+  {
+   "start": 401.96,
+   "end": 409.42,
+   "speaker": null,
+   "text": "they would issue that paper i call that paper it's a node and the terms of that node would"
+  },
+  {
+   "start": 409.42,
+   "end": 414.5,
+   "speaker": null,
+   "text": "essentially stipulate that the node is supposed to track the performance of an index or it's"
+  },
+  {
+   "start": 414.5,
+   "end": 419.1,
+   "speaker": null,
+   "text": "supposed to track the performance of whatever strategy you know underlies underlies that"
+  },
+  {
+   "start": 419.1,
+   "end": 425.68,
+   "speaker": null,
+   "text": "product so that that is how that works okay and these are exchange listed products just like"
+  },
+  {
+   "start": 425.68,
+   "end": 434.96,
+   "speaker": null,
+   "text": "options they are exchange listed but not on the urex exchange they are listed on specific exchanges"
+  },
+  {
+   "start": 434.96,
+   "end": 442.94,
+   "speaker": null,
+   "text": "that cater to the structured product retail market and they're also traded otc think about"
+  },
+  {
+   "start": 442.94,
+   "end": 450.62,
+   "speaker": null,
+   "text": "robin hood and retail brokers you would have the same here in germany and you know all around europe"
+  },
+  {
+   "start": 450.62,
+   "end": 457.84,
+   "speaker": null,
+   "text": "you will have brokers that are through which you can access these products there are quite a few"
+  },
+  {
+   "start": 457.84,
+   "end": 462.84,
+   "speaker": null,
+   "text": "like i was using all of them i can explain to you why i did that because i needed to you know"
+  },
+  {
+   "start": 462.84,
+   "end": 468.78,
+   "speaker": null,
+   "text": "get the best execution rates and they were changing all the time so i needed to flip around"
+  },
+  {
+   "start": 468.78,
+   "end": 475.64,
+   "speaker": null,
+   "text": "between brokers um but let's say there's like 10 retail brokers and these brokers they connect"
+  },
+  {
+   "start": 475.64,
+   "end": 482.48,
+   "speaker": null,
+   "text": "to the banks directly so that's essentially an otc trade there's no exchange and the bank would"
+  },
+  {
+   "start": 482.48,
+   "end": 488.76,
+   "speaker": null,
+   "text": "quote its bits and offers to the brokers and then you can just trade against the broker"
+  },
+  {
+   "start": 488.76,
+   "end": 496.6,
+   "speaker": null,
+   "text": "okay and when you was describing it there you said that these are products kind of packaged"
+  },
+  {
+   "start": 496.6,
+   "end": 506.06,
+   "speaker": null,
+   "text": "specifically for retail customers why is that the case like why why would retail not just trade"
+  },
+  {
+   "start": 506.06,
+   "end": 514.06,
+   "speaker": null,
+   "text": "options uh is it are they creating a product that's kind of a more accessible through like"
+  },
+  {
+   "start": 514.06,
+   "end": 520.94,
+   "speaker": null,
+   "text": "more retail brokers like to trade the actual options you need to have a specific options"
+  },
+  {
+   "start": 520.94,
+   "end": 527.2,
+   "speaker": null,
+   "text": "broker right you hit the nail on the head that's exactly the reason you know i do trade options i"
+  },
+  {
+   "start": 527.2,
+   "end": 533.14,
+   "speaker": null,
+   "text": "do trade you know dax options and futures options on the s&p 500 but in order to do that you need"
+  },
+  {
+   "start": 533.14,
+   "end": 537.76,
+   "speaker": null,
+   "text": "to have a futures account or a margin account you know interactive brokers as an example you can"
+  },
+  {
+   "start": 537.76,
+   "end": 543.7,
+   "speaker": null,
+   "text": "open an interactive brokers account or you know i do some of my trading through rjo but these are"
+  },
+  {
+   "start": 543.7,
+   "end": 552.02,
+   "speaker": null,
+   "text": "futures brokers and while everybody can go to them and try to open an account it is not as easy"
+  },
+  {
+   "start": 552.02,
+   "end": 557.9,
+   "speaker": null,
+   "text": "to open an account there as it is to open an account with say on vista brokers or cortile"
+  },
+  {
+   "start": 557.9,
+   "end": 562.36,
+   "speaker": null,
+   "text": "consors and you come direct i mean all these retail brokers where you can essentially just"
+  },
+  {
+   "start": 562.36,
+   "end": 567.22,
+   "speaker": null,
+   "text": "show up with i don't know a thousand bucks two thousand bucks and and open an account and they"
+  },
+  {
+   "start": 567.22,
+   "end": 572.16,
+   "speaker": null,
+   "text": "would let you in whereas if you want to open i'm not sure what the requirements are now to open"
+  },
+  {
+   "start": 572.16,
+   "end": 576.42,
+   "speaker": null,
+   "text": "an account with interactive brokers a margin account and then start trading options but"
+  },
+  {
+   "start": 576.42,
+   "end": 584.0,
+   "speaker": null,
+   "text": "i guess you need to have substantially more money than that right um so retail traders don't usually"
+  },
+  {
+   "start": 584.0,
+   "end": 592.66,
+   "speaker": null,
+   "text": "do that and and that's why there is that specific market for them okay understood uh so who are the"
+  },
+  {
+   "start": 592.66,
+   "end": 599.8,
+   "speaker": null,
+   "text": "predominant counterparts to the trades like it is the banks behind uh most of these trades or is it"
+  },
+  {
+   "start": 599.8,
+   "end": 607.38,
+   "speaker": null,
+   "text": "other retail participants as well who might be posting bids and offers you're only trading"
+  },
+  {
+   "start": 607.38,
+   "end": 613.88,
+   "speaker": null,
+   "text": "against the banks and this is this is an interesting part here because on a two-sided"
+  },
+  {
+   "start": 613.88,
+   "end": 618.68,
+   "speaker": null,
+   "text": "market such as for instance on the urex exchange which is where the options are traded on the dax"
+  },
+  {
+   "start": 618.68,
+   "end": 622.78,
+   "speaker": null,
+   "text": "and by the way that's the only underlier i traded i'll explain to you in a second why that is"
+  },
+  {
+   "start": 622.78,
+   "end": 629.44,
+   "speaker": null,
+   "text": "but if i trade on the urex exchange i might be facing a market maker right so market maker"
+  },
+  {
+   "start": 629.44,
+   "end": 634.12,
+   "speaker": null,
+   "text": "quotes, bids, and offers, and if there's no other person or other trader taking the other side of"
+  },
+  {
+   "start": 634.12,
+   "end": 639.86,
+   "speaker": null,
+   "text": "my trade, that trader will essentially create inventory and assume the position, right, and"
+  },
+  {
+   "start": 639.86,
+   "end": 648.56,
+   "speaker": null,
+   "text": "then hedge. But there is a chance that if I buy, somebody else in the market sells, and the market"
+  },
+  {
+   "start": 648.56,
+   "end": 653.56,
+   "speaker": null,
+   "text": "maker just sits in the middle and collects the spread, that is great for the market maker, but"
+  },
+  {
+   "start": 653.56,
+   "end": 659.34,
+   "speaker": null,
+   "text": "that's not always the case. In the case of the warrants market and the banks, there is never"
+  },
+  {
+   "start": 659.34,
+   "end": 667.82,
+   "speaker": null,
+   "text": "another trader because it's a one-sided market. The banks only sell warrants. They don't allow"
+  },
+  {
+   "start": 667.82,
+   "end": 675.3,
+   "speaker": null,
+   "text": "traders to go short. And that is important to understand because coming back to that"
+  },
+  {
+   "start": 675.3,
+   "end": 681.16,
+   "speaker": null,
+   "text": "interactive broker's margin account, I can open a short position because I trade on margin and"
+  },
+  {
+   "start": 681.16,
+   "end": 686.6,
+   "speaker": null,
+   "text": "there's a clearinghouse behind it on the exchange that manages the risk, right? And they would boot"
+  },
+  {
+   "start": 686.6,
+   "end": 691.96,
+   "speaker": null,
+   "text": "me out of the position if, or margin call me, if the position went against me and didn't have the"
+  },
+  {
+   "start": 691.96,
+   "end": 697.64,
+   "speaker": null,
+   "text": "funding in the account to support the position. That is not something that a bank would ever be"
+  },
+  {
+   "start": 697.64,
+   "end": 703.16,
+   "speaker": null,
+   "text": "willing to do in the retail market against or with traders who they absolutely have no idea who they"
+  },
+  {
+   "start": 703.16,
+   "end": 709.1,
+   "speaker": null,
+   "text": "are. They don't want the retail traders to open naked short positions on essentially convex"
+  },
+  {
+   "start": 709.1,
+   "end": 715.3,
+   "speaker": null,
+   "text": "products. So they would only sell. It's a one-sided market. They only show offers. You can buy the"
+  },
+  {
+   "start": 715.3,
+   "end": 719.94,
+   "speaker": null,
+   "text": "warrant from them to get long the warrant and you can sell it back to them to close your position,"
+  },
+  {
+   "start": 720.1,
+   "end": 725.48,
+   "speaker": null,
+   "text": "but you cannot go short. So you will always trade against the bank and you will always create"
+  },
+  {
+   "start": 725.48,
+   "end": 732.08,
+   "speaker": null,
+   "text": "inventory for the bank. If I buy a call option, I'm delta long, the bank's delta short, and they"
+  },
+  {
+   "start": 732.08,
+   "end": 737.62,
+   "speaker": null,
+   "text": "will need to hedge. They will need to buy delta in order to hedge that position on their book and"
+  },
+  {
+   "start": 737.62,
+   "end": 741.58,
+   "speaker": null,
+   "text": "all the other Greeks as well. But it's always against the bank's balance sheet."
+  },
+  {
+   "start": 741.58,
+   "end": 750.98,
+   "speaker": null,
+   "text": "okay so when you come to let's just say you're long a warrant and you come to sell it is there"
+  },
+  {
+   "start": 750.98,
+   "end": 758.58,
+   "speaker": null,
+   "text": "a bid there for you to hit or does the bank just take it back off you yeah they will show bits but"
+  },
+  {
+   "start": 758.58,
+   "end": 762.78,
+   "speaker": null,
+   "text": "not all the time you know this is going to be the interesting part of the story that i'll tell you"
+  },
+  {
+   "start": 762.78,
+   "end": 768.32,
+   "speaker": null,
+   "text": "in a second i guess is you know i can lift their offers and i will only lift their offers you know"
+  },
+  {
+   "start": 768.32,
+   "end": 773.96,
+   "speaker": null,
+   "text": "specifically when I think or when my system and strategy showed me that now it is a good time to"
+  },
+  {
+   "start": 773.96,
+   "end": 779.92,
+   "speaker": null,
+   "text": "actually buy warrants from them because the warrants became too cheap I'm now long that"
+  },
+  {
+   "start": 779.92,
+   "end": 785.28,
+   "speaker": null,
+   "text": "warrant at some point I need to get out of the position and my holding period is kind of like"
+  },
+  {
+   "start": 785.28,
+   "end": 790.38,
+   "speaker": null,
+   "text": "you know three to five minutes so that point is not too far away in the future so I need the bit"
+  },
+  {
+   "start": 790.38,
+   "end": 794.24,
+   "speaker": null,
+   "text": "I need there to be a bit in order to get out of the position and realize my P&L"
+  },
+  {
+   "start": 795.06,
+   "end": 808.4,
+   "speaker": null,
+   "text": "Now, because of the fact that I left a little bit of a footprint in that market, and it became, after a while, after I was doing that for 3.5 years, it became kind of clear that I was arbitraging them and taking their money."
+  },
+  {
+   "start": 809.68,
+   "end": 817.3,
+   "speaker": null,
+   "text": "They knew that it was me trying to get out of the position, and they were using all tricks of the book in order to prevent that."
+  },
+  {
+   "start": 817.3,
+   "end": 822.96,
+   "speaker": null,
+   "text": "and one way of doing that is to not show the bit or to increase the bit offer spread and move the"
+  },
+  {
+   "start": 822.96,
+   "end": 828.8,
+   "speaker": null,
+   "text": "bit down to not quote at all and you know pretend that there's a fire drill and they had to you"
+  },
+  {
+   "start": 828.8,
+   "end": 834.1,
+   "speaker": null,
+   "text": "know close down the systems i can tell you all the stories when we get there but you're right"
+  },
+  {
+   "start": 834.1,
+   "end": 838.78,
+   "speaker": null,
+   "text": "i need the bit in order to get out of the position and if the bit isn't there i have a problem"
+  },
+  {
+   "start": 838.78,
+   "end": 844.46,
+   "speaker": null,
+   "text": "sorry we'll move on from this in just a second but would you be able to put a bid into the book"
+  },
+  {
+   "start": 844.46,
+   "end": 851.58,
+   "speaker": null,
+   "text": "are you able to do that no because you okay i can on the urex right if we're trading or on the cme"
+  },
+  {
+   "start": 851.58,
+   "end": 858.3,
+   "speaker": null,
+   "text": "or in any other options exchange um you can put a bit into the book which means you're willing to"
+  },
+  {
+   "start": 858.3,
+   "end": 863.7,
+   "speaker": null,
+   "text": "sell uh open a short position um and then your bit sits there in the order book and you know"
+  },
+  {
+   "start": 863.7,
+   "end": 868.62,
+   "speaker": null,
+   "text": "depending on where you are you get hit or not you can't do that with the warrants all right i think"
+  },
+  {
+   "start": 868.62,
+   "end": 874.4,
+   "speaker": null,
+   "text": "that's important to note for for where we're going here you were trading warrants on just the dax"
+  },
+  {
+   "start": 874.4,
+   "end": 884.96,
+   "speaker": null,
+   "text": "is that correct only the dax index correct um that is one of the most liquid um or i don't want"
+  },
+  {
+   "start": 884.96,
+   "end": 890.0,
+   "speaker": null,
+   "text": "to say liquid that's probably wrong but it's one of the most widely and actively quoted warrant"
+  },
+  {
+   "start": 890.0,
+   "end": 894.04,
+   "speaker": null,
+   "text": "markets here in germany you know that's kind of like the house underlier the dax is a german"
+  },
+  {
+   "start": 894.04,
+   "end": 899.6,
+   "speaker": null,
+   "text": "equity index it used to be the dax 30 when i traded it i think it now has 40 members and"
+  },
+  {
+   "start": 899.6,
+   "end": 900.6,
+   "speaker": null,
+   "text": "And it's called the DAX40."
+  },
+  {
+   "start": 901.64,
+   "end": 903.86,
+   "speaker": null,
+   "text": "But you had all the banks."
+  },
+  {
+   "start": 904.04,
+   "end": 905.12,
+   "speaker": null,
+   "text": "And let me give you some names."
+  },
+  {
+   "start": 905.28,
+   "end": 910.88,
+   "speaker": null,
+   "text": "I mean, it was Goldman, BNP, SockGen, Citibank, UBS, Deutsche, Commerzbank."
+  },
+  {
+   "start": 911.0,
+   "end": 915.44,
+   "speaker": null,
+   "text": "I mean, all the banks, you name them, they're in that space, in the structured products"
+  },
+  {
+   "start": 915.44,
+   "end": 919.4,
+   "speaker": null,
+   "text": "retail market, of which there's so many structured retail products."
+  },
+  {
+   "start": 919.4,
+   "end": 923.5,
+   "speaker": null,
+   "text": "The DAX warrants is just one piece of that market."
+  },
+  {
+   "start": 924.18,
+   "end": 926.74,
+   "speaker": null,
+   "text": "But they were quoting a big strike range."
+  },
+  {
+   "start": 926.98,
+   "end": 928.58,
+   "speaker": null,
+   "text": "They were quoting, or they still are quoting."
+  },
+  {
+   "start": 928.58,
+   "end": 932.08,
+   "speaker": null,
+   "text": "I mean, the market still exists. They're quoting a big strike range, and they're quoting a"
+  },
+  {
+   "start": 932.08,
+   "end": 938.84,
+   "speaker": null,
+   "text": "big maturity range. So, you know, everything from, say, it expires in a week's time to it expires"
+  },
+  {
+   "start": 938.84,
+   "end": 948.74,
+   "speaker": null,
+   "text": "in, say, three years' time. And strikes, the DAX is now at about 13,000 points. They would usually"
+  },
+  {
+   "start": 948.74,
+   "end": 956.6,
+   "speaker": null,
+   "text": "have strikes in the, like, 5,000 to 20,000 point strike range. And they would actively quote that,"
+  },
+  {
+   "start": 956.6,
+   "end": 963.36,
+   "speaker": null,
+   "text": "all of these banks so there's a big kind of like pool of products to look at and that's just the"
+  },
+  {
+   "start": 963.36,
+   "end": 968.88,
+   "speaker": null,
+   "text": "dax index right they will do the same on the euro stocks they do the same on the s&p they suit on"
+  },
+  {
+   "start": 968.88,
+   "end": 974.26,
+   "speaker": null,
+   "text": "single stocks and then all the structured products where they create packaged products with specific"
+  },
+  {
+   "start": 974.26,
+   "end": 980.52,
+   "speaker": null,
+   "text": "payout profiles so it's a big big messy markets where and that is also important for you and the"
+  },
+  {
+   "start": 980.52,
+   "end": 985.96,
+   "speaker": null,
+   "text": "listeners to understand every single bank there and you know i used to be on that side every single"
+  },
+  {
+   "start": 985.96,
+   "end": 993.14,
+   "speaker": null,
+   "text": "bank needs to manage tens of thousands of ISINs and QSIPs and products because they're"
+  },
+  {
+   "start": 993.14,
+   "end": 994.04,
+   "speaker": null,
+   "text": "quoting so much."
+  },
+  {
+   "start": 994.32,
+   "end": 995.82,
+   "speaker": null,
+   "text": "There's so much issuance out there."
+  },
+  {
+   "start": 996.48,
+   "end": 1003.68,
+   "speaker": null,
+   "text": "And that's a big, complex problem because every single one of these underliers has a"
+  },
+  {
+   "start": 1003.68,
+   "end": 1007.0,
+   "speaker": null,
+   "text": "repo curve and dividends and an implied volatility curve."
+  },
+  {
+   "start": 1007.1,
+   "end": 1009.92,
+   "speaker": null,
+   "text": "And all of that stuff needs to be updated in real time."
+  },
+  {
+   "start": 1009.92,
+   "end": 1017.82,
+   "speaker": null,
+   "text": "so you can already understand the dimension of the say tech problem and and you know the"
+  },
+  {
+   "start": 1017.82,
+   "end": 1024.74,
+   "speaker": null,
+   "text": "it requirements that come along with it in order to manage these complex books tell me what was"
+  },
+  {
+   "start": 1024.74,
+   "end": 1030.0,
+   "speaker": null,
+   "text": "the inefficiency that you uncovered not how you traded it we'll get to that in a moment but just"
+  },
+  {
+   "start": 1030.0,
+   "end": 1038.6,
+   "speaker": null,
+   "text": "what was the the market inefficiency which you discovered right two things the trade worked"
+  },
+  {
+   "start": 1038.6,
+   "end": 1042.62,
+   "speaker": null,
+   "text": "because the banks quoted a too tight bid-offer spread"
+  },
+  {
+   "start": 1042.62,
+   "end": 1044.5,
+   "speaker": null,
+   "text": "for DAX warrants."
+  },
+  {
+   "start": 1045.32,
+   "end": 1046.68,
+   "speaker": null,
+   "text": "That's reason number one."
+  },
+  {
+   "start": 1047.46,
+   "end": 1050.6,
+   "speaker": null,
+   "text": "And reason number two relates to that complexity"
+  },
+  {
+   "start": 1050.6,
+   "end": 1053.38,
+   "speaker": null,
+   "text": "of managing all of these tens of thousands of products"
+  },
+  {
+   "start": 1053.38,
+   "end": 1055.94,
+   "speaker": null,
+   "text": "is they were too slow,"
+  },
+  {
+   "start": 1056.1,
+   "end": 1058.46,
+   "speaker": null,
+   "text": "or the technology used to be too slow"
+  },
+  {
+   "start": 1058.46,
+   "end": 1061.82,
+   "speaker": null,
+   "text": "to update volatility surfaces,"
+  },
+  {
+   "start": 1062.0,
+   "end": 1065.46,
+   "speaker": null,
+   "text": "to react to change in implied volatilities"
+  },
+  {
+   "start": 1065.46,
+   "end": 1068.3,
+   "speaker": null,
+   "text": "that's quoted in the two-sided Eurex market."
+  },
+  {
+   "start": 1068.6,
+   "end": 1073.96,
+   "speaker": null,
+   "text": "quickly enough let me explain that because that that i think is important to understand"
+  },
+  {
+   "start": 1073.96,
+   "end": 1083.84,
+   "speaker": null,
+   "text": "when we look at the options market on urex for dax warrants today and the market is around"
+  },
+  {
+   "start": 1083.84,
+   "end": 1089.02,
+   "speaker": null,
+   "text": "13 000 so let's say that's at the money i'm not sure if it is exactly at 13 000 but it's"
+  },
+  {
+   "start": 1089.02,
+   "end": 1097.68,
+   "speaker": null,
+   "text": "kind of like around there then on on the urex and at the money call or put option will usually have"
+  },
+  {
+   "start": 1097.68,
+   "end": 1102.64,
+   "speaker": null,
+   "text": "and bid-offer spread between three to six points."
+  },
+  {
+   "start": 1103.16,
+   "end": 1104.88,
+   "speaker": null,
+   "text": "That is how wide that market is."
+  },
+  {
+   "start": 1105.24,
+   "end": 1107.66,
+   "speaker": null,
+   "text": "That's actually not that much when you think about it."
+  },
+  {
+   "start": 1107.76,
+   "end": 1110.26,
+   "speaker": null,
+   "text": "When you translate that back into strike terms,"
+  },
+  {
+   "start": 1110.74,
+   "end": 1114.08,
+   "speaker": null,
+   "text": "it would translate to something like a three to five basis point"
+  },
+  {
+   "start": 1114.08,
+   "end": 1115.86,
+   "speaker": null,
+   "text": "bid-offer spread in strike terms."
+  },
+  {
+   "start": 1117.0,
+   "end": 1121.88,
+   "speaker": null,
+   "text": "And that we need to say is, or that we define or I define"
+  },
+  {
+   "start": 1121.88,
+   "end": 1124.98,
+   "speaker": null,
+   "text": "as the fair market bid-offer spread."
+  },
+  {
+   "start": 1124.98,
+   "end": 1132.7,
+   "speaker": null,
+   "text": "fair because it is determined on a two-sided market, which is Eurex, where people can meet"
+  },
+  {
+   "start": 1132.7,
+   "end": 1138.9,
+   "speaker": null,
+   "text": "to buy and sell and trade on both sides of the order book. So that is market standard."
+  },
+  {
+   "start": 1140.12,
+   "end": 1147.34,
+   "speaker": null,
+   "text": "The DAX warrants, however, didn't have a three to five point spread. They always had a one point"
+  },
+  {
+   "start": 1147.34,
+   "end": 1156.12,
+   "speaker": null,
+   "text": "spread so they were quoted much much tighter than market rates and the reason for that is"
+  },
+  {
+   "start": 1156.12,
+   "end": 1162.08,
+   "speaker": null,
+   "text": "the banks didn't care they kind of knew that on average with me being the exception but they"
+  },
+  {
+   "start": 1162.08,
+   "end": 1168.58,
+   "speaker": null,
+   "text": "didn't know my identity on average their warrants would be purchased by retail traders and they were"
+  },
+  {
+   "start": 1168.58,
+   "end": 1175.34,
+   "speaker": null,
+   "text": "quoting their warrants too expensively right they were always kind of like 0.5 vol points or even"
+  },
+  {
+   "start": 1175.34,
+   "end": 1182.04,
+   "speaker": null,
+   "text": "one vol point and implied vol terms higher than the market so they didn't really care about them"
+  },
+  {
+   "start": 1182.04,
+   "end": 1188.18,
+   "speaker": null,
+   "text": "having a tighter bid offer spread especially because most retail traders would purchase a"
+  },
+  {
+   "start": 1188.18,
+   "end": 1192.84,
+   "speaker": null,
+   "text": "dax warrant or any other warrant and hold it long term because they have a view on the market right"
+  },
+  {
+   "start": 1192.84,
+   "end": 1196.74,
+   "speaker": null,
+   "text": "they would hold it overnight they would hold it for a week or two or three because they think the"
+  },
+  {
+   "start": 1196.74,
+   "end": 1201.56,
+   "speaker": null,
+   "text": "market goes up or down so it didn't really matter that the bid offer spread was one cent because"
+  },
+  {
+   "start": 1201.56,
+   "end": 1209.94,
+   "speaker": null,
+   "text": "these people didn't want to go back and forth all the time. But I did. I had a three to five"
+  },
+  {
+   "start": 1209.94,
+   "end": 1216.26,
+   "speaker": null,
+   "text": "minute holding period. So I wanted to get in and out quickly, which means that I needed to have a"
+  },
+  {
+   "start": 1216.26,
+   "end": 1222.76,
+   "speaker": null,
+   "text": "tight bid offer spread. So reason one, too tight of a bid offer spread, given the notional trading"
+  },
+  {
+   "start": 1222.76,
+   "end": 1230.18,
+   "speaker": null,
+   "text": "size of the market, 13,000 points, it's a big, big market. And then reason number two is because"
+  },
+  {
+   "start": 1230.18,
+   "end": 1234.22,
+   "speaker": null,
+   "text": "the banks, as I've mentioned, they need to have data and"
+  },
+  {
+   "start": 1234.22,
+   "end": 1238.26,
+   "speaker": null,
+   "text": "updated volatility surfaces and skew data and dividend data on all"
+  },
+  {
+   "start": 1238.26,
+   "end": 1242.42,
+   "speaker": null,
+   "text": "the thousands of underlies that they trade. Obviously, there's"
+  },
+  {
+   "start": 1242.42,
+   "end": 1246.08,
+   "speaker": null,
+   "text": "no person sitting there doing this manually."
+  },
+  {
+   "start": 1246.08,
+   "end": 1250.0,
+   "speaker": null,
+   "text": "It needs to be configured and it needs to run in an automated"
+  },
+  {
+   "start": 1250.0,
+   "end": 1253.62,
+   "speaker": null,
+   "text": "fashion. The way that works is they would look"
+  },
+  {
+   "start": 1253.62,
+   "end": 1258.1,
+   "speaker": null,
+   "text": "at the Eurex market where the true"
+  },
+  {
+   "start": 1258.1,
+   "end": 1265.1,
+   "speaker": null,
+   "text": "volatility is traded and they would kind of like take a snapshot of the volatility surface that"
+  },
+  {
+   "start": 1265.1,
+   "end": 1271.76,
+   "speaker": null,
+   "text": "they would see there and translate that into their systems create a configuration you know"
+  },
+  {
+   "start": 1271.76,
+   "end": 1276.08,
+   "speaker": null,
+   "text": "kind of like a skewness steepness slope all these type of things and then just you know essentially"
+  },
+  {
+   "start": 1276.08,
+   "end": 1282.42,
+   "speaker": null,
+   "text": "press enter and save that and say okay this is how we're trading it but so most of the time if"
+  },
+  {
+   "start": 1282.42,
+   "end": 1287.28,
+   "speaker": null,
+   "text": "there's nothing really happening in the market that configuration is roughly correct right if"
+  },
+  {
+   "start": 1287.28,
+   "end": 1292.12,
+   "speaker": null,
+   "text": "there's no big moves in the market, the volatility surface stays relatively stable, and there's"
+  },
+  {
+   "start": 1292.12,
+   "end": 1296.14,
+   "speaker": null,
+   "text": "no need for them to really meaningfully update their configuration."
+  },
+  {
+   "start": 1296.74,
+   "end": 1299.94,
+   "speaker": null,
+   "text": "But every once in a while, something happens in the market."
+  },
+  {
+   "start": 1300.46,
+   "end": 1304.76,
+   "speaker": null,
+   "text": "That could just be an announcement, a rate announcement, whatever."
+  },
+  {
+   "start": 1305.22,
+   "end": 1308.84,
+   "speaker": null,
+   "text": "It could just be a big move in the market for whatever reason."
+  },
+  {
+   "start": 1308.84,
+   "end": 1315.62,
+   "speaker": null,
+   "text": "Just assume that the DAX index drops 500 points, which can easily happen, and it happened"
+  },
+  {
+   "start": 1315.62,
+   "end": 1316.72,
+   "speaker": null,
+   "text": "many, many times."
+  },
+  {
+   "start": 1317.28,
+   "end": 1323.78,
+   "speaker": null,
+   "text": "Now, when something like this happens, the Eurex market immediately reacts to that."
+  },
+  {
+   "start": 1324.18,
+   "end": 1328.88,
+   "speaker": null,
+   "text": "Implied volatilities would rise, spreads would widen, skews, deepens."
+  },
+  {
+   "start": 1329.16,
+   "end": 1330.86,
+   "speaker": null,
+   "text": "All of that happens in real time."
+  },
+  {
+   "start": 1330.98,
+   "end": 1335.98,
+   "speaker": null,
+   "text": "But the banks, they still sit on their old configuration of the volatility surface."
+  },
+  {
+   "start": 1336.36,
+   "end": 1337.48,
+   "speaker": null,
+   "text": "It hasn't updated yet."
+  },
+  {
+   "start": 1337.64,
+   "end": 1339.32,
+   "speaker": null,
+   "text": "It hasn't automatically updated yet."
+  },
+  {
+   "start": 1339.4,
+   "end": 1340.72,
+   "speaker": null,
+   "text": "They need to create a new configuration."
+  },
+  {
+   "start": 1341.74,
+   "end": 1346.12,
+   "speaker": null,
+   "text": "And I have created technology and software to spot that."
+  },
+  {
+   "start": 1346.12,
+   "end": 1357.88,
+   "speaker": null,
+   "text": "And my computer was kind of like showing me the alarms and showing me, okay, now the banks are too cheap, given what they have historically quoted, the volatility surface."
+  },
+  {
+   "start": 1358.08,
+   "end": 1365.48,
+   "speaker": null,
+   "text": "I could spot when the volatility surface was out of whack, when they became too cheap relative to the market."
+  },
+  {
+   "start": 1365.48,
+   "end": 1387.82,
+   "speaker": null,
+   "text": "And when I saw that, I was trying to buy as much as I could because the anticipation is that they would, within the next couple of minutes, update their volatility surface in order to prevent for a clean arbitrage opportunity to pop up, which could actually pop up if they became cheaper than the Eurex."
+  },
+  {
+   "start": 1387.82,
+   "end": 1392.44,
+   "speaker": null,
+   "text": "right because if they become cheaper than the urex i will buy their warrant and i will sell"
+  },
+  {
+   "start": 1392.44,
+   "end": 1399.66,
+   "speaker": null,
+   "text": "on urex because that's where i can sell for a for a clean profit so they never wanted to be there"
+  },
+  {
+   "start": 1399.66,
+   "end": 1404.26,
+   "speaker": null,
+   "text": "so they were kind of like forcing their hand to update the volatility surface to make it more"
+  },
+  {
+   "start": 1404.26,
+   "end": 1409.26,
+   "speaker": null,
+   "text": "expensive now when i have the position and i'm long the option i'm long vega i'm long gamma i'm"
+  },
+  {
+   "start": 1409.26,
+   "end": 1414.14,
+   "speaker": null,
+   "text": "you know long the volatility i will profit if they update their volatility surface and they"
+  },
+  {
+   "start": 1414.14,
+   "end": 1420.14,
+   "speaker": null,
+   "text": "markup their volatilities again i was waiting for that and then sell it back to them okay the term"
+  },
+  {
+   "start": 1420.14,
+   "end": 1428.08,
+   "speaker": null,
+   "text": "volatility surface what is that specifically related to is that uh no volatility surface"
+  },
+  {
+   "start": 1428.08,
+   "end": 1435.22,
+   "speaker": null,
+   "text": "is essentially um a map uh of of all the implant volatility so there's a there's a term structure"
+  },
+  {
+   "start": 1435.22,
+   "end": 1441.62,
+   "speaker": null,
+   "text": "a term structure is essentially just volatility over time um like you know it would it would show"
+  },
+  {
+   "start": 1441.62,
+   "end": 1451.4,
+   "speaker": null,
+   "text": "It's just a line. It would show you the three-month volatility, the six-month volatility, the 18-month volatility, whatever, the three-year volatility for the same strike."
+  },
+  {
+   "start": 1451.86,
+   "end": 1456.24,
+   "speaker": null,
+   "text": "You could see for the same strike, how does volatility change over time?"
+  },
+  {
+   "start": 1456.74,
+   "end": 1462.9,
+   "speaker": null,
+   "text": "Usually, the longer-dated volatilities are more expensive than the shorter-dated volatilities."
+  },
+  {
+   "start": 1463.46,
+   "end": 1466.14,
+   "speaker": null,
+   "text": "That may flip around."
+  },
+  {
+   "start": 1466.14,
+   "end": 1474.44,
+   "speaker": null,
+   "text": "And then you have skew, which is different volatilities for the same maturity, but different strikes, right?"
+  },
+  {
+   "start": 1474.46,
+   "end": 1479.26,
+   "speaker": null,
+   "text": "And when you put these things together, the skew and the term structure, it creates a surface."
+  },
+  {
+   "start": 1480.44,
+   "end": 1484.92,
+   "speaker": null,
+   "text": "And essentially the surface shows you all the volatilities for an underlying market."
+  },
+  {
+   "start": 1497.48,
+   "end": 1501.26,
+   "speaker": null,
+   "text": "or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 1501.7,
+   "end": 1503.04,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 1503.32,
+   "end": 1505.08,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 1505.44,
+   "end": 1506.74,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 1507.06,
+   "end": 1510.38,
+   "speaker": null,
+   "text": "Check responses set up required, compatibility and availability varies 18+."
+  },
+  {
+   "start": 1510.38,
+   "end": 1514.25,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed."
+  },
+  {
+   "start": 1514.79,
+   "end": 1516.51,
+   "speaker": null,
+   "text": "You're ready to level up your business,"
+  },
+  {
+   "start": 1516.75,
+   "end": 1520.53,
+   "speaker": null,
+   "text": "but the pressure to find the right person to make that happen is intense."
+  },
+  {
+   "start": 1521.03,
+   "end": 1523.19,
+   "speaker": null,
+   "text": "Indeed-sponsored jobs can help carry the load."
+  },
+  {
+   "start": 1523.61,
+   "end": 1526.79,
+   "speaker": null,
+   "text": "It boosts your job post to help it reach quality talent fast."
+  },
+  {
+   "start": 1526.79,
+   "end": 1529.49,
+   "speaker": null,
+   "text": "Cut through the chaos with Indeed Sponsored Jobs."
+  },
+  {
+   "start": 1529.87,
+   "end": 1533.97,
+   "speaker": null,
+   "text": "Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 1534.39,
+   "end": 1535.49,
+   "speaker": null,
+   "text": "Terms and conditions apply."
+  },
+  {
+   "start": 1536.11,
+   "end": 1536.73,
+   "speaker": null,
+   "text": "Hiring now?"
+  },
+  {
+   "start": 1537.01,
+   "end": 1539.33,
+   "speaker": null,
+   "text": "Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 1541.87,
+   "end": 1544.13,
+   "speaker": null,
+   "text": "How did you discover this?"
+  },
+  {
+   "start": 1544.21,
+   "end": 1545.69,
+   "speaker": null,
+   "text": "Like, how did you stumble across it?"
+  },
+  {
+   "start": 1545.73,
+   "end": 1553.29,
+   "speaker": null,
+   "text": "Because from my understanding, most of your trading is more related to sort of bigger"
+  },
+  {
+   "start": 1553.29,
+   "end": 1560.97,
+   "speaker": null,
+   "text": "pitch a trend following or spread trading in the futures markets. This seems a little bit"
+  },
+  {
+   "start": 1560.97,
+   "end": 1567.35,
+   "speaker": null,
+   "text": "out of your lane. How did you come across it? Yeah, it is completely out of my lane. You're"
+  },
+  {
+   "start": 1567.35,
+   "end": 1574.41,
+   "speaker": null,
+   "text": "right. Most of my trading is systematic trend following trading. So many small losers,"
+  },
+  {
+   "start": 1575.03,
+   "end": 1582.91,
+   "speaker": null,
+   "text": "the occasional big outlier winner that makes my P&L. And that's what I do still to the present"
+  },
+  {
+   "start": 1582.91,
+   "end": 1591.91,
+   "speaker": null,
+   "text": "day. Now, in earlier years, like, you know, this is now 20 years ago, I used to be working for"
+  },
+  {
+   "start": 1591.91,
+   "end": 1598.53,
+   "speaker": null,
+   "text": "banks on the derivatives trading and structuring side. So what I'm talking about is actually I used"
+  },
+  {
+   "start": 1598.53,
+   "end": 1603.47,
+   "speaker": null,
+   "text": "to be on their side, I used to be on that side of the book, which is, you know, I know the market."
+  },
+  {
+   "start": 1604.89,
+   "end": 1610.89,
+   "speaker": null,
+   "text": "And so I got interested, not because I immediately discovered that there's an arbitrage opportunity"
+  },
+  {
+   "start": 1610.89,
+   "end": 1617.31,
+   "speaker": null,
+   "text": "in the warrants market there's remember i mentioned all of these many structured products"
+  },
+  {
+   "start": 1617.31,
+   "end": 1627.93,
+   "speaker": null,
+   "text": "that exist and you know there was um there was i think in 2015 or 2014 um for a specific reason"
+  },
+  {
+   "start": 1627.93,
+   "end": 1633.15,
+   "speaker": null,
+   "text": "i got interested in a certain type of structure with an autocallable feature where you know i"
+  },
+  {
+   "start": 1633.15,
+   "end": 1637.93,
+   "speaker": null,
+   "text": "wanted to get exposure to i don't remember even the underlying name i'm pretty sure it was a"
+  },
+  {
+   "start": 1637.93,
+   "end": 1646.03,
+   "speaker": null,
+   "text": "a single stock. So I had a look at what's out there. And I hadn't looked at that market for"
+  },
+  {
+   "start": 1646.03,
+   "end": 1652.71,
+   "speaker": null,
+   "text": "years and years. So I was just browsing around the internet, looking at the websites of the"
+  },
+  {
+   "start": 1652.71,
+   "end": 1658.35,
+   "speaker": null,
+   "text": "different banks, seeing what they have, trying to understand the prices, calculating whether"
+  },
+  {
+   "start": 1658.35,
+   "end": 1664.85,
+   "speaker": null,
+   "text": "they were pricing it fairly. I stumbled across the DAX warrants. I was just like, hmm, interesting."
+  },
+  {
+   "start": 1664.85,
+   "end": 1673.33,
+   "speaker": null,
+   "text": "They're quoted with a one cent bit off a spread, and I can see that they're quoted with a three to five point spread on the Eurex."
+  },
+  {
+   "start": 1673.49,
+   "end": 1679.91,
+   "speaker": null,
+   "text": "So I just gave that a little bit more of a look, and one thing came to the next."
+  },
+  {
+   "start": 1680.43,
+   "end": 1685.39,
+   "speaker": null,
+   "text": "I just then understood that, okay, so this is actually too tight."
+  },
+  {
+   "start": 1685.53,
+   "end": 1686.83,
+   "speaker": null,
+   "text": "They're quoting it too tight."
+  },
+  {
+   "start": 1687.59,
+   "end": 1690.05,
+   "speaker": null,
+   "text": "How can I take advantage of that?"
+  },
+  {
+   "start": 1690.27,
+   "end": 1694.41,
+   "speaker": null,
+   "text": "And it wasn't immediately clear to me because I knew that I can only buy their warrants."
+  },
+  {
+   "start": 1694.41,
+   "end": 1699.11,
+   "speaker": null,
+   "text": "I also knew that their warrants are priced too expensively."
+  },
+  {
+   "start": 1699.45,
+   "end": 1703.91,
+   "speaker": null,
+   "text": "They're always more expensive than what I could trade on Eurex."
+  },
+  {
+   "start": 1704.07,
+   "end": 1705.59,
+   "speaker": null,
+   "text": "So it's kind of like that's off-putting."
+  },
+  {
+   "start": 1706.49,
+   "end": 1710.35,
+   "speaker": null,
+   "text": "But then over time, I figured out that if I'm quick enough to get in and out,"
+  },
+  {
+   "start": 1711.35,
+   "end": 1715.43,
+   "speaker": null,
+   "text": "I'm essentially exploiting their two-type of offer spread"
+  },
+  {
+   "start": 1715.43,
+   "end": 1719.91,
+   "speaker": null,
+   "text": "and their slowness on updating volatility markets."
+  },
+  {
+   "start": 1720.91,
+   "end": 1722.15,
+   "speaker": null,
+   "text": "So one thing came to the next."
+  },
+  {
+   "start": 1722.15,
+   "end": 1725.29,
+   "speaker": null,
+   "text": "It wasn't immediately clear to me that this is how I would do it."
+  },
+  {
+   "start": 1725.55,
+   "end": 1727.37,
+   "speaker": null,
+   "text": "Really, it evolved over time."
+  },
+  {
+   "start": 1728.23,
+   "end": 1733.11,
+   "speaker": null,
+   "text": "Eventually, I had it together in 2015."
+  },
+  {
+   "start": 1733.87,
+   "end": 1739.09,
+   "speaker": null,
+   "text": "And I started with a bunch of paper trades, by the way, because I needed to get into the swing of things."
+  },
+  {
+   "start": 1739.35,
+   "end": 1744.61,
+   "speaker": null,
+   "text": "It wasn't really clear to me that I could execute this cleanly."
+  },
+  {
+   "start": 1744.73,
+   "end": 1747.11,
+   "speaker": null,
+   "text": "So I was testing it and playing around with it."
+  },
+  {
+   "start": 1747.11,
+   "end": 1765.69,
+   "speaker": null,
+   "text": "I think for, I did 80, 80 to 100 or so paper trades where it was just, you know, simulating, actually doing the trade, but not, not executing it. But I understood, okay, so that it would have worked, would have worked, would have made money. And then I just went for it and tried it out and adjusted over time."
+  },
+  {
+   "start": 1765.69,
+   "end": 1775.47,
+   "speaker": null,
+   "text": "I mean, they were throwing a lot of things in my way because over time they figured out that I was eating into their P&L."
+  },
+  {
+   "start": 1775.93,
+   "end": 1780.91,
+   "speaker": null,
+   "text": "They didn't know, they don't know, maybe they do now, they didn't know who I was."
+  },
+  {
+   "start": 1781.17,
+   "end": 1784.11,
+   "speaker": null,
+   "text": "And I took great care of never revealing my identity."
+  },
+  {
+   "start": 1784.41,
+   "end": 1792.67,
+   "speaker": null,
+   "text": "Sometimes I was kind of like forced to call them in order to have them start quoting again, but I never used my clear name."
+  },
+  {
+   "start": 1792.67,
+   "end": 1800.41,
+   "speaker": null,
+   "text": "um so they were you know trying to prevent me from doing it but yeah uh there's so much going"
+  },
+  {
+   "start": 1800.41,
+   "end": 1806.95,
+   "speaker": null,
+   "text": "on on their desk i every once in a while just sneaked in and took their money the uh the paper"
+  },
+  {
+   "start": 1806.95,
+   "end": 1812.03,
+   "speaker": null,
+   "text": "trading bit's quite interesting i would have thought a trade like this was probably and i know"
+  },
+  {
+   "start": 1812.03,
+   "end": 1818.61,
+   "speaker": null,
+   "text": "we haven't got to the specifics about how you were actually executing and exploiting this arb but um"
+  },
+  {
+   "start": 1818.61,
+   "end": 1824.25,
+   "speaker": null,
+   "text": "you know, a trade like this, I would have thought that paper trading was, would be quite hard to"
+  },
+  {
+   "start": 1824.25,
+   "end": 1832.37,
+   "speaker": null,
+   "text": "accurately kind of simulate the trade. Was it not? It is, it is exactly because, you know,"
+  },
+  {
+   "start": 1832.43,
+   "end": 1837.47,
+   "speaker": null,
+   "text": "I was just essentially typing down the position, the theoretical position into a spreadsheet and"
+  },
+  {
+   "start": 1837.47,
+   "end": 1844.91,
+   "speaker": null,
+   "text": "monitoring its P&L. But I didn't, I couldn't know whether I would actually, whether I'd been able"
+  },
+  {
+   "start": 1844.91,
+   "end": 1851.33,
+   "speaker": null,
+   "text": "to execute that trade in reality so i did it i did this for like 80 to 100 times only because i"
+  },
+  {
+   "start": 1851.33,
+   "end": 1859.37,
+   "speaker": null,
+   "text": "wanted to work on my entry time in an exit timing um so what what i think is important for you to"
+  },
+  {
+   "start": 1859.37,
+   "end": 1866.53,
+   "speaker": null,
+   "text": "understand is i had this strategy um sucks in so many ways it's great and it sucks in so many ways"
+  },
+  {
+   "start": 1866.53,
+   "end": 1871.03,
+   "speaker": null,
+   "text": "because it's extremely time consuming you're essentially you need to look at the screen you"
+  },
+  {
+   "start": 1871.03,
+   "end": 1876.87,
+   "speaker": null,
+   "text": "need to look at the market all the time it's very difficult slash impossible to really automate this"
+  },
+  {
+   "start": 1876.87,
+   "end": 1882.17,
+   "speaker": null,
+   "text": "and kind of like create software that would systematically and automatically execute these"
+  },
+  {
+   "start": 1882.17,
+   "end": 1887.83,
+   "speaker": null,
+   "text": "trades you have to do it manually and that means you need to look at the screens which is not"
+  },
+  {
+   "start": 1887.83,
+   "end": 1892.51,
+   "speaker": null,
+   "text": "something that i usually do i mean we all sit in front of the computer essentially all day working"
+  },
+  {
+   "start": 1892.51,
+   "end": 1899.21,
+   "speaker": null,
+   "text": "but sitting in front of the computer staring at prices and volatility markets all the time that"
+  },
+  {
+   "start": 1899.21,
+   "end": 1907.45,
+   "speaker": null,
+   "text": "is that is very stressful and very time consuming um so but for that strategy to work i had to do"
+  },
+  {
+   "start": 1907.45,
+   "end": 1912.63,
+   "speaker": null,
+   "text": "that i needed to find a way where that didn't become overwhelming where it's just like you know"
+  },
+  {
+   "start": 1912.63,
+   "end": 1916.71,
+   "speaker": null,
+   "text": "it's not my entire day i need to do other stuff i need to do my trend following trading you know"
+  },
+  {
+   "start": 1916.71,
+   "end": 1922.27,
+   "speaker": null,
+   "text": "i work on other things so i had to keep this market kind of like i was watching that with"
+  },
+  {
+   "start": 1922.27,
+   "end": 1927.31,
+   "speaker": null,
+   "text": "my left eye and i was doing other things you know with my right eye so to say but i had to"
+  },
+  {
+   "start": 1927.31,
+   "end": 1934.77,
+   "speaker": null,
+   "text": "kind of like get into the rhythm and figure out, okay, how do I detect when they become"
+  },
+  {
+   "start": 1934.77,
+   "end": 1942.83,
+   "speaker": null,
+   "text": "too cheap? What do I need to do when I see this? I need to open all sorts of order entry masks"
+  },
+  {
+   "start": 1942.83,
+   "end": 1950.09,
+   "speaker": null,
+   "text": "from different brokers, type in the ISIN, request for quote, execute, then be quick to have the"
+  },
+  {
+   "start": 1950.09,
+   "end": 1953.91,
+   "speaker": null,
+   "text": "other leg executed. So it's always, by the way, I'd always trade straddles and strangles, right?"
+  },
+  {
+   "start": 1953.91,
+   "end": 1961.01,
+   "speaker": null,
+   "text": "So calls and puts at the same time so that I'm delta neutral because I didn't have a delta view on the market."
+  },
+  {
+   "start": 1961.15,
+   "end": 1962.95,
+   "speaker": null,
+   "text": "I only have a volatility view on the market."
+  },
+  {
+   "start": 1963.65,
+   "end": 1981.79,
+   "speaker": null,
+   "text": "So I needed to execute and get into the routine of doing these trades, like copying over the IC, the identifier number for the product, putting that into the order entry mask, requesting for quote, executing it, trading it, booking it."
+  },
+  {
+   "start": 1982.17,
+   "end": 1985.37,
+   "speaker": null,
+   "text": "These type of things, I needed to become like a robot with that."
+  },
+  {
+   "start": 1985.65,
+   "end": 1989.63,
+   "speaker": null,
+   "text": "That needed to be something that I would have to be able to do super, super quick and fast."
+  },
+  {
+   "start": 1990.33,
+   "end": 1995.77,
+   "speaker": null,
+   "text": "So at first, I was using the paper trades to kind of like get a feel for the timing."
+  },
+  {
+   "start": 1995.97,
+   "end": 1997.13,
+   "speaker": null,
+   "text": "Now's the right time to do it."
+  },
+  {
+   "start": 1997.47,
+   "end": 2003.49,
+   "speaker": null,
+   "text": "But then I had to go real because I can only play around with these auto-entry masks in reality."
+  },
+  {
+   "start": 2004.57,
+   "end": 2005.99,
+   "speaker": null,
+   "text": "So I just went for it."
+  },
+  {
+   "start": 2006.35,
+   "end": 2009.91,
+   "speaker": null,
+   "text": "But I came out of the gates blazing."
+  },
+  {
+   "start": 2009.91,
+   "end": 2017.15,
+   "speaker": null,
+   "text": "it's just like um i rarely had a down day i never had a down week i mean this strategy was"
+  },
+  {
+   "start": 2017.15,
+   "end": 2024.31,
+   "speaker": null,
+   "text": "unfortunately not scalable but extremely extremely successful from a risk reward point of view"
+  },
+  {
+   "start": 2024.31,
+   "end": 2032.45,
+   "speaker": null,
+   "text": "yeah well up to this point we've set the scene of the market the product we've kind of outlined"
+  },
+  {
+   "start": 2032.45,
+   "end": 2039.81,
+   "speaker": null,
+   "text": "the inefficiency there let's speak more specifically about how you would execute the trade"
+  },
+  {
+   "start": 2039.81,
+   "end": 2046.61,
+   "speaker": null,
+   "text": "so how you would execute the arb like how would you specifically exploit the inefficiency that"
+  },
+  {
+   "start": 2046.61,
+   "end": 2054.61,
+   "speaker": null,
+   "text": "existed right so think of me sitting in front of a spreadsheet it actually is a spreadsheet"
+  },
+  {
+   "start": 2054.61,
+   "end": 2061.47,
+   "speaker": null,
+   "text": "it wasn't any other software it is a an excel spreadsheet and that spreadsheet had a couple of"
+  },
+  {
+   "start": 2061.47,
+   "end": 2066.29,
+   "speaker": null,
+   "text": "api and dde connections to all sorts of data sources so for instance i was taking"
+  },
+  {
+   "start": 2066.29,
+   "end": 2071.55,
+   "speaker": null,
+   "text": "the Eurex, the true DAX volatility market"
+  },
+  {
+   "start": 2071.55,
+   "end": 2074.17,
+   "speaker": null,
+   "text": "from interactive brokers."
+  },
+  {
+   "start": 2074.55,
+   "end": 2075.69,
+   "speaker": null,
+   "text": "So there's like, you can,"
+  },
+  {
+   "start": 2076.13,
+   "end": 2077.91,
+   "speaker": null,
+   "text": "and your listeners will probably know that,"
+  },
+  {
+   "start": 2078.25,
+   "end": 2079.89,
+   "speaker": null,
+   "text": "you can connect to interactive brokers"
+  },
+  {
+   "start": 2079.89,
+   "end": 2081.75,
+   "speaker": null,
+   "text": "and source data from interactive brokers."
+  },
+  {
+   "start": 2081.91,
+   "end": 2083.93,
+   "speaker": null,
+   "text": "So I was subscribed to the DAX market"
+  },
+  {
+   "start": 2083.93,
+   "end": 2086.21,
+   "speaker": null,
+   "text": "on interactive brokers"
+  },
+  {
+   "start": 2086.21,
+   "end": 2089.25,
+   "speaker": null,
+   "text": "and I was pulling essentially their volatility data"
+  },
+  {
+   "start": 2089.25,
+   "end": 2090.05,
+   "speaker": null,
+   "text": "into a spreadsheet."
+  },
+  {
+   "start": 2090.59,
+   "end": 2092.87,
+   "speaker": null,
+   "text": "So now I have what kind of like"
+  },
+  {
+   "start": 2092.87,
+   "end": 2094.11,
+   "speaker": null,
+   "text": "is the fair market price."
+  },
+  {
+   "start": 2094.93,
+   "end": 2099.17,
+   "speaker": null,
+   "text": "And then I had a bunch of other connections where I was connecting to all the different"
+  },
+  {
+   "start": 2099.17,
+   "end": 2103.69,
+   "speaker": null,
+   "text": "brokers that I was doing business with, and I was pulling in their quotes all in real"
+  },
+  {
+   "start": 2103.69,
+   "end": 2106.85,
+   "speaker": null,
+   "text": "time into an Excel spreadsheet for the warrants market."
+  },
+  {
+   "start": 2107.65,
+   "end": 2109.73,
+   "speaker": null,
+   "text": "I now have the two together in a spreadsheet."
+  },
+  {
+   "start": 2110.79,
+   "end": 2118.83,
+   "speaker": null,
+   "text": "And that allowed me to create or to calculate a simple spread between how expensive is the"
+  },
+  {
+   "start": 2118.83,
+   "end": 2123.19,
+   "speaker": null,
+   "text": "warrant relative to what I can see in real time on the Urex."
+  },
+  {
+   "start": 2124.01,
+   "end": 2133.91,
+   "speaker": null,
+   "text": "And so let's just say that the warrant is five to six, seven cents more expensive than what's quoted on EuroX."
+  },
+  {
+   "start": 2133.91,
+   "end": 2145.21,
+   "speaker": null,
+   "text": "And I would have, you know, I could calculate the implied volatilities and I did calculate all sorts of metrics in order to determine relative expensiveness and cheapness."
+  },
+  {
+   "start": 2145.21,
+   "end": 2165.97,
+   "speaker": null,
+   "text": "And then a code would run. And for the entire day, every two seconds, I would create a snapshot, essentially store that into a database in order to get a feeling for how much more expensive are the warrants on average quoted on that specific day that I'm looking at it."
+  },
+  {
+   "start": 2165.97,
+   "end": 2172.99,
+   "speaker": null,
+   "text": "so the market opens at nine it closes at 5 30 for the entire period i was kind of like you know"
+  },
+  {
+   "start": 2172.99,
+   "end": 2179.15,
+   "speaker": null,
+   "text": "measuring the relative expensiveness of the spread and then using simple statistics i can"
+  },
+  {
+   "start": 2179.15,
+   "end": 2185.93,
+   "speaker": null,
+   "text": "now calculate something like you know percentiles or quintiles and i could now over time see okay"
+  },
+  {
+   "start": 2185.93,
+   "end": 2194.27,
+   "speaker": null,
+   "text": "the the warrant market is now becoming too cheap in volatility terms relative to the urex and we're"
+  },
+  {
+   "start": 2194.27,
+   "end": 2200.83,
+   "speaker": null,
+   "text": "moving into the you know the top percentile of cheapness and it's like okay that's interesting"
+  },
+  {
+   "start": 2200.83,
+   "end": 2207.25,
+   "speaker": null,
+   "text": "we're now really relative cheap so an alarm would kind of like go off and indicate to me that hey"
+  },
+  {
+   "start": 2207.25,
+   "end": 2215.25,
+   "speaker": null,
+   "text": "this is this is not getting interesting warrants are now relatively cheap or in the like top 10"
+  },
+  {
+   "start": 2215.25,
+   "end": 2221.91,
+   "speaker": null,
+   "text": "of cheapness for that day so i would give that a closer look now what i need to also be the case"
+  },
+  {
+   "start": 2221.91,
+   "end": 2224.49,
+   "speaker": null,
+   "text": "is I needed for there to be a market move."
+  },
+  {
+   "start": 2226.31,
+   "end": 2228.21,
+   "speaker": null,
+   "text": "If the warrant is just cheap,"
+  },
+  {
+   "start": 2228.55,
+   "end": 2231.21,
+   "speaker": null,
+   "text": "but the market is moving higher,"
+  },
+  {
+   "start": 2231.75,
+   "end": 2233.61,
+   "speaker": null,
+   "text": "so an equity market that moves high"
+  },
+  {
+   "start": 2233.61,
+   "end": 2235.89,
+   "speaker": null,
+   "text": "usually results in a drop in implied volatilities."
+  },
+  {
+   "start": 2236.11,
+   "end": 2238.05,
+   "speaker": null,
+   "text": "The volatilities get lower and lower and lower."
+  },
+  {
+   "start": 2238.47,
+   "end": 2239.59,
+   "speaker": null,
+   "text": "That's not a great environment"
+  },
+  {
+   "start": 2239.59,
+   "end": 2241.69,
+   "speaker": null,
+   "text": "to put a long volatility trade on."
+  },
+  {
+   "start": 2241.77,
+   "end": 2243.45,
+   "speaker": null,
+   "text": "That's not a great environment to be long a call"
+  },
+  {
+   "start": 2243.45,
+   "end": 2244.53,
+   "speaker": null,
+   "text": "and put at the same time."
+  },
+  {
+   "start": 2245.17,
+   "end": 2248.71,
+   "speaker": null,
+   "text": "You might be long a position that is relatively cheap,"
+  },
+  {
+   "start": 2248.71,
+   "end": 2251.19,
+   "speaker": null,
+   "text": "but it can still get cheaper, right?"
+  },
+  {
+   "start": 2251.19,
+   "end": 2258.97,
+   "speaker": null,
+   "text": "but i now knew that the the warrants were cheap and if i did see that the market is actually going"
+  },
+  {
+   "start": 2258.97,
+   "end": 2263.37,
+   "speaker": null,
+   "text": "down that implant volatilities are rising that there's something happening in the market that's"
+  },
+  {
+   "start": 2263.37,
+   "end": 2272.71,
+   "speaker": null,
+   "text": "just moves right then i would get in because then the probability is relatively high that the banks"
+  },
+  {
+   "start": 2272.71,
+   "end": 2280.73,
+   "speaker": null,
+   "text": "will be forced to update their volatility surface and become more expensive again essentially"
+  },
+  {
+   "start": 2280.73,
+   "end": 2283.49,
+   "speaker": null,
+   "text": "resolving the cheapness that has been created"
+  },
+  {
+   "start": 2283.49,
+   "end": 2286.65,
+   "speaker": null,
+   "text": "because they were too slow to update the volatility surface."
+  },
+  {
+   "start": 2287.49,
+   "end": 2290.25,
+   "speaker": null,
+   "text": "And then I would like to be long the call and the put."
+  },
+  {
+   "start": 2290.45,
+   "end": 2292.83,
+   "speaker": null,
+   "text": "And immediately, as soon as they did it,"
+  },
+  {
+   "start": 2292.91,
+   "end": 2294.53,
+   "speaker": null,
+   "text": "as soon as they updated the volatility surface"
+  },
+  {
+   "start": 2294.53,
+   "end": 2295.71,
+   "speaker": null,
+   "text": "because I had a real-time view,"
+  },
+  {
+   "start": 2296.03,
+   "end": 2297.89,
+   "speaker": null,
+   "text": "that would also show up in my spreadsheet."
+  },
+  {
+   "start": 2298.13,
+   "end": 2300.31,
+   "speaker": null,
+   "text": "I would get another allowance like, boom, here we go."
+  },
+  {
+   "start": 2300.73,
+   "end": 2302.19,
+   "speaker": null,
+   "text": "They've updated their vol surface."
+  },
+  {
+   "start": 2302.19,
+   "end": 2303.95,
+   "speaker": null,
+   "text": "I could immediately see the P&L,"
+  },
+  {
+   "start": 2304.57,
+   "end": 2306.33,
+   "speaker": null,
+   "text": "which I had in real-time as well."
+  },
+  {
+   "start": 2306.85,
+   "end": 2309.89,
+   "speaker": null,
+   "text": "And then I would go back and try to hit the bit."
+  },
+  {
+   "start": 2310.73,
+   "end": 2318.25,
+   "speaker": null,
+   "text": "close the position okay i might just ask you to maybe slow down the bit where you where the alarm"
+  },
+  {
+   "start": 2318.25,
+   "end": 2326.65,
+   "speaker": null,
+   "text": "goes off and you say then i get in like when you get in what exactly are you doing there"
+  },
+  {
+   "start": 2328.09,
+   "end": 2336.33,
+   "speaker": null,
+   "text": "so when i get in um i was looking at all the issuing banks at the same time so my spreadsheet"
+  },
+  {
+   "start": 2336.33,
+   "end": 2343.77,
+   "speaker": null,
+   "text": "would have the goldmans and the bnps and the hsbcs and the deutsches and all of them displayed at the"
+  },
+  {
+   "start": 2343.77,
+   "end": 2351.39,
+   "speaker": null,
+   "text": "same time and i coded it in such way with you know vba or just you know the standard excel type of"
+  },
+  {
+   "start": 2351.39,
+   "end": 2360.13,
+   "speaker": null,
+   "text": "stuff that you do that my spreadsheet would for me without me doing anything select the strikes"
+  },
+  {
+   "start": 2360.13,
+   "end": 2367.21,
+   "speaker": null,
+   "text": "and select the issuing bank and calculate the position size automatically for delta neutrality."
+  },
+  {
+   "start": 2367.21,
+   "end": 2372.99,
+   "speaker": null,
+   "text": "So I might have something like a minus 25 delta put and a plus 50 delta call. So I would have a"
+  },
+  {
+   "start": 2372.99,
+   "end": 2376.37,
+   "speaker": null,
+   "text": "ratio of two to one. All that stuff is automatically. So essentially the spreadsheet"
+  },
+  {
+   "start": 2376.37,
+   "end": 2381.65,
+   "speaker": null,
+   "text": "was designed in such a way that it would show me the position that I needed to put on,"
+  },
+  {
+   "start": 2382.09,
+   "end": 2386.61,
+   "speaker": null,
+   "text": "including the ISINs and everything. But what's an example of that position?"
+  },
+  {
+   "start": 2386.61,
+   "end": 2391.69,
+   "speaker": null,
+   "text": "because you'd used the term we spoke about strangles and straddles very briefly before like"
+  },
+  {
+   "start": 2391.69,
+   "end": 2397.51,
+   "speaker": null,
+   "text": "can you speak to that part of it like how did you you know exactly like you know we buy and put"
+  },
+  {
+   "start": 2397.51,
+   "end": 2405.81,
+   "speaker": null,
+   "text": "warrants or calls or like what was the how would you determine like what kind of position you had"
+  },
+  {
+   "start": 2405.81,
+   "end": 2417.29,
+   "speaker": null,
+   "text": "to put on? So just for definition, a straddle is the combination of a call and a put option with"
+  },
+  {
+   "start": 2417.29,
+   "end": 2423.03,
+   "speaker": null,
+   "text": "the same strike price and the same maturity. So let's just assume for a sec that the DAX index"
+  },
+  {
+   "start": 2423.03,
+   "end": 2431.23,
+   "speaker": null,
+   "text": "trades at 13,000 points. A straddle would be a 13,000 strike put and a 13,000 strike call with"
+  },
+  {
+   "start": 2431.23,
+   "end": 2438.83,
+   "speaker": null,
+   "text": "the same maturity and you're buying it together as a package there are two legs right a strangle"
+  },
+  {
+   "start": 2438.83,
+   "end": 2446.25,
+   "speaker": null,
+   "text": "is essentially the same thing but with different strikes so it could be a 12 500 strike put and a"
+  },
+  {
+   "start": 2446.25,
+   "end": 2453.79,
+   "speaker": null,
+   "text": "13 500 strike call that is a strangle but because one is a put and the other one is a call"
+  },
+  {
+   "start": 2453.79,
+   "end": 2461.07,
+   "speaker": null,
+   "text": "they have opposing deltas. The call is delta long, the put is delta short. I had no business"
+  },
+  {
+   "start": 2461.07,
+   "end": 2467.27,
+   "speaker": null,
+   "text": "in forecasting the direction of the market. I'm very bad at doing that. So I don't want to have"
+  },
+  {
+   "start": 2467.27,
+   "end": 2474.13,
+   "speaker": null,
+   "text": "a delta position. I needed to create the position in such way that it's delta neutral. When you"
+  },
+  {
+   "start": 2474.13,
+   "end": 2482.59,
+   "speaker": null,
+   "text": "trade a straddle, so same strike price, you're very close to delta neutrality because"
+  },
+  {
+   "start": 2482.59,
+   "end": 2488.71,
+   "speaker": null,
+   "text": "you know the put will usually have a delta of minus 50 percent and the call is going to have"
+  },
+  {
+   "start": 2488.71,
+   "end": 2495.07,
+   "speaker": null,
+   "text": "a delta of plus 50 percent at the money so it's kind of like the same position size it's slight"
+  },
+  {
+   "start": 2495.07,
+   "end": 2501.17,
+   "speaker": null,
+   "text": "differences but not i don't want to get into the technicalities here with the um the strangles"
+  },
+  {
+   "start": 2501.17,
+   "end": 2508.25,
+   "speaker": null,
+   "text": "it's it's a little bit different the 12 500 put is going to have a different delta say minus 25 and"
+  },
+  {
+   "start": 2508.25,
+   "end": 2513.25,
+   "speaker": null,
+   "text": "the 13,500 strike call is going to have a different delta."
+  },
+  {
+   "start": 2513.39,
+   "end": 2515.65,
+   "speaker": null,
+   "text": "It could be whatever, plus 20 only."
+  },
+  {
+   "start": 2516.15,
+   "end": 2520.17,
+   "speaker": null,
+   "text": "So I would have to trade slightly different position sizes"
+  },
+  {
+   "start": 2520.17,
+   "end": 2524.39,
+   "speaker": null,
+   "text": "on each of these two legs in order to assure delta neutrality."
+  },
+  {
+   "start": 2525.11,
+   "end": 2528.69,
+   "speaker": null,
+   "text": "I had programmed my system to do that for me."
+  },
+  {
+   "start": 2528.69,
+   "end": 2531.43,
+   "speaker": null,
+   "text": "It would not only calculate the position size,"
+  },
+  {
+   "start": 2532.11,
+   "end": 2535.53,
+   "speaker": null,
+   "text": "it would also find out from the spreadsheet"
+  },
+  {
+   "start": 2535.53,
+   "end": 2540.49,
+   "speaker": null,
+   "text": "what the most attractive strike prices to trade are."
+  },
+  {
+   "start": 2540.93,
+   "end": 2543.71,
+   "speaker": null,
+   "text": "And that depended on the bank's configuration"
+  },
+  {
+   "start": 2543.71,
+   "end": 2545.25,
+   "speaker": null,
+   "text": "of their volatility surface."
+  },
+  {
+   "start": 2545.57,
+   "end": 2547.21,
+   "speaker": null,
+   "text": "Sometimes they had the skew wrong."
+  },
+  {
+   "start": 2547.51,
+   "end": 2549.29,
+   "speaker": null,
+   "text": "Sometimes they had the term structure wrong."
+  },
+  {
+   "start": 2549.29,
+   "end": 2552.09,
+   "speaker": null,
+   "text": "Sometimes they had both wrong at the same time."
+  },
+  {
+   "start": 2552.83,
+   "end": 2554.63,
+   "speaker": null,
+   "text": "But it was kind of like always the case"
+  },
+  {
+   "start": 2554.63,
+   "end": 2556.49,
+   "speaker": null,
+   "text": "that there were some strikes"
+  },
+  {
+   "start": 2556.49,
+   "end": 2559.83,
+   "speaker": null,
+   "text": "specifically more mispriced than other strikes."
+  },
+  {
+   "start": 2560.35,
+   "end": 2562.71,
+   "speaker": null,
+   "text": "So I had programmed my system"
+  },
+  {
+   "start": 2562.71,
+   "end": 2566.59,
+   "speaker": null,
+   "text": "to kind of like go in with a laser pointer"
+  },
+  {
+   "start": 2566.59,
+   "end": 2571.73,
+   "speaker": null,
+   "text": "and figure out and search for the most mispriced item."
+  },
+  {
+   "start": 2571.73,
+   "end": 2574.33,
+   "speaker": null,
+   "text": "And I had one other side condition"
+  },
+  {
+   "start": 2574.33,
+   "end": 2578.35,
+   "speaker": null,
+   "text": "that I couldn't always adhere to,"
+  },
+  {
+   "start": 2578.41,
+   "end": 2580.89,
+   "speaker": null,
+   "text": "but I was essentially trying to do that,"
+  },
+  {
+   "start": 2580.99,
+   "end": 2585.83,
+   "speaker": null,
+   "text": "is to trade the call and the put with two different banks"
+  },
+  {
+   "start": 2585.83,
+   "end": 2589.01,
+   "speaker": null,
+   "text": "and not do both legs with the same bank"
+  },
+  {
+   "start": 2589.01,
+   "end": 2592.53,
+   "speaker": null,
+   "text": "because that would make them suspicious."
+  },
+  {
+   "start": 2592.71,
+   "end": 2599.97,
+   "speaker": null,
+   "text": "you know if i come in with a relatively big size and i'm trading a call and a put at the same time"
+  },
+  {
+   "start": 2599.97,
+   "end": 2607.11,
+   "speaker": null,
+   "text": "say against deutsche there you know usually the trade would just automatically route through"
+  },
+  {
+   "start": 2607.11,
+   "end": 2612.27,
+   "speaker": null,
+   "text": "their trading desk and there would be an auto hatching feature and the person sitting on that"
+  },
+  {
+   "start": 2612.27,
+   "end": 2617.45,
+   "speaker": null,
+   "text": "river's trading desk may not necessarily see that trade it'll just because there's too much right"
+  },
+  {
+   "start": 2617.45,
+   "end": 2624.49,
+   "speaker": null,
+   "text": "they can't react to every single trade that comes in but they have security measures in place where"
+  },
+  {
+   "start": 2624.49,
+   "end": 2629.97,
+   "speaker": null,
+   "text": "if somebody comes in with too big a size you know that person has to request for quote that was me"
+  },
+  {
+   "start": 2629.97,
+   "end": 2636.35,
+   "speaker": null,
+   "text": "so i was always creating a pop-up on their screen they always had to manually allow me to trade"
+  },
+  {
+   "start": 2636.35,
+   "end": 2643.17,
+   "speaker": null,
+   "text": "but when i come go to them with both legs at the same time they would see that and they would kind"
+  },
+  {
+   "start": 2643.17,
+   "end": 2647.19,
+   "speaker": null,
+   "text": "of like smell it and say oh there's there's something wrong and they would therefore then"
+  },
+  {
+   "start": 2647.19,
+   "end": 2652.71,
+   "speaker": null,
+   "text": "not accept my request for quote and not trade with me but if i only show them one leg they were like"
+  },
+  {
+   "start": 2652.71,
+   "end": 2657.51,
+   "speaker": null,
+   "text": "okay so there's a person i don't know the person who wants to go long or short on the dax relatively"
+  },
+  {
+   "start": 2657.51,
+   "end": 2662.81,
+   "speaker": null,
+   "text": "large size but who cares let that person do it so i would do one leg at deutsche and the other one"
+  },
+  {
+   "start": 2662.81,
+   "end": 2667.79,
+   "speaker": null,
+   "text": "at commerce bank or goldman they wouldn't speak to each other of course and that would allow me"
+  },
+  {
+   "start": 2667.79,
+   "end": 2674.01,
+   "speaker": null,
+   "text": "to get into the trade more efficiently. Just for the sake of clarity, you didn't have like"
+  },
+  {
+   "start": 2674.01,
+   "end": 2681.57,
+   "speaker": null,
+   "text": "a direct kind of account with these banks though, did you? You went through a broker who then"
+  },
+  {
+   "start": 2681.57,
+   "end": 2687.73,
+   "speaker": null,
+   "text": "connected to the banks. So there was kind of like a middleman in between. So if that's the case,"
+  },
+  {
+   "start": 2687.73,
+   "end": 2694.01,
+   "speaker": null,
+   "text": "how did you kind of determine which bank you could route your order to if you were going"
+  },
+  {
+   "start": 2694.01,
+   "end": 2699.71,
+   "speaker": null,
+   "text": "through a broker like wouldn't the broker take care of which bank they route the order to"
+  },
+  {
+   "start": 2699.71,
+   "end": 2706.85,
+   "speaker": null,
+   "text": "no the isin or the product code that you're using specifically you know determines the bank"
+  },
+  {
+   "start": 2706.85,
+   "end": 2714.31,
+   "speaker": null,
+   "text": "so you can okay essentially i'm using 10 different retail brokers you know listeners unless they are"
+  },
+  {
+   "start": 2714.31,
+   "end": 2719.51,
+   "speaker": null,
+   "text": "german listeners probably won't know the names but there's like you know comdirect and on vista"
+  },
+  {
+   "start": 2719.51,
+   "end": 2724.97,
+   "speaker": null,
+   "text": "bank and there's all sorts of retail brokers and essentially their business is just to be"
+  },
+  {
+   "start": 2724.97,
+   "end": 2732.29,
+   "speaker": null,
+   "text": "the connecting tissue between these banks and the retail trader um and you would have i would"
+  },
+  {
+   "start": 2732.29,
+   "end": 2739.17,
+   "speaker": null,
+   "text": "have to enter my order into that broker's system and and these systems they all worked differently"
+  },
+  {
+   "start": 2739.17,
+   "end": 2745.87,
+   "speaker": null,
+   "text": "by the way so i also had to with my paper trading get to accustomed to the way their order entry"
+  },
+  {
+   "start": 2745.87,
+   "end": 2751.65,
+   "speaker": null,
+   "text": "system systems worked like how many clicks do i have to do all of this by the way is very time"
+  },
+  {
+   "start": 2751.65,
+   "end": 2757.19,
+   "speaker": null,
+   "text": "sensitive because the market moves right you know if i have one position on if i have the call"
+  },
+  {
+   "start": 2757.19,
+   "end": 2762.01,
+   "speaker": null,
+   "text": "position on or the put position on i need to be super fast in order to get the other leg on as"
+  },
+  {
+   "start": 2762.01,
+   "end": 2766.79,
+   "speaker": null,
+   "text": "well otherwise i have a directional exposure that by the way didn't happen all the time i mean i can"
+  },
+  {
+   "start": 2766.79,
+   "end": 2773.21,
+   "speaker": null,
+   "text": "tell you all these you know accidents that that happen but time is of the essence so i had it to"
+  },
+  {
+   "start": 2773.21,
+   "end": 2777.99,
+   "speaker": null,
+   "text": "I needed to understand intimately well how exactly these order systems work."
+  },
+  {
+   "start": 2778.41,
+   "end": 2782.41,
+   "speaker": null,
+   "text": "How many clicks do I need to make in order to get to my destination?"
+  },
+  {
+   "start": 2783.37,
+   "end": 2788.33,
+   "speaker": null,
+   "text": "And I also had to develop a feeling for their speediness of their execution."
+  },
+  {
+   "start": 2789.09,
+   "end": 2793.11,
+   "speaker": null,
+   "text": "They were all kind of like, some brokers were slower, some others were faster."
+  },
+  {
+   "start": 2793.91,
+   "end": 2795.41,
+   "speaker": null,
+   "text": "They also had different prices."
+  },
+  {
+   "start": 2795.95,
+   "end": 2801.81,
+   "speaker": null,
+   "text": "Sometimes you had these free trading months, like Robinhood, zero cost or zero commission trading,"
+  },
+  {
+   "start": 2801.81,
+   "end": 2805.31,
+   "speaker": null,
+   "text": "where a specific broker had a cooperation with a bank"
+  },
+  {
+   "start": 2805.31,
+   "end": 2808.33,
+   "speaker": null,
+   "text": "and they offered for a month, you know, zero commission trading."
+  },
+  {
+   "start": 2808.51,
+   "end": 2811.61,
+   "speaker": null,
+   "text": "So I was actually very keen to do business with them and trade for free"
+  },
+  {
+   "start": 2811.61,
+   "end": 2816.45,
+   "speaker": null,
+   "text": "because my strategy is also commission sensitive, right?"
+  },
+  {
+   "start": 2816.49,
+   "end": 2819.31,
+   "speaker": null,
+   "text": "Especially because it's so short term and I was doing a lot of trades."
+  },
+  {
+   "start": 2820.23,
+   "end": 2823.37,
+   "speaker": null,
+   "text": "So yeah, I need to go through these brokers"
+  },
+  {
+   "start": 2823.37,
+   "end": 2826.75,
+   "speaker": null,
+   "text": "and then the broker would essentially en route,"
+  },
+  {
+   "start": 2827.55,
+   "end": 2830.29,
+   "speaker": null,
+   "text": "or route my order to the bank."
+  },
+  {
+   "start": 2830.29,
+   "end": 2832.35,
+   "speaker": null,
+   "text": "and it's now the banks,"
+  },
+  {
+   "start": 2833.09,
+   "end": 2835.55,
+   "speaker": null,
+   "text": "the bank usually just accepts the order"
+  },
+  {
+   "start": 2835.55,
+   "end": 2838.13,
+   "speaker": null,
+   "text": "because they're quoting in an automated fashion"
+  },
+  {
+   "start": 2838.13,
+   "end": 2838.95,
+   "speaker": null,
+   "text": "through their systems."
+  },
+  {
+   "start": 2839.11,
+   "end": 2841.93,
+   "speaker": null,
+   "text": "It's a big tech setup, right?"
+  },
+  {
+   "start": 2842.29,
+   "end": 2848.75,
+   "speaker": null,
+   "text": "And they would not react to a single trade"
+  },
+  {
+   "start": 2848.75,
+   "end": 2851.01,
+   "speaker": null,
+   "text": "and the trader on their desk"
+  },
+  {
+   "start": 2851.01,
+   "end": 2852.95,
+   "speaker": null,
+   "text": "would not necessarily click the mouse"
+  },
+  {
+   "start": 2852.95,
+   "end": 2854.31,
+   "speaker": null,
+   "text": "and say, I accept the trade."
+  },
+  {
+   "start": 2854.79,
+   "end": 2859.01,
+   "speaker": null,
+   "text": "99% of the trades will just automatically flow through"
+  },
+  {
+   "start": 2859.01,
+   "end": 2864.35,
+   "speaker": null,
+   "text": "and just show up on the bank trader's desk,"
+  },
+  {
+   "start": 2864.67,
+   "end": 2866.29,
+   "speaker": null,
+   "text": "and that trader now has a position."
+  },
+  {
+   "start": 2867.23,
+   "end": 2869.23,
+   "speaker": null,
+   "text": "But given the size that I traded,"
+  },
+  {
+   "start": 2870.39,
+   "end": 2874.31,
+   "speaker": null,
+   "text": "my trades usually resulted in a request for quote,"
+  },
+  {
+   "start": 2874.61,
+   "end": 2877.61,
+   "speaker": null,
+   "text": "and it would create a pop-up on that trader's desk,"
+  },
+  {
+   "start": 2877.75,
+   "end": 2879.87,
+   "speaker": null,
+   "text": "and they would have to manually accept it."
+  },
+  {
+   "start": 2881.17,
+   "end": 2883.41,
+   "speaker": null,
+   "text": "This episode is brought to you by Google Chrome."
+  },
+  {
+   "start": 2883.63,
+   "end": 2884.73,
+   "speaker": null,
+   "text": "You think you know a browser,"
+  },
+  {
+   "start": 2885.05,
+   "end": 2886.63,
+   "speaker": null,
+   "text": "but Gemini and Chrome, that's new."
+  },
+  {
+   "start": 2886.91,
+   "end": 2888.85,
+   "speaker": null,
+   "text": "It can help you with practically anything on the web."
+  },
+  {
+   "start": 2889.01,
+   "end": 2892.55,
+   "speaker": null,
+   "text": "like restoring a vintage motorcycle from a 50-page restoration block,"
+  },
+  {
+   "start": 2892.71,
+   "end": 2895.59,
+   "speaker": null,
+   "text": "or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 2896.03,
+   "end": 2897.37,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 2897.65,
+   "end": 2899.41,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 2899.77,
+   "end": 2901.09,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 2901.39,
+   "end": 2904.73,
+   "speaker": null,
+   "text": "Check responses set up required compatibility and availability varies 18+."
+  },
+  {
+   "start": 2904.73,
+   "end": 2911.29,
+   "speaker": null,
+   "text": "And what was the average trade duration like before you could flatten the position?"
+  },
+  {
+   "start": 2911.67,
+   "end": 2917.13,
+   "speaker": null,
+   "text": "How long was it before the spreads or the prices came into line?"
+  },
+  {
+   "start": 2917.13,
+   "end": 2925.29,
+   "speaker": null,
+   "text": "usually three to five minutes um sometimes shorter i mean i had trades where uh and that"
+  },
+  {
+   "start": 2925.29,
+   "end": 2931.11,
+   "speaker": null,
+   "text": "was just you know probably a case of luck where i would establish the position and as soon as they"
+  },
+  {
+   "start": 2931.11,
+   "end": 2935.17,
+   "speaker": null,
+   "text": "had it like you know two seconds later they updated their volatility surface and i would"
+  },
+  {
+   "start": 2935.17,
+   "end": 2940.61,
+   "speaker": null,
+   "text": "immediately sell it back to them and it's kind of like you know a 15 to 20 second turnaround time"
+  },
+  {
+   "start": 2940.61,
+   "end": 2946.37,
+   "speaker": null,
+   "text": "you know lots of clicking but boom you've made the money sometimes i had to stay in for you know"
+  },
+  {
+   "start": 2946.37,
+   "end": 2957.42,
+   "speaker": null,
+   "text": "longer and this is where the games start right so um so let's just say i have the position i have a"
+  },
+  {
+   "start": 2957.42,
+   "end": 2964.02,
+   "speaker": null,
+   "text": "clean execution i get in with a call and the put two different banks and there wasn't too much of"
+  },
+  {
+   "start": 2964.02,
+   "end": 2973.36,
+   "speaker": null,
+   "text": "a time difference between um the call and the put entry i now have the position i'm now waiting for"
+  },
+  {
+   "start": 2973.36,
+   "end": 2979.68,
+   "speaker": null,
+   "text": "the volatility surface to update um and let's just let's just say the market like it goes down"
+  },
+  {
+   "start": 2979.68,
+   "end": 2987.88,
+   "speaker": null,
+   "text": "and volatility go go and move moves higher um but the bank or the two banks that i traded with they"
+  },
+  {
+   "start": 2987.88,
+   "end": 2995.0,
+   "speaker": null,
+   "text": "kind of like know that i had just established the position they knew it because of the size"
+  },
+  {
+   "start": 2995.0,
+   "end": 3000.42,
+   "speaker": null,
+   "text": "that i traded because i was you know trying to do as much as i possibly could in order to scale"
+  },
+  {
+   "start": 3000.42,
+   "end": 3005.04,
+   "speaker": null,
+   "text": "that strategy right so i would go in and trade you know 10 000 warrants i would go and trade"
+  },
+  {
+   "start": 3005.04,
+   "end": 3009.36,
+   "speaker": null,
+   "text": "another 10 000 warrants another 10 000 warrants like you know i was trying to do as much as i can"
+  },
+  {
+   "start": 3009.36,
+   "end": 3017.22,
+   "speaker": null,
+   "text": "but that became a big position and it showed up on their book now they therefore they knew that"
+  },
+  {
+   "start": 3017.22,
+   "end": 3024.4,
+   "speaker": null,
+   "text": "as soon as they update the volatility surface i would go out they kind of like they they they"
+  },
+  {
+   "start": 3024.4,
+   "end": 3030.34,
+   "speaker": null,
+   "text": "just knew that over time it became clear now when they update the volatility surface they know"
+  },
+  {
+   "start": 3030.34,
+   "end": 3031.32,
+   "speaker": null,
+   "text": "that they're going to lose money"
+  },
+  {
+   "start": 3031.32,
+   "end": 3033.36,
+   "speaker": null,
+   "text": "because I will sell that position back to them"
+  },
+  {
+   "start": 3033.36,
+   "end": 3034.9,
+   "speaker": null,
+   "text": "and I will essentially take their money."
+  },
+  {
+   "start": 3035.18,
+   "end": 3037.12,
+   "speaker": null,
+   "text": "I will eat into their P&L, right?"
+  },
+  {
+   "start": 3037.68,
+   "end": 3039.54,
+   "speaker": null,
+   "text": "So they don't want that to happen."
+  },
+  {
+   "start": 3039.98,
+   "end": 3041.84,
+   "speaker": null,
+   "text": "But it's kind of like a game of chicken"
+  },
+  {
+   "start": 3041.84,
+   "end": 3045.86,
+   "speaker": null,
+   "text": "because if they don't update the volatility surface"
+  },
+  {
+   "start": 3045.86,
+   "end": 3049.92,
+   "speaker": null,
+   "text": "and the markets move lower on the Eurex"
+  },
+  {
+   "start": 3049.92,
+   "end": 3051.88,
+   "speaker": null,
+   "text": "and implant volatilities move higher,"
+  },
+  {
+   "start": 3052.08,
+   "end": 3055.22,
+   "speaker": null,
+   "text": "they create another arbitrage opportunity for me"
+  },
+  {
+   "start": 3055.22,
+   "end": 3057.2,
+   "speaker": null,
+   "text": "where I can buy more of their warrants"
+  },
+  {
+   "start": 3057.2,
+   "end": 3062.8,
+   "speaker": null,
+   "text": "and actually sell on Eurex for an arbitrage, right?"
+  },
+  {
+   "start": 3062.84,
+   "end": 3064.08,
+   "speaker": null,
+   "text": "So they don't want that to happen"
+  },
+  {
+   "start": 3064.08,
+   "end": 3066.54,
+   "speaker": null,
+   "text": "because then I can really go for that book."
+  },
+  {
+   "start": 3067.26,
+   "end": 3070.94,
+   "speaker": null,
+   "text": "So what they did is they're trying to stay cheap."
+  },
+  {
+   "start": 3071.18,
+   "end": 3072.96,
+   "speaker": null,
+   "text": "They don't want to let me out of the position."
+  },
+  {
+   "start": 3072.96,
+   "end": 3075.58,
+   "speaker": null,
+   "text": "And they're now using every trick"
+  },
+  {
+   "start": 3075.58,
+   "end": 3077.6,
+   "speaker": null,
+   "text": "that you can possibly think of."
+  },
+  {
+   "start": 3078.2,
+   "end": 3080.58,
+   "speaker": null,
+   "text": "And this is widening the bid offer spread,"
+  },
+  {
+   "start": 3081.04,
+   "end": 3082.4,
+   "speaker": null,
+   "text": "moving down the bid,"
+  },
+  {
+   "start": 3082.98,
+   "end": 3086.7,
+   "speaker": null,
+   "text": "stopping to quote on everything that relates to DAX warrants"
+  },
+  {
+   "start": 3086.7,
+   "end": 3090.78,
+   "speaker": null,
+   "text": "or stopping to quote just the product that they know that I'm long, right?"
+  },
+  {
+   "start": 3092.12,
+   "end": 3094.8,
+   "speaker": null,
+   "text": "And then, so when that happens, that is really a problem"
+  },
+  {
+   "start": 3094.8,
+   "end": 3096.72,
+   "speaker": null,
+   "text": "because they're forcing me to stay in the position."
+  },
+  {
+   "start": 3097.18,
+   "end": 3098.52,
+   "speaker": null,
+   "text": "I have no other way to get out."
+  },
+  {
+   "start": 3098.62,
+   "end": 3100.4,
+   "speaker": null,
+   "text": "I need to get out through the bank, right?"
+  },
+  {
+   "start": 3100.7,
+   "end": 3106.72,
+   "speaker": null,
+   "text": "So I would call their hotline desk with the name of Helmut Meyer or Herman Muller."
+  },
+  {
+   "start": 3106.86,
+   "end": 3108.34,
+   "speaker": null,
+   "text": "I would never give them my name, right?"
+  },
+  {
+   "start": 3108.36,
+   "end": 3113.18,
+   "speaker": null,
+   "text": "And say, hey, I'm this retail trader here, and I have a position on."
+  },
+  {
+   "start": 3113.3,
+   "end": 3114.06,
+   "speaker": null,
+   "text": "It's a small position."
+  },
+  {
+   "start": 3114.42,
+   "end": 3115.38,
+   "speaker": null,
+   "text": "I was just playing along."
+  },
+  {
+   "start": 3115.38,
+   "end": 3118.9,
+   "speaker": null,
+   "text": "It looks weird, you're quoting it in a weird way."
+  },
+  {
+   "start": 3119.72,
+   "end": 3121.16,
+   "speaker": null,
+   "text": "And they knew it was me."
+  },
+  {
+   "start": 3121.6,
+   "end": 3123.84,
+   "speaker": null,
+   "text": "So I was asking to speak to the trader."
+  },
+  {
+   "start": 3124.0,
+   "end": 3125.74,
+   "speaker": null,
+   "text": "I said, I can't put you through to the trader."
+  },
+  {
+   "start": 3125.9,
+   "end": 3127.76,
+   "speaker": null,
+   "text": "You have to speak to the marketing representative."
+  },
+  {
+   "start": 3128.02,
+   "end": 3130.84,
+   "speaker": null,
+   "text": "And I was like, look, it seems to be out of whack."
+  },
+  {
+   "start": 3130.94,
+   "end": 3133.92,
+   "speaker": null,
+   "text": "Everything else you're quoting is in line,"
+  },
+  {
+   "start": 3134.06,
+   "end": 3137.04,
+   "speaker": null,
+   "text": "but why are you treating that product differently?"
+  },
+  {
+   "start": 3137.56,
+   "end": 3139.06,
+   "speaker": null,
+   "text": "I don't understand it."
+  },
+  {
+   "start": 3139.78,
+   "end": 3143.5,
+   "speaker": null,
+   "text": "And then they said, look, we have a fire drill going on."
+  },
+  {
+   "start": 3143.72,
+   "end": 3145.36,
+   "speaker": null,
+   "text": "There's nobody at the desk."
+  },
+  {
+   "start": 3145.38,
+   "end": 3149.56,
+   "speaker": null,
+   "text": "and it's like oh really it's like you know this is the third fire drill you have this day this is"
+  },
+  {
+   "start": 3149.56,
+   "end": 3156.78,
+   "speaker": null,
+   "text": "kind of funny and so they were they were doing everything they could um to keep me in the trade"
+  },
+  {
+   "start": 3156.78,
+   "end": 3163.12,
+   "speaker": null,
+   "text": "because that creates optionality for them as well that's when i say it's the game of chicken if the"
+  },
+  {
+   "start": 3163.12,
+   "end": 3169.58,
+   "speaker": null,
+   "text": "market moves lower and implied volatilities rise then it forces their hand they need to react"
+  },
+  {
+   "start": 3169.58,
+   "end": 3174.22,
+   "speaker": null,
+   "text": "because otherwise arbitrage them on urex but they're long an option on essentially the market"
+  },
+  {
+   "start": 3174.22,
+   "end": 3180.58,
+   "speaker": null,
+   "text": "moving higher again, the stress in the market subsiding, volatility is coming down. And then"
+  },
+  {
+   "start": 3180.58,
+   "end": 3185.7,
+   "speaker": null,
+   "text": "all of a sudden, you know, their volatilities wouldn't be too cheap anymore. They'd automatically"
+  },
+  {
+   "start": 3185.7,
+   "end": 3191.0,
+   "speaker": null,
+   "text": "come back in line with the market. My position would then show a loss because volatilities have"
+  },
+  {
+   "start": 3191.0,
+   "end": 3196.04,
+   "speaker": null,
+   "text": "come down. They're priced fairly again in the Warren market. And then they would show me the"
+  },
+  {
+   "start": 3196.04,
+   "end": 3202.58,
+   "speaker": null,
+   "text": "bid again and say, oh, here, now I let you out of the trade, but obviously for a loss. So, you know,"
+  },
+  {
+   "start": 3202.58,
+   "end": 3210.38,
+   "speaker": null,
+   "text": "it was all these type of games that um i needed to play with them sometimes to the extent like"
+  },
+  {
+   "start": 3210.38,
+   "end": 3216.36,
+   "speaker": null,
+   "text": "you know i became very familiar with you know quoting regulations and all this this being"
+  },
+  {
+   "start": 3216.36,
+   "end": 3221.02,
+   "speaker": null,
+   "text": "germany obviously everything's regulated right so the banks are regulated when they quote these"
+  },
+  {
+   "start": 3221.02,
+   "end": 3226.6,
+   "speaker": null,
+   "text": "products they need to adhere to certain rules and they need to you know quote during a certain"
+  },
+  {
+   "start": 3226.6,
+   "end": 3231.34,
+   "speaker": null,
+   "text": "period of time and blah blah blah blah and i don't remember exactly what the rules are it's"
+  },
+  {
+   "start": 3231.34,
+   "end": 3237.2,
+   "speaker": null,
+   "text": "too long ago i mean this is the period 2015 to 2019 when i did this so i don't remember what"
+  },
+  {
+   "start": 3237.2,
+   "end": 3242.78,
+   "speaker": null,
+   "text": "they were but back in the day i knew exactly what they were and i could quote it to them on the phone"
+  },
+  {
+   "start": 3242.78,
+   "end": 3247.92,
+   "speaker": null,
+   "text": "and say hey guys um just so you know you need to do this and this and this otherwise i'll sue you"
+  },
+  {
+   "start": 3247.92,
+   "end": 3255.3,
+   "speaker": null,
+   "text": "so and then you know they let me out of the trade so that's ultimately what led to the the edge"
+  },
+  {
+   "start": 3255.3,
+   "end": 3262.1,
+   "speaker": null,
+   "text": "a cane right as they sort of just caught on and made it too difficult for you they caught on they"
+  },
+  {
+   "start": 3262.1,
+   "end": 3268.88,
+   "speaker": null,
+   "text": "knew it was going on for three 3.5 years is for how long i took it and you know i send you my"
+  },
+  {
+   "start": 3268.88,
+   "end": 3274.14,
+   "speaker": null,
+   "text": "penile curve and you can see at the very end it just started flatlining um and the reason it"
+  },
+  {
+   "start": 3274.14,
+   "end": 3280.76,
+   "speaker": null,
+   "text": "started flatlining is they essentially all of them over time increased the bid offer spread from one"
+  },
+  {
+   "start": 3280.76,
+   "end": 3288.58,
+   "speaker": null,
+   "text": "cent to two cents and and that killed it you know um the the bank that started doing that was"
+  },
+  {
+   "start": 3288.58,
+   "end": 3293.22,
+   "speaker": null,
+   "text": "actually deutsche um deutsche was the first bank actually i think i also made most money from"
+  },
+  {
+   "start": 3293.22,
+   "end": 3300.26,
+   "speaker": null,
+   "text": "deutsche it was the most profitable counterparty um but so yeah i i took their money and over time"
+  },
+  {
+   "start": 3300.26,
+   "end": 3306.74,
+   "speaker": null,
+   "text": "they just said look i mean this is this guy is taking our money let's just increase the spread"
+  },
+  {
+   "start": 3306.74,
+   "end": 3308.14,
+   "speaker": null,
+   "text": "from one cent to two cents."
+  },
+  {
+   "start": 3308.34,
+   "end": 3309.0,
+   "speaker": null,
+   "text": "Now, you have to be,"
+  },
+  {
+   "start": 3309.22,
+   "end": 3311.14,
+   "speaker": null,
+   "text": "if you put yourself in the position of the bank,"
+  },
+  {
+   "start": 3311.76,
+   "end": 3313.7,
+   "speaker": null,
+   "text": "that is not an easy decision to make, right?"
+  },
+  {
+   "start": 3313.74,
+   "end": 3316.58,
+   "speaker": null,
+   "text": "Because there's BNP and Sokjen and Goldman and HSBC"
+  },
+  {
+   "start": 3316.58,
+   "end": 3317.82,
+   "speaker": null,
+   "text": "and all the other banks out there"
+  },
+  {
+   "start": 3317.82,
+   "end": 3319.0,
+   "speaker": null,
+   "text": "who are still quoting at one."
+  },
+  {
+   "start": 3319.26,
+   "end": 3321.24,
+   "speaker": null,
+   "text": "So they would have a competitive advantage"
+  },
+  {
+   "start": 3321.24,
+   "end": 3322.42,
+   "speaker": null,
+   "text": "in the retail market."
+  },
+  {
+   "start": 3322.6,
+   "end": 3323.78,
+   "speaker": null,
+   "text": "They could go and show,"
+  },
+  {
+   "start": 3323.88,
+   "end": 3325.2,
+   "speaker": null,
+   "text": "hey, we're still quoting at one."
+  },
+  {
+   "start": 3325.3,
+   "end": 3326.46,
+   "speaker": null,
+   "text": "You should come and trade with me."
+  },
+  {
+   "start": 3326.7,
+   "end": 3327.44,
+   "speaker": null,
+   "text": "Don't trade with Deutsche."
+  },
+  {
+   "start": 3327.58,
+   "end": 3328.62,
+   "speaker": null,
+   "text": "They're obviously more expensive."
+  },
+  {
+   "start": 3329.12,
+   "end": 3331.2,
+   "speaker": null,
+   "text": "So it's a difficult decision for the bank to make."
+  },
+  {
+   "start": 3331.32,
+   "end": 3333.3,
+   "speaker": null,
+   "text": "But Deutsche did make that decision"
+  },
+  {
+   "start": 3333.3,
+   "end": 3335.86,
+   "speaker": null,
+   "text": "and they increased the bid offer spread to two cents."
+  },
+  {
+   "start": 3335.86,
+   "end": 3350.66,
+   "speaker": null,
+   "text": "So it was very difficult then for me, slash impossible, to trade with Deutsche Bank because it was just too high of a bid offer cost, given the short-termness of the trade that I had on."
+  },
+  {
+   "start": 3351.56,
+   "end": 3356.86,
+   "speaker": null,
+   "text": "And so I focused my activity on BNP and Sokjin and Goldman, who were still trading at one cent."
+  },
+  {
+   "start": 3357.92,
+   "end": 3363.72,
+   "speaker": null,
+   "text": "But then over time, they also changed to two cents, and that is kind of like what killed it."
+  },
+  {
+   "start": 3363.72,
+   "end": 3369.5,
+   "speaker": null,
+   "text": "and ever since the market is at two cents so i guess uh i've been one of the reasons why"
+  },
+  {
+   "start": 3369.5,
+   "end": 3376.6,
+   "speaker": null,
+   "text": "the german warrant market no longer quotes at one cent spread but is now trading at two which is"
+  },
+  {
+   "start": 3376.6,
+   "end": 3384.46,
+   "speaker": null,
+   "text": "still a tad cheaper than what you would see on eurox but big enough for there not to be an easy"
+  },
+  {
+   "start": 3384.46,
+   "end": 3391.36,
+   "speaker": null,
+   "text": "arbitrage opportunity this may be a silly question that kind of misses the point but i'll ask it"
+  },
+  {
+   "start": 3391.36,
+   "end": 3400.74,
+   "speaker": null,
+   "text": "regardless. How come you would never execute one leg on the warrants, so the structured retail"
+  },
+  {
+   "start": 3400.74,
+   "end": 3409.61,
+   "speaker": null,
+   "text": "product, and then the other leg on Eurex? Well, because Eurex is fairly priced, right?"
+  },
+  {
+   "start": 3411.19,
+   "end": 3418.09,
+   "speaker": null,
+   "text": "Eurex is a two-sided market where volatility is, let's just say fair, because it's determined by"
+  },
+  {
+   "start": 3418.09,
+   "end": 3424.41,
+   "speaker": null,
+   "text": "buyers and sellers in real time but you've got one leg which is fair and then the warrants which"
+  },
+  {
+   "start": 3424.41,
+   "end": 3433.07,
+   "speaker": null,
+   "text": "are inaccurately priced oh i see yeah no but so when the volatility surface uh of the bank is out"
+  },
+  {
+   "start": 3433.07,
+   "end": 3439.87,
+   "speaker": null,
+   "text": "of whack it makes their calls and the puts too cheap right so yes you're right i could have"
+  },
+  {
+   "start": 3439.87,
+   "end": 3445.61,
+   "speaker": null,
+   "text": "traded just one leg with the bank or against the bank buying volatility on the cheap there"
+  },
+  {
+   "start": 3445.61,
+   "end": 3452.29,
+   "speaker": null,
+   "text": "and putting on the hedge on urex where it would be more expensive um but obviously i have an"
+  },
+  {
+   "start": 3452.29,
+   "end": 3458.09,
+   "speaker": null,
+   "text": "incentive to do both with the bank because the bank on both has a two type of offer spread and"
+  },
+  {
+   "start": 3458.09,
+   "end": 3464.07,
+   "speaker": null,
+   "text": "on both they're too cheap so there's just more more bang for the buck there okay yeah that's"
+  },
+  {
+   "start": 3464.07,
+   "end": 3469.31,
+   "speaker": null,
+   "text": "probably quite a key point glad i asked that question i mean i guess this is probably my"
+  },
+  {
+   "start": 3469.31,
+   "end": 3473.79,
+   "speaker": null,
+   "text": "lack of knowledge about options kind of showing through there but yeah thanks for clarifying that"
+  },
+  {
+   "start": 3473.79,
+   "end": 3479.95,
+   "speaker": null,
+   "text": "no worries and the other thing that is maybe well it's probably interesting to know but"
+  },
+  {
+   "start": 3479.95,
+   "end": 3485.87,
+   "speaker": null,
+   "text": "a volatility volatility essentially when you're trading options you're trading volatility"
+  },
+  {
+   "start": 3485.87,
+   "end": 3491.89,
+   "speaker": null,
+   "text": "right and the volatility has a bid and an offer think about the volatility surface being quoted"
+  },
+  {
+   "start": 3491.89,
+   "end": 3496.05,
+   "speaker": null,
+   "text": "on the bid and being quoted on the offer there's there's a spread between you know"
+  },
+  {
+   "start": 3496.05,
+   "end": 3499.13,
+   "speaker": null,
+   "text": "offer volatility and bid volatility."
+  },
+  {
+   "start": 3500.21,
+   "end": 3503.67,
+   "speaker": null,
+   "text": "Now, the warrants, obviously, when you buy them,"
+  },
+  {
+   "start": 3503.81,
+   "end": 3505.13,
+   "speaker": null,
+   "text": "they're always long volatility."
+  },
+  {
+   "start": 3505.87,
+   "end": 3509.83,
+   "speaker": null,
+   "text": "So the bank would quote the offer side of the volatility surface"
+  },
+  {
+   "start": 3509.83,
+   "end": 3510.85,
+   "speaker": null,
+   "text": "if they had one."
+  },
+  {
+   "start": 3512.81,
+   "end": 3515.19,
+   "speaker": null,
+   "text": "But they have a bunch of other products,"
+  },
+  {
+   "start": 3516.79,
+   "end": 3520.99,
+   "speaker": null,
+   "text": "autocallables and all sorts of structure products"
+  },
+  {
+   "start": 3520.99,
+   "end": 3525.19,
+   "speaker": null,
+   "text": "where the end customer is short volatility"
+  },
+  {
+   "start": 3525.19,
+   "end": 3531.77,
+   "speaker": null,
+   "text": "as opposed to long volatility as i was with the warrants most of the bank's business is actually"
+  },
+  {
+   "start": 3531.77,
+   "end": 3537.37,
+   "speaker": null,
+   "text": "in products where clients end up being shortfall because clients like to sell volatility for"
+  },
+  {
+   "start": 3537.37,
+   "end": 3545.55,
+   "speaker": null,
+   "text": "a premium you know thinking about this in the yield context if you will and so that created another"
+  },
+  {
+   "start": 3545.55,
+   "end": 3557.39,
+   "speaker": null,
+   "text": "opportunity for me to arbitrage that because the true market on Eurex needs the DAX index to be"
+  },
+  {
+   "start": 3557.39,
+   "end": 3562.39,
+   "speaker": null,
+   "text": "open because the options are actually tied to the DAX and not to the DAX futures contracts,"
+  },
+  {
+   "start": 3562.39,
+   "end": 3570.69,
+   "speaker": null,
+   "text": "but to the DAX index itself, which trades between 9am and 5.30pm my time. But the retail"
+  },
+  {
+   "start": 3570.69,
+   "end": 3577.25,
+   "speaker": null,
+   "text": "structured products market has a pre-market and has a post-market. It's kind of like they start"
+  },
+  {
+   "start": 3577.25,
+   "end": 3583.05,
+   "speaker": null,
+   "text": "quoting at 8 in the morning, which is before the market opens, and they continue to quote after"
+  },
+  {
+   "start": 3583.05,
+   "end": 3590.83,
+   "speaker": null,
+   "text": "5.30 all the way until 10 p.m. So that is interesting because I now have a volatility"
+  },
+  {
+   "start": 3590.83,
+   "end": 3597.85,
+   "speaker": null,
+   "text": "market on the DAX warrants between 8 and 9 when the market is actually still black. The true"
+  },
+  {
+   "start": 3597.85,
+   "end": 3602.93,
+   "speaker": null,
+   "text": "market isn't even open yet but those guys are already quoting volatility in anticipation of"
+  },
+  {
+   "start": 3602.93,
+   "end": 3609.37,
+   "speaker": null,
+   "text": "where the market is going to be in an hour's time and after the market had closed at 5 30 they"
+  },
+  {
+   "start": 3609.37,
+   "end": 3615.31,
+   "speaker": null,
+   "text": "continued to quote volatility until 10 and they're no longer in a position to see the market"
+  },
+  {
+   "start": 3615.31,
+   "end": 3622.39,
+   "speaker": null,
+   "text": "now the pre and the post market quoting um you know the post market they were kind of like tying"
+  },
+  {
+   "start": 3622.39,
+   "end": 3627.99,
+   "speaker": null,
+   "text": "that to what's happening in the Nasdaq and the S&P 500, using this kind of like as a"
+  },
+  {
+   "start": 3627.99,
+   "end": 3634.17,
+   "speaker": null,
+   "text": "beta or kind of like correlating it, tying it to the movement of the American markets."
+  },
+  {
+   "start": 3635.13,
+   "end": 3641.53,
+   "speaker": null,
+   "text": "But the market quoted between eight and nine is a little bit more difficult because it's"
+  },
+  {
+   "start": 3641.53,
+   "end": 3643.57,
+   "speaker": null,
+   "text": "kind of like, well, what does Nikkei do?"
+  },
+  {
+   "start": 3644.07,
+   "end": 3646.25,
+   "speaker": null,
+   "text": "What did the American markets do overnight?"
+  },
+  {
+   "start": 3646.53,
+   "end": 3649.81,
+   "speaker": null,
+   "text": "You just don't know whether there's going to be a big gap in the market, right?"
+  },
+  {
+   "start": 3649.81,
+   "end": 3657.31,
+   "speaker": null,
+   "text": "So they were super conservative, therefore, on their quoting between 8 and 9."
+  },
+  {
+   "start": 3657.83,
+   "end": 3660.27,
+   "speaker": null,
+   "text": "They made volatility very expensive."
+  },
+  {
+   "start": 3661.19,
+   "end": 3665.63,
+   "speaker": null,
+   "text": "I mean, if you're a trader on these desks, that is a reasonable thing to do, right?"
+  },
+  {
+   "start": 3665.69,
+   "end": 3669.63,
+   "speaker": null,
+   "text": "You would say, well, I really don't know where volatility markets are going to be."
+  },
+  {
+   "start": 3670.29,
+   "end": 3672.49,
+   "speaker": null,
+   "text": "We'll open at 9 a.m."
+  },
+  {
+   "start": 3673.35,
+   "end": 3674.39,
+   "speaker": null,
+   "text": "Anything could happen."
+  },
+  {
+   "start": 3674.59,
+   "end": 3675.35,
+   "speaker": null,
+   "text": "Let's be conservative."
+  },
+  {
+   "start": 3675.35,
+   "end": 3680.03,
+   "speaker": null,
+   "text": "Let's just assume something bad will happen and quote it expensively, which is what they did."
+  },
+  {
+   "start": 3680.73,
+   "end": 3687.49,
+   "speaker": null,
+   "text": "So buying warrants pre-market is not a good thing to do because the volatility is super, super expensive."
+  },
+  {
+   "start": 3687.95,
+   "end": 3693.33,
+   "speaker": null,
+   "text": "And as soon as the market opens, they would become way cheaper and I would lose money."
+  },
+  {
+   "start": 3694.01,
+   "end": 3695.49,
+   "speaker": null,
+   "text": "But I could find trades."
+  },
+  {
+   "start": 3695.49,
+   "end": 3704.95,
+   "speaker": null,
+   "text": "I would now go into the pre-market and trade their products where they are actually short volatility or where I would be short volatility."
+  },
+  {
+   "start": 3705.35,
+   "end": 3708.03,
+   "speaker": null,
+   "text": "So they had marked up the volatility surface."
+  },
+  {
+   "start": 3708.23,
+   "end": 3709.69,
+   "speaker": null,
+   "text": "Their volatility surface is too expensive."
+  },
+  {
+   "start": 3710.21,
+   "end": 3712.91,
+   "speaker": null,
+   "text": "I'm trading a product where I sell volatility."
+  },
+  {
+   "start": 3713.19,
+   "end": 3713.69,
+   "speaker": null,
+   "text": "So that's great."
+  },
+  {
+   "start": 3713.79,
+   "end": 3715.43,
+   "speaker": null,
+   "text": "So I'm selling volatility in the pre-market."
+  },
+  {
+   "start": 3716.83,
+   "end": 3719.39,
+   "speaker": null,
+   "text": "And then they update at 9 a.m. when the market opens."
+  },
+  {
+   "start": 3720.11,
+   "end": 3722.63,
+   "speaker": null,
+   "text": "And I make a profit on that product as well."
+  },
+  {
+   "start": 3723.93,
+   "end": 3726.21,
+   "speaker": null,
+   "text": "So when you were selling volatility,"
+  },
+  {
+   "start": 3726.21,
+   "end": 3728.49,
+   "speaker": null,
+   "text": "what product were you using to get exposure there?"
+  },
+  {
+   "start": 3729.11,
+   "end": 3730.31,
+   "speaker": null,
+   "text": "Think about a call spread."
+  },
+  {
+   "start": 3730.87,
+   "end": 3732.79,
+   "speaker": null,
+   "text": "They call that discount options."
+  },
+  {
+   "start": 3732.91,
+   "end": 3733.91,
+   "speaker": null,
+   "text": "It's a weird name."
+  },
+  {
+   "start": 3733.91,
+   "end": 3738.77,
+   "speaker": null,
+   "text": "but let's go back to the example because we've used this a couple of times where the dax trades"
+  },
+  {
+   "start": 3738.77,
+   "end": 3746.15,
+   "speaker": null,
+   "text": "at 13 000 which is roughly where it trades today um they would create a package where you can trade"
+  },
+  {
+   "start": 3746.15,
+   "end": 3754.67,
+   "speaker": null,
+   "text": "a call spread such as long the 10 000 strike call and short 13 000 strike call that's a call spread"
+  },
+  {
+   "start": 3754.67,
+   "end": 3762.19,
+   "speaker": null,
+   "text": "long 10 short 13 right and they would package that together again on the bank's paper in a note with"
+  },
+  {
+   "start": 3762.19,
+   "end": 3770.61,
+   "speaker": null,
+   "text": "a QSIP and an ISIN, and you can trade that package in one go. Now, the 10,000 strike call,"
+  },
+  {
+   "start": 3771.11,
+   "end": 3775.83,
+   "speaker": null,
+   "text": "and by the way, we're talking about something that has only, let's say, a month or five weeks"
+  },
+  {
+   "start": 3775.83,
+   "end": 3781.59,
+   "speaker": null,
+   "text": "or six weeks left to maturity, right? So the 10,000 strike call is way in the money because"
+  },
+  {
+   "start": 3781.59,
+   "end": 3787.37,
+   "speaker": null,
+   "text": "the market trades at 13,000, which means that that call has a delta of close to one. It had"
+  },
+  {
+   "start": 3787.37,
+   "end": 3793.29,
+   "speaker": null,
+   "text": "almost no more vega it has no more gamma it has all the other sensitivities are kind of gone the"
+  },
+  {
+   "start": 3793.29,
+   "end": 3800.07,
+   "speaker": null,
+   "text": "action is on the 13 000 strike call which is the short leg right because that is at the money that"
+  },
+  {
+   "start": 3800.07,
+   "end": 3808.63,
+   "speaker": null,
+   "text": "has a delta of 0.50 that has a great deal of gamma that is long volatility but because the package"
+  },
+  {
+   "start": 3808.63,
+   "end": 3816.49,
+   "speaker": null,
+   "text": "is short that option if i buy it i'm short the 30 000 strike call and sometimes i was doing this in"
+  },
+  {
+   "start": 3816.49,
+   "end": 3823.33,
+   "speaker": null,
+   "text": "the pre-market when they had the volatility surfaces marked way too expensively and i would"
+  },
+  {
+   "start": 3823.33,
+   "end": 3832.73,
+   "speaker": null,
+   "text": "buy this between say 8 15 in the morning and 8 uh close to 9 a.m before they opened and then"
+  },
+  {
+   "start": 3832.73,
+   "end": 3836.85,
+   "speaker": null,
+   "text": "immediately when the market opened it took them kind of like a minute or two like a minute past"
+  },
+  {
+   "start": 3836.85,
+   "end": 3840.77,
+   "speaker": null,
+   "text": "nine or two minutes past nine they would recalibrate the volatility surface because"
+  },
+  {
+   "start": 3840.77,
+   "end": 3845.89,
+   "speaker": null,
+   "text": "that's when urex starts trading um and then it will all come back in line and i would show a"
+  },
+  {
+   "start": 3845.89,
+   "end": 3857.81,
+   "speaker": null,
+   "text": "profit uh on these on these products fantastic yeah this is the the funny thing is you know i"
+  },
+  {
+   "start": 3857.81,
+   "end": 3865.39,
+   "speaker": null,
+   "text": "was doing this and you know they didn't know me by name but the brokers they knew my name"
+  },
+  {
+   "start": 3865.39,
+   "end": 3870.81,
+   "speaker": null,
+   "text": "because my orders were going through these brokers but the brokers didn't really care because"
+  },
+  {
+   "start": 3870.81,
+   "end": 3876.89,
+   "speaker": null,
+   "text": "I wasn't eating into the brokers P&L. The brokers loved me because I was trading so much, right?"
+  },
+  {
+   "start": 3877.65,
+   "end": 3883.77,
+   "speaker": null,
+   "text": "And twice a year, these brokers, they would do something special for their best clients. They"
+  },
+  {
+   "start": 3883.77,
+   "end": 3887.91,
+   "speaker": null,
+   "text": "would invite their best clients, the most active traders, the people that, you know, pay the most"
+  },
+  {
+   "start": 3887.91,
+   "end": 3892.83,
+   "speaker": null,
+   "text": "commission to something that's really nice. Like, you know, a big soccer game. I live in the"
+  },
+  {
+   "start": 3892.83,
+   "end": 3898.71,
+   "speaker": null,
+   "text": "proximity of Munich. So there's Bayern Munich and, you know, they would invite you to the lounge and"
+  },
+  {
+   "start": 3898.71,
+   "end": 3903.87,
+   "speaker": null,
+   "text": "you see a champions league match and it's like champagne and beer and dinner and everything"
+  },
+  {
+   "start": 3903.87,
+   "end": 3909.57,
+   "speaker": null,
+   "text": "right but they would also invite the banks because the banks were kind of like subsidizing"
+  },
+  {
+   "start": 3909.57,
+   "end": 3914.15,
+   "speaker": null,
+   "text": "or sponsoring the events and they were doing presentations on their latest products so they"
+  },
+  {
+   "start": 3914.15,
+   "end": 3920.63,
+   "speaker": null,
+   "text": "would it was so funny because you know i was there and then the deutsche bank trader or whoever"
+  },
+  {
+   "start": 3920.63,
+   "end": 3928.19,
+   "speaker": null,
+   "text": "goldman trader who i was actually trading against was also there i knew that i was uh trading as"
+  },
+  {
+   "start": 3928.19,
+   "end": 3934.17,
+   "speaker": null,
+   "text": "guy but this person didn't know me right so i needed to pretend that oh yeah you know i'm"
+  },
+  {
+   "start": 3934.17,
+   "end": 3941.39,
+   "speaker": null,
+   "text": "i'm just bullish i'm just long i'm just you know dabbling around funny yeah little did they know"
+  },
+  {
+   "start": 3941.39,
+   "end": 3947.51,
+   "speaker": null,
+   "text": "anyway let's leave it there moritz share your twitter uh your website and if you're still"
+  },
+  {
+   "start": 3947.51,
+   "end": 3954.95,
+   "speaker": null,
+   "text": "doing your podcast right yeah every every once in a while i do that podcast um people can"
+  },
+  {
+   "start": 3954.95,
+   "end": 3962.99,
+   "speaker": null,
+   "text": "probably find me on on real vision um where every once in a while i uh interview you know some of"
+  },
+  {
+   "start": 3962.99,
+   "end": 3968.99,
+   "speaker": null,
+   "text": "who i think are the best traders uh in our space both in traditional markets and also in the"
+  },
+  {
+   "start": 3968.99,
+   "end": 3974.35,
+   "speaker": null,
+   "text": "crypto markets you can find me on twoquants.com that's a website that i run together with"
+  },
+  {
+   "start": 3974.35,
+   "end": 3980.71,
+   "speaker": null,
+   "text": "a friend of mine who's also called moritz funnily enough um and my twitter handle is"
+  },
+  {
+   "start": 3980.71,
+   "end": 3987.59,
+   "speaker": null,
+   "text": "moritz seabird so you know if if you type in my name uh it'll it'll pop up and you'll find me"
+  },
+  {
+   "start": 3987.59,
+   "end": 3993.19,
+   "speaker": null,
+   "text": "okay well we'll put links to uh everything you just mentioned there in the show notes of course"
+  },
+  {
+   "start": 3993.19,
+   "end": 4001.75,
+   "speaker": null,
+   "text": "uh like we do every time actually just real quick a quick word from myself to the listeners um as"
+  },
+  {
+   "start": 4001.75,
+   "end": 4009.25,
+   "speaker": null,
+   "text": "tessa's probably mentioned at the uh front of this episode this is my final uh episode hosting chat"
+  },
+  {
+   "start": 4009.25,
+   "end": 4017.27,
+   "speaker": null,
+   "text": "with traders. If you didn't catch that news for some reason, I will refer you to the public service"
+  },
+  {
+   "start": 4017.27,
+   "end": 4024.01,
+   "speaker": null,
+   "text": "announcement I did on episode 238. So check that out. Otherwise, if you'd like to keep in touch"
+  },
+  {
+   "start": 4024.01,
+   "end": 4031.81,
+   "speaker": null,
+   "text": "with me, best thing to do is follow my personal Twitter, which is at Aaron Firefield. Pretty"
+  },
+  {
+   "start": 4031.81,
+   "end": 4037.19,
+   "speaker": null,
+   "text": "simple. Of course, guys, appreciate all the love and support over the years. It's been real."
+  },
+  {
+   "start": 4037.19,
+   "end": 4042.67,
+   "speaker": null,
+   "text": "uh maritz thank you very much for doing this i'm glad we um got the opportunity to have this"
+  },
+  {
+   "start": 4042.67,
+   "end": 4048.15,
+   "speaker": null,
+   "text": "discussion because i just find this sort of thing uh like these true kind of inefficiencies just"
+  },
+  {
+   "start": 4048.15,
+   "end": 4053.65,
+   "speaker": null,
+   "text": "really fascinating so uh i'm i'm very grateful to have had you on so i appreciate your time"
+  },
+  {
+   "start": 4053.65,
+   "end": 4060.53,
+   "speaker": null,
+   "text": "well i am more than grateful it's uh it's you know it's my honor to um have the final episode"
+  },
+  {
+   "start": 4060.53,
+   "end": 4065.57,
+   "speaker": null,
+   "text": "with you and and i guess on behalf of everybody who has ever listened to chat with traders a big"
+  },
+  {
+   "start": 4065.57,
+   "end": 4072.91,
+   "speaker": null,
+   "text": "thank you to you, Aaron, for doing this and for coming up with that great show, which I really"
+  },
+  {
+   "start": 4072.91,
+   "end": 4078.45,
+   "speaker": null,
+   "text": "enjoy, love. So you've done a great job and thank you for doing it."
+  },
+  {
+   "start": 4079.27,
+   "end": 4083.03,
+   "speaker": null,
+   "text": "Right back at you. Thanks for coming on the podcast. Over and out."
+  },
+  {
+   "start": 4084.59,
+   "end": 4088.93,
+   "speaker": null,
+   "text": "You've reached the end of this episode of Chat with Traders, but rest assured,"
+  },
+  {
+   "start": 4088.93,
+   "end": 4094.91,
+   "speaker": null,
+   "text": "there are more episodes loaded with real market insight and zero hype on the way soon."
+  },
+  {
+   "start": 4094.91,
+   "end": 4097.91,
+   "speaker": null,
+   "text": "So to stay updated with each great new release,"
+  },
+  {
+   "start": 4098.27,
+   "end": 4100.07,
+   "speaker": null,
+   "text": "subscribe to the podcast and iTunes,"
+  },
+  {
+   "start": 4100.35,
+   "end": 4102.63,
+   "speaker": null,
+   "text": "and we'd love it if you'd leave a rating and review."
+  },
+  {
+   "start": 4103.11,
+   "end": 4105.65,
+   "speaker": null,
+   "text": "We'll catch you next time on Chat with Traders."
+  },
+  {
+   "start": 4106.93,
+   "end": 4146.87,
+   "speaker": null,
+   "text": "For 24th, you still have one gift left to buy,"
+  },
+  {
+   "start": 4147.33,
+   "end": 4148.53,
+   "speaker": null,
+   "text": "but you're a Sam's Club member."
+  },
+  {
+   "start": 4148.85,
+   "end": 4149.55,
+   "speaker": null,
+   "text": "You don't panic."
+  },
+  {
+   "start": 4149.89,
+   "end": 4150.97,
+   "speaker": null,
+   "text": "You pick up curbside."
+  },
+  {
+   "start": 4151.53,
+   "end": 4153.03,
+   "speaker": null,
+   "text": "Top-notch gifts right to your trunk."
+  },
+  {
+   "start": 4153.39,
+   "end": 4154.05,
+   "speaker": null,
+   "text": "Come join us."
+  },
+  {
+   "start": 4154.75,
+   "end": 4155.21,
+   "speaker": null,
+   "text": "Sam's Club."
+  },
+  {
+   "start": 4155.47,
+   "end": 4157.13,
+   "speaker": null,
+   "text": "On eligible items, see samsclub.com"
+  },
+  {
+   "start": 4157.13,
+   "end": 4158.63,
+   "speaker": null,
+   "text": "slash terms and conditions for full terms."
+  }
+ ]
+}

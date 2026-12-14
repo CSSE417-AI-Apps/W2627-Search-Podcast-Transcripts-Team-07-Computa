@@ -1,0 +1,5382 @@
+{
+ "filename": "66923d5dfea65c55",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: 222: Luke Cummings – Mergers & Acquisitions: The Ultimate Game of Poker"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: Returning to Chat With Traders podcast, Luke Cummings—CIO of Harvest Lane Asset Management—details his funds’ core strategy of trading mergers and acquisitions… Step-by-step, Luke explains his methods of assessing a takeover bid when it first hits the market, initiating"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "a position, monitoring news flow, and ultimately, booking a profit/loss when the change of control takes place (or the deal falls through!) Show notes: https://chatwithtraders.com/222 Learn more about your ad choices. Visit megaphone.fm/adchoices"
+  },
+  {
+   "start": 0.98,
+   "end": 3.26,
+   "speaker": null,
+   "text": "This episode is brought to you by Google Chrome."
+  },
+  {
+   "start": 3.48,
+   "end": 6.48,
+   "speaker": null,
+   "text": "You think you know a browser, but Gemini and Chrome, that's new."
+  },
+  {
+   "start": 6.76,
+   "end": 8.7,
+   "speaker": null,
+   "text": "It can help you with practically anything on the web,"
+  },
+  {
+   "start": 8.98,
+   "end": 12.38,
+   "speaker": null,
+   "text": "like restoring a vintage motorcycle from a 50-page restoration block,"
+  },
+  {
+   "start": 12.48,
+   "end": 15.44,
+   "speaker": null,
+   "text": "or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 15.88,
+   "end": 17.22,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 17.5,
+   "end": 19.26,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 19.62,
+   "end": 20.94,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 21.24,
+   "end": 24.56,
+   "speaker": null,
+   "text": "Check responses set up required, compatibility and availability varies 18+."
+  },
+  {
+   "start": 24.56,
+   "end": 28.52,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed."
+  },
+  {
+   "start": 28.8,
+   "end": 30.7,
+   "speaker": null,
+   "text": "You're ready to level up your business,"
+  },
+  {
+   "start": 30.7,
+   "end": 36.36,
+   "speaker": null,
+   "text": "but the pressure to find the right person to make that happen is intense. Indeed Sponsored Jobs can"
+  },
+  {
+   "start": 36.36,
+   "end": 41.78,
+   "speaker": null,
+   "text": "help carry the load. It boosts your job post to help it reach quality talent fast. Cut through"
+  },
+  {
+   "start": 41.78,
+   "end": 48.14,
+   "speaker": null,
+   "text": "the chaos with Indeed Sponsored Jobs. Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 48.56,
+   "end": 53.54,
+   "speaker": null,
+   "text": "Terms and conditions apply. Hiring now? Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 58.87,
+   "end": 63.69,
+   "speaker": null,
+   "text": "Markets, speculation, and risk. This is the Chat with Traders podcast,"
+  },
+  {
+   "start": 63.69,
+   "end": 70.65,
+   "speaker": null,
+   "text": "hosted by Aaron Fifield. What's up and welcome my friends. You are listening to"
+  },
+  {
+   "start": 70.65,
+   "end": 79.99,
+   "speaker": null,
+   "text": "Chat with Traders episode 222. Today, my guest is Luke Cummings and I'm sure a few of my day ones"
+  },
+  {
+   "start": 79.99,
+   "end": 87.85,
+   "speaker": null,
+   "text": "will remember Luke from way back when he was a guest on episode 31. But either way, Luke is the"
+  },
+  {
+   "start": 87.85,
+   "end": 95.29,
+   "speaker": null,
+   "text": "CIO of Harvest Lane Asset Management, a Sydney-based hedge fund with a core strategy of"
+  },
+  {
+   "start": 95.29,
+   "end": 103.29,
+   "speaker": null,
+   "text": "trading and mergers and acquisitions, or M&A for short. Now, unlike our first chat in 2015,"
+  },
+  {
+   "start": 103.69,
+   "end": 110.77,
+   "speaker": null,
+   "text": "where we spoke about all sorts, this time I had one very specific objective when asking Luke back."
+  },
+  {
+   "start": 110.77,
+   "end": 118.51,
+   "speaker": null,
+   "text": "how to properly assess and successfully trade around takeovers you know i think it's quite"
+  },
+  {
+   "start": 118.51,
+   "end": 124.29,
+   "speaker": null,
+   "text": "easy to be intimidated by the idea of trading takeovers as there can be many moving parts"
+  },
+  {
+   "start": 124.29,
+   "end": 129.31,
+   "speaker": null,
+   "text": "and i know for me it's certainly a bit of a knowledge gap but as there are plenty of"
+  },
+  {
+   "start": 129.31,
+   "end": 134.61,
+   "speaker": null,
+   "text": "professional traders out there who have built their entire career solely on takeovers and"
+  },
+  {
+   "start": 134.61,
+   "end": 141.71,
+   "speaker": null,
+   "text": "merger arbitrage, I feel it's worthwhile to at least gain a base understanding of how these"
+  },
+  {
+   "start": 141.71,
+   "end": 147.51,
+   "speaker": null,
+   "text": "deals come together and how to spot potentially profitable opportunities when they exist."
+  },
+  {
+   "start": 148.51,
+   "end": 154.65,
+   "speaker": null,
+   "text": "Believe me, Luke does a phenomenal job of explaining the entire process from the point"
+  },
+  {
+   "start": 154.65,
+   "end": 159.69,
+   "speaker": null,
+   "text": "of when a takeover bid is first announced to the market right through to completion."
+  },
+  {
+   "start": 159.69,
+   "end": 167.59,
+   "speaker": null,
+   "text": "I learned heaps and I'm confident you will also. Folks, I'm pleased to present Luke Cummings."
+  },
+  {
+   "start": 170.57,
+   "end": 179.01,
+   "speaker": null,
+   "text": "You know, I am actively trading, mostly day trading, but obviously I'm seeing all the"
+  },
+  {
+   "start": 179.01,
+   "end": 183.35,
+   "speaker": null,
+   "text": "announcements that hit the market throughout the day and sort of pre-market, et cetera."
+  },
+  {
+   "start": 184.05,
+   "end": 190.19,
+   "speaker": null,
+   "text": "And as you're well aware, these announcements come out about takeovers, et cetera, and these"
+  },
+  {
+   "start": 190.19,
+   "end": 197.29,
+   "speaker": null,
+   "text": "deals happening i very rarely trade around these events mostly because i'm pretty clueless about"
+  },
+  {
+   "start": 197.29,
+   "end": 203.25,
+   "speaker": null,
+   "text": "you know the ins and outs of how it all works and where there's kind of an opportunity to be had and"
+  },
+  {
+   "start": 203.25,
+   "end": 209.15,
+   "speaker": null,
+   "text": "if there is an opportunity to be had so so pretty much when i see these kind of announcements i just"
+  },
+  {
+   "start": 209.15,
+   "end": 214.51,
+   "speaker": null,
+   "text": "ignore them for the most part which means i'm probably ignoring some uh some some good"
+  },
+  {
+   "start": 214.51,
+   "end": 219.79,
+   "speaker": null,
+   "text": "opportunities from time to time. So I'd just like to speak with you kind of about how you"
+  },
+  {
+   "start": 219.79,
+   "end": 227.39,
+   "speaker": null,
+   "text": "assess these potential opportunities around takeovers, how you initiate a position. I guess"
+  },
+  {
+   "start": 227.39,
+   "end": 233.67,
+   "speaker": null,
+   "text": "then we'll go into, you know, how you manage the trade and news flow, which comes out. And then"
+  },
+  {
+   "start": 233.67,
+   "end": 240.03,
+   "speaker": null,
+   "text": "obviously the backend, like exiting the trade. So, you know, let me put forward a scenario to you."
+  },
+  {
+   "start": 240.03,
+   "end": 246.51,
+   "speaker": null,
+   "text": "so you get to the screens tomorrow morning market hasn't opened yet you're just sifting through the"
+  },
+  {
+   "start": 246.51,
+   "end": 253.79,
+   "speaker": null,
+   "text": "the pre-market announcements you see company abc has made a bid to take over company xyz"
+  },
+  {
+   "start": 253.79,
+   "end": 260.97,
+   "speaker": null,
+   "text": "first things first where do you even begin in assessing if there's a potential trade"
+  },
+  {
+   "start": 260.97,
+   "end": 268.47,
+   "speaker": null,
+   "text": "sure so i think the first thing we're primarily interested in is you know how credible is the bid"
+  },
+  {
+   "start": 268.47,
+   "end": 274.65,
+   "speaker": null,
+   "text": "in terms of, you know, things like, is it binding or non-binding? Who's the bidder?"
+  },
+  {
+   "start": 275.23,
+   "end": 282.49,
+   "speaker": null,
+   "text": "Is it funded? Have they completed other successful transactions previously? Are they an Australian"
+  },
+  {
+   "start": 282.49,
+   "end": 287.99,
+   "speaker": null,
+   "text": "bidder or an international bidder? What's the company that's being bid for? Is it politically"
+  },
+  {
+   "start": 287.99,
+   "end": 294.35,
+   "speaker": null,
+   "text": "sensitive? Is there going to be potentially an ACCC or a FURB issue? Where's the stock been"
+  },
+  {
+   "start": 294.35,
+   "end": 299.37,
+   "speaker": null,
+   "text": "trading at most recently? What's the price that the transaction is proposed at? Is that premium"
+  },
+  {
+   "start": 299.37,
+   "end": 306.01,
+   "speaker": null,
+   "text": "likely to be enough? Who are the major shareholders? If we can get a feel for,"
+  },
+  {
+   "start": 306.31,
+   "end": 310.87,
+   "speaker": null,
+   "text": "which you maybe can't do immediately, perhaps what they paid or their average price might be"
+  },
+  {
+   "start": 310.87,
+   "end": 317.27,
+   "speaker": null,
+   "text": "and where they're likely to see value. Any broker research that we have or just in terms of general"
+  },
+  {
+   "start": 317.27,
+   "end": 323.65,
+   "speaker": null,
+   "text": "price targets for the security to get a feel for whether the bid price or the proposed bid price"
+  },
+  {
+   "start": 323.65,
+   "end": 329.51,
+   "speaker": null,
+   "text": "is appropriate you know where's the stock trading in terms of its you know most recent 12 month"
+  },
+  {
+   "start": 329.51,
+   "end": 335.53,
+   "speaker": null,
+   "text": "trading history and perhaps longer in some instances you know because all of those are"
+  },
+  {
+   "start": 335.53,
+   "end": 339.17,
+   "speaker": null,
+   "text": "factors I guess there's really two things that we sort of think about here is there's the potential"
+  },
+  {
+   "start": 339.17,
+   "end": 344.85,
+   "speaker": null,
+   "text": "that the transaction completes in its current form or is improved upon and I guess we'll get"
+  },
+  {
+   "start": 344.85,
+   "end": 349.77,
+   "speaker": null,
+   "text": "to that later in the conversation but you know first and foremost what we're really trying to do"
+  },
+  {
+   "start": 349.77,
+   "end": 356.07,
+   "speaker": null,
+   "text": "is figure out what's the chances that whatever the proposed transaction is can proceed because"
+  },
+  {
+   "start": 356.07,
+   "end": 362.07,
+   "speaker": null,
+   "text": "the way that you lose money trading these events and takeovers in particular is that"
+  },
+  {
+   "start": 362.07,
+   "end": 367.31,
+   "speaker": null,
+   "text": "the announcement comes out, let's say tomorrow morning, as you say, stock resumes trading at"
+  },
+  {
+   "start": 367.31,
+   "end": 374.37,
+   "speaker": null,
+   "text": "10 o'clock or just after and the stock's now up, let's say, 15% because of the announcement of"
+  },
+  {
+   "start": 374.37,
+   "end": 380.43,
+   "speaker": null,
+   "text": "the bid approach you know i think you said stock abc let's say it was trading at 70 cents you know"
+  },
+  {
+   "start": 380.43,
+   "end": 387.47,
+   "speaker": null,
+   "text": "the bids at 90 cents for argument's sake um and the stock's trading you know 83 84 um if you pay"
+  },
+  {
+   "start": 387.47,
+   "end": 393.55,
+   "speaker": null,
+   "text": "83 84 and end up getting 90 in time that's great um you know if you pay 83 or 84 and end up getting"
+  },
+  {
+   "start": 393.55,
+   "end": 398.65,
+   "speaker": null,
+   "text": "a dollar a dollar 10 or a dollar 20 or more um obviously even better what you don't want to do"
+  },
+  {
+   "start": 398.65,
+   "end": 404.07,
+   "speaker": null,
+   "text": "is um you know buy the stock for 83 or 84 and find out that you know because the transaction"
+  },
+  {
+   "start": 404.07,
+   "end": 411.35,
+   "speaker": null,
+   "text": "falls over, the stock goes back to 70 or 65 or lower depending on the circumstances as to why"
+  },
+  {
+   "start": 411.35,
+   "end": 416.37,
+   "speaker": null,
+   "text": "the transaction didn't proceed. So over a sort of medium-term timeframe, that's how we would"
+  },
+  {
+   "start": 416.37,
+   "end": 421.13,
+   "speaker": null,
+   "text": "think about the transaction. I guess from a day trading perspective, which doesn't sort of tend"
+  },
+  {
+   "start": 421.13,
+   "end": 426.89,
+   "speaker": null,
+   "text": "to suit us that well given the size of the money that we're running now. But my process would be"
+  },
+  {
+   "start": 426.89,
+   "end": 432.25,
+   "speaker": null,
+   "text": "largely the same instead of thinking about whether I could hold the security for two, three or four"
+  },
+  {
+   "start": 432.25,
+   "end": 438.01,
+   "speaker": null,
+   "text": "months. So, I guess I'm just trying to figure out if I were trying to day trade it, what an"
+  },
+  {
+   "start": 438.01,
+   "end": 442.71,
+   "speaker": null,
+   "text": "appropriate level is for the stock to trade at. Obviously, you can buy it more cheaply than that."
+  },
+  {
+   "start": 442.89,
+   "end": 448.29,
+   "speaker": null,
+   "text": "The market does tend to be semi-efficient within a fairly short period of time in pricing these"
+  },
+  {
+   "start": 448.29,
+   "end": 455.15,
+   "speaker": null,
+   "text": "bids, probably less efficient over the medium term and we can discuss why that's the case a"
+  },
+  {
+   "start": 455.15,
+   "end": 461.07,
+   "speaker": null,
+   "text": "little later. Okay. Just to be clear, I'm not trying to get you to frame this as a potential"
+  },
+  {
+   "start": 461.07,
+   "end": 465.67,
+   "speaker": null,
+   "text": "day trade? I mean, I guess a few questions just to bounce off what you've said there,"
+  },
+  {
+   "start": 466.35,
+   "end": 471.43,
+   "speaker": null,
+   "text": "and this is going to sort of show how clueless I am about these, but what's the difference between"
+  },
+  {
+   "start": 471.43,
+   "end": 479.85,
+   "speaker": null,
+   "text": "a binding and a non-binding takeover? Yeah. So, really the main difference is the extent to which"
+  },
+  {
+   "start": 479.85,
+   "end": 486.73,
+   "speaker": null,
+   "text": "the transaction can be enforced, irrespective or largely irrespective of circumstances. So,"
+  },
+  {
+   "start": 486.73,
+   "end": 514.39,
+   "speaker": null,
+   "text": "So, you know, a typical example of a non-binding transaction might be that a private equity firm says they're going to make an indicative non-binding approach, you know, at X price subject to completing due diligence, subject to securing funding, subject to securing, you know, their investment committee approval and, you know, whatever else they sort of, you know, want to attach to the proposal in terms of condition."
+  },
+  {
+   "start": 514.39,
+   "end": 519.01,
+   "speaker": null,
+   "text": "So, the issue with that is, you know, there's a lot of outs there, right?"
+  },
+  {
+   "start": 519.13,
+   "end": 522.67,
+   "speaker": null,
+   "text": "So, let's say that, you know, they do their due diligence and they're not happy."
+  },
+  {
+   "start": 522.77,
+   "end": 524.29,
+   "speaker": null,
+   "text": "Well, you know, they don't proceed."
+  },
+  {
+   "start": 524.85,
+   "end": 528.39,
+   "speaker": null,
+   "text": "Let's say they do their due diligence and they are happy, but the market's fallen 15"
+  },
+  {
+   "start": 528.39,
+   "end": 529.89,
+   "speaker": null,
+   "text": "or 20% during that period."
+  },
+  {
+   "start": 530.25,
+   "end": 534.07,
+   "speaker": null,
+   "text": "You know, they're probably not going to want to proceed, you know, at the original price."
+  },
+  {
+   "start": 534.77,
+   "end": 538.89,
+   "speaker": null,
+   "text": "Perhaps they can get funding, but it's convenient to say that they can't because they don't"
+  },
+  {
+   "start": 538.89,
+   "end": 540.45,
+   "speaker": null,
+   "text": "want to proceed with the transaction."
+  },
+  {
+   "start": 540.45,
+   "end": 544.27,
+   "speaker": null,
+   "text": "So, you know, in that situation, the private equity firm or the bid-up"
+  },
+  {
+   "start": 544.39,
+   "end": 549.95,
+   "speaker": null,
+   "text": "really is just getting a chance to have a free look at the books and kind of understand what"
+  },
+  {
+   "start": 549.95,
+   "end": 555.55,
+   "speaker": null,
+   "text": "the company might be worth. Some people are cynical about private equity approaches in terms"
+  },
+  {
+   "start": 555.55,
+   "end": 561.05,
+   "speaker": null,
+   "text": "of private equity wins both ways in that scenario. Potentially, they get to see what they might be"
+  },
+  {
+   "start": 561.05,
+   "end": 565.85,
+   "speaker": null,
+   "text": "buying and figure out what to pay. But if they're thinking about buying another business in that"
+  },
+  {
+   "start": 565.85,
+   "end": 570.75,
+   "speaker": null,
+   "text": "sector or they've already got one, then it's a free look at someone else's financials and"
+  },
+  {
+   "start": 570.75,
+   "end": 577.75,
+   "speaker": null,
+   "text": "strategy. So, I mentioned before that the main issue with your strategy in terms of how you"
+  },
+  {
+   "start": 577.75,
+   "end": 582.05,
+   "speaker": null,
+   "text": "lose money is if you're paying a premium to enter these positions because you think something's"
+  },
+  {
+   "start": 582.05,
+   "end": 588.63,
+   "speaker": null,
+   "text": "going to happen and then that subsequently fails to eventuate. So, contrast that something that's"
+  },
+  {
+   "start": 588.63,
+   "end": 596.59,
+   "speaker": null,
+   "text": "binding is once a firm implementation deed in the case of a scheme of arrangement or a"
+  },
+  {
+   "start": 596.59,
+   "end": 603.91,
+   "speaker": null,
+   "text": "binding takeover bid you know in terms of a takeover at that point there's a lot less"
+  },
+  {
+   "start": 603.91,
+   "end": 608.89,
+   "speaker": null,
+   "text": "conditionality typically around you know whether the transaction proceeds so once it's a binding"
+  },
+  {
+   "start": 608.89,
+   "end": 614.43,
+   "speaker": null,
+   "text": "and you know whether it's a great offer or not once it's binding you have a lot less outs if"
+  },
+  {
+   "start": 614.43,
+   "end": 618.05,
+   "speaker": null,
+   "text": "you're the bidder so if the market falls and you haven't specifically said that that's an out"
+  },
+  {
+   "start": 618.05,
+   "end": 623.77,
+   "speaker": null,
+   "text": "cause for the transaction then you know you need to proceed with the transaction on that basis if"
+  },
+  {
+   "start": 623.77,
+   "end": 628.31,
+   "speaker": null,
+   "text": "your funding falls over and you haven't made a conditional on funding, then too bad. You need"
+  },
+  {
+   "start": 628.31,
+   "end": 635.93,
+   "speaker": null,
+   "text": "to find a way to proceed with that transaction. So, I guess what I'm saying is it's from a risk"
+  },
+  {
+   "start": 635.93,
+   "end": 640.03,
+   "speaker": null,
+   "text": "reward perspective, you're sort of eliminating certainly not all of the downside, but a lot of"
+  },
+  {
+   "start": 640.03,
+   "end": 645.33,
+   "speaker": null,
+   "text": "the downside because you know you have a legally enforceable contract in place, probably not"
+  },
+  {
+   "start": 645.33,
+   "end": 650.53,
+   "speaker": null,
+   "text": "dissimilar to if you own a house and someone makes an offer to buy it. A verbal offer, I would say,"
+  },
+  {
+   "start": 650.53,
+   "end": 655.17,
+   "speaker": null,
+   "text": "is very different to a written contractually binding offer."
+  },
+  {
+   "start": 655.71,
+   "end": 659.15,
+   "speaker": null,
+   "text": "That's, in layman's terms, how you probably think about it, I guess."
+  },
+  {
+   "start": 660.41,
+   "end": 668.73,
+   "speaker": null,
+   "text": "If it is a non-binding offer, are you going to disregard a potential trade around this"
+  },
+  {
+   "start": 668.73,
+   "end": 670.63,
+   "speaker": null,
+   "text": "or are you going to manage it somewhat differently?"
+  },
+  {
+   "start": 672.31,
+   "end": 673.31,
+   "speaker": null,
+   "text": "Yeah, it's a good question."
+  },
+  {
+   "start": 673.57,
+   "end": 674.59,
+   "speaker": null,
+   "text": "Not necessarily."
+  },
+  {
+   "start": 674.59,
+   "end": 680.67,
+   "speaker": null,
+   "text": "I think certainly we're much more cautious on non-binding transactions than we would"
+  },
+  {
+   "start": 680.67,
+   "end": 681.33,
+   "speaker": null,
+   "text": "be on binding."
+  },
+  {
+   "start": 681.51,
+   "end": 685.47,
+   "speaker": null,
+   "text": "But some of it comes back to what we were sort of discussing before, right?"
+  },
+  {
+   "start": 685.59,
+   "end": 687.49,
+   "speaker": null,
+   "text": "So who is the bidder?"
+  },
+  {
+   "start": 687.55,
+   "end": 692.97,
+   "speaker": null,
+   "text": "Now, if the bidder is a private equity firm, they're the type of bidder that's most likely"
+  },
+  {
+   "start": 692.97,
+   "end": 695.17,
+   "speaker": null,
+   "text": "to walk away from a non-binding transaction."
+  },
+  {
+   "start": 696.09,
+   "end": 699.17,
+   "speaker": null,
+   "text": "It's not necessarily just non-binding transactions that we're cautious of."
+  },
+  {
+   "start": 699.21,
+   "end": 702.99,
+   "speaker": null,
+   "text": "Some years ago, there was, I guess, a trend in the Australian market where you had lots"
+  },
+  {
+   "start": 702.99,
+   "end": 707.65,
+   "speaker": null,
+   "text": "of Chinese bidders, you know, bidding for assets in Australia, you know, seemingly binding"
+  },
+  {
+   "start": 707.65,
+   "end": 712.51,
+   "speaker": null,
+   "text": "in a lot of instances that they would typically find a way to get out of, and it was very"
+  },
+  {
+   "start": 712.51,
+   "end": 715.49,
+   "speaker": null,
+   "text": "difficult for Australian target companies to enforce that."
+  },
+  {
+   "start": 715.49,
+   "end": 719.53,
+   "speaker": null,
+   "text": "So, you know, we're trying to figure out someone like, you know, West Farmers, for"
+  },
+  {
+   "start": 719.53,
+   "end": 724.35,
+   "speaker": null,
+   "text": "example, when they make non-binding offers, you have historically had a history of going"
+  },
+  {
+   "start": 724.35,
+   "end": 731.15,
+   "speaker": null,
+   "text": "binding, you know, some of the, I guess, like big Australian super funds, you know, like"
+  },
+  {
+   "start": 731.15,
+   "end": 736.55,
+   "speaker": null,
+   "text": "the Ware Super being an example, those Super Fund, but Mira being Macquarie's"
+  },
+  {
+   "start": 736.55,
+   "end": 742.37,
+   "speaker": null,
+   "text": "infrastructure and real assets, I think as much for probably corporate reputation reasons,"
+  },
+  {
+   "start": 742.65,
+   "end": 747.57,
+   "speaker": null,
+   "text": "they're more inclined once they've put into the public domain that they're looking at an asset"
+  },
+  {
+   "start": 747.57,
+   "end": 753.79,
+   "speaker": null,
+   "text": "to proceed with the proposed bid. So, that's definitely a factor, I guess, in our thinking."
+  },
+  {
+   "start": 754.45,
+   "end": 759.57,
+   "speaker": null,
+   "text": "Also, it depends, I guess, on the stock itself and whether we think it's in play,"
+  },
+  {
+   "start": 759.57,
+   "end": 765.57,
+   "speaker": null,
+   "text": "whether we think it's cheap, whether, you know, there's a potentially large kind of pool of"
+  },
+  {
+   "start": 765.57,
+   "end": 772.93,
+   "speaker": null,
+   "text": "counter bidders, I suppose. You know, we had a transaction actually still ongoing in a company"
+  },
+  {
+   "start": 772.93,
+   "end": 779.29,
+   "speaker": null,
+   "text": "called Think Child Care, TNK is the ASX code. The initial approach late last year was, I think,"
+  },
+  {
+   "start": 779.33,
+   "end": 784.41,
+   "speaker": null,
+   "text": "at $1.35 initially, which was non-binding. You know, we sort of thought that the stock was worth"
+  },
+  {
+   "start": 784.41,
+   "end": 789.29,
+   "speaker": null,
+   "text": "probably $3 at that stage. Just, you know, some back of the envelope calculations we'd done"
+  },
+  {
+   "start": 789.29,
+   "end": 794.65,
+   "speaker": null,
+   "text": "against comparable companies which seems a little silly to say when the bids at $1.35 and the stock"
+  },
+  {
+   "start": 794.65,
+   "end": 798.95,
+   "speaker": null,
+   "text": "had been trading about a dollar prior at that stage we thought it was sort of worth you know"
+  },
+  {
+   "start": 798.95,
+   "end": 803.33,
+   "speaker": null,
+   "text": "dipping our toe in the water it was a credible bidder who was an industry player so typically"
+  },
+  {
+   "start": 803.33,
+   "end": 808.61,
+   "speaker": null,
+   "text": "if you're getting a corporate buyer so in that instance another child care player you know the"
+  },
+  {
+   "start": 808.61,
+   "end": 814.01,
+   "speaker": null,
+   "text": "chances usually that they proceed with non-binding transactions such that they become binding is"
+  },
+  {
+   "start": 814.01,
+   "end": 819.23,
+   "speaker": null,
+   "text": "higher so in that situation there was a non-binding approach we took a smallish position then"
+  },
+  {
+   "start": 819.23,
+   "end": 824.99,
+   "speaker": null,
+   "text": "there was another non-binding approach from a second party um and then obviously that case in"
+  },
+  {
+   "start": 824.99,
+   "end": 829.37,
+   "speaker": null,
+   "text": "that instance um that's the risk somewhat anyway because all of a sudden now you don't have one"
+  },
+  {
+   "start": 829.37,
+   "end": 833.95,
+   "speaker": null,
+   "text": "non-binding approach you have two non-binding approaches so technically i guess they could"
+  },
+  {
+   "start": 833.95,
+   "end": 840.01,
+   "speaker": null,
+   "text": "both fall over um but it's less likely you know if you've got two um bidders that that they both"
+  },
+  {
+   "start": 840.01,
+   "end": 847.25,
+   "speaker": null,
+   "text": "disappear um you know as it turned out there were um a number of sort of subsequent bids all non-binding"
+  },
+  {
+   "start": 847.25,
+   "end": 852.61,
+   "speaker": null,
+   "text": "at that stage and who appears to be the winning bidder now"
+  },
+  {
+   "start": 852.61,
+   "end": 857.07,
+   "speaker": null,
+   "text": "has since gone binding just recently, stocks at the final bids"
+  },
+  {
+   "start": 857.07,
+   "end": 863.11,
+   "speaker": null,
+   "text": "at $3.20 plus an $0.08 interim dividend plus a large"
+  },
+  {
+   "start": 863.11,
+   "end": 865.67,
+   "speaker": null,
+   "text": "special dividend with some franking credits to kick out"
+  },
+  {
+   "start": 865.67,
+   "end": 866.19,
+   "speaker": null,
+   "text": "as a result."
+  },
+  {
+   "start": 866.49,
+   "end": 869.29,
+   "speaker": null,
+   "text": "So, yeah, that would be an extreme example, but it's a stock"
+  },
+  {
+   "start": 869.29,
+   "end": 871.75,
+   "speaker": null,
+   "text": "we probably started buying at around $1.20 and effectively"
+  },
+  {
+   "start": 871.75,
+   "end": 875.79,
+   "speaker": null,
+   "text": "are going to be selling for roughly $3.25, $3.30 when all"
+  },
+  {
+   "start": 875.79,
+   "end": 880.67,
+   "speaker": null,
+   "text": "is said and done inside about nine months so you know we haven't really talked upside yet but"
+  },
+  {
+   "start": 880.67,
+   "end": 884.33,
+   "speaker": null,
+   "text": "you know that sort of highlights I guess why we like the strategy because you just have this"
+  },
+  {
+   "start": 884.33,
+   "end": 890.29,
+   "speaker": null,
+   "text": "in-build optionality you know over further upside and really what we're trying to do in the first"
+  },
+  {
+   "start": 890.29,
+   "end": 894.45,
+   "speaker": null,
+   "text": "instance is take care of the downside so that we have the ability to participate in some of that"
+  },
+  {
+   "start": 894.45,
+   "end": 899.75,
+   "speaker": null,
+   "text": "upside so to answer your question you know non-binding is definitely a red flag for us"
+  },
+  {
+   "start": 899.75,
+   "end": 905.39,
+   "speaker": null,
+   "text": "some of them we'd avoid altogether and in other instances usually just take smaller position"
+  },
+  {
+   "start": 905.39,
+   "end": 909.47,
+   "speaker": null,
+   "text": "sizes, I guess, you know, as much as I say, we don't really think about trading these things,"
+  },
+  {
+   "start": 909.95,
+   "end": 915.13,
+   "speaker": null,
+   "text": "maybe sometimes a 15 or 20% discount to the implied bid price might be too large,"
+  },
+  {
+   "start": 915.17,
+   "end": 919.63,
+   "speaker": null,
+   "text": "even from non-binding transaction, we might think perhaps that should be more like a 10%"
+  },
+  {
+   "start": 919.63,
+   "end": 925.03,
+   "speaker": null,
+   "text": "discount. So if we can pick up the stock at 15 or 20% discount, we might do that. And then if"
+  },
+  {
+   "start": 925.03,
+   "end": 930.13,
+   "speaker": null,
+   "text": "the gap closes to more like a 10% discount to the implied terms, you know, we might look at"
+  },
+  {
+   "start": 930.13,
+   "end": 934.57,
+   "speaker": null,
+   "text": "lighting the position or taking off the exposure altogether, just because we think that it's more"
+  },
+  {
+   "start": 934.57,
+   "end": 941.43,
+   "speaker": null,
+   "text": "appropriately priced at that level okay one other thing you pointed out uh that you'll look at when"
+  },
+  {
+   "start": 941.43,
+   "end": 947.97,
+   "speaker": null,
+   "text": "assessing the uh initial takeover bid is who are the major shareholders of the target company"
+  },
+  {
+   "start": 947.97,
+   "end": 955.51,
+   "speaker": null,
+   "text": "um so how do you i guess assess you can look and see who the shareholders are but how you actually"
+  },
+  {
+   "start": 955.51,
+   "end": 961.79,
+   "speaker": null,
+   "text": "like extract some meaningful information from that yeah sure so i think um look if you have a"
+  },
+  {
+   "start": 961.79,
+   "end": 971.51,
+   "speaker": null,
+   "text": "founder-led company who owns 20%, 30%, 40% of the stock in some instances, obviously to be able to"
+  },
+  {
+   "start": 971.51,
+   "end": 977.73,
+   "speaker": null,
+   "text": "complete a transaction where a bidder can get control, they're probably almost certainly going"
+  },
+  {
+   "start": 977.73,
+   "end": 983.99,
+   "speaker": null,
+   "text": "to need to have that founding shareholder on side. So if I was a bidder and I'm looking to buy a"
+  },
+  {
+   "start": 983.99,
+   "end": 988.83,
+   "speaker": null,
+   "text": "company where there's a founding shareholder who owns 40% of the stock, there's very little point"
+  },
+  {
+   "start": 988.83,
+   "end": 994.31,
+   "speaker": null,
+   "text": "in making any kind of proposal if I haven't already spoken to the major shareholder and"
+  },
+  {
+   "start": 994.31,
+   "end": 998.43,
+   "speaker": null,
+   "text": "have a reasonable idea they're likely to accept the offer because no matter what other shareholders"
+  },
+  {
+   "start": 998.43,
+   "end": 1002.87,
+   "speaker": null,
+   "text": "think, the influence of that shareholder given its size but perhaps also the influence that"
+  },
+  {
+   "start": 1002.87,
+   "end": 1007.85,
+   "speaker": null,
+   "text": "that individual would have in convincing other shareholders to either accept the offer or not"
+  },
+  {
+   "start": 1007.85,
+   "end": 1013.69,
+   "speaker": null,
+   "text": "is going to be significant. On the other hand, if you're looking at a register that we consider"
+  },
+  {
+   "start": 1013.69,
+   "end": 1019.07,
+   "speaker": null,
+   "text": "are more wide open. So, let's say there's not really any one shareholder that owns more than"
+  },
+  {
+   "start": 1019.07,
+   "end": 1025.03,
+   "speaker": null,
+   "text": "3% or 4% or 5% of the stock, then not any one of those shareholders in their own right has enough"
+  },
+  {
+   "start": 1025.03,
+   "end": 1031.41,
+   "speaker": null,
+   "text": "of a stake in the company to prevent an offer from proceeding, even if they're not that happy"
+  },
+  {
+   "start": 1031.41,
+   "end": 1039.13,
+   "speaker": null,
+   "text": "with it. So, also, fund managers more broadly, depending on their strategy, they tend to make,"
+  },
+  {
+   "start": 1039.13,
+   "end": 1045.61,
+   "speaker": null,
+   "text": "in nearly all instances sort of less noise about valuation you know are unlikely usually to turn"
+  },
+  {
+   "start": 1045.61,
+   "end": 1052.49,
+   "speaker": null,
+   "text": "down reasonably priced bins because I guess they have sort of a shorter term focus or mentality"
+  },
+  {
+   "start": 1052.49,
+   "end": 1057.11,
+   "speaker": null,
+   "text": "in many instances despite you know what they might say they're still obviously judged by"
+  },
+  {
+   "start": 1057.11,
+   "end": 1062.13,
+   "speaker": null,
+   "text": "monthly quarterly and yearly performance whereas I think a founding or a founder shareholder"
+  },
+  {
+   "start": 1062.13,
+   "end": 1068.01,
+   "speaker": null,
+   "text": "you know sometimes is looking many years out into the future so you know that's quite important to"
+  },
+  {
+   "start": 1068.01,
+   "end": 1072.09,
+   "speaker": null,
+   "text": "sort of understand you know i guess from two perspectives if that founding shareholders on"
+  },
+  {
+   "start": 1072.09,
+   "end": 1076.67,
+   "speaker": null,
+   "text": "board with whatever the proposed transaction is it's highly likely to go ahead in its current form"
+  },
+  {
+   "start": 1076.67,
+   "end": 1082.01,
+   "speaker": null,
+   "text": "um if they're against it then you know it's highly likely to sorry highly unlikely to go"
+  },
+  {
+   "start": 1082.01,
+   "end": 1086.81,
+   "speaker": null,
+   "text": "ahead in its current form now that could be good or could be bad because if the buyer wants to own"
+  },
+  {
+   "start": 1086.81,
+   "end": 1093.43,
+   "speaker": null,
+   "text": "that company badly enough then um you know they will know that um they're going to have to pay"
+  },
+  {
+   "start": 1093.43,
+   "end": 1096.89,
+   "speaker": null,
+   "text": "more and they're going to have to deal with the founder and in that situation you know if you're"
+  },
+  {
+   "start": 1096.89,
+   "end": 1101.91,
+   "speaker": null,
+   "text": "a shareholder that's going to be to your benefit if they are not happy to pay the price that the"
+  },
+  {
+   "start": 1101.91,
+   "end": 1106.55,
+   "speaker": null,
+   "text": "founder is demanding though you know obviously in that situation the takeover is likely to fail"
+  },
+  {
+   "start": 1106.55,
+   "end": 1111.57,
+   "speaker": null,
+   "text": "and you're going to see a falling share price as a result so you know I guess like trading more"
+  },
+  {
+   "start": 1111.57,
+   "end": 1116.23,
+   "speaker": null,
+   "text": "broadly there's you get a whole lot of signposts I guess in terms of how you might deal with"
+  },
+  {
+   "start": 1116.23,
+   "end": 1120.35,
+   "speaker": null,
+   "text": "certain things and we certainly have fairly extensive checklists in terms of how we think"
+  },
+  {
+   "start": 1120.35,
+   "end": 1126.25,
+   "speaker": null,
+   "text": "about deals and position sizing in each of those deals but you know unusual things I guess can"
+  },
+  {
+   "start": 1126.25,
+   "end": 1131.49,
+   "speaker": null,
+   "text": "happen good and bad so I can't really sit here and tell you that you know there's one sort of"
+  },
+  {
+   "start": 1131.49,
+   "end": 1135.93,
+   "speaker": null,
+   "text": "hard and fast rule that that will always work or always not work I think it's just more of a case"
+  },
+  {
+   "start": 1135.93,
+   "end": 1140.85,
+   "speaker": null,
+   "text": "of trying to you know get an edge by tipping the odds in your favor. And the example where you do"
+  },
+  {
+   "start": 1140.85,
+   "end": 1148.63,
+   "speaker": null,
+   "text": "have a founder who is a major shareholder of the company owns a large percentage of the"
+  },
+  {
+   "start": 1148.63,
+   "end": 1159.29,
+   "speaker": null,
+   "text": "the shares on issue how do you have any insight to whether they are on board or opposed to the"
+  },
+  {
+   "start": 1159.29,
+   "end": 1167.19,
+   "speaker": null,
+   "text": "takeover bid yeah so often if they're already on board the company making the approach will"
+  },
+  {
+   "start": 1167.19,
+   "end": 1172.11,
+   "speaker": null,
+   "text": "announce that they've spoken to the founder and that they've agreed in principle to support the"
+  },
+  {
+   "start": 1172.11,
+   "end": 1178.17,
+   "speaker": null,
+   "text": "transaction so you know obviously if that happens that's a very good indication from our perspective"
+  },
+  {
+   "start": 1178.17,
+   "end": 1183.01,
+   "speaker": null,
+   "text": "that that price is acceptable to the founder, you know, subject to other sort of conditions."
+  },
+  {
+   "start": 1183.01,
+   "end": 1188.35,
+   "speaker": null,
+   "text": "And as we discussed, whether the deal is binding or not, we can have more confidence that if that"
+  },
+  {
+   "start": 1188.35,
+   "end": 1194.67,
+   "speaker": null,
+   "text": "deal can be made binding, that it's likely to proceed. The other benefit of that, of course,"
+  },
+  {
+   "start": 1194.67,
+   "end": 1199.85,
+   "speaker": null,
+   "text": "is that, you know, any other bidders who are potentially watching from the sidelines also"
+  },
+  {
+   "start": 1199.85,
+   "end": 1203.77,
+   "speaker": null,
+   "text": "know that that price is acceptable to the founder. So, they know that if they're willing to pay more"
+  },
+  {
+   "start": 1203.77,
+   "end": 1207.61,
+   "speaker": null,
+   "text": "than that, then, you know, the companies in play."
+  },
+  {
+   "start": 1207.71,
+   "end": 1210.75,
+   "speaker": null,
+   "text": "And if I use an example there, so mainstream group,"
+  },
+  {
+   "start": 1210.85,
+   "end": 1213.59,
+   "speaker": null,
+   "text": "MAI is the ASX code."
+  },
+  {
+   "start": 1214.55,
+   "end": 1216.63,
+   "speaker": null,
+   "text": "They recently, earlier this year,"
+  },
+  {
+   "start": 1216.67,
+   "end": 1219.35,
+   "speaker": null,
+   "text": "announced a transaction at $1.20 per share"
+  },
+  {
+   "start": 1219.35,
+   "end": 1222.65,
+   "speaker": null,
+   "text": "that the major shareholders, many of them were management,"
+  },
+  {
+   "start": 1223.19,
+   "end": 1226.65,
+   "speaker": null,
+   "text": "had agreed to support in the absence of a superior offer."
+  },
+  {
+   "start": 1227.33,
+   "end": 1231.13,
+   "speaker": null,
+   "text": "But they also had what we would call a go shop clause"
+  },
+  {
+   "start": 1231.13,
+   "end": 1232.79,
+   "speaker": null,
+   "text": "in their transaction documents."
+  },
+  {
+   "start": 1232.79,
+   "end": 1246.13,
+   "speaker": null,
+   "text": "So usually when a bidder approaches a management team or a founder, they will say, we'd like to buy the company and you have a restriction hereafter on your ability to go and try and solicit another buyer."
+  },
+  {
+   "start": 1246.25,
+   "end": 1258.39,
+   "speaker": null,
+   "text": "So if another buyer comes along, that's fine and you can deal with them and meet your fiduciary duties as your role as directors and management, but you can't go out and try and solicit further offers."
+  },
+  {
+   "start": 1258.39,
+   "end": 1268.09,
+   "speaker": null,
+   "text": "The difference in the case of mainstream was that they were allowed to go out and solicit additional offers within, I think it was a two-week period following the earlier announcement of the deal."
+  },
+  {
+   "start": 1269.43,
+   "end": 1275.89,
+   "speaker": null,
+   "text": "Through a series of counter bids, the final price was actually going to be $2.80."
+  },
+  {
+   "start": 1276.35,
+   "end": 1277.63,
+   "speaker": null,
+   "text": "So they started at $1.20."
+  },
+  {
+   "start": 1278.01,
+   "end": 1284.79,
+   "speaker": null,
+   "text": "Management were happy to support it at $1.20, but they wanted the ability to go and find a better offer potentially."
+  },
+  {
+   "start": 1284.79,
+   "end": 1291.51,
+   "speaker": null,
+   "text": "And as it turned out, they found a series of better offers and settled eventually at $2.80."
+  },
+  {
+   "start": 1291.73,
+   "end": 1298.51,
+   "speaker": null,
+   "text": "So, that for us at the time was almost the perfect transaction in that it was an agreed deal at the time."
+  },
+  {
+   "start": 1298.59,
+   "end": 1303.45,
+   "speaker": null,
+   "text": "Management were willing to support it, but we knew they'd also be trying their best to get a higher offer."
+  },
+  {
+   "start": 1303.45,
+   "end": 1313.79,
+   "speaker": null,
+   "text": "So, that was a transaction that was really very much overlooked by the broader market that for us was an absolute no-brainer to be buying near $1.20 at the time,"
+  },
+  {
+   "start": 1313.79,
+   "end": 1317.27,
+   "speaker": null,
+   "text": "knowing that it was very highly likely to go ahead at that price,"
+  },
+  {
+   "start": 1317.37,
+   "end": 1319.61,
+   "speaker": null,
+   "text": "but that we may end up with better terms,"
+  },
+  {
+   "start": 1319.75,
+   "end": 1321.69,
+   "speaker": null,
+   "text": "which is, of course, subsequently what happened."
+  },
+  {
+   "start": 1322.81,
+   "end": 1326.91,
+   "speaker": null,
+   "text": "Is that somewhat of a rare scenario?"
+  },
+  {
+   "start": 1327.27,
+   "end": 1330.01,
+   "speaker": null,
+   "text": "Because if management's coming out and saying,"
+  },
+  {
+   "start": 1330.39,
+   "end": 1333.01,
+   "speaker": null,
+   "text": "and management being also major shareholders,"
+  },
+  {
+   "start": 1333.55,
+   "end": 1338.99,
+   "speaker": null,
+   "text": "saying that they're willing to support a takeover bid at $1.20,"
+  },
+  {
+   "start": 1338.99,
+   "end": 1346.71,
+   "speaker": null,
+   "text": "it seems like why would someone want to pay you know substantially more than that like what'd you"
+  },
+  {
+   "start": 1346.71,
+   "end": 1353.37,
+   "speaker": null,
+   "text": "say $2.80 I think that's a it's a massive jump yeah look it's it's definitely not common um"
+  },
+  {
+   "start": 1353.37,
+   "end": 1359.65,
+   "speaker": null,
+   "text": "but M&A I guess like lots of other things tends to go in waves so I would say that you know in"
+  },
+  {
+   "start": 1359.65,
+   "end": 1367.29,
+   "speaker": null,
+   "text": "kind of 20 years approximately slightly less of trading M&A as a strategy um you know on average"
+  },
+  {
+   "start": 1367.29,
+   "end": 1372.29,
+   "speaker": null,
+   "text": "you probably get two or three of those a year now our returns um you know from a fund perspective"
+  },
+  {
+   "start": 1372.29,
+   "end": 1377.99,
+   "speaker": null,
+   "text": "have been quite good over the last 12 months um because you know we've had sort of three or four"
+  },
+  {
+   "start": 1377.99,
+   "end": 1383.09,
+   "speaker": null,
+   "text": "or five of those i mean um i think child care and mainstream you know all sort of happen within the"
+  },
+  {
+   "start": 1383.09,
+   "end": 1387.77,
+   "speaker": null,
+   "text": "space of a month of one another and you know we had effectively a year's worth of returns what"
+  },
+  {
+   "start": 1387.77,
+   "end": 1391.93,
+   "speaker": null,
+   "text": "would normally be a year's worth of returns in the space of the month so um you sort of look at that"
+  },
+  {
+   "start": 1391.93,
+   "end": 1395.99,
+   "speaker": null,
+   "text": "and you go okay well why would management agree to that um if they're looking for a liquidity event"
+  },
+  {
+   "start": 1395.99,
+   "end": 1400.53,
+   "speaker": null,
+   "text": "perhaps they've got you know lots of their own wealth concentrated just in that one position"
+  },
+  {
+   "start": 1400.53,
+   "end": 1404.43,
+   "speaker": null,
+   "text": "perhaps they're getting towards the end of you know their working life and they're starting to"
+  },
+  {
+   "start": 1404.43,
+   "end": 1410.03,
+   "speaker": null,
+   "text": "think about retirement or doing other things you know they may be perfectly happy with that price"
+  },
+  {
+   "start": 1410.03,
+   "end": 1415.67,
+   "speaker": null,
+   "text": "knowing that if there's someone else out there who'll pay more you know that the process should"
+  },
+  {
+   "start": 1415.67,
+   "end": 1420.53,
+   "speaker": null,
+   "text": "uncover that that party and in particular by you know negotiating the go shop cause which I would"
+  },
+  {
+   "start": 1420.53,
+   "end": 1426.07,
+   "speaker": null,
+   "text": "say was quite astute on their part you know sometimes people need to know something is for"
+  },
+  {
+   "start": 1426.07,
+   "end": 1432.71,
+   "speaker": null,
+   "text": "sale you know in order to be able to buy it and you know I sort of mentioned the analogy of owning"
+  },
+  {
+   "start": 1432.71,
+   "end": 1440.11,
+   "speaker": null,
+   "text": "a house earlier and you know contractually agreed offer in writing versus you know a verbal offer"
+  },
+  {
+   "start": 1440.11,
+   "end": 1445.17,
+   "speaker": null,
+   "text": "if you think about going to an auction right you set a reserve price and you know I guess the"
+  },
+  {
+   "start": 1445.17,
+   "end": 1449.11,
+   "speaker": null,
+   "text": "property market in Australia at the moment is a perfect example of that you might have a reserve"
+  },
+  {
+   "start": 1449.11,
+   "end": 1453.63,
+   "speaker": null,
+   "text": "price on your house of you know four million dollars and it ends up selling on a day for 6.1"
+  },
+  {
+   "start": 1453.63,
+   "end": 1459.55,
+   "speaker": null,
+   "text": "now you know presumably you are happy to sell your house at four um and everything else you get over"
+  },
+  {
+   "start": 1459.55,
+   "end": 1463.93,
+   "speaker": null,
+   "text": "that is a bonus and in the same way i think you go to auction and don't really know for sure"
+  },
+  {
+   "start": 1463.93,
+   "end": 1469.13,
+   "speaker": null,
+   "text": "what any party might be willing to pay on any given day um you know that's sort of what we're"
+  },
+  {
+   "start": 1469.13,
+   "end": 1474.07,
+   "speaker": null,
+   "text": "trying to do here as well right so we're trying to make sure that anything that we're in um you"
+  },
+  {
+   "start": 1474.07,
+   "end": 1478.07,
+   "speaker": null,
+   "text": "know that there's a really good chance that it's going to sell so i guess effectively that um"
+  },
+  {
+   "start": 1478.07,
+   "end": 1482.69,
+   "speaker": null,
+   "text": "continuing the analogy that the reserve price is met and then everything else after that's just"
+  },
+  {
+   "start": 1482.69,
+   "end": 1489.33,
+   "speaker": null,
+   "text": "pure upside. And that's actually the hardest part to forecast. It's actually reasonably easy with"
+  },
+  {
+   "start": 1489.33,
+   "end": 1493.95,
+   "speaker": null,
+   "text": "experience to figure out which deals are most likely to fall over and not proceed. It's actually"
+  },
+  {
+   "start": 1493.95,
+   "end": 1500.77,
+   "speaker": null,
+   "text": "very hard to know which deals are really going to turn into great trades because you just don't"
+  },
+  {
+   "start": 1500.77,
+   "end": 1504.59,
+   "speaker": null,
+   "text": "always have the information of knowing who else is out there that may be willing to pay more than"
+  },
+  {
+   "start": 1504.59,
+   "end": 1509.25,
+   "speaker": null,
+   "text": "what's currently being contemplated right right that's a that's a really great example and"
+  },
+  {
+   "start": 1509.25,
+   "end": 1515.67,
+   "speaker": null,
+   "text": "something you said there actually this episode is brought to you by google chrome you think you"
+  },
+  {
+   "start": 1515.67,
+   "end": 1520.15,
+   "speaker": null,
+   "text": "know a browser but gemini and chrome that's new it can help you with practically anything on the"
+  },
+  {
+   "start": 1520.15,
+   "end": 1525.21,
+   "speaker": null,
+   "text": "web like restoring a vintage motorcycle from a 50 page restoration block or finally break down"
+  },
+  {
+   "start": 1525.21,
+   "end": 1529.95,
+   "speaker": null,
+   "text": "that long article you've had open for weeks gemini and chrome is here for it ready to make anything"
+  },
+  {
+   "start": 1529.95,
+   "end": 1534.65,
+   "speaker": null,
+   "text": "online makes sense? There's no place like Chrome. Check responses set up required compatibility"
+  },
+  {
+   "start": 1534.65,
+   "end": 1541.57,
+   "speaker": null,
+   "text": "and availability varies 18 plus. This episode is brought to you by Indeed. You're ready to level"
+  },
+  {
+   "start": 1541.57,
+   "end": 1546.33,
+   "speaker": null,
+   "text": "up your business, but the pressure to find the right person to make that happen is intense."
+  },
+  {
+   "start": 1546.85,
+   "end": 1551.67,
+   "speaker": null,
+   "text": "Indeed Sponsored Jobs can help carry the load. It boosts your job post to help it reach quality"
+  },
+  {
+   "start": 1551.67,
+   "end": 1557.65,
+   "speaker": null,
+   "text": "talent fast. Cut through the chaos with Indeed Sponsored Jobs. Get a $75 sponsored job credit"
+  },
+  {
+   "start": 1557.65,
+   "end": 1564.25,
+   "speaker": null,
+   "text": "at indeed.com slash podcast. Terms and conditions apply. Hiring now? Then this is a job for Indeed"
+  },
+  {
+   "start": 1564.25,
+   "end": 1571.12,
+   "speaker": null,
+   "text": "sponsored jobs. You said, you know, maybe management is waiting for some sort of liquidity"
+  },
+  {
+   "start": 1571.12,
+   "end": 1576.12,
+   "speaker": null,
+   "text": "event. They have a lot of their own personal wealth tied up in this company. It's not easy"
+  },
+  {
+   "start": 1576.12,
+   "end": 1584.62,
+   "speaker": null,
+   "text": "to get out of. Something like this is a sort of perfect exit for them. I guess, like, how important"
+  },
+  {
+   "start": 1584.62,
+   "end": 1592.04,
+   "speaker": null,
+   "text": "is it for you to kind of understand the story behind, behind the takeover bit? I mean, that's"
+  },
+  {
+   "start": 1592.04,
+   "end": 1598.08,
+   "speaker": null,
+   "text": "just, I guess, one potential example, but often, you know, with these takeovers is kind of a,"
+  },
+  {
+   "start": 1598.08,
+   "end": 1606.46,
+   "speaker": null,
+   "text": "a bigger story at play, right? Yeah. Is that something that you try to understand? It's an"
+  },
+  {
+   "start": 1606.46,
+   "end": 1613.54,
+   "speaker": null,
+   "text": "important, um, when assessing the deal? Yeah, look, I think so, albeit that you can't always,"
+  },
+  {
+   "start": 1613.54,
+   "end": 1619.52,
+   "speaker": null,
+   "text": "right i mean i sort of think of this as like playing a big game of poker in terms of you know"
+  },
+  {
+   "start": 1619.52,
+   "end": 1624.36,
+   "speaker": null,
+   "text": "when you're sitting at a poker table and depending on how experienced you are you obviously start to"
+  },
+  {
+   "start": 1624.36,
+   "end": 1629.5,
+   "speaker": null,
+   "text": "you know tell yourself stories or hypothesize about you know what other players at the table"
+  },
+  {
+   "start": 1629.5,
+   "end": 1635.78,
+   "speaker": null,
+   "text": "might have based on you know their actions up to that point right now obviously it's only a sign"
+  },
+  {
+   "start": 1635.78,
+   "end": 1641.16,
+   "speaker": null,
+   "text": "post and you know a player may be giving off signals that are that are accurate if they have"
+  },
+  {
+   "start": 1641.16,
+   "end": 1645.56,
+   "speaker": null,
+   "text": "a tell that you've picked up on or, you know, you've observed, I guess,"
+  },
+  {
+   "start": 1645.72,
+   "end": 1648.72,
+   "speaker": null,
+   "text": "a pattern of certain behaviour over time."
+  },
+  {
+   "start": 1648.88,
+   "end": 1653.04,
+   "speaker": null,
+   "text": "But, you know, they also might be trying to represent a certain hand"
+  },
+  {
+   "start": 1653.04,
+   "end": 1659.04,
+   "speaker": null,
+   "text": "or represent a certain, you know, position or strategy that they want you"
+  },
+  {
+   "start": 1659.04,
+   "end": 1661.54,
+   "speaker": null,
+   "text": "to believe is happening but isn't actually happening, right?"
+  },
+  {
+   "start": 1661.64,
+   "end": 1663.64,
+   "speaker": null,
+   "text": "And I think there's a bit of that in M&A as well."
+  },
+  {
+   "start": 1663.64,
+   "end": 1668.62,
+   "speaker": null,
+   "text": "Depending on, you know, who the players are, you can sort of start"
+  },
+  {
+   "start": 1668.62,
+   "end": 1671.92,
+   "speaker": null,
+   "text": "to hypothesize and put together a bit of a story about what you think"
+  },
+  {
+   "start": 1671.92,
+   "end": 1674.94,
+   "speaker": null,
+   "text": "might be happening, you know, it doesn't always work that way, right?"
+  },
+  {
+   "start": 1675.0,
+   "end": 1678.62,
+   "speaker": null,
+   "text": "I mean, a lot of the media that you see, you know, around takeovers"
+  },
+  {
+   "start": 1678.62,
+   "end": 1681.72,
+   "speaker": null,
+   "text": "and, you know, the bidder's doing this or the target's doing this"
+  },
+  {
+   "start": 1681.72,
+   "end": 1684.06,
+   "speaker": null,
+   "text": "or there's this potential counter bidder waiting in the wings."
+  },
+  {
+   "start": 1684.2,
+   "end": 1687.4,
+   "speaker": null,
+   "text": "I mean, a lot of that is, you know, planted by either the company"
+  },
+  {
+   "start": 1687.4,
+   "end": 1690.44,
+   "speaker": null,
+   "text": "or the company's advisors or the bidder's advisors or a shareholder"
+  },
+  {
+   "start": 1690.44,
+   "end": 1692.78,
+   "speaker": null,
+   "text": "who, you know, all have some kind of vested interest"
+  },
+  {
+   "start": 1692.78,
+   "end": 1695.78,
+   "speaker": null,
+   "text": "in trying to represent a certain position."
+  },
+  {
+   "start": 1695.78,
+   "end": 1702.26,
+   "speaker": null,
+   "text": "So, I think sometimes it's quite straightforward and easy to kind of try and figure out what"
+  },
+  {
+   "start": 1702.26,
+   "end": 1704.44,
+   "speaker": null,
+   "text": "the narrative is that might be driving the takeover."
+  },
+  {
+   "start": 1704.96,
+   "end": 1707.12,
+   "speaker": null,
+   "text": "Other times, I think it's more difficult."
+  },
+  {
+   "start": 1708.82,
+   "end": 1713.16,
+   "speaker": null,
+   "text": "You know, we find we have a lot of success probably in smaller companies."
+  },
+  {
+   "start": 1713.44,
+   "end": 1718.18,
+   "speaker": null,
+   "text": "So, anything from kind of, you know, let's call it $30 million market cap up to, you"
+  },
+  {
+   "start": 1718.18,
+   "end": 1725.76,
+   "speaker": null,
+   "text": "know, $500 million, maybe $800 million where, you know, the parties involved, the advice"
+  },
+  {
+   "start": 1725.78,
+   "end": 1751.04,
+   "speaker": null,
+   "text": "They use might not be as sophisticated. The management team involved or teams, you know, may have been involved in very few M&A transactions, either as buyers or sellers over the course of their careers. You usually have better accessibility, you know, as a shareholder to be able to talk to, you know, both management teams and both sets of advisors, you know, in that situation, you know, when you start to deal."
+  },
+  {
+   "start": 1751.04,
+   "end": 1766.84,
+   "speaker": null,
+   "text": "And it's inefficient. I mean, most people, there wouldn't be many professional funds who are doing the work that we're doing in that area. And I would say there's certainly not a lot of retail traders who are making the effort to kind of do that."
+  },
+  {
+   "start": 1766.84,
+   "end": 1782.1,
+   "speaker": null,
+   "text": "So once you sort of start to get into bigger transactions where, you know, market caps are a billion dollars or more, that obviously opens the pool, you know, potential participants, you know, from a fund manager and hedge fund perspective, because those stocks tend to be a lot more liquid."
+  },
+  {
+   "start": 1783.02,
+   "end": 1784.58,
+   "speaker": null,
+   "text": "They tend to be better researched."
+  },
+  {
+   "start": 1785.06,
+   "end": 1790.5,
+   "speaker": null,
+   "text": "All of a sudden, you know, some of the offshore funds from Asia and the US are definitely starting to look at transactions of that size."
+  },
+  {
+   "start": 1790.5,
+   "end": 1806.3,
+   "speaker": null,
+   "text": "But, you know, the smaller transactions, which I guess are probably in a sweet spot for a lot of people who may be listening, you know, to this podcast, is that, you know, you don't have to be an expert with 20 years of experience to start participating in that area."
+  },
+  {
+   "start": 1806.44,
+   "end": 1816.14,
+   "speaker": null,
+   "text": "I certainly wouldn't say it's something you can take lightly, but, you know, if I think about how we started doing it ourselves, you really just sort of start to pick the safest stuff or what appears to be the safest."
+  },
+  {
+   "start": 1816.14,
+   "end": 1821.9,
+   "speaker": null,
+   "text": "you know you absolutely follow along transactions that you know you may not even have decided to"
+  },
+  {
+   "start": 1821.9,
+   "end": 1826.14,
+   "speaker": null,
+   "text": "participate in just to get a feel for how they work out you know there'll always be something"
+  },
+  {
+   "start": 1826.14,
+   "end": 1831.08,
+   "speaker": null,
+   "text": "every year you know you find something or see something you haven't seen before or perhaps you"
+  },
+  {
+   "start": 1831.08,
+   "end": 1836.0,
+   "speaker": null,
+   "text": "weren't aware of the way that bidders approach certain things changes in certain market conditions"
+  },
+  {
+   "start": 1836.0,
+   "end": 1842.62,
+   "speaker": null,
+   "text": "and likewise the way targets approach it so I'd say it's a very daunting you know strategy to"
+  },
+  {
+   "start": 1842.62,
+   "end": 1849.18,
+   "speaker": null,
+   "text": "to trade an area to start looking at you know initially um but i guess like most things you"
+  },
+  {
+   "start": 1849.18,
+   "end": 1853.58,
+   "speaker": null,
+   "text": "know once you sort of observe it enough uh you start to pick up patterns you start to remember"
+  },
+  {
+   "start": 1853.58,
+   "end": 1859.9,
+   "speaker": null,
+   "text": "you know certain things that happened last time that might happen again so um you know and it's"
+  },
+  {
+   "start": 1859.9,
+   "end": 1864.52,
+   "speaker": null,
+   "text": "a great diversifier i mean you said before that you know you were day trading i mean we obviously"
+  },
+  {
+   "start": 1864.52,
+   "end": 1869.66,
+   "speaker": null,
+   "text": "spoke once before and really that was you know at least part where my career started out as you"
+  },
+  {
+   "start": 1869.66,
+   "end": 1875.28,
+   "speaker": null,
+   "text": "know trading very short term and i think that in time as uh you know you do more of that and as you"
+  },
+  {
+   "start": 1875.28,
+   "end": 1879.32,
+   "speaker": null,
+   "text": "start to accumulate more assets you sort of you know you almost need to look for those longer term"
+  },
+  {
+   "start": 1879.32,
+   "end": 1885.7,
+   "speaker": null,
+   "text": "or swing type trades um i always had a bit of an aversion to you know just being long beta i like"
+  },
+  {
+   "start": 1885.7,
+   "end": 1890.02,
+   "speaker": null,
+   "text": "the idea of generating you know alpha rather than just relying on the market to do the heavy lifting"
+  },
+  {
+   "start": 1890.02,
+   "end": 1895.14,
+   "speaker": null,
+   "text": "for you that's probably more a personality trade of mine than anything else so you know this sort"
+  },
+  {
+   "start": 1895.14,
+   "end": 1902.92,
+   "speaker": null,
+   "text": "of really fits the bill well for us as you know a way to trade on a longer term basis and you know"
+  },
+  {
+   "start": 1902.92,
+   "end": 1907.62,
+   "speaker": null,
+   "text": "that's sort of where it all evolved from for us I guess. Yeah exactly I mean like I said right at"
+  },
+  {
+   "start": 1907.62,
+   "end": 1913.34,
+   "speaker": null,
+   "text": "the start I mean my motivations for reaching out to you and asking you more about this particular"
+  },
+  {
+   "start": 1913.34,
+   "end": 1919.52,
+   "speaker": null,
+   "text": "subject is kind of selfish because you know like I said I see these announcements coming out and"
+  },
+  {
+   "start": 1919.52,
+   "end": 1926.2,
+   "speaker": null,
+   "text": "at the moment i'll just go yeah too hard basket and move on yeah which is is fair enough i look"
+  },
+  {
+   "start": 1926.2,
+   "end": 1929.24,
+   "speaker": null,
+   "text": "i think there's and we can maybe talk about there's some signposts where if i were in your"
+  },
+  {
+   "start": 1929.24,
+   "end": 1934.94,
+   "speaker": null,
+   "text": "position you know that i'd be looking for in the first instance and i think you can avoid not to"
+  },
+  {
+   "start": 1934.94,
+   "end": 1940.96,
+   "speaker": null,
+   "text": "do a sorry you can um be content not to do a lot of them to avoid them because you're not doing any"
+  },
+  {
+   "start": 1940.96,
+   "end": 1945.1,
+   "speaker": null,
+   "text": "of them at all at the moment so you know if you wanted to start doing them you just dip your toe"
+  },
+  {
+   "start": 1945.1,
+   "end": 1949.24,
+   "speaker": null,
+   "text": "in the water with the kind of safest simplest one so that they're easy to get your head around and"
+  },
+  {
+   "start": 1949.24,
+   "end": 1954.62,
+   "speaker": null,
+   "text": "you know just build from there right i mean it's um it's like all of us placing our first trade"
+  },
+  {
+   "start": 1954.62,
+   "end": 1959.42,
+   "speaker": null,
+   "text": "whether it's mna or day trading or anything else you know ideally you don't go all in uh you know"
+  },
+  {
+   "start": 1959.42,
+   "end": 1964.26,
+   "speaker": null,
+   "text": "your first attempt so um that's how i encourage you or anyone else to start thinking about it"
+  },
+  {
+   "start": 1964.26,
+   "end": 1973.44,
+   "speaker": null,
+   "text": "absolutely yeah can we talk more about the premium so the the uh the bid price of the takeover"
+  },
+  {
+   "start": 1973.44,
+   "end": 1982.24,
+   "speaker": null,
+   "text": "i guess if we just simplify your strategy to the the as simple as possible you're essentially"
+  },
+  {
+   "start": 1982.24,
+   "end": 1989.8,
+   "speaker": null,
+   "text": "buying after an initial takeover bid has been announced and uh you know hoping that"
+  },
+  {
+   "start": 1989.8,
+   "end": 1998.58,
+   "speaker": null,
+   "text": "or anticipating that uh revised higher bid comes out or another party gets involved and ultimately"
+  },
+  {
+   "start": 1998.58,
+   "end": 2004.58,
+   "speaker": null,
+   "text": "the price moves higher than where you buy it yeah from a fundamental point i mean how do you judge"
+  },
+  {
+   "start": 2004.58,
+   "end": 2012.92,
+   "speaker": null,
+   "text": "whether the takeover price that's been bid uh you know is a good deal or not yeah look it's it's"
+  },
+  {
+   "start": 2012.92,
+   "end": 2017.9,
+   "speaker": null,
+   "text": "somewhat less important than you might think to be able to figure that out in advance and it kind"
+  },
+  {
+   "start": 2017.9,
+   "end": 2022.84,
+   "speaker": null,
+   "text": "of goes back to what i was saying about you know the auction for your house right the the thing is"
+  },
+  {
+   "start": 2022.84,
+   "end": 2027.8,
+   "speaker": null,
+   "text": "that once you know this the way a takeover trades or the way a stock trades once it's under takeover"
+  },
+  {
+   "start": 2027.8,
+   "end": 2033.06,
+   "speaker": null,
+   "text": "is quite different to, you know, what it trades day to day, right? So, pick any of the 2000 stocks"
+  },
+  {
+   "start": 2033.06,
+   "end": 2037.28,
+   "speaker": null,
+   "text": "or whatever are currently listed on the ASX at the moment, right? Depending on their size,"
+  },
+  {
+   "start": 2037.46,
+   "end": 2041.0,
+   "speaker": null,
+   "text": "some of them will have broker coverage, there'll be price targets associated with them, everyone"
+  },
+  {
+   "start": 2041.0,
+   "end": 2046.62,
+   "speaker": null,
+   "text": "will have a different view on, you know, what it's worth, you know, at any given point in time,"
+  },
+  {
+   "start": 2046.62,
+   "end": 2050.22,
+   "speaker": null,
+   "text": "I think, you know, and there's a lot of participants buying and selling in the market"
+  },
+  {
+   "start": 2050.22,
+   "end": 2056.38,
+   "speaker": null,
+   "text": "every day that sort of dictates the price. You know, once this, once the takeover transaction"
+  },
+  {
+   "start": 2056.38,
+   "end": 2061.88,
+   "speaker": null,
+   "text": "is announced and especially if it looks likely to complete then you know to some extent what"
+  },
+  {
+   "start": 2061.88,
+   "end": 2066.82,
+   "speaker": null,
+   "text": "something is fundamentally worth doesn't matter as much because it's just going to be a matter of"
+  },
+  {
+   "start": 2066.82,
+   "end": 2072.3,
+   "speaker": null,
+   "text": "you know what is something worth to that particular bidder on that particular day so if we go back and"
+  },
+  {
+   "start": 2072.3,
+   "end": 2077.8,
+   "speaker": null,
+   "text": "talk about mainstream um you know the reason the price got so high there wasn't i don't think"
+  },
+  {
+   "start": 2077.8,
+   "end": 2082.58,
+   "speaker": null,
+   "text": "because mainstream was worth anywhere near um you know two dollars eighty per share and certainly"
+  },
+  {
+   "start": 2082.58,
+   "end": 2088.32,
+   "speaker": null,
+   "text": "not on a standalone basis but you had two offshore players in the same industry who are looking to"
+  },
+  {
+   "start": 2088.32,
+   "end": 2094.1,
+   "speaker": null,
+   "text": "establish more of a toehold in the Australian market and you know mainstream is a reasonably"
+  },
+  {
+   "start": 2094.1,
+   "end": 2100.74,
+   "speaker": null,
+   "text": "big player in the funds administration business you know they have Magellan as a client major"
+  },
+  {
+   "start": 2100.74,
+   "end": 2105.26,
+   "speaker": null,
+   "text": "client they won business from Pendle recently a lot of big managers are using mainstream"
+  },
+  {
+   "start": 2105.26,
+   "end": 2111.64,
+   "speaker": null,
+   "text": "now so you know that was sort of bought for strategic appeal I guess as much as anything"
+  },
+  {
+   "start": 2111.64,
+   "end": 2117.54,
+   "speaker": null,
+   "text": "else. And very few people would have been able to justify paying that price. But if it fits in"
+  },
+  {
+   "start": 2117.54,
+   "end": 2122.16,
+   "speaker": null,
+   "text": "with your corporate expansion strategy for an offshore player, then that makes sense."
+  },
+  {
+   "start": 2122.68,
+   "end": 2128.02,
+   "speaker": null,
+   "text": "I think the best transaction still that we've seen, at least I can recall seeing over the last"
+  },
+  {
+   "start": 2128.02,
+   "end": 2133.86,
+   "speaker": null,
+   "text": "20 years or so, I guess it was around 2009 or 2010 when coal, steam, gas stocks were quite"
+  },
+  {
+   "start": 2133.86,
+   "end": 2139.2,
+   "speaker": null,
+   "text": "popular. Pure Energy, I think the first bid from memory was a dollar and it ended up being eight"
+  },
+  {
+   "start": 2139.2,
+   "end": 2144.6,
+   "speaker": null,
+   "text": "when it was all said and done now there's no way when that bid gets announced at a dollar that you"
+  },
+  {
+   "start": 2144.6,
+   "end": 2150.26,
+   "speaker": null,
+   "text": "ever in your wildest dreams think that's going to eight dollars um you know we've seen ones that"
+  },
+  {
+   "start": 2150.26,
+   "end": 2156.12,
+   "speaker": null,
+   "text": "you know start at like three dollars fifty and go to eleven um you know four fifty that go to nine"
+  },
+  {
+   "start": 2156.12,
+   "end": 2160.86,
+   "speaker": null,
+   "text": "obviously mainstream i think child care were good you know i'm not sure that any of those settled"
+  },
+  {
+   "start": 2160.86,
+   "end": 2165.56,
+   "speaker": null,
+   "text": "near where their fundamental value was i think where fundamental value is more important is um"
+  },
+  {
+   "start": 2165.56,
+   "end": 2178.5,
+   "speaker": null,
+   "text": "Let's say you have a property trust like an AREIT and they're regularly updating NTA and they say that the value of their property assets is whatever, $2 a share."
+  },
+  {
+   "start": 2179.26,
+   "end": 2195.1,
+   "speaker": null,
+   "text": "There's going to come a point for any bidder where, I don't know if it's a $2.30, $2.40, $2.50, maybe not even that high, but where the strategic value of that portfolio of assets is exhausted and you just can't pay that price."
+  },
+  {
+   "start": 2195.56,
+   "end": 2201.82,
+   "speaker": null,
+   "text": "And if you contrast that, I mean, a property trust like that, you can get a pretty good feel for the value of assets."
+  },
+  {
+   "start": 2202.7,
+   "end": 2204.96,
+   "speaker": null,
+   "text": "Let's contrast that with like an afterpay, for example."
+  },
+  {
+   "start": 2205.18,
+   "end": 2213.38,
+   "speaker": null,
+   "text": "I mean, the value you can come up with for afterpay is extremely wide based on a whole bunch of different assumptions over a period of time."
+  },
+  {
+   "start": 2213.38,
+   "end": 2228.32,
+   "speaker": null,
+   "text": "So, in some instances, that's the type of stock where it's much harder to model fundamental value because there's sort of such broad disagreement, I guess, amongst market participants regarding what it might be worth."
+  },
+  {
+   "start": 2228.32,
+   "end": 2249.16,
+   "speaker": null,
+   "text": "So, you know, where fundamental value is probably a bit more important to us, I talked before about trying to avoid transactions where, you know, you buy something at a premium after a transaction has been announced and then that transaction doesn't go ahead and the stock falls, you know, back to the level it was trading at prior or perhaps even lower."
+  },
+  {
+   "start": 2249.16,
+   "end": 2253.4,
+   "speaker": null,
+   "text": "you know the the way we try and manage that process is we know that's going to happen from"
+  },
+  {
+   "start": 2253.4,
+   "end": 2257.82,
+   "speaker": null,
+   "text": "time to time despite our best efforts you know there'll be things that happen that um that go"
+  },
+  {
+   "start": 2257.82,
+   "end": 2262.74,
+   "speaker": null,
+   "text": "wrong and will stop transactions from proceeding so we try and think about you know if the"
+  },
+  {
+   "start": 2262.74,
+   "end": 2268.58,
+   "speaker": null,
+   "text": "transaction falls over what's the likely lowest level that this stock is going to trade at um"
+  },
+  {
+   "start": 2268.58,
+   "end": 2273.86,
+   "speaker": null,
+   "text": "and usually as a starting point we'd use like the you know the three or six month low prior to the"
+  },
+  {
+   "start": 2273.86,
+   "end": 2279.74,
+   "speaker": null,
+   "text": "bid is probably a good starting point in a lot of instances that may need an adjustment of sorts"
+  },
+  {
+   "start": 2279.74,
+   "end": 2285.38,
+   "speaker": null,
+   "text": "let's say that's an oil stock and that that you know six month low was when oil was at $80 a"
+  },
+  {
+   "start": 2285.38,
+   "end": 2290.96,
+   "speaker": null,
+   "text": "barrel and now oil is $40 a barrel well you know clearly you know the stock oil loss being equal"
+  },
+  {
+   "start": 2290.96,
+   "end": 2296.46,
+   "speaker": null,
+   "text": "would trade lower you know given the lower oil price so you know but that's sort of where we"
+  },
+  {
+   "start": 2296.46,
+   "end": 2302.82,
+   "speaker": null,
+   "text": "try and think about downside in order to size positions appropriately and that's where I think"
+  },
+  {
+   "start": 2302.82,
+   "end": 2307.42,
+   "speaker": null,
+   "text": "fundamental value becomes sort of important if you can sort of satisfy yourself that you know"
+  },
+  {
+   "start": 2307.42,
+   "end": 2312.58,
+   "speaker": null,
+   "text": "there's a value flaw there somewhere and assume that the stock doesn't trade much beyond that"
+  },
+  {
+   "start": 2312.58,
+   "end": 2318.4,
+   "speaker": null,
+   "text": "for any great period of time that's where it becomes important i think um you know i use"
+  },
+  {
+   "start": 2318.4,
+   "end": 2322.44,
+   "speaker": null,
+   "text": "property trust as an example there's a lot of listed investment companies at the moment that"
+  },
+  {
+   "start": 2322.44,
+   "end": 2327.82,
+   "speaker": null,
+   "text": "you know have found themselves subject to either take over or some kind of wind-up event"
+  },
+  {
+   "start": 2327.82,
+   "end": 2334.1,
+   "speaker": null,
+   "text": "or have, you know, announced that they'll move from a listed structure to, you know,"
+  },
+  {
+   "start": 2334.12,
+   "end": 2338.72,
+   "speaker": null,
+   "text": "to an unlisted structure in that scenario, because you have good visibility on what the"
+  },
+  {
+   "start": 2338.72,
+   "end": 2343.46,
+   "speaker": null,
+   "text": "underlying assets are worth, you know, we might take the view that, okay, it's very unlikely that"
+  },
+  {
+   "start": 2343.46,
+   "end": 2349.72,
+   "speaker": null,
+   "text": "the market would fall more than 25% in the next three months. We might assume that worst case"
+  },
+  {
+   "start": 2349.72,
+   "end": 2354.58,
+   "speaker": null,
+   "text": "scenario, we'd be exiting the stock 25% lower than where we're buying it and then build out our"
+  },
+  {
+   "start": 2354.58,
+   "end": 2360.18,
+   "speaker": null,
+   "text": "our position sizes accordingly so i think it's absolutely important to have some idea of you know"
+  },
+  {
+   "start": 2360.18,
+   "end": 2366.7,
+   "speaker": null,
+   "text": "kind of worst case scenario value for a lot of these things but um you know we tend to be less"
+  },
+  {
+   "start": 2366.7,
+   "end": 2372.6,
+   "speaker": null,
+   "text": "concerned about trying to value what the upside might look like because uh you know frankly"
+  },
+  {
+   "start": 2372.6,
+   "end": 2377.02,
+   "speaker": null,
+   "text": "frequently we're surprised by where some of these things end up sometimes you think wow that bid's"
+  },
+  {
+   "start": 2377.02,
+   "end": 2381.72,
+   "speaker": null,
+   "text": "way too cheap and you know they'll have to get an improvement in terms of there must be another"
+  },
+  {
+   "start": 2381.72,
+   "end": 2386.4,
+   "speaker": null,
+   "text": "a bidder who'll buy that and it doesn't eventuate and other times you think wow that's a crazy price"
+  },
+  {
+   "start": 2386.4,
+   "end": 2391.34,
+   "speaker": null,
+   "text": "there's no way that um you know someone will bid beyond that and they do i mentioned that stock"
+  },
+  {
+   "start": 2391.34,
+   "end": 2396.66,
+   "speaker": null,
+   "text": "before that um i'm pretty sure it started at $3.50 it was a mining services company uh called"
+  },
+  {
+   "start": 2396.66,
+   "end": 2404.44,
+   "speaker": null,
+   "text": "luduisi group um a few years back and i think the stock was trading at about $1.75 when the $3.50"
+  },
+  {
+   "start": 2404.44,
+   "end": 2409.24,
+   "speaker": null,
+   "text": "bid was announced so that's a 100 premium to where the stock had been trading at the time"
+  },
+  {
+   "start": 2409.24,
+   "end": 2414.92,
+   "speaker": null,
+   "text": "and then went on to, I think, finish at like $11 or $11.50."
+  },
+  {
+   "start": 2415.12,
+   "end": 2417.36,
+   "speaker": null,
+   "text": "Now, that was also a founder-led stock."
+  },
+  {
+   "start": 2418.02,
+   "end": 2419.42,
+   "speaker": null,
+   "text": "It was a bit at 100% premium."
+  },
+  {
+   "start": 2419.62,
+   "end": 2422.58,
+   "speaker": null,
+   "text": "I mean, everything about the way that was structured at the start"
+  },
+  {
+   "start": 2422.58,
+   "end": 2425.0,
+   "speaker": null,
+   "text": "would tell you that that was a very full price"
+  },
+  {
+   "start": 2425.0,
+   "end": 2427.42,
+   "speaker": null,
+   "text": "and there was very little chance that someone would pay more than that"
+  },
+  {
+   "start": 2427.42,
+   "end": 2432.78,
+   "speaker": null,
+   "text": "and yet someone paid 350% more than that as it turned out."
+  },
+  {
+   "start": 2432.96,
+   "end": 2435.2,
+   "speaker": null,
+   "text": "So, that can be a bit harder to model."
+  },
+  {
+   "start": 2435.88,
+   "end": 2436.74,
+   "speaker": null,
+   "text": "Yeah, that's massive."
+  },
+  {
+   "start": 2436.74,
+   "end": 2444.48,
+   "speaker": null,
+   "text": "one of the other parts which comes along with the initial announcement is obviously the the terms of"
+  },
+  {
+   "start": 2444.48,
+   "end": 2452.08,
+   "speaker": null,
+   "text": "the deal and i understand this can vary quite a lot you know um you know there's i guess uh you"
+  },
+  {
+   "start": 2452.08,
+   "end": 2460.0,
+   "speaker": null,
+   "text": "know getting shares in the company um which is trying to take over the target um getting a cash"
+  },
+  {
+   "start": 2460.0,
+   "end": 2466.22,
+   "speaker": null,
+   "text": "payout getting all sorts of different things um can you speak to that a little bit like is there"
+  },
+  {
+   "start": 2466.22,
+   "end": 2472.36,
+   "speaker": null,
+   "text": "are there terms of the deal which are more preferable for you um things which you tend to"
+  },
+  {
+   "start": 2472.36,
+   "end": 2480.86,
+   "speaker": null,
+   "text": "stay away from yeah look it's a great question and yeah absolutely um there are so i think you"
+  },
+  {
+   "start": 2480.86,
+   "end": 2487.94,
+   "speaker": null,
+   "text": "know the absolute most watertight ironclad best scenario for a bid is is an unconditional bid"
+  },
+  {
+   "start": 2487.94,
+   "end": 2493.3,
+   "speaker": null,
+   "text": "right so as the name would suggest no matter what happens in that scenario the bid is binding and"
+  },
+  {
+   "start": 2493.3,
+   "end": 2498.86,
+   "speaker": null,
+   "text": "enforceable any time up to the the offer close date you know often in that case the bidder might"
+  },
+  {
+   "start": 2498.86,
+   "end": 2504.72,
+   "speaker": null,
+   "text": "sit in the market so let's say you know we'll use ABC again so it's a dollar bid and the bidder"
+  },
+  {
+   "start": 2504.72,
+   "end": 2509.08,
+   "speaker": null,
+   "text": "comes out and says it's an unconditional cash bid at a dollar and they're going to sit in the market"
+  },
+  {
+   "start": 2509.08,
+   "end": 2516.42,
+   "speaker": null,
+   "text": "so on the bid side of the market at a dollar for the duration of the of the bid period you know"
+  },
+  {
+   "start": 2516.42,
+   "end": 2521.94,
+   "speaker": null,
+   "text": "for us that's a perfect transaction where if we can buy the stock at a dollar and a half a dollar"
+  },
+  {
+   "start": 2521.94,
+   "end": 2528.3,
+   "speaker": null,
+   "text": "one dollar one and a half dollar two um you know we're very happy to do that and you you might say"
+  },
+  {
+   "start": 2528.3,
+   "end": 2532.14,
+   "speaker": null,
+   "text": "well you know why would you pay a dollar one or a dollar two for something that's bid for at a"
+  },
+  {
+   "start": 2532.14,
+   "end": 2536.98,
+   "speaker": null,
+   "text": "dollar but the reason we would is because we know no matter what happens that we're getting a dollar"
+  },
+  {
+   "start": 2536.98,
+   "end": 2541.82,
+   "speaker": null,
+   "text": "back so you know if you think about trading in a broader context imagine if you could just buy"
+  },
+  {
+   "start": 2541.82,
+   "end": 2546.76,
+   "speaker": null,
+   "text": "stuff where you knew even if you're completely wrong you wouldn't lose any money um but you"
+  },
+  {
+   "start": 2546.76,
+   "end": 2552.18,
+   "speaker": null,
+   "text": "know you had the optionality over being right um that's you know sort of the i guess the perfect"
+  },
+  {
+   "start": 2552.18,
+   "end": 2557.24,
+   "speaker": null,
+   "text": "transaction from a you know downside risk perspective um and then it's just sort of i"
+  },
+  {
+   "start": 2557.24,
+   "end": 2563.4,
+   "speaker": null,
+   "text": "guess various degrees back from there right so um you know a dollar bid that's uh you know"
+  },
+  {
+   "start": 2563.4,
+   "end": 2570.84,
+   "speaker": null,
+   "text": "conditional but only upon the bidder um achieving a 50.1 acceptance um you know from shareholders"
+  },
+  {
+   "start": 2570.84,
+   "end": 2576.6,
+   "speaker": null,
+   "text": "is obviously a much smaller hurdle to jump than you're having to get uh acceptances from 90"
+  },
+  {
+   "start": 2576.6,
+   "end": 2581.96,
+   "speaker": null,
+   "text": "percent of shareholders so you know if that was the only sole condition um you know we'd view that"
+  },
+  {
+   "start": 2581.96,
+   "end": 2588.96,
+   "speaker": null,
+   "text": "as being you know relatively lower risk um you know also um you know if it's a bigger company"
+  },
+  {
+   "start": 2588.96,
+   "end": 2594.02,
+   "speaker": null,
+   "text": "let's say you know it was west farmers trying to buy someone smaller or bhp trying to buy someone"
+  },
+  {
+   "start": 2594.02,
+   "end": 2600.6,
+   "speaker": null,
+   "text": "smaller in cash fantastic i mean cash is cash they're obviously you know very established um"
+  },
+  {
+   "start": 2600.6,
+   "end": 2606.0,
+   "speaker": null,
+   "text": "corporate organizations and you know you wouldn't have any kind of credit risk concerns about either"
+  },
+  {
+   "start": 2606.0,
+   "end": 2610.06,
+   "speaker": null,
+   "text": "of those organizations if they're paying you cash. Likewise, you probably wouldn't have that"
+  },
+  {
+   "start": 2610.06,
+   "end": 2617.06,
+   "speaker": null,
+   "text": "many concerns about if they were paying for the transaction in script or shares either. In terms"
+  },
+  {
+   "start": 2617.06,
+   "end": 2623.4,
+   "speaker": null,
+   "text": "of big companies, liquid share prices don't tend to move around that much. But the problem, I guess,"
+  },
+  {
+   "start": 2623.4,
+   "end": 2628.22,
+   "speaker": null,
+   "text": "with a script bid, meaning that the company's paying in shares rather than cash, at least in"
+  },
+  {
+   "start": 2628.22,
+   "end": 2634.76,
+   "speaker": null,
+   "text": "part, is that the value of shares obviously isn't fixed. So, if a company that's trading,"
+  },
+  {
+   "start": 2634.76,
+   "end": 2640.12,
+   "speaker": null,
+   "text": "you know let's say at a dollar a share says okay you know one share in xyz if they're the bidder"
+  },
+  {
+   "start": 2640.12,
+   "end": 2646.14,
+   "speaker": null,
+   "text": "for every one share you own in abc xyz's trading at a dollar so therefore you know the implied value"
+  },
+  {
+   "start": 2646.14,
+   "end": 2653.42,
+   "speaker": null,
+   "text": "of the transaction to abc is a dollar xyz shares could go up to a dollar 20 and obviously then the"
+  },
+  {
+   "start": 2653.42,
+   "end": 2660.38,
+   "speaker": null,
+   "text": "value see-through value for abc becomes a dollar 20 but xyz could also go down to 70 cents um you"
+  },
+  {
+   "start": 2660.38,
+   "end": 2665.22,
+   "speaker": null,
+   "text": "know throughout the period which means that then all of a sudden that the transaction's only worth"
+  },
+  {
+   "start": 2665.22,
+   "end": 2671.9,
+   "speaker": null,
+   "text": "you know 70 cents to ABC shareholders so script bids in and of themselves you know aren't a"
+  },
+  {
+   "start": 2671.9,
+   "end": 2677.24,
+   "speaker": null,
+   "text": "problem and in some ways we prefer them because if you can hedge the value of the transaction in"
+  },
+  {
+   "start": 2677.24,
+   "end": 2684.52,
+   "speaker": null,
+   "text": "that case you'd be you know borrowing and shorting XYZ and buying ABC we're not doing that because"
+  },
+  {
+   "start": 2684.52,
+   "end": 2689.12,
+   "speaker": null,
+   "text": "we think XYZ is going to go down or because we have any particular view on the direction XYZ"
+  },
+  {
+   "start": 2689.12,
+   "end": 2694.66,
+   "speaker": null,
+   "text": "trading we're just doing that to fix the value of the transaction at that point in time so you"
+  },
+  {
+   "start": 2694.66,
+   "end": 2699.2,
+   "speaker": null,
+   "text": "know if xyz does go up from a dollar to a dollar 20 we're obviously losing 20 cents on our short"
+  },
+  {
+   "start": 2699.2,
+   "end": 2704.58,
+   "speaker": null,
+   "text": "um you know but we're making 20 cents on the long side so in that situation all we're doing is is"
+  },
+  {
+   "start": 2704.58,
+   "end": 2710.28,
+   "speaker": null,
+   "text": "trying to fix the relative value um you know for a script bid so you know that's how we think about"
+  },
+  {
+   "start": 2710.28,
+   "end": 2715.02,
+   "speaker": null,
+   "text": "consideration when it comes to the takeovers themselves they're usually either you know um"
+  },
+  {
+   "start": 2715.02,
+   "end": 2730.46,
+   "speaker": null,
+   "text": "I guess they're all commonly referred to as takeovers, but really there's two variations of that. One is what is technically at law, a takeover bid, and that's where the bidder basically contracts directly with shareholders regarding the transaction."
+  },
+  {
+   "start": 2730.46,
+   "end": 2735.58,
+   "speaker": null,
+   "text": "They're quite easy to enforce from a shareholder's perspective."
+  },
+  {
+   "start": 2735.72,
+   "end": 2746.86,
+   "speaker": null,
+   "text": "So if the bidder says they're going to do something and then doesn't do it, you can use the takeovers panel, which are kind of an oversight body for M&A activity in the Australian market."
+  },
+  {
+   "start": 2747.42,
+   "end": 2749.22,
+   "speaker": null,
+   "text": "It's very cheap and easy to apply."
+  },
+  {
+   "start": 2749.34,
+   "end": 2750.62,
+   "speaker": null,
+   "text": "You usually get an answer pretty quickly."
+  },
+  {
+   "start": 2750.62,
+   "end": 2758.52,
+   "speaker": null,
+   "text": "the other version is a scheme of arrangement which is actually where the bidder enters into"
+  },
+  {
+   "start": 2758.52,
+   "end": 2763.68,
+   "speaker": null,
+   "text": "a contract with the company who sort of acts on behalf of shareholders i guess but without getting"
+  },
+  {
+   "start": 2763.68,
+   "end": 2768.76,
+   "speaker": null,
+   "text": "too technical about it the contract exists in the first instance between the company the target"
+  },
+  {
+   "start": 2768.76,
+   "end": 2773.62,
+   "speaker": null,
+   "text": "company and the bidder and shareholders are only bound to the transaction you know sort of right"
+  },
+  {
+   "start": 2773.62,
+   "end": 2775.84,
+   "speaker": null,
+   "text": "towards the end of the offer period."
+  },
+  {
+   "start": 2776.48,
+   "end": 2781.7,
+   "speaker": null,
+   "text": "The difficulty there is that they're usually more outs"
+  },
+  {
+   "start": 2781.7,
+   "end": 2785.54,
+   "speaker": null,
+   "text": "for the bidder, and one of them being that they need 75%"
+  },
+  {
+   "start": 2785.54,
+   "end": 2790.0,
+   "speaker": null,
+   "text": "of all shareholders to vote in favour of the transaction"
+  },
+  {
+   "start": 2790.0,
+   "end": 2791.14,
+   "speaker": null,
+   "text": "in order for it to proceed."
+  },
+  {
+   "start": 2791.36,
+   "end": 2794.64,
+   "speaker": null,
+   "text": "So with a takeover, you can usually get some visibility"
+  },
+  {
+   "start": 2794.64,
+   "end": 2797.6,
+   "speaker": null,
+   "text": "over time of what the acceptance rate is like because the company"
+  },
+  {
+   "start": 2797.6,
+   "end": 2800.1,
+   "speaker": null,
+   "text": "that's doing the bidding has to announce to the market"
+  },
+  {
+   "start": 2800.1,
+   "end": 2803.38,
+   "speaker": null,
+   "text": "what sort of acceptances they're getting for their offer"
+  },
+  {
+   "start": 2803.38,
+   "end": 2808.66,
+   "speaker": null,
+   "text": "as the period remains open the problem with the scheme of arrangement is that um you know it's"
+  },
+  {
+   "start": 2808.66,
+   "end": 2813.14,
+   "speaker": null,
+   "text": "sort of just a snapshot in time so it's not until the day of the vote that you you know know for"
+  },
+  {
+   "start": 2813.14,
+   "end": 2818.88,
+   "speaker": null,
+   "text": "certain that the transaction is or isn't going ahead it's sort of harder to um calculate that"
+  },
+  {
+   "start": 2818.88,
+   "end": 2822.94,
+   "speaker": null,
+   "text": "probability in advance now of course you get media leaks sometimes the company gives an update"
+  },
+  {
+   "start": 2822.94,
+   "end": 2828.04,
+   "speaker": null,
+   "text": "sometimes the bidder gives an update but that's a little trickier and it's also trickier to"
+  },
+  {
+   "start": 2828.04,
+   "end": 2832.52,
+   "speaker": null,
+   "text": "enforce from a shareholder perspective if the bidder says that they're going to do something"
+  },
+  {
+   "start": 2832.52,
+   "end": 2838.54,
+   "speaker": null,
+   "text": "and then doesn't do it, you're actually relying on the company themselves to enforce rights"
+  },
+  {
+   "start": 2838.54,
+   "end": 2842.16,
+   "speaker": null,
+   "text": "on behalf of shareholders rather than shareholders being able to do it directly."
+  },
+  {
+   "start": 2842.42,
+   "end": 2848.62,
+   "speaker": null,
+   "text": "So, I know that sounds probably like quite a technical point, but it does, I guess, just"
+  },
+  {
+   "start": 2848.62,
+   "end": 2852.62,
+   "speaker": null,
+   "text": "open you up to a little bit more risk than would otherwise be the case if you're contracting"
+  },
+  {
+   "start": 2852.62,
+   "end": 2854.32,
+   "speaker": null,
+   "text": "directly with the bidder themselves."
+  },
+  {
+   "start": 2855.1,
+   "end": 2855.36,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 2855.62,
+   "end": 2857.48,
+   "speaker": null,
+   "text": "I feel like that was quite a key point."
+  },
+  {
+   "start": 2858.04,
+   "end": 2862.5,
+   "speaker": null,
+   "text": "It went over my head a little bit, but I think if I would re-listen to that, I think"
+  },
+  {
+   "start": 2862.5,
+   "end": 2868.0,
+   "speaker": null,
+   "text": "think that was probably quite a valuable bit of insight there yeah that's i'd say that's a big"
+  },
+  {
+   "start": 2868.0,
+   "end": 2873.18,
+   "speaker": null,
+   "text": "takeaway and probably something that earlier in my career i didn't appreciate as much as i do now"
+  },
+  {
+   "start": 2873.18,
+   "end": 2879.84,
+   "speaker": null,
+   "text": "i think um yeah it's just a little bit harder to to know you know along the journey from when the"
+  },
+  {
+   "start": 2879.84,
+   "end": 2884.44,
+   "speaker": null,
+   "text": "transaction is announced to when it finishes exactly where you stand in terms of the likelihood"
+  },
+  {
+   "start": 2884.44,
+   "end": 2891.02,
+   "speaker": null,
+   "text": "of it succeeding and it's a little bit easier for you know the bidder to kind of wriggle out"
+  },
+  {
+   "start": 2891.02,
+   "end": 2897.96,
+   "speaker": null,
+   "text": "of their commitments if the target company, I guess, doesn't have the backbone to stand up for"
+  },
+  {
+   "start": 2897.96,
+   "end": 2902.92,
+   "speaker": null,
+   "text": "its shareholders and want to enforce a deal. A scenario there might be, let's say you get a big"
+  },
+  {
+   "start": 2902.92,
+   "end": 2907.22,
+   "speaker": null,
+   "text": "global private equity firm that manages billions and billions of dollars who's trying to buy"
+  },
+  {
+   "start": 2907.22,
+   "end": 2915.1,
+   "speaker": null,
+   "text": "an ASX listed company with a $100 million market cap and there's a dispute about whether the"
+  },
+  {
+   "start": 2915.1,
+   "end": 2920.68,
+   "speaker": null,
+   "text": "transaction should proceed. You may guess from the way I'm explaining this that this is an actual"
+  },
+  {
+   "start": 2920.68,
+   "end": 2926.38,
+   "speaker": null,
+   "text": "real-life scenario that we've seen. But the big private equity firm says, well, look, yeah,"
+  },
+  {
+   "start": 2926.54,
+   "end": 2931.76,
+   "speaker": null,
+   "text": "you know, company ABC, we probably should go ahead with this deal, but we don't really want to."
+  },
+  {
+   "start": 2932.18,
+   "end": 2937.86,
+   "speaker": null,
+   "text": "We've got some pretty expensive, experienced lawyers. We're happy to spend quite a lot of"
+  },
+  {
+   "start": 2937.86,
+   "end": 2943.34,
+   "speaker": null,
+   "text": "money to not have this transaction go ahead. We can tie you up in court for quite a long time."
+  },
+  {
+   "start": 2943.78,
+   "end": 2948.4,
+   "speaker": null,
+   "text": "There's no guarantee you'll win. Maybe you should just let us off the hook and"
+  },
+  {
+   "start": 2948.4,
+   "end": 2953.9,
+   "speaker": null,
+   "text": "we'll shake hands and walk away, that might be convenient for the company management."
+  },
+  {
+   "start": 2954.36,
+   "end": 2958.06,
+   "speaker": null,
+   "text": "It's not a distraction. They save some money. It's obviously highly inconvenient for shareholders,"
+  },
+  {
+   "start": 2959.1,
+   "end": 2964.34,
+   "speaker": null,
+   "text": "you know, including ourselves in that instance. So, you know, in that situation as a shareholder,"
+  },
+  {
+   "start": 2964.34,
+   "end": 2969.0,
+   "speaker": null,
+   "text": "you're trying to compel management to do the right thing and stand up for shareholders and"
+  },
+  {
+   "start": 2969.0,
+   "end": 2973.92,
+   "speaker": null,
+   "text": "you're relying on the fact that they will. If that scenario happened with a takeover,"
+  },
+  {
+   "start": 2973.92,
+   "end": 2979.46,
+   "speaker": null,
+   "text": "um you know we or any shareholder could very quickly and easily make an application to the"
+  },
+  {
+   "start": 2979.46,
+   "end": 2985.72,
+   "speaker": null,
+   "text": "takeovers panel um you know who would almost certainly enforce uh the transaction you know"
+  },
+  {
+   "start": 2985.72,
+   "end": 2990.62,
+   "speaker": null,
+   "text": "on behalf of shareholders given that it was contractually agreed already so um it's i guess"
+  },
+  {
+   "start": 2990.62,
+   "end": 2996.02,
+   "speaker": null,
+   "text": "just you know you become one step removed from the process in a scheme and it would be fair to say"
+  },
+  {
+   "start": 2996.02,
+   "end": 2999.88,
+   "speaker": null,
+   "text": "that you know for that reason we're just more cautious about schemes generally there's there's"
+  },
+  {
+   "start": 2999.88,
+   "end": 3005.0,
+   "speaker": null,
+   "text": "more vote risk and there's a little bit more um you know risk of the the bid of being able to get"
+  },
+  {
+   "start": 3005.0,
+   "end": 3011.68,
+   "speaker": null,
+   "text": "out of the transaction that would otherwise be the case with a takeover bid okay you know we're"
+  },
+  {
+   "start": 3011.68,
+   "end": 3017.48,
+   "speaker": null,
+   "text": "quite a way into uh this conversation here i haven't specifically asked you whether the rubber"
+  },
+  {
+   "start": 3017.48,
+   "end": 3022.82,
+   "speaker": null,
+   "text": "meets the road how do you actually initiate a position like how do you actually put on a"
+  },
+  {
+   "start": 3022.82,
+   "end": 3028.72,
+   "speaker": null,
+   "text": "position you've decided that you're going ahead to participate in this you know are you fighting"
+  },
+  {
+   "start": 3028.72,
+   "end": 3034.48,
+   "speaker": null,
+   "text": "for price or are you simply just buying at market when the when the stock comes online how do you go"
+  },
+  {
+   "start": 3034.48,
+   "end": 3041.34,
+   "speaker": null,
+   "text": "about putting on your initial position yeah sure it's a good question so i think you know after"
+  },
+  {
+   "start": 3041.34,
+   "end": 3046.22,
+   "speaker": null,
+   "text": "we've kind of gone through our checklist of you know all of the things i kind of talked about"
+  },
+  {
+   "start": 3046.22,
+   "end": 3051.66,
+   "speaker": null,
+   "text": "before binding non-binding regulatory risk funding risk you know beta target shareholders etc"
+  },
+  {
+   "start": 3051.66,
+   "end": 3058.58,
+   "speaker": null,
+   "text": "we're sort of scoring that out of 100 so we think of of 100 as being a full risk position size i"
+  },
+  {
+   "start": 3058.58,
+   "end": 3063.48,
+   "speaker": null,
+   "text": "guess and and the key here you know obviously if you can is that you want to have a bunch of"
+  },
+  {
+   "start": 3063.48,
+   "end": 3068.04,
+   "speaker": null,
+   "text": "different transactions in your portfolio um that are all being driven by completely different"
+  },
+  {
+   "start": 3068.04,
+   "end": 3074.38,
+   "speaker": null,
+   "text": "factors right that that's why m&a you know tends to be uncorrelated um you know for the most part"
+  },
+  {
+   "start": 3074.38,
+   "end": 3080.62,
+   "speaker": null,
+   "text": "to broader markets because once these stocks have a transaction uh pending the the stocks and where"
+  },
+  {
+   "start": 3080.62,
+   "end": 3086.06,
+   "speaker": null,
+   "text": "they'll trade thereafter are much more um or that process is much more driven by you know developments"
+  },
+  {
+   "start": 3086.06,
+   "end": 3089.64,
+   "speaker": null,
+   "text": "in individual deals rather than anything that's happening"
+  },
+  {
+   "start": 3089.64,
+   "end": 3090.48,
+   "speaker": null,
+   "text": "in the broader market."
+  },
+  {
+   "start": 3090.84,
+   "end": 3093.32,
+   "speaker": null,
+   "text": "So our portfolio would look like a bunch"
+  },
+  {
+   "start": 3093.32,
+   "end": 3096.5,
+   "speaker": null,
+   "text": "of different transactions that we think of 100"
+  },
+  {
+   "start": 3096.5,
+   "end": 3099.48,
+   "speaker": null,
+   "text": "as a full position size and then anything sort"
+  },
+  {
+   "start": 3099.48,
+   "end": 3100.44,
+   "speaker": null,
+   "text": "of scaled down from there."
+  },
+  {
+   "start": 3100.54,
+   "end": 3102.06,
+   "speaker": null,
+   "text": "So something that meets a lot of our criteria"
+  },
+  {
+   "start": 3102.06,
+   "end": 3104.66,
+   "speaker": null,
+   "text": "but not all of it might be what we would think"
+  },
+  {
+   "start": 3104.66,
+   "end": 3109.52,
+   "speaker": null,
+   "text": "of as a half risk position, which is scored roughly 50."
+  },
+  {
+   "start": 3109.98,
+   "end": 3112.04,
+   "speaker": null,
+   "text": "We don't tend to go below quarter risk position."
+  },
+  {
+   "start": 3112.2,
+   "end": 3114.04,
+   "speaker": null,
+   "text": "So sometimes, and that might be a scenario"
+  },
+  {
+   "start": 3114.04,
+   "end": 3116.04,
+   "speaker": null,
+   "text": "we talked about before, whether it's like non-discord"
+  },
+  {
+   "start": 3116.06,
+   "end": 3120.24,
+   "speaker": null,
+   "text": "binding transaction but with a credible bidder and where we think the stock looks cheap you know"
+  },
+  {
+   "start": 3120.24,
+   "end": 3126.24,
+   "speaker": null,
+   "text": "we we might have on a one quarter position size so our process is figuring out okay where are we"
+  },
+  {
+   "start": 3126.24,
+   "end": 3131.98,
+   "speaker": null,
+   "text": "likely to have to buy this stock when it reopens where do we think that the stock will trade you"
+  },
+  {
+   "start": 3131.98,
+   "end": 3136.4,
+   "speaker": null,
+   "text": "know worst case scenario if this deal falls over over the next few months and we see that as being"
+  },
+  {
+   "start": 3136.4,
+   "end": 3143.36,
+   "speaker": null,
+   "text": "out you know loss per share if you like and then we just divide the loss per share you know amount"
+  },
+  {
+   "start": 3143.36,
+   "end": 3149.92,
+   "speaker": null,
+   "text": "into the dollar amount we're happy to risk on that particular transaction. And the dollar amount"
+  },
+  {
+   "start": 3149.92,
+   "end": 3154.9,
+   "speaker": null,
+   "text": "is obviously a percentage of our portfolio as we see risk. And that tells us how many shares"
+  },
+  {
+   "start": 3154.9,
+   "end": 3161.82,
+   "speaker": null,
+   "text": "we need to buy. So, we'll also have a view on where we think the stock should trade after it"
+  },
+  {
+   "start": 3161.82,
+   "end": 3167.0,
+   "speaker": null,
+   "text": "reopens. So, I mentioned before an on-market bid that was unconditional and the bid is sitting in"
+  },
+  {
+   "start": 3167.0,
+   "end": 3171.3,
+   "speaker": null,
+   "text": "the market at $1. Well, you know you're never going to buy the stock for below $1, right?"
+  },
+  {
+   "start": 3171.3,
+   "end": 3177.1,
+   "speaker": null,
+   "text": "you're going to have to pay more than you know a dollar to get set in that stock so whereas if it's"
+  },
+  {
+   "start": 3177.1,
+   "end": 3183.38,
+   "speaker": null,
+   "text": "you know conditional in some ways or binding but conditional bid you know you might be picking"
+  },
+  {
+   "start": 3183.38,
+   "end": 3190.82,
+   "speaker": null,
+   "text": "the stock up for 96 or 97 cents you know 95 cents in the market so you know you sort of asked me"
+  },
+  {
+   "start": 3190.82,
+   "end": 3196.06,
+   "speaker": null,
+   "text": "about how we we kind of try to deal with how we we buy them if wherever the stock is opening looks"
+  },
+  {
+   "start": 3196.06,
+   "end": 3200.78,
+   "speaker": null,
+   "text": "far too cheap to us we'll probably buy it more aggressively than we would otherwise"
+  },
+  {
+   "start": 3200.78,
+   "end": 3207.18,
+   "speaker": null,
+   "text": "if we think it looks a little expensive and that's not a fundamental call that's just sort of more of"
+  },
+  {
+   "start": 3207.18,
+   "end": 3212.2,
+   "speaker": null,
+   "text": "a experience call around the type of deal structure and what we think you know the appropriate"
+  },
+  {
+   "start": 3212.2,
+   "end": 3217.64,
+   "speaker": null,
+   "text": "discount or premium is based on what the deal looks like so if it looks a bit pricey on that"
+  },
+  {
+   "start": 3217.64,
+   "end": 3222.3,
+   "speaker": null,
+   "text": "basis then we'll probably buy a bit less but you know the i guess the truth is like probably a lot"
+  },
+  {
+   "start": 3222.3,
+   "end": 3227.24,
+   "speaker": null,
+   "text": "of fund managers and hedge funds do when you've got sizable orders you're kind of just trying to"
+  },
+  {
+   "start": 3227.24,
+   "end": 3231.92,
+   "speaker": null,
+   "text": "split them up over a period of time knowing that you'll never get the absolute best price but you'll"
+  },
+  {
+   "start": 3231.92,
+   "end": 3236.08,
+   "speaker": null,
+   "text": "never get the worst price and you just sort of you know so we'll have a limit in mind that we"
+  },
+  {
+   "start": 3236.08,
+   "end": 3241.48,
+   "speaker": null,
+   "text": "won't pay above in any circumstances um and then you know we're just sort of trying to backfill from"
+  },
+  {
+   "start": 3241.48,
+   "end": 3246.98,
+   "speaker": null,
+   "text": "from there really but um that's sort of the process right and and usually we want to be there"
+  },
+  {
+   "start": 3246.98,
+   "end": 3251.94,
+   "speaker": null,
+   "text": "you know at least in some part um you know within the first sort of hour or two of trade and then"
+  },
+  {
+   "start": 3251.94,
+   "end": 3257.0,
+   "speaker": null,
+   "text": "certainly over the first few days um if we think the stocks traded a little bit too high relative"
+  },
+  {
+   "start": 3257.0,
+   "end": 3262.7,
+   "speaker": null,
+   "text": "to where it should be um you know often sometimes if you wait a week or two it'll kind of you know"
+  },
+  {
+   "start": 3262.7,
+   "end": 3267.88,
+   "speaker": null,
+   "text": "some of the enthusiasm will come out of it um so again not a hard and fast rule but that's sort of"
+  },
+  {
+   "start": 3267.88,
+   "end": 3272.5,
+   "speaker": null,
+   "text": "how we think about it okay can you just speak about that a little bit more because i think"
+  },
+  {
+   "start": 3272.5,
+   "end": 3279.04,
+   "speaker": null,
+   "text": "this could be a bit confusing i know i've often sometimes wondered this and i guess the answer"
+  },
+  {
+   "start": 3279.04,
+   "end": 3287.2,
+   "speaker": null,
+   "text": "isn't is maybe somewhat obvious but if there's a takeover bid for one dollar and the stock comes"
+  },
+  {
+   "start": 3287.2,
+   "end": 3294.1,
+   "speaker": null,
+   "text": "online let's say at 95 cents or maybe it comes online above at a dollar five like what can you"
+  },
+  {
+   "start": 3294.1,
+   "end": 3299.76,
+   "speaker": null,
+   "text": "take from that and what is the market trying to tell you something there or has the market just"
+  },
+  {
+   "start": 3299.76,
+   "end": 3305.7,
+   "speaker": null,
+   "text": "got it wrong and priced it inefficiently is there something that can be taken away from that when"
+  },
+  {
+   "start": 3305.7,
+   "end": 3312.84,
+   "speaker": null,
+   "text": "the price is uh opening and i guess not just the open print but how it trades you know if there's"
+  },
+  {
+   "start": 3312.84,
+   "end": 3319.86,
+   "speaker": null,
+   "text": "those first few hours if it's you know above or below that takeover price is there some information"
+  },
+  {
+   "start": 3319.86,
+   "end": 3327.48,
+   "speaker": null,
+   "text": "you can take away from that yeah look i think there is um absolutely so you know and again"
+  },
+  {
+   "start": 3327.48,
+   "end": 3333.74,
+   "speaker": null,
+   "text": "there are always exceptions but a stock trading at 95 cents um with a bit of the dollar you know"
+  },
+  {
+   "start": 3333.74,
+   "end": 3340.7,
+   "speaker": null,
+   "text": "I guess tells you that the shareholders who own that stock, you know, either think that"
+  },
+  {
+   "start": 3340.7,
+   "end": 3345.56,
+   "speaker": null,
+   "text": "the transaction's not going ahead, not necessarily think that it's not going ahead, but, you know,"
+  },
+  {
+   "start": 3345.58,
+   "end": 3349.9,
+   "speaker": null,
+   "text": "they probably think about it in probabilistic terms, right? So, you know, if they only think"
+  },
+  {
+   "start": 3349.9,
+   "end": 3354.34,
+   "speaker": null,
+   "text": "it's kind of 65% or 70% likely that that goes ahead, depending on where the stock was trading"
+  },
+  {
+   "start": 3354.34,
+   "end": 3359.7,
+   "speaker": null,
+   "text": "prior, they might be happy to take $0.95 and move on. If it's a stock they've been in for a long"
+  },
+  {
+   "start": 3359.7,
+   "end": 3365.34,
+   "speaker": null,
+   "text": "time it's not liquid they might be happy to take a slight discount to to bid terms if they've got"
+  },
+  {
+   "start": 3365.34,
+   "end": 3369.54,
+   "speaker": null,
+   "text": "a better use of funds elsewhere so it's now exceeded well and truly exceeded their fundamental"
+  },
+  {
+   "start": 3369.54,
+   "end": 3375.02,
+   "speaker": null,
+   "text": "you know price for the stock they're happy to sell it and reinvest it elsewhere if it's a big"
+  },
+  {
+   "start": 3375.02,
+   "end": 3379.6,
+   "speaker": null,
+   "text": "position in their fund you know maybe they've now hit a position limit about single stock"
+  },
+  {
+   "start": 3379.6,
+   "end": 3383.84,
+   "speaker": null,
+   "text": "concentration and certainly that was happening in mainstream we observed just because of how"
+  },
+  {
+   "start": 3383.84,
+   "end": 3390.38,
+   "speaker": null,
+   "text": "much is increased in value so you know those parties need to sell you know as well um so you"
+  },
+  {
+   "start": 3390.38,
+   "end": 3395.22,
+   "speaker": null,
+   "text": "still do have that dynamic of you know obviously prices set by um you know buyers and sellers and"
+  },
+  {
+   "start": 3395.22,
+   "end": 3400.32,
+   "speaker": null,
+   "text": "their various motivations and that's a reason the stock yeah i would say they're the main reasons"
+  },
+  {
+   "start": 3400.32,
+   "end": 3405.36,
+   "speaker": null,
+   "text": "the stock would trade at a discount now if it trades at a premium you know uh to the bid price"
+  },
+  {
+   "start": 3405.36,
+   "end": 3410.3,
+   "speaker": null,
+   "text": "why does that happen um it could be existing shareholders or you know or new shareholders"
+  },
+  {
+   "start": 3410.3,
+   "end": 3416.62,
+   "speaker": null,
+   "text": "saying hey that looks way too cheap so you know we're happy to pay above a dollar because we think"
+  },
+  {
+   "start": 3416.62,
+   "end": 3423.3,
+   "speaker": null,
+   "text": "it's very unlikely that um you know that's the the final price um i'd say often that's an existing"
+  },
+  {
+   "start": 3423.3,
+   "end": 3427.7,
+   "speaker": null,
+   "text": "shareholder driving that they're sort of sending a signal to the bidder which is hey if you want"
+  },
+  {
+   "start": 3427.7,
+   "end": 3432.92,
+   "speaker": null,
+   "text": "to buy it you're going to have to pay more because we'll happily pay more ourselves um you know a big"
+  },
+  {
+   "start": 3432.92,
+   "end": 3438.1,
+   "speaker": null,
+   "text": "factor in markets at the moment you know is the extent to which the stock has been short sold so"
+  },
+  {
+   "start": 3438.1,
+   "end": 3443.24,
+   "speaker": null,
+   "text": "So, you know, a short seller's worst nightmare is that you're short a stock and then it gets"
+  },
+  {
+   "start": 3443.24,
+   "end": 3445.84,
+   "speaker": null,
+   "text": "a takeover bid at like a 30% or 40% or 50% premium."
+  },
+  {
+   "start": 3446.48,
+   "end": 3450.88,
+   "speaker": null,
+   "text": "You know, now you're scrambling to cover your position and, you know, anyone else who's"
+  },
+  {
+   "start": 3450.88,
+   "end": 3452.28,
+   "speaker": null,
+   "text": "short is probably doing the same."
+  },
+  {
+   "start": 3452.8,
+   "end": 3456.2,
+   "speaker": null,
+   "text": "And then you throw in the fact that there'd potentially be funds like ours who are buying"
+  },
+  {
+   "start": 3456.2,
+   "end": 3458.48,
+   "speaker": null,
+   "text": "the stock because, you know, we want to establish a position."
+  },
+  {
+   "start": 3459.26,
+   "end": 3463.74,
+   "speaker": null,
+   "text": "You know, you sort of regularly see that and often, you know, we're talking about how do"
+  },
+  {
+   "start": 3463.74,
+   "end": 3469.04,
+   "speaker": null,
+   "text": "we decide when to buy and you know how do we kind of space the order out over time if you see a"
+  },
+  {
+   "start": 3469.04,
+   "end": 3473.98,
+   "speaker": null,
+   "text": "short sharp spike like that and you can usually observe that pre-open you know i'd be checking"
+  },
+  {
+   "start": 3473.98,
+   "end": 3478.66,
+   "speaker": null,
+   "text": "and we do anyway but just checking what the level of short interest is in the stock because um you"
+  },
+  {
+   "start": 3478.66,
+   "end": 3483.28,
+   "speaker": null,
+   "text": "know if you have a lot of shorts uh you know typically you'd see a bit of um kind of early"
+  },
+  {
+   "start": 3483.28,
+   "end": 3488.52,
+   "speaker": null,
+   "text": "scrambling to cover buying i suppose so you know that's in a situation where i guess the bid is"
+  },
+  {
+   "start": 3488.52,
+   "end": 3492.9,
+   "speaker": null,
+   "text": "unconditional if it's sorry when the bid is conditional if the bid is unconditional and"
+  },
+  {
+   "start": 3492.9,
+   "end": 3498.48,
+   "speaker": null,
+   "text": "the buyer is sitting in the market at a dollar then you know if you see the stock trading above"
+  },
+  {
+   "start": 3498.48,
+   "end": 3503.62,
+   "speaker": null,
+   "text": "a dollar it's only because people have you know kind of been cute uh as i described before where"
+  },
+  {
+   "start": 3503.62,
+   "end": 3507.06,
+   "speaker": null,
+   "text": "you sit there and you're happy to buy the stock at a dollar and a half and a dollar and one or a"
+  },
+  {
+   "start": 3507.06,
+   "end": 3513.24,
+   "speaker": null,
+   "text": "dollar one and a half because you know absolutely that your risk is contained at a dollar so in that"
+  },
+  {
+   "start": 3513.24,
+   "end": 3519.18,
+   "speaker": null,
+   "text": "situation you know i think it's less of a signaling mechanism and just more a product of circumstances"
+  },
+  {
+   "start": 3519.18,
+   "end": 3524.62,
+   "speaker": null,
+   "text": "you know you take lots of trades if you knew you can never lose money on them right yeah what does"
+  },
+  {
+   "start": 3524.62,
+   "end": 3531.32,
+   "speaker": null,
+   "text": "it mean you know in the because sometimes these deals are quite spread out in time like you know"
+  },
+  {
+   "start": 3531.32,
+   "end": 3536.54,
+   "speaker": null,
+   "text": "a deal might take i don't know you have a better idea of this than i do but let's just say six"
+  },
+  {
+   "start": 3536.54,
+   "end": 3542.52,
+   "speaker": null,
+   "text": "months to take out so from the time of it initially being announced to the point of the change of"
+  },
+  {
+   "start": 3542.52,
+   "end": 3550.4,
+   "speaker": null,
+   "text": "control takes place yep what happens if uh say just sticking with this example the bids a dollar"
+  },
+  {
+   "start": 3550.4,
+   "end": 3557.68,
+   "speaker": null,
+   "text": "and over time so say three months have passed there hasn't really been too much news flow"
+  },
+  {
+   "start": 3557.68,
+   "end": 3565.42,
+   "speaker": null,
+   "text": "around the takeover and prices slowly started to drift either up or down i mean what does that mean"
+  },
+  {
+   "start": 3565.42,
+   "end": 3574.22,
+   "speaker": null,
+   "text": "yeah so let's use the price drifting up example um first so a bit less relevant now given how"
+  },
+  {
+   "start": 3574.22,
+   "end": 3580.04,
+   "speaker": null,
+   "text": "low interest rates are but you know one of the reasons for this sort of discount to the bid price"
+  },
+  {
+   "start": 3580.04,
+   "end": 3585.66,
+   "speaker": null,
+   "text": "um you know that exists is it's a time value of money thing right so you know if i'm expecting"
+  },
+  {
+   "start": 3585.66,
+   "end": 3592.08,
+   "speaker": null,
+   "text": "to get a dollar in six months time then you know what's the price i would take today to have the"
+  },
+  {
+   "start": 3592.08,
+   "end": 3598.02,
+   "speaker": null,
+   "text": "money you know in my pocket rather than tie it up for another you know six months right so part of"
+  },
+  {
+   "start": 3598.02,
+   "end": 3603.2,
+   "speaker": null,
+   "text": "the discount is definitely driven by that and if you thought that that was the only cause of the"
+  },
+  {
+   "start": 3603.2,
+   "end": 3606.82,
+   "speaker": null,
+   "text": "discount then what you should see is you know let's say the bid that the dollar is announced"
+  },
+  {
+   "start": 3606.82,
+   "end": 3612.26,
+   "speaker": null,
+   "text": "today stock trades at 95 cents in a month or so it'll probably be 96 a month or so after that"
+  },
+  {
+   "start": 3612.26,
+   "end": 3618.02,
+   "speaker": null,
+   "text": "will be 97 and you know so and so forth until it trades virtually at a dollar you know at or near"
+  },
+  {
+   "start": 3618.02,
+   "end": 3623.88,
+   "speaker": null,
+   "text": "the close of the the offer period so that's a much more sort of you know routine transaction i would"
+  },
+  {
+   "start": 3623.88,
+   "end": 3631.7,
+   "speaker": null,
+   "text": "say um you know in terms of a takeover that's going smoothly if the price drifts you know it's"
+  },
+  {
+   "start": 3631.7,
+   "end": 3637.08,
+   "speaker": null,
+   "text": "probably a it's certainly something that's worth investigating further because you know what i've"
+  },
+  {
+   "start": 3637.08,
+   "end": 3643.0,
+   "speaker": null,
+   "text": "just told you is that that price gap should close rather than become larger over time so if it's"
+  },
+  {
+   "start": 3643.0,
+   "end": 3647.36,
+   "speaker": null,
+   "text": "becoming larger over time it's really because you know i guess people's conviction about the"
+  },
+  {
+   "start": 3647.36,
+   "end": 3654.74,
+   "speaker": null,
+   "text": "likelihood of the deal completing um is waning so you know perhaps um it's a takeover and the"
+  },
+  {
+   "start": 3654.74,
+   "end": 3660.16,
+   "speaker": null,
+   "text": "bid is lodging their acceptances and you know as time goes on and we know that they need to get to"
+  },
+  {
+   "start": 3660.16,
+   "end": 3668.18,
+   "speaker": null,
+   "text": "90 percent um you know uh by the end of the offer period and they're just not making any headway"
+  },
+  {
+   "start": 3668.18,
+   "end": 3673.36,
+   "speaker": null,
+   "text": "they're just gaining no traction and you know they haven't specifically said as much but they've"
+  },
+  {
+   "start": 3673.36,
+   "end": 3678.5,
+   "speaker": null,
+   "text": "sort of indicated that you know they're very unlikely to increase their offer and people"
+  },
+  {
+   "start": 3678.5,
+   "end": 3682.74,
+   "speaker": null,
+   "text": "start to form a view about you know the deal not proceeding so they're not going to get the"
+  },
+  {
+   "start": 3682.74,
+   "end": 3688.06,
+   "speaker": null,
+   "text": "minimum acceptance levels they require stocks going to go down as a result um and you know"
+  },
+  {
+   "start": 3688.06,
+   "end": 3693.96,
+   "speaker": null,
+   "text": "you better to take the money and run now rather than wait for that to happen so um you know as"
+  },
+  {
+   "start": 3693.96,
+   "end": 3698.76,
+   "speaker": null,
+   "text": "you would know and especially at the smaller end of the market um and especially you know given"
+  },
+  {
+   "start": 3698.76,
+   "end": 3703.94,
+   "speaker": null,
+   "text": "some of these stocks are relatively inefficient once they become subject takeover you can't always"
+  },
+  {
+   "start": 3703.94,
+   "end": 3709.56,
+   "speaker": null,
+   "text": "read too much into either one right so the stock going up prior to you know let's say the scheme"
+  },
+  {
+   "start": 3709.56,
+   "end": 3714.26,
+   "speaker": null,
+   "text": "meeting date or the offer close date i'd say you know all else being equal is a positive but"
+  },
+  {
+   "start": 3714.26,
+   "end": 3720.12,
+   "speaker": null,
+   "text": "there's no guarantee and likewise i'd say a stock going down um you know what something we observe"
+  },
+  {
+   "start": 3720.12,
+   "end": 3725.56,
+   "speaker": null,
+   "text": "a little bit is if there's um you know a non-binding deal that's subject to due diligence and"
+  },
+  {
+   "start": 3725.56,
+   "end": 3731.98,
+   "speaker": null,
+   "text": "the end date for when they announced due diligence would cease is approaching and a deal hasn't yet"
+  },
+  {
+   "start": 3731.98,
+   "end": 3736.64,
+   "speaker": null,
+   "text": "been announced, often the stock will start to drift then because people think, oh, we're getting"
+  },
+  {
+   "start": 3736.64,
+   "end": 3742.56,
+   "speaker": null,
+   "text": "really close to the end. This might not be going to happen. Now, the difficulty with that is that"
+  },
+  {
+   "start": 3742.56,
+   "end": 3748.28,
+   "speaker": null,
+   "text": "I would say just as often that period expires and a deal is announced immediately thereafter"
+  },
+  {
+   "start": 3748.28,
+   "end": 3754.5,
+   "speaker": null,
+   "text": "versus the period expires and no deal is forthcoming. So, that's actually quite difficult"
+  },
+  {
+   "start": 3754.5,
+   "end": 3761.08,
+   "speaker": null,
+   "text": "to price but in both transactions that work and don't work you know you typically observe that"
+  },
+  {
+   "start": 3761.08,
+   "end": 3766.86,
+   "speaker": null,
+   "text": "drift towards the kind of end of that you know exclusivity due diligence period just because"
+  },
+  {
+   "start": 3766.86,
+   "end": 3772.18,
+   "speaker": null,
+   "text": "people you know I guess become more risk averse on the basis that they haven't you know yet had"
+  },
+  {
+   "start": 3772.18,
+   "end": 3776.74,
+   "speaker": null,
+   "text": "an update so you know like all these things I guess there are exceptions to that but that's"
+  },
+  {
+   "start": 3776.74,
+   "end": 3781.76,
+   "speaker": null,
+   "text": "generally how I think about the drifting of price you know leading into the you know the conclusion"
+  },
+  {
+   "start": 3781.76,
+   "end": 3787.38,
+   "speaker": null,
+   "text": "the offer period just you know what you mentioned before about time frame most transactions if"
+  },
+  {
+   "start": 3787.38,
+   "end": 3792.4,
+   "speaker": null,
+   "text": "they're pretty simple kind of three to four months is your standard time frame longer if you get more"
+  },
+  {
+   "start": 3792.4,
+   "end": 3797.16,
+   "speaker": null,
+   "text": "bidders involved obviously because you know that that drags out the process sometimes longer if"
+  },
+  {
+   "start": 3797.16,
+   "end": 3802.3,
+   "speaker": null,
+   "text": "you need to get you know a triple c approval or ferb clearance you know or any other type of"
+  },
+  {
+   "start": 3802.3,
+   "end": 3807.04,
+   "speaker": null,
+   "text": "regulatory regulatory clearances if these are you know companies operate in other markets"
+  },
+  {
+   "start": 3807.04,
+   "end": 3815.4,
+   "speaker": null,
+   "text": "just speaking about the the timeline here what are some of the key i don't know maybe not key"
+  },
+  {
+   "start": 3815.4,
+   "end": 3822.24,
+   "speaker": null,
+   "text": "dates but key um events maybe that take place between that announcement and you know if the"
+  },
+  {
+   "start": 3822.24,
+   "end": 3827.68,
+   "speaker": null,
+   "text": "deal was to go through um you know the change of control so you know what are some of the"
+  },
+  {
+   "start": 3827.68,
+   "end": 3835.0,
+   "speaker": null,
+   "text": "the like milestones uh that you need to be aware of during the the process of the takeover"
+  },
+  {
+   "start": 3835.8,
+   "end": 3836.28,
+   "speaker": null,
+   "text": "Yeah, sure."
+  },
+  {
+   "start": 3836.42,
+   "end": 3841.16,
+   "speaker": null,
+   "text": "So, look, I think if it's a non-binding transaction and they announce a due diligence period,"
+  },
+  {
+   "start": 3841.44,
+   "end": 3846.52,
+   "speaker": null,
+   "text": "then obviously understanding when that's going to start and when that's going to finish gives"
+  },
+  {
+   "start": 3846.52,
+   "end": 3851.0,
+   "speaker": null,
+   "text": "you some guide to when you might expect an offer to be firmed up."
+  },
+  {
+   "start": 3851.0,
+   "end": 3855.7,
+   "speaker": null,
+   "text": "If it's the scheme of arrangement I described earlier, there are certain dates."
+  },
+  {
+   "start": 3855.9,
+   "end": 3859.8,
+   "speaker": null,
+   "text": "You actually need to get court approval prior to sending out the scheme booklet."
+  },
+  {
+   "start": 3860.08,
+   "end": 3864.76,
+   "speaker": null,
+   "text": "You also need court approval to convene the scheme meeting of shareholders."
+  },
+  {
+   "start": 3865.0,
+   "end": 3890.6,
+   "speaker": null,
+   "text": "And then after the meeting has concluded, if the shareholders vote in favour, you need the court to ratify the scheme. So there are three key dates to be aware of. Obviously, the day at which the scheme meeting is going to take place when you know the vote outcome is very important. The date in that instance by which you have to have lodged your votes is obviously very important. As a shareholder, you get to vote for or against the scheme."
+  },
+  {
+   "start": 3890.6,
+   "end": 3896.22,
+   "speaker": null,
+   "text": "if there's any kind of ex-dividend date so that you know if the stock was going ex-dividend either"
+  },
+  {
+   "start": 3896.22,
+   "end": 3900.96,
+   "speaker": null,
+   "text": "just you know as part of its sort of you know ordinary course of trading that just happens to"
+  },
+  {
+   "start": 3900.96,
+   "end": 3906.14,
+   "speaker": null,
+   "text": "overlap with the scheme or alternatively and you know as more is more often the case if there's a"
+  },
+  {
+   "start": 3906.14,
+   "end": 3910.18,
+   "speaker": null,
+   "text": "special dividend or something associated with the scheme or takeover obviously being aware of that"
+  },
+  {
+   "start": 3910.18,
+   "end": 3916.68,
+   "speaker": null,
+   "text": "date you know is very important I think if it's if it's a takeover rather than a scheme the offer"
+  },
+  {
+   "start": 3916.68,
+   "end": 3920.76,
+   "speaker": null,
+   "text": "a close date is very important, obviously, you know,"
+  },
+  {
+   "start": 3920.76,
+   "end": 3923.52,
+   "speaker": null,
+   "text": "in terms of knowing when that's coming up, you know,"
+  },
+  {
+   "start": 3923.52,
+   "end": 3929.76,
+   "speaker": null,
+   "text": "knowing the date by which, it's a bit beyond the extent"
+  },
+  {
+   "start": 3929.76,
+   "end": 3931.9,
+   "speaker": null,
+   "text": "of this conversation, but there are, you know,"
+  },
+  {
+   "start": 3931.9,
+   "end": 3934.44,
+   "speaker": null,
+   "text": "certain dates by which if a bid is planning to extend their offer,"
+  },
+  {
+   "start": 3934.44,
+   "end": 3937.16,
+   "speaker": null,
+   "text": "they need to give, you know, advance notice of that."
+  },
+  {
+   "start": 3937.26,
+   "end": 3941.04,
+   "speaker": null,
+   "text": "So being aware of when that day, you know, is coming is important"
+  },
+  {
+   "start": 3941.04,
+   "end": 3943.82,
+   "speaker": null,
+   "text": "because obviously if that day lapses or comes and goes"
+  },
+  {
+   "start": 3943.82,
+   "end": 3945.72,
+   "speaker": null,
+   "text": "without an announcement, you know that, you know,"
+  },
+  {
+   "start": 3945.72,
+   "end": 3948.3,
+   "speaker": null,
+   "text": "the bid is not going to be extending or increasing the offer."
+  },
+  {
+   "start": 3948.4,
+   "end": 3949.1,
+   "speaker": null,
+   "text": "So that's important."
+  },
+  {
+   "start": 3949.76,
+   "end": 3952.04,
+   "speaker": null,
+   "text": "You know, our process really is once we're in a position,"
+  },
+  {
+   "start": 3952.42,
+   "end": 3954.38,
+   "speaker": null,
+   "text": "I mentioned before, we think about downside"
+  },
+  {
+   "start": 3954.38,
+   "end": 3958.94,
+   "speaker": null,
+   "text": "and where our exit point would be in the event"
+  },
+  {
+   "start": 3958.94,
+   "end": 3961.34,
+   "speaker": null,
+   "text": "that the deal would fall over."
+  },
+  {
+   "start": 3961.34,
+   "end": 3964.94,
+   "speaker": null,
+   "text": "So we have alerts set up at that price."
+  },
+  {
+   "start": 3965.46,
+   "end": 3969.26,
+   "speaker": null,
+   "text": "We have alerts set up for news, you know,"
+  },
+  {
+   "start": 3969.4,
+   "end": 3971.94,
+   "speaker": null,
+   "text": "for any of the positions that we're in."
+  },
+  {
+   "start": 3972.1,
+   "end": 3973.8,
+   "speaker": null,
+   "text": "Sometimes we have alerts set up for news"
+  },
+  {
+   "start": 3973.8,
+   "end": 3978.8,
+   "speaker": null,
+   "text": "for any kind of other companies that might be in that sector, you know, to which the company that's"
+  },
+  {
+   "start": 3978.8,
+   "end": 3986.48,
+   "speaker": null,
+   "text": "the target of the bid is involved. If there's any sort of ACCC or FERB, you know, consent required,"
+  },
+  {
+   "start": 3986.48,
+   "end": 3990.6,
+   "speaker": null,
+   "text": "then, you know, we're typically setting up an alert for that from those respective websites"
+  },
+  {
+   "start": 3990.6,
+   "end": 3995.78,
+   "speaker": null,
+   "text": "and all through Google. So, you know, and then we just have a calendar of key dates for every"
+  },
+  {
+   "start": 3995.78,
+   "end": 3999.72,
+   "speaker": null,
+   "text": "position that we enter into so that we're just aware of, you know, where we are in the cycle"
+  },
+  {
+   "start": 3999.72,
+   "end": 4003.7,
+   "speaker": null,
+   "text": "for each of the respective transactions. I guess if you've got one or two, you can monitor that"
+  },
+  {
+   "start": 4003.7,
+   "end": 4008.28,
+   "speaker": null,
+   "text": "fairly easily when you've got like 30 or 40 or 50 of them you um you just need a slightly uh"
+  },
+  {
+   "start": 4008.28,
+   "end": 4017.8,
+   "speaker": null,
+   "text": "well more systemized process i guess how important is it to have uh maybe not an extensive but just"
+  },
+  {
+   "start": 4017.8,
+   "end": 4022.96,
+   "speaker": null,
+   "text": "a basic understanding of corporate law so if you're trading takeovers in australia then"
+  },
+  {
+   "start": 4022.96,
+   "end": 4029.76,
+   "speaker": null,
+   "text": "corporate law in australia um because i know there are certain uh you know things which apply"
+  },
+  {
+   "start": 4029.76,
+   "end": 4038.36,
+   "speaker": null,
+   "text": "around takeovers such as i'm pretty sure uh the party who is um you know launched the takeover"
+  },
+  {
+   "start": 4038.36,
+   "end": 4045.32,
+   "speaker": null,
+   "text": "bid uh can only revise their bid a certain number of times within a certain time frame"
+  },
+  {
+   "start": 4045.32,
+   "end": 4050.5,
+   "speaker": null,
+   "text": "they can only buy so many shares on market like there's different things like that which probably"
+  },
+  {
+   "start": 4050.5,
+   "end": 4058.32,
+   "speaker": null,
+   "text": "play a factor in the possible outcomes of the this this transaction or this deal look i'd say"
+  },
+  {
+   "start": 4058.32,
+   "end": 4064.88,
+   "speaker": null,
+   "text": "it's important to an extent. I certainly don't think you need to be, you know, a trained or"
+  },
+  {
+   "start": 4064.88,
+   "end": 4070.78,
+   "speaker": null,
+   "text": "experienced M&A lawyer to be able to do it. I think it's probably like playing a round of golf"
+  },
+  {
+   "start": 4070.78,
+   "end": 4075.74,
+   "speaker": null,
+   "text": "in some ways. I think, you know, golf gives you a little booklet of like, you know, 120 pages of"
+  },
+  {
+   "start": 4075.74,
+   "end": 4080.64,
+   "speaker": null,
+   "text": "rules. I would say if you kind of know 10 of them that, you know, you can play golf pretty effectively"
+  },
+  {
+   "start": 4080.64,
+   "end": 4086.4,
+   "speaker": null,
+   "text": "and we'll never need to worry about most of the rest of what happens. You know, I'd say that"
+  },
+  {
+   "start": 4086.4,
+   "end": 4090.42,
+   "speaker": null,
+   "text": "this is sort of similar i think that you know there are some very key rules that you need to"
+  },
+  {
+   "start": 4090.42,
+   "end": 4094.64,
+   "speaker": null,
+   "text": "be aware of like you know the difference between the taker of a scheme which we discussed before"
+  },
+  {
+   "start": 4094.64,
+   "end": 4100.8,
+   "speaker": null,
+   "text": "um you know is very important um there's a threshold uh beyond which you know a shareholder"
+  },
+  {
+   "start": 4100.8,
+   "end": 4105.34,
+   "speaker": null,
+   "text": "subject to certain car that has to launch a takeover bid so that's typically 20 if you own"
+  },
+  {
+   "start": 4105.34,
+   "end": 4111.08,
+   "speaker": null,
+   "text": "20 or more of a listed company you're forced to make a bid unless you get relief um you know from"
+  },
+  {
+   "start": 4111.08,
+   "end": 4116.76,
+   "speaker": null,
+   "text": "not doing so I think you know understanding a little bit about you know how the mechanics of"
+  },
+  {
+   "start": 4116.76,
+   "end": 4122.3,
+   "speaker": null,
+   "text": "a conditional versus unconditional bid work you know are important some of those key dates I"
+  },
+  {
+   "start": 4122.3,
+   "end": 4128.04,
+   "speaker": null,
+   "text": "mentioned before knowing that you know the if it's a takeover bid that you have the takeovers panel"
+  },
+  {
+   "start": 4128.04,
+   "end": 4134.0,
+   "speaker": null,
+   "text": "at your disposal you know to deal with disputes or you know kind of any alleged bad behavior on"
+  },
+  {
+   "start": 4134.0,
+   "end": 4138.36,
+   "speaker": null,
+   "text": "behalf of the bidder knowing that that's not available to you from a scheme perspective"
+  },
+  {
+   "start": 4138.36,
+   "end": 4142.34,
+   "speaker": null,
+   "text": "knowing for a scheme that, you know, just because shareholders have voted in favour,"
+  },
+  {
+   "start": 4142.46,
+   "end": 4146.34,
+   "speaker": null,
+   "text": "it still needs court, needs to be ratified by the court. That usually happens anywhere from"
+  },
+  {
+   "start": 4146.34,
+   "end": 4152.12,
+   "speaker": null,
+   "text": "kind of 48 hours to a week later. And, you know, the bidder still has an out during that period"
+  },
+  {
+   "start": 4152.12,
+   "end": 4157.1,
+   "speaker": null,
+   "text": "of time if one of the bid conditions, you know, are breached. You know, they're sort of the main"
+  },
+  {
+   "start": 4157.1,
+   "end": 4163.3,
+   "speaker": null,
+   "text": "ones, right, in terms of if you know and understand how that works, you're probably 90 to 95% of the"
+  },
+  {
+   "start": 4163.3,
+   "end": 4168.04,
+   "speaker": null,
+   "text": "way there. And then there are absolutely some other subtleties that, you know, you'll pick up"
+  },
+  {
+   "start": 4168.04,
+   "end": 4172.98,
+   "speaker": null,
+   "text": "on in time and that you probably need to be aware of but I think you know if you sort of read enough"
+  },
+  {
+   "start": 4172.98,
+   "end": 4178.22,
+   "speaker": null,
+   "text": "scheme documents you read enough takeover announcements you consume enough media you"
+  },
+  {
+   "start": 4178.22,
+   "end": 4185.12,
+   "speaker": null,
+   "text": "know and they're absolutely you know I've got a copy of like a the corpse law at my disposal for"
+  },
+  {
+   "start": 4185.12,
+   "end": 4188.62,
+   "speaker": null,
+   "text": "you know I don't know it back to front absolutely not but I know the key areas I know where to look"
+  },
+  {
+   "start": 4188.62,
+   "end": 4193.06,
+   "speaker": null,
+   "text": "if I need something there's actually been a couple of good it sounds boring but academic"
+  },
+  {
+   "start": 4193.06,
+   "end": 4198.18,
+   "speaker": null,
+   "text": "textbooks that have been written um you know that are takeover focused by m&a lawyers that"
+  },
+  {
+   "start": 4198.18,
+   "end": 4205.3,
+   "speaker": null,
+   "text": "look at different scenarios and um you know precedent in certain situations so um you know"
+  },
+  {
+   "start": 4205.3,
+   "end": 4210.02,
+   "speaker": null,
+   "text": "i guess my view on on trading is no matter what you're doing you know it pays to be prepared and"
+  },
+  {
+   "start": 4210.02,
+   "end": 4215.78,
+   "speaker": null,
+   "text": "experienced and um you know i really feel like you sort of get out of it what you put in in terms of"
+  },
+  {
+   "start": 4215.78,
+   "end": 4220.7,
+   "speaker": null,
+   "text": "work you know this is no different it's you're not buying an etf right this is not a you know"
+  },
+  {
+   "start": 4220.7,
+   "end": 4225.0,
+   "speaker": null,
+   "text": "passive i'll just buy it and kind of see what happens and not worry about it too much it's"
+  },
+  {
+   "start": 4225.0,
+   "end": 4232.34,
+   "speaker": null,
+   "text": "absolutely not that um but you know it's probably not as complex as it might sound to someone who's"
+  },
+  {
+   "start": 4232.34,
+   "end": 4239.7,
+   "speaker": null,
+   "text": "listening to this who's never done it before and you know just seems insurmountable um it's not that"
+  },
+  {
+   "start": 4239.7,
+   "end": 4245.52,
+   "speaker": null,
+   "text": "at all okay yeah i mean that go shop clause i guess is another thing which kind of falls under"
+  },
+  {
+   "start": 4245.52,
+   "end": 4250.0,
+   "speaker": null,
+   "text": "this category of knowing a little bit about the the corporate law which you explained earlier"
+  },
+  {
+   "start": 4250.86,
+   "end": 4254.92,
+   "speaker": null,
+   "text": "Yeah, well, I mean, the reason we would know that is, you know, I'd only seen one of those"
+  },
+  {
+   "start": 4254.92,
+   "end": 4260.26,
+   "speaker": null,
+   "text": "once previously, like I recall, and that was as recently as 2018. And the reason"
+  },
+  {
+   "start": 4260.26,
+   "end": 4266.34,
+   "speaker": null,
+   "text": "we noticed that is because you most often notice the opposite. So, you know, once you sort of read"
+  },
+  {
+   "start": 4266.34,
+   "end": 4270.12,
+   "speaker": null,
+   "text": "these scheme documents, when they're released, and the agreements, there's typically, you know,"
+  },
+  {
+   "start": 4271.48,
+   "end": 4278.14,
+   "speaker": null,
+   "text": "a, well, it specifically says that, you know, management can't shop the company, right? So,"
+  },
+  {
+   "start": 4278.14,
+   "end": 4282.76,
+   "speaker": null,
+   "text": "they've entered into exclusivity and they're precluded from you know from talking to other"
+  },
+  {
+   "start": 4282.76,
+   "end": 4287.92,
+   "speaker": null,
+   "text": "parties or at least soliciting other parties so that stood out to us more so not because"
+  },
+  {
+   "start": 4287.92,
+   "end": 4294.34,
+   "speaker": null,
+   "text": "you know we necessarily knew the law in that area or you know had seen it before it was more the"
+  },
+  {
+   "start": 4294.34,
+   "end": 4298.02,
+   "speaker": null,
+   "text": "absence of seeing it before that made us kind of pay attention and go okay wow that's pretty"
+  },
+  {
+   "start": 4298.02,
+   "end": 4303.34,
+   "speaker": null,
+   "text": "different because as you'd imagine a lot of these documents are pretty cookie cutter right so that"
+  },
+  {
+   "start": 4303.34,
+   "end": 4310.2,
+   "speaker": null,
+   "text": "you know 98 99 of them are all the same the value isn't in the sameness the value is in identifying"
+  },
+  {
+   "start": 4310.2,
+   "end": 4315.22,
+   "speaker": null,
+   "text": "you know things that are different that you wouldn't normally see you know and that's work"
+  },
+  {
+   "start": 4315.22,
+   "end": 4319.74,
+   "speaker": null,
+   "text": "as well right because some of these documents are literally like 120 or 30 pages and you have"
+  },
+  {
+   "start": 4319.74,
+   "end": 4323.06,
+   "speaker": null,
+   "text": "to read through them all and know sort of what you're looking for and what you're not looking for"
+  },
+  {
+   "start": 4323.06,
+   "end": 4329.12,
+   "speaker": null,
+   "text": "but um you know if i think about some of the best trades that we've ever done and what the lead up"
+  },
+  {
+   "start": 4329.12,
+   "end": 4333.04,
+   "speaker": null,
+   "text": "to that has been it's been discovering something in the way that deal has been structured that's"
+  },
+  {
+   "start": 4333.04,
+   "end": 4337.1,
+   "speaker": null,
+   "text": "very different um you know in a favorable way to what we're accustomed to seeing"
+  },
+  {
+   "start": 4337.1,
+   "end": 4346.66,
+   "speaker": null,
+   "text": "just one last question to wind this up at what point do you actually book a profit or loss on"
+  },
+  {
+   "start": 4346.66,
+   "end": 4352.26,
+   "speaker": null,
+   "text": "the trade and move on like are you hanging on there until the very end or are you taking some"
+  },
+  {
+   "start": 4352.26,
+   "end": 4360.7,
+   "speaker": null,
+   "text": "profit along the way if there's a revised higher bid etc um how do you exit these trades yeah uh"
+  },
+  {
+   "start": 4360.7,
+   "end": 4366.62,
+   "speaker": null,
+   "text": "i would say that you know 80 90 percent of the time um we're seeing them through to completion"
+  },
+  {
+   "start": 4366.62,
+   "end": 4375.5,
+   "speaker": null,
+   "text": "so you know mainstream whatever buy it at $1.20 roughly and wait until you know um uh the process"
+  },
+  {
+   "start": 4375.5,
+   "end": 4381.94,
+   "speaker": null,
+   "text": "concludes and and take you to $2.80 um you know that would differ which is more of a kind of fund"
+  },
+  {
+   "start": 4381.94,
+   "end": 4385.92,
+   "speaker": null,
+   "text": "specific problem i guess that i mentioned before with with certain fund managers if you're getting"
+  },
+  {
+   "start": 4385.92,
+   "end": 4390.64,
+   "speaker": null,
+   "text": "to the point where the position has become so big that it's starting to breach you know or bump up"
+  },
+  {
+   "start": 4390.64,
+   "end": 4394.76,
+   "speaker": null,
+   "text": "against position limits then you know we kind of don't have a choice you have to sell some"
+  },
+  {
+   "start": 4394.76,
+   "end": 4401.36,
+   "speaker": null,
+   "text": "you know in that scenario if we start to think that it's pretty clear that you know the bidding"
+  },
+  {
+   "start": 4401.36,
+   "end": 4405.42,
+   "speaker": null,
+   "text": "has stopped and that there's not going to be anything further and you know probably in"
+  },
+  {
+   "start": 4405.42,
+   "end": 4410.48,
+   "speaker": null,
+   "text": "mainstream once it got to 280 you can be pretty sure of that you know you could start to take"
+  },
+  {
+   "start": 4410.48,
+   "end": 4414.14,
+   "speaker": null,
+   "text": "some off the table just by virtue of the fact that there are so many other opportunities around"
+  },
+  {
+   "start": 4414.14,
+   "end": 4418.96,
+   "speaker": null,
+   "text": "at the moment that that you want to be able to fund them you know we would take some off if we"
+  },
+  {
+   "start": 4418.96,
+   "end": 4423.08,
+   "speaker": null,
+   "text": "thought that dynamics had changed a little bit so i mentioned you know much earlier in the"
+  },
+  {
+   "start": 4423.08,
+   "end": 4427.12,
+   "speaker": null,
+   "text": "conversation you know sometimes we'll look at something and go you know that just looks way"
+  },
+  {
+   "start": 4427.12,
+   "end": 4432.54,
+   "speaker": null,
+   "text": "too cheap relative to to how we've sort of you know scored the the risk through that you know"
+  },
+  {
+   "start": 4432.54,
+   "end": 4437.02,
+   "speaker": null,
+   "text": "matrix scoring process i was talking about so in that scenario we might buy something because it"
+  },
+  {
+   "start": 4437.02,
+   "end": 4441.26,
+   "speaker": null,
+   "text": "looks too cheap but then you know if it trades back to what we think is fair value at that time"
+  },
+  {
+   "start": 4441.26,
+   "end": 4446.1,
+   "speaker": null,
+   "text": "you know we typically typically be taking exposure back off because we feel like we had too much of"
+  },
+  {
+   "start": 4446.1,
+   "end": 4447.78,
+   "speaker": null,
+   "text": "But, you know, they'd be the main reasons."
+  },
+  {
+   "start": 4447.78,
+   "end": 4463.78,
+   "speaker": null,
+   "text": "I think the other reason we might do it is sometimes when, you know, there's two or three active bidders who keep driving the price up, you know, you can get a situation where stocks start to get ahead of themselves a little bit as bidders anticipate, you know, more and more higher bids being forthcoming."
+  },
+  {
+   "start": 4463.78,
+   "end": 4477.12,
+   "speaker": null,
+   "text": "So usually if we saw a situation where the current share price is 10% above whatever the current best announced bid is in the market, usually we'd be taking some off the table at that point."
+  },
+  {
+   "start": 4477.4,
+   "end": 4489.02,
+   "speaker": null,
+   "text": "And that's really just because often and not always, but if you get a new bid, they don't tend to be much more than 10% above whatever the last announced transaction was."
+  },
+  {
+   "start": 4489.18,
+   "end": 4492.02,
+   "speaker": null,
+   "text": "And in fact, sometimes kind of close to the 5% or 7%."
+  },
+  {
+   "start": 4492.02,
+   "end": 4496.72,
+   "speaker": null,
+   "text": "So, usually, if you take some money off the table at a 10% premium to whatever's already"
+  },
+  {
+   "start": 4496.72,
+   "end": 4501.4,
+   "speaker": null,
+   "text": "been announced, obviously, if there's no further improvement, then you're happy you sold."
+  },
+  {
+   "start": 4501.86,
+   "end": 4505.74,
+   "speaker": null,
+   "text": "And if there is a further improvement, if you wanted to buy it back, you could probably"
+  },
+  {
+   "start": 4505.74,
+   "end": 4509.98,
+   "speaker": null,
+   "text": "do that at a price that's not particularly dissimilar to where you've sold it."
+  },
+  {
+   "start": 4510.28,
+   "end": 4515.14,
+   "speaker": null,
+   "text": "So, there are all reasons for us to take money off the table or when we'd sell early."
+  },
+  {
+   "start": 4515.42,
+   "end": 4521.58,
+   "speaker": null,
+   "text": "But surprisingly, some of these things trade at far too big a discount, even leading up"
+  },
+  {
+   "start": 4521.58,
+   "end": 4525.76,
+   "speaker": null,
+   "text": "to and including the last day or two before they're suspended from trading and the transaction"
+  },
+  {
+   "start": 4525.76,
+   "end": 4532.48,
+   "speaker": null,
+   "text": "completes. We think about a lot of things in annualized terms. What are we giving up here"
+  },
+  {
+   "start": 4532.48,
+   "end": 4537.74,
+   "speaker": null,
+   "text": "if we sell this rather than holding it on an annualized basis? Quite often, at the end of the"
+  },
+  {
+   "start": 4537.74,
+   "end": 4543.9,
+   "speaker": null,
+   "text": "deal, these things are worth continuing to hold because the return is still sufficiently good that"
+  },
+  {
+   "start": 4543.9,
+   "end": 4549.04,
+   "speaker": null,
+   "text": "you don't want to have to sell it before you get paid your scheme or takeover proceeds."
+  },
+  {
+   "start": 4549.04,
+   "end": 4555.96,
+   "speaker": null,
+   "text": "just one last thing you mentioned in there you know sometimes you can have uh the instance where"
+  },
+  {
+   "start": 4555.96,
+   "end": 4561.8,
+   "speaker": null,
+   "text": "you have another bidder come to the party and uh they keep sort of driving the price higher and"
+  },
+  {
+   "start": 4561.8,
+   "end": 4569.12,
+   "speaker": null,
+   "text": "higher how often does that happen like how often do you get a second bidder joining the party or"
+  },
+  {
+   "start": 4569.12,
+   "end": 4574.7,
+   "speaker": null,
+   "text": "maybe even a third i'm not sure you know is that pretty rare or does it happen maybe more often"
+  },
+  {
+   "start": 4574.7,
+   "end": 4580.3,
+   "speaker": null,
+   "text": "than most people would think yeah look look i think it's probably rare but also happens more"
+  },
+  {
+   "start": 4580.3,
+   "end": 4585.78,
+   "speaker": null,
+   "text": "often than you might think i think on average you know over the last sort of let's call it 18 19"
+  },
+  {
+   "start": 4585.78,
+   "end": 4591.52,
+   "speaker": null,
+   "text": "years you know we'd have two that really kind of stick in your mind most years that that tend to"
+  },
+  {
+   "start": 4591.52,
+   "end": 4598.48,
+   "speaker": null,
+   "text": "be really good um or two on average i should say so you know we might do i mean at the moment you"
+  },
+  {
+   "start": 4598.48,
+   "end": 4604.46,
+   "speaker": null,
+   "text": "know we might do 60 to 80 transactions this year in any other year we might do you know more like"
+  },
+  {
+   "start": 4604.46,
+   "end": 4611.4,
+   "speaker": null,
+   "text": "40 so let's say kind of five percent of the time through you know any kind of uh economical or"
+  },
+  {
+   "start": 4611.4,
+   "end": 4618.78,
+   "speaker": null,
+   "text": "market cycle we're getting to a year um you know but as i said earlier this year um you know we"
+  },
+  {
+   "start": 4618.78,
+   "end": 4623.44,
+   "speaker": null,
+   "text": "sort of had three of them happen in the space of a month um you know and our funds were up between"
+  },
+  {
+   "start": 4623.44,
+   "end": 4628.78,
+   "speaker": null,
+   "text": "like seven and fifteen percent for the month in you know strategies that would normally do you"
+  },
+  {
+   "start": 4628.78,
+   "end": 4634.76,
+   "speaker": null,
+   "text": "know 10 to 20 percent a year so obviously that's quite unusual um so look you know you actually"
+  },
+  {
+   "start": 4634.76,
+   "end": 4639.84,
+   "speaker": null,
+   "text": "don't need that many of them for this strategy you know to pay pretty handsomely like you said"
+  },
+  {
+   "start": 4639.84,
+   "end": 4644.34,
+   "speaker": null,
+   "text": "before you know you're obviously buying this stuff at 95 or 96 hoping that there's a counter"
+  },
+  {
+   "start": 4644.34,
+   "end": 4649.86,
+   "speaker": null,
+   "text": "bid at $1.10 or $1.20 or whatever the reality is yeah we're absolutely always hoping for that but"
+  },
+  {
+   "start": 4649.86,
+   "end": 4654.02,
+   "speaker": null,
+   "text": "you know even if all you do is just keep buying stuff at 96 cents and getting a dollar"
+  },
+  {
+   "start": 4654.02,
+   "end": 4659.52,
+   "speaker": null,
+   "text": "that's not terrible that sort of tends to annualize out at kind of eight to you know 12 percent per"
+  },
+  {
+   "start": 4659.52,
+   "end": 4664.32,
+   "speaker": null,
+   "text": "annum let's say maybe a bit lower at the moment because interest rates are so low but um you know"
+  },
+  {
+   "start": 4664.32,
+   "end": 4668.76,
+   "speaker": null,
+   "text": "you only need the occasional kind of mainstream or think child care or pure energy that i mentioned"
+  },
+  {
+   "start": 4668.76,
+   "end": 4674.72,
+   "speaker": null,
+   "text": "before to really make a difference um you know on a yearly basis to returns because what we're"
+  },
+  {
+   "start": 4674.72,
+   "end": 4680.62,
+   "speaker": null,
+   "text": "really buying here are cheap call options right you know all we're trying to do is is take advantage"
+  },
+  {
+   "start": 4680.62,
+   "end": 4686.76,
+   "speaker": null,
+   "text": "of the optionality that exists in most of these transactions and it's just optionality that isn't"
+  },
+  {
+   "start": 4686.76,
+   "end": 4690.58,
+   "speaker": null,
+   "text": "priced appropriately so if you thought about buying a whole bunch of cheap call options"
+  },
+  {
+   "start": 4690.58,
+   "end": 4695.62,
+   "speaker": null,
+   "text": "they don't pay off they don't all pay off but if you buy them cheaply enough you don't need that"
+  },
+  {
+   "start": 4695.62,
+   "end": 4700.56,
+   "speaker": null,
+   "text": "many of them to pay off you know for it to be a successful strategy and that's really you know in"
+  },
+  {
+   "start": 4700.56,
+   "end": 4705.18,
+   "speaker": null,
+   "text": "a synthetic type way that's really what we're doing we're just underpaying for the optionality"
+  },
+  {
+   "start": 4705.18,
+   "end": 4711.56,
+   "speaker": null,
+   "text": "exists in these transactions yeah yeah yeah absolutely all right luke i'm gonna let you go"
+  },
+  {
+   "start": 4711.56,
+   "end": 4718.64,
+   "speaker": null,
+   "text": "and uh enjoy your evening um i was just thinking though you've mentioned uh mainstream and uh think"
+  },
+  {
+   "start": 4718.64,
+   "end": 4726.7,
+   "speaker": null,
+   "text": "child care i think it is yeah a few times i know you sometimes write about uh the these takeovers"
+  },
+  {
+   "start": 4726.7,
+   "end": 4732.06,
+   "speaker": null,
+   "text": "on your website like in a newsletter for your fund um is there any way we could"
+  },
+  {
+   "start": 4732.06,
+   "end": 4737.96,
+   "speaker": null,
+   "text": "is have you written about these and is there any way we could include links to those in the show"
+  },
+  {
+   "start": 4737.96,
+   "end": 4743.9,
+   "speaker": null,
+   "text": "notes um if you have done yeah absolutely i'll um we've got a white paper that you know just"
+  },
+  {
+   "start": 4743.9,
+   "end": 4749.76,
+   "speaker": null,
+   "text": "kind of covers the basics of the strategy as we trade it um we we publish all of our um you know"
+  },
+  {
+   "start": 4749.76,
+   "end": 4754.3,
+   "speaker": null,
+   "text": "fun newsletters on our website it's actually a couple of other books i mentioned earlier that"
+  },
+  {
+   "start": 4754.3,
+   "end": 4758.8,
+   "speaker": null,
+   "text": "um you know i think are really good resources in this area if it's something that you know"
+  },
+  {
+   "start": 4758.8,
+   "end": 4763.5,
+   "speaker": null,
+   "text": "you're interested in a couple of really boring legal type ones but a couple of kind of you know"
+  },
+  {
+   "start": 4763.5,
+   "end": 4768.88,
+   "speaker": null,
+   "text": "lighter more entertaining versions uh if you can believe that's possible so um maybe i'll send you"
+  },
+  {
+   "start": 4768.88,
+   "end": 4773.84,
+   "speaker": null,
+   "text": "a bunch of different things um you know following the call and you can upload whatever you think's"
+  },
+  {
+   "start": 4773.84,
+   "end": 4778.84,
+   "speaker": null,
+   "text": "going to be of value definitely yeah let's uh let's do that i'll include links to all of that"
+  },
+  {
+   "start": 4778.84,
+   "end": 4784.46,
+   "speaker": null,
+   "text": "in the show notes so uh folks listening uh you can find the show notes for this episode by going"
+  },
+  {
+   "start": 4784.46,
+   "end": 4790.46,
+   "speaker": null,
+   "text": "to chatwithtraders.com slash the episode number. I'm not sure what episode number this will be"
+  },
+  {
+   "start": 4790.46,
+   "end": 4796.12,
+   "speaker": null,
+   "text": "right now, but that's where it'll be if you want to find it. Okay, Luke, again, it's been nice to"
+  },
+  {
+   "start": 4796.12,
+   "end": 4801.2,
+   "speaker": null,
+   "text": "chat with you. I can't believe it's been five or six years since we first did this, but I greatly"
+  },
+  {
+   "start": 4801.2,
+   "end": 4805.02,
+   "speaker": null,
+   "text": "appreciate your time. This has been hugely insightful. Yeah, it's been really, really good."
+  },
+  {
+   "start": 4805.1,
+   "end": 4809.7,
+   "speaker": null,
+   "text": "So thanks a lot, man. Aaron, great to chat as always. Good to talk to you. Hopefully not"
+  },
+  {
+   "start": 4809.7,
+   "end": 4814.4,
+   "speaker": null,
+   "text": "another five or six years till we do another one. All right. Talk soon, mate. All the best. Bye."
+  },
+  {
+   "start": 4814.46,
+   "end": 4821.66,
+   "speaker": null,
+   "text": "you've reached the end of this episode of chat with traders but rest assured there are more"
+  },
+  {
+   "start": 4821.66,
+   "end": 4828.82,
+   "speaker": null,
+   "text": "episodes loaded with real market insight and zero hype on the way soon so to stay updated with each"
+  },
+  {
+   "start": 4828.82,
+   "end": 4833.94,
+   "speaker": null,
+   "text": "great new release subscribe to the podcast and itunes and we'd love it if you'd leave a rating"
+  },
+  {
+   "start": 4833.94,
+   "end": 4877.67,
+   "speaker": null,
+   "text": "and review we'll catch you next time on chat with traders sam's club is the club for every holiday"
+  },
+  {
+   "start": 4877.67,
+   "end": 4882.95,
+   "speaker": null,
+   "text": "club guess who's joining the club this season walmart plus yep sam's club plus membership now"
+  },
+  {
+   "start": 4882.95,
+   "end": 4888.69,
+   "speaker": null,
+   "text": "comes with walmart plus at no extra cost two memberships one great price just 120 bucks a"
+  },
+  {
+   "start": 4888.69,
+   "end": 4893.63,
+   "speaker": null,
+   "text": "year can save you time and over 700 want to get in on the membership duo of the century visit"
+  },
+  {
+   "start": 4893.63,
+   "end": 4898.61,
+   "speaker": null,
+   "text": "sam's club.com come join us sam's club annual plan only auto renews tnc apply estimate based"
+  },
+  {
+   "start": 4898.61,
+   "end": 4901.19,
+   "speaker": null,
+   "text": "on average combined walmart plus and sam's club plus savings among members of both for one plus"
+  },
+  {
+   "start": 4901.19,
+   "end": 4904.13,
+   "speaker": null,
+   "text": "year versus non-member or club member pricing slash fees excludes membership fee see walmart"
+  },
+  {
+   "start": 4904.13,
+   "end": 4905.57,
+   "speaker": null,
+   "text": "Plus terms and Sam's Club terms for more info."
+  }
+ ]
+}

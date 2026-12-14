@@ -1,0 +1,5934 @@
+{
+ "filename": "2aea346ec13f5a83",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: 310 · Dr. Efrat Levy - Fingerprinting the Big Players: Inside the Hidden Order Flow"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: Dr. Efrat t Levy is a cybersecurity expert with a PhD in Computer Science and AI from Ben-Gurion University—one of Israel’s top tech institutions. After years studying how to detect hackers through side-channel signals, she applied the same logic to trading."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "In this conversation, Dr. Levy explains how she uses machine learning to map non-repainting key levels that reveal the hidden order flow—the subtle timing and volume clues that expose the real intent of big players."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "She shows how correlated markets often move together at these key levels and how that insight helps her trade with precision and low drawdown."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "We discuss filtering noise, managing psychology, and bridging cybersecurity thinking with market analysis—exploring how data and discipline can uncover the quieter forces shaping market behavior. Links + Resources: ● Dr. Levy’s website: https://ctpacademy.com/ ● Dr."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Levy’s email: efrat.levy@egindicators.com ● Dr. Levy on youtube: https://www.youtube.com/@EGIndicators ● Dr."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Levy’s linktree: https://linktr.ee/efrat.levy Sponsor of Chat With Traders Podcast: ● Trade The Pool: http://www.tradethepool.com Time Stamps: Please note: Exact times will vary depending on current ads."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "● 00:00 – Intro: From AI & cyber to trading ● 01:20 – PhD background, domains where AI applies ● 04:30 – First market exposure: anomaly detection for derivatives ● 07:45 – Side-channel analysis: uncovering hidden intent ● 12:10 – “Hidden order flow” and fingerprinting big players ● 18:30 –"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Single-tick levels vs."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "zones; why zones mislead ● 22:00 – The correlation filter: 3 of 4 assets hitting together ● 26:00 – Entries & stops: lowest drawdown mindset ● 30:30 – Managing trades by other markets’ levels ● 33:45 – Timeframe-agnostic approach; redefining “correlation” ● 51:00 – Instruments: indices,"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "gold/silver/copper/platinum ● 56:00 – Psychological tripwires:streaks, missed A+ setups, ego risk ● 1:04:00 – How to reach Dr. Levy ● 1:05:00 – Catch up with Tessa Trading Disclaimer: Trading in the financial markets involves a risk of loss."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episodes and other content produced by Chat With Traders are for informational or educational purposes only and do not constitute trading or investment recommendations or advice. Learn more about your ad choices. Visit megaphone.fm/adchoices"
+  },
+  {
+   "start": 0.11,
+   "end": 3.49,
+   "speaker": null,
+   "text": "What would your trading look like if capital wasn't the constraint?"
+  },
+  {
+   "start": 3.65,
+   "end": 5.17,
+   "speaker": null,
+   "text": "That's the reality for most traders."
+  },
+  {
+   "start": 5.45,
+   "end": 8.05,
+   "speaker": null,
+   "text": "It's not skill holding them back, it's size."
+  },
+  {
+   "start": 8.35,
+   "end": 10.01,
+   "speaker": null,
+   "text": "Trade the pool changes that."
+  },
+  {
+   "start": 10.01,
+   "end": 16.27,
+   "speaker": null,
+   "text": "Step into the U.S. equity markets with up to $200,000 in buying power without committing your own capital."
+  },
+  {
+   "start": 16.45,
+   "end": 19.39,
+   "speaker": null,
+   "text": "Full access to stocks and ETFs, long or short."
+  },
+  {
+   "start": 19.51,
+   "end": 22.75,
+   "speaker": null,
+   "text": "Executed with the precision and freedom serious traders expect."
+  },
+  {
+   "start": 23.01,
+   "end": 27.85,
+   "speaker": null,
+   "text": "Your performance is measured by one standard, disciplined risk management and consistent execution."
+  },
+  {
+   "start": 27.85,
+   "end": 30.67,
+   "speaker": null,
+   "text": "Meet that standard, and you operate at scale."
+  },
+  {
+   "start": 30.87,
+   "end": 34.91,
+   "speaker": null,
+   "text": "No subscriptions, no ongoing obligations, just a clear path forward."
+  },
+  {
+   "start": 35.45,
+   "end": 39.49,
+   "speaker": null,
+   "text": "For those ready to trade beyond limitations, this is the next level."
+  },
+  {
+   "start": 40.15,
+   "end": 45.99,
+   "speaker": null,
+   "text": "This episode of Chat with Traders is brought to you by SageTrader, a featured broker on Chat with Traders."
+  },
+  {
+   "start": 46.19,
+   "end": 48.17,
+   "speaker": null,
+   "text": "SageTrader gives traders two ways to trade."
+  },
+  {
+   "start": 48.51,
+   "end": 51.29,
+   "speaker": null,
+   "text": "Commission free U.S. equities through its web and mobile platform,"
+  },
+  {
+   "start": 51.49,
+   "end": 56.95,
+   "speaker": null,
+   "text": "or SageTrader Pro for day and swing traders who want low-cost commissions, advanced routing, and short locates."
+  },
+  {
+   "start": 56.95,
+   "end": 61.99,
+   "speaker": null,
+   "text": "plus SageTrader Lab with an AI stock screener, performance analytics, and risk controls built"
+  },
+  {
+   "start": 61.99,
+   "end": 66.51,
+   "speaker": null,
+   "text": "right in. With every trade, they give back to the SageTrader Foundation. Choose commission-free"
+  },
+  {
+   "start": 66.51,
+   "end": 71.79,
+   "speaker": null,
+   "text": "trading or enjoy five mils a share commissions on SageTrader Pro for your first month. Claim"
+  },
+  {
+   "start": 71.79,
+   "end": 77.53,
+   "speaker": null,
+   "text": "your offer at sagetrader.com slash cwt. SageTrader is a member of FINRA and SIPC. Trading involves"
+  },
+  {
+   "start": 77.53,
+   "end": 82.59,
+   "speaker": null,
+   "text": "risk, terms, and fees apply. Trading in the financial markets involves a risk of loss."
+  },
+  {
+   "start": 82.59,
+   "end": 92.37,
+   "speaker": null,
+   "text": "Podcast episodes and other content produced by Chat with Traders are for informational or educational purposes only and do not constitute trading or investment recommendations or advice."
+  },
+  {
+   "start": 92.89,
+   "end": 102.87,
+   "speaker": null,
+   "text": "There's one idea from that world that they brought with me into trading called side channel analysis with statistical analysis."
+  },
+  {
+   "start": 102.87,
+   "end": 121.91,
+   "speaker": null,
+   "text": "Meaning, as you said, the hackers hide, but there are side channels where we as quant traders or algorithm engineers can utilize to get information that they're trying to hide."
+  },
+  {
+   "start": 122.23,
+   "end": 129.61,
+   "speaker": null,
+   "text": "Side channel analysis is not about breaking into the system directly or decoding the software."
+  },
+  {
+   "start": 129.61,
+   "end": 143.51,
+   "speaker": null,
+   "text": "Instead, it's about watching the system's behavior from the outside, like how fast it responds, how much power it uses when it comes to software or even the tiny noises it makes."
+  },
+  {
+   "start": 143.79,
+   "end": 151.93,
+   "speaker": null,
+   "text": "And those clues, what we call indirect signals, can reveal what's going on under the surface."
+  },
+  {
+   "start": 151.93,
+   "end": 156.87,
+   "speaker": null,
+   "text": "So in trading, I saw the exact same thing happening."
+  },
+  {
+   "start": 156.87,
+   "end": 161.01,
+   "speaker": null,
+   "text": "The real intention of big players isn't about in the price itself."
+  },
+  {
+   "start": 161.27,
+   "end": 166.23,
+   "speaker": null,
+   "text": "It's in the timing, the volume behavior, and the order flow anomalies."
+  },
+  {
+   "start": 166.61,
+   "end": 169.57,
+   "speaker": null,
+   "text": "That's what I call the hidden order flow."
+  },
+  {
+   "start": 170.21,
+   "end": 175.95,
+   "speaker": null,
+   "text": "And that's the foundation behind the system I developed that I'm currently using, which"
+  },
+  {
+   "start": 175.95,
+   "end": 177.45,
+   "speaker": null,
+   "text": "I use daily in my trading."
+  },
+  {
+   "start": 179.11,
+   "end": 181.67,
+   "speaker": null,
+   "text": "Markets, speculation, and risk."
+  },
+  {
+   "start": 181.95,
+   "end": 184.05,
+   "speaker": null,
+   "text": "This is the Chat with Traders podcast."
+  },
+  {
+   "start": 184.05,
+   "end": 197.48,
+   "speaker": null,
+   "text": "hey traders this is tessa we meet again thanks for tuning in to episode 310 on chat with traders"
+  },
+  {
+   "start": 197.48,
+   "end": 203.72,
+   "speaker": null,
+   "text": "i can't believe we're nearing the end of the year if you are a trader do you feel like you just wish"
+  },
+  {
+   "start": 203.72,
+   "end": 208.44,
+   "speaker": null,
+   "text": "it wasn't so close to the end of the year because you want to continue to focus on your trading and"
+  },
+  {
+   "start": 208.44,
+   "end": 214.32,
+   "speaker": null,
+   "text": "do nothing else if that's you that's also me although i'm feeling a little burned out from"
+  },
+  {
+   "start": 214.32,
+   "end": 220.62,
+   "speaker": null,
+   "text": "trading, to tell you the truth. Trading is so hard. No duh, right? For 99% of people who trade,"
+  },
+  {
+   "start": 220.7,
+   "end": 225.56,
+   "speaker": null,
+   "text": "even for successful traders. But when you put time and money pressure on your trading,"
+  },
+  {
+   "start": 226.08,
+   "end": 232.58,
+   "speaker": null,
+   "text": "it makes trading like even more difficult, like 10 times more difficult. If you're listening to"
+  },
+  {
+   "start": 232.58,
+   "end": 238.44,
+   "speaker": null,
+   "text": "this and struggling with that right now, know that you're not alone, but you may want to rethink"
+  },
+  {
+   "start": 238.44,
+   "end": 244.12,
+   "speaker": null,
+   "text": "about how you were approaching trading. It's a long game for me now. When I switched to that"
+  },
+  {
+   "start": 244.12,
+   "end": 251.28,
+   "speaker": null,
+   "text": "mindset, I felt a lot of weight lift off from my shoulders. So anyway, I just wanted to share that"
+  },
+  {
+   "start": 251.28,
+   "end": 256.78,
+   "speaker": null,
+   "text": "with those who are going through this so that you don't feel like you're going crazy because you're"
+  },
+  {
+   "start": 256.78,
+   "end": 265.54,
+   "speaker": null,
+   "text": "not. You're not crazy. Trading is crazy. Let's turn our attention to the focal point of the episode,"
+  },
+  {
+   "start": 265.54,
+   "end": 273.14,
+   "speaker": null,
+   "text": "our latest guest. Ian and I speak with a trader who's a cybersecurity researcher with a PhD in"
+  },
+  {
+   "start": 273.14,
+   "end": 279.32,
+   "speaker": null,
+   "text": "computer science and AI from Israel who got into trading futures using an unusual edge,"
+  },
+  {
+   "start": 280.04,
+   "end": 286.94,
+   "speaker": null,
+   "text": "side-channel analysis, adapted from her cyber defense background. In cybersecurity, side-channels"
+  },
+  {
+   "start": 286.94,
+   "end": 292.38,
+   "speaker": null,
+   "text": "reveal hidden intent by watching indirect signals, timing, power use, tiny anomalies."
+  },
+  {
+   "start": 293.26,
+   "end": 296.6,
+   "speaker": null,
+   "text": "Dr. Ifrit Levy applies a similar idea to markets."
+  },
+  {
+   "start": 297.4,
+   "end": 302.28,
+   "speaker": null,
+   "text": "Instead of chasing price after the fact, she fingerprints, I like that, fingerprints."
+  },
+  {
+   "start": 303.1,
+   "end": 309.24,
+   "speaker": null,
+   "text": "She fingerprints big players through non-repainting single tick key levels that her models generate"
+  },
+  {
+   "start": 309.24,
+   "end": 310.16,
+   "speaker": null,
+   "text": "before the open."
+  },
+  {
+   "start": 310.16,
+   "end": 317.16,
+   "speaker": null,
+   "text": "Then she waits for synchronous reactions across correlated indices like ES, NQ, RTY"
+  },
+  {
+   "start": 317.16,
+   "end": 318.78,
+   "speaker": null,
+   "text": "at those precise levels."
+  },
+  {
+   "start": 318.78,
+   "end": 324.84,
+   "speaker": null,
+   "text": "normally we don't dive into specific indicators on this show because there's just too many out"
+  },
+  {
+   "start": 324.84,
+   "end": 331.62,
+   "speaker": null,
+   "text": "there and we don't want to like really promote any one specific indicator but in Dr. Levy's case"
+  },
+  {
+   "start": 331.62,
+   "end": 337.36,
+   "speaker": null,
+   "text": "her indicator is an essential tool that is part of a broader system that she built to support"
+  },
+  {
+   "start": 337.36,
+   "end": 343.1,
+   "speaker": null,
+   "text": "her correlation logic strategy so it's hard not to talk about it because it's such a clear example"
+  },
+  {
+   "start": 343.1,
+   "end": 347.14,
+   "speaker": null,
+   "text": "of how a well-designed tool can express a well-defined concept."
+  },
+  {
+   "start": 347.86,
+   "end": 350.66,
+   "speaker": null,
+   "text": "So if you're a systematic algo or quant trader,"
+  },
+  {
+   "start": 350.78,
+   "end": 352.28,
+   "speaker": null,
+   "text": "I think you're going to appreciate this."
+  },
+  {
+   "start": 352.68,
+   "end": 355.94,
+   "speaker": null,
+   "text": "If not, I think you will still find her strategy intriguing."
+  },
+  {
+   "start": 355.94,
+   "end": 360.12,
+   "speaker": null,
+   "text": "And who knows, maybe it sparks a new idea for you too."
+  },
+  {
+   "start": 360.7,
+   "end": 364.12,
+   "speaker": null,
+   "text": "I find her strategy on correlations personally really fascinating"
+  },
+  {
+   "start": 364.12,
+   "end": 367.64,
+   "speaker": null,
+   "text": "because hearing her talk through the logic"
+  },
+  {
+   "start": 367.64,
+   "end": 369.66,
+   "speaker": null,
+   "text": "really sparked some trading ideas"
+  },
+  {
+   "start": 369.66,
+   "end": 372.9,
+   "speaker": null,
+   "text": "that have been brewing inside my brain for a while now."
+  },
+  {
+   "start": 373.1,
+   "end": 379.72,
+   "speaker": null,
+   "text": "Hey, also at the end of Ian's interview with Dr. Levy, I catch up with Dr. Levy myself."
+  },
+  {
+   "start": 380.56,
+   "end": 381.36,
+   "speaker": null,
+   "text": "So stick around."
+  },
+  {
+   "start": 382.02,
+   "end": 387.1,
+   "speaker": null,
+   "text": "Ladies and gentlemen, please help me welcome Dr. Efrat Levy from Israel."
+  },
+  {
+   "start": 389.9,
+   "end": 394.5,
+   "speaker": null,
+   "text": "Well, everyone, I'd like to welcome Dr. Efrat Levy to chat with traders."
+  },
+  {
+   "start": 395.3,
+   "end": 396.42,
+   "speaker": null,
+   "text": "Dr. Levy, welcome."
+  },
+  {
+   "start": 397.3,
+   "end": 397.68,
+   "speaker": null,
+   "text": "Hello."
+  },
+  {
+   "start": 397.9,
+   "end": 398.42,
+   "speaker": null,
+   "text": "Thank you."
+  },
+  {
+   "start": 399.04,
+   "end": 399.52,
+   "speaker": null,
+   "text": "How are you?"
+  },
+  {
+   "start": 399.58,
+   "end": 400.98,
+   "speaker": null,
+   "text": "Yeah, very good."
+  },
+  {
+   "start": 401.44,
+   "end": 403.68,
+   "speaker": null,
+   "text": "Let's get a little bit of background about you."
+  },
+  {
+   "start": 403.68,
+   "end": 405.68,
+   "speaker": null,
+   "text": "So kind of where are you located?"
+  },
+  {
+   "start": 405.78,
+   "end": 407.38,
+   "speaker": null,
+   "text": "You sound like you have a little bit of an accent."
+  },
+  {
+   "start": 408.52,
+   "end": 409.08,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 409.14,
+   "end": 410.42,
+   "speaker": null,
+   "text": "So I'm based in Israel."
+  },
+  {
+   "start": 412.04,
+   "end": 418.7,
+   "speaker": null,
+   "text": "Graduated from a PhD degree in Ben-Gurion University in Israel."
+  },
+  {
+   "start": 419.7,
+   "end": 421.08,
+   "speaker": null,
+   "text": "I have two children."
+  },
+  {
+   "start": 422.38,
+   "end": 423.42,
+   "speaker": null,
+   "text": "Oh, fantastic."
+  },
+  {
+   "start": 423.78,
+   "end": 424.16,
+   "speaker": null,
+   "text": "Fantastic."
+  },
+  {
+   "start": 424.88,
+   "end": 427.22,
+   "speaker": null,
+   "text": "What did you get your PhD in?"
+  },
+  {
+   "start": 428.46,
+   "end": 431.76,
+   "speaker": null,
+   "text": "In computer science and AI."
+  },
+  {
+   "start": 431.76,
+   "end": 443.34,
+   "speaker": null,
+   "text": "and ai wow they that's offered now as as degrees or yeah um my expertise is cyber security and you"
+  },
+  {
+   "start": 443.34,
+   "end": 451.72,
+   "speaker": null,
+   "text": "know ai is a just a tool it's technology you can use you can utilize in many domains one domain can"
+  },
+  {
+   "start": 451.72,
+   "end": 459.34,
+   "speaker": null,
+   "text": "be cyber security another is image recognition medicines and market analysis and trading"
+  },
+  {
+   "start": 460.28,
+   "end": 465.66,
+   "speaker": null,
+   "text": "How did you first get interested in financial markets or how did you first get exposed to it?"
+  },
+  {
+   "start": 466.22,
+   "end": 472.4,
+   "speaker": null,
+   "text": "About four years ago, one of my family members reached out to me telling me,"
+  },
+  {
+   "start": 472.4,
+   "end": 478.8,
+   "speaker": null,
+   "text": "hey, you have so much knowledge in AI, computer science, algorithms, statistics."
+  },
+  {
+   "start": 479.62,
+   "end": 486.9,
+   "speaker": null,
+   "text": "What about building an anomaly detection algorithm for the derivatives market?"
+  },
+  {
+   "start": 486.9,
+   "end": 494.84,
+   "speaker": null,
+   "text": "And it was very new to me. I just started exploring what is the meaning by derivatives"
+  },
+  {
+   "start": 494.84,
+   "end": 501.4,
+   "speaker": null,
+   "text": "and why it's important to build an anomaly detection algorithm for it. And then I realized"
+  },
+  {
+   "start": 501.4,
+   "end": 511.78,
+   "speaker": null,
+   "text": "that most of the market moves, the most interesting moves are happening on anomalous scenarios."
+  },
+  {
+   "start": 511.78,
+   "end": 515.98,
+   "speaker": null,
+   "text": "So I started to build an anomaly detection for the derivatives."
+  },
+  {
+   "start": 517.18,
+   "end": 521.12,
+   "speaker": null,
+   "text": "And then a few months later, I learned about futures."
+  },
+  {
+   "start": 521.6,
+   "end": 525.0,
+   "speaker": null,
+   "text": "Specifically, I started from options and then futures."
+  },
+  {
+   "start": 525.8,
+   "end": 529.36,
+   "speaker": null,
+   "text": "I took a great course about futures trading."
+  },
+  {
+   "start": 529.5,
+   "end": 531.08,
+   "speaker": null,
+   "text": "I learned everything from scratch."
+  },
+  {
+   "start": 532.14,
+   "end": 540.28,
+   "speaker": null,
+   "text": "And then I started to realize that there are common things between cybersecurity"
+  },
+  {
+   "start": 540.28,
+   "end": 543.06,
+   "speaker": null,
+   "text": "and market analysis."
+  },
+  {
+   "start": 543.3,
+   "end": 545.22,
+   "speaker": null,
+   "text": "It's cybersecurity you're trying,"
+  },
+  {
+   "start": 545.48,
+   "end": 546.52,
+   "speaker": null,
+   "text": "you know, as a defender,"
+  },
+  {
+   "start": 546.52,
+   "end": 549.18,
+   "speaker": null,
+   "text": "you're trying to identify the hackers"
+  },
+  {
+   "start": 549.18,
+   "end": 552.78,
+   "speaker": null,
+   "text": "using advanced methods,"
+  },
+  {
+   "start": 553.32,
+   "end": 554.82,
+   "speaker": null,
+   "text": "advanced statistical methods."
+  },
+  {
+   "start": 555.24,
+   "end": 557.08,
+   "speaker": null,
+   "text": "In market analysis and trading,"
+  },
+  {
+   "start": 557.34,
+   "end": 558.54,
+   "speaker": null,
+   "text": "what you're trying to do"
+  },
+  {
+   "start": 558.54,
+   "end": 560.22,
+   "speaker": null,
+   "text": "is identify the big players"
+  },
+  {
+   "start": 560.22,
+   "end": 562.66,
+   "speaker": null,
+   "text": "to fingerprint them,"
+  },
+  {
+   "start": 563.06,
+   "end": 565.04,
+   "speaker": null,
+   "text": "to understand their behavior"
+  },
+  {
+   "start": 565.04,
+   "end": 566.86,
+   "speaker": null,
+   "text": "and to mimic them."
+  },
+  {
+   "start": 567.94,
+   "end": 569.94,
+   "speaker": null,
+   "text": "So two topics,"
+  },
+  {
+   "start": 569.94,
+   "end": 579.78,
+   "speaker": null,
+   "text": "two completely different topics common techniques and uh the similarity is amazing"
+  },
+  {
+   "start": 579.78,
+   "end": 589.64,
+   "speaker": null,
+   "text": "basically so so uh so then are both uh hackers and uh big market participants um trying everything"
+  },
+  {
+   "start": 589.64,
+   "end": 595.72,
+   "speaker": null,
+   "text": "to hide um how they get in or how they get into the computer system or how they acquire shares"
+  },
+  {
+   "start": 595.72,
+   "end": 600.92,
+   "speaker": null,
+   "text": "Can you share with us a little bit about at least start with the hacking side?"
+  },
+  {
+   "start": 601.88,
+   "end": 603.26,
+   "speaker": null,
+   "text": "What do hackers do?"
+  },
+  {
+   "start": 603.34,
+   "end": 608.16,
+   "speaker": null,
+   "text": "Because we all seem to be vulnerable to this on a frequent basis."
+  },
+  {
+   "start": 609.56,
+   "end": 610.8,
+   "speaker": null,
+   "text": "That's a great question."
+  },
+  {
+   "start": 611.36,
+   "end": 620.94,
+   "speaker": null,
+   "text": "Before I was deeply involved with the market, my background was actually in utilizing machine learning techniques in cybersecurity, as I explained."
+  },
+  {
+   "start": 620.94,
+   "end": 625.22,
+   "speaker": null,
+   "text": "And there was one idea regarding your question."
+  },
+  {
+   "start": 625.22,
+   "end": 639.48,
+   "speaker": null,
+   "text": "There's one idea from that world that they brought with me into trading called side channel analysis with statistical analysis, meaning, as you said, the hackers hide."
+  },
+  {
+   "start": 639.48,
+   "end": 657.94,
+   "speaker": null,
+   "text": "But there are side channels where we as quant traders or algorithm engineers can utilize to get information that they're trying to hide."
+  },
+  {
+   "start": 658.3,
+   "end": 666.78,
+   "speaker": null,
+   "text": "Okay, so side channel analysis is not about breaking into the system directly or decoding the software."
+  },
+  {
+   "start": 666.78,
+   "end": 683.46,
+   "speaker": null,
+   "text": "Instead, it's about watching the system's behavior from the outside, like how fast it responds, how much power it uses when it comes to software, or even the tiny noises it makes."
+  },
+  {
+   "start": 684.08,
+   "end": 692.26,
+   "speaker": null,
+   "text": "And those clues, what we call indirect signals, can reveal what's going on under the surface."
+  },
+  {
+   "start": 693.24,
+   "end": 697.94,
+   "speaker": null,
+   "text": "So in trading, I saw the exact same thing happening."
+  },
+  {
+   "start": 698.14,
+   "end": 702.4,
+   "speaker": null,
+   "text": "The real intention of big players isn't about in the price itself."
+  },
+  {
+   "start": 702.68,
+   "end": 708.6,
+   "speaker": null,
+   "text": "It's in the timing, the volume behavior, and the order flow anomalies."
+  },
+  {
+   "start": 708.94,
+   "end": 711.94,
+   "speaker": null,
+   "text": "That's what I call the hidden order flow."
+  },
+  {
+   "start": 712.4,
+   "end": 719.84,
+   "speaker": null,
+   "text": "And that's the foundation behind the system I developed that I'm currently using, which I use daily in my trading."
+  },
+  {
+   "start": 719.84,
+   "end": 727.9,
+   "speaker": null,
+   "text": "So you mentioned the word machine learning. Is that an early AI or is it something very different?"
+  },
+  {
+   "start": 727.9,
+   "end": 744.06,
+   "speaker": null,
+   "text": "I developed proprietary machine learning based algorithm for fingerprinting the big players, specifically highlighting key levels where statistically I expect the market to react."
+  },
+  {
+   "start": 744.06,
+   "end": 751.88,
+   "speaker": null,
+   "text": "And these are my core building blocks in my trading."
+  },
+  {
+   "start": 753.24,
+   "end": 764.4,
+   "speaker": null,
+   "text": "So when I've looked at the, say, one minute chart or even a tick chart, to me, it looks often like a zillion hundred lot trades, hundred share trades going through."
+  },
+  {
+   "start": 764.4,
+   "end": 775.14,
+   "speaker": null,
+   "text": "And how can we detect whether it's an institution or a whole bunch of small players because they're just in such small lots, right?"
+  },
+  {
+   "start": 775.44,
+   "end": 777.28,
+   "speaker": null,
+   "text": "How do we detect it?"
+  },
+  {
+   "start": 777.28,
+   "end": 797.06,
+   "speaker": null,
+   "text": "Yeah, that's a great question because my strategy utilizes both historical behavioral analysis for spotting key levels and real-time analysis for confirming my entries on these key levels."
+  },
+  {
+   "start": 797.86,
+   "end": 803.18,
+   "speaker": null,
+   "text": "So when you say key levels, like, are you talking like support and resistance?"
+  },
+  {
+   "start": 803.18,
+   "end": 832.24,
+   "speaker": null,
+   "text": "This is the professional name, right? The common name for key levels where we expect, you know, buy at support, sell at resistance. When a support line breaks, it turns into resistance. So you can call it support and resistance, but there are a few differences between common support and resistance available in the market and what I build that I'm currently using."
+  },
+  {
+   "start": 832.72,
+   "end": 837.02,
+   "speaker": null,
+   "text": "First, the key levels I'm using do not repaint."
+  },
+  {
+   "start": 838.1,
+   "end": 844.68,
+   "speaker": null,
+   "text": "And they are created by my machine ahead of time, 10 hours before the market opens."
+  },
+  {
+   "start": 844.78,
+   "end": 845.88,
+   "speaker": null,
+   "text": "So they do not repaint."
+  },
+  {
+   "start": 846.9,
+   "end": 850.46,
+   "speaker": null,
+   "text": "What does that mean, repaint, for some of our listeners?"
+  },
+  {
+   "start": 851.32,
+   "end": 851.6,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 851.7,
+   "end": 858.52,
+   "speaker": null,
+   "text": "In many cases, indicators repaint to adjust dynamically to market changes."
+  },
+  {
+   "start": 858.52,
+   "end": 863.26,
+   "speaker": null,
+   "text": "so when it comes to support and resistance it means that you have key levels where"
+  },
+  {
+   "start": 863.26,
+   "end": 873.28,
+   "speaker": null,
+   "text": "you look for trading opportunities but if they repaint um it's it's little hard to understand"
+  },
+  {
+   "start": 873.28,
+   "end": 880.4,
+   "speaker": null,
+   "text": "what's going on i mean uh especially in backtest when you look back you see oh the levels worked"
+  },
+  {
+   "start": 880.4,
+   "end": 888.5,
+   "speaker": null,
+   "text": "awesome but in real time you see that they just move to align after the fact so repainting"
+  },
+  {
+   "start": 888.5,
+   "end": 896.76,
+   "speaker": null,
+   "text": "indicators mean that in many cases, they act almost perfectly, but only after the fact."
+  },
+  {
+   "start": 897.38,
+   "end": 905.32,
+   "speaker": null,
+   "text": "So when I built my key level systems, I made sure that I spot ahead of time key levels"
+  },
+  {
+   "start": 905.32,
+   "end": 906.84,
+   "speaker": null,
+   "text": "that do not change."
+  },
+  {
+   "start": 907.06,
+   "end": 907.98,
+   "speaker": null,
+   "text": "They are fixed."
+  },
+  {
+   "start": 910.12,
+   "end": 915.74,
+   "speaker": null,
+   "text": "And so tell us a little bit about your kind of your first trades, first strategies out"
+  },
+  {
+   "start": 915.74,
+   "end": 917.22,
+   "speaker": null,
+   "text": "the door and how did it go for you?"
+  },
+  {
+   "start": 917.22,
+   "end": 927.24,
+   "speaker": null,
+   "text": "yeah so um first of all i mean i was told that i need to go with the trend so i tried to go with"
+  },
+  {
+   "start": 927.24,
+   "end": 933.62,
+   "speaker": null,
+   "text": "the trend but then when i looked at different time frames i saw okay but on one minute time"
+  },
+  {
+   "start": 933.62,
+   "end": 939.98,
+   "speaker": null,
+   "text": "frame it looks like an uptrend moving to five minute time frame it's still uptrend but then"
+  },
+  {
+   "start": 939.98,
+   "end": 948.1,
+   "speaker": null,
+   "text": "hour for hour daily it becomes the opposite and then on monthly time frame it looks like"
+  },
+  {
+   "start": 948.1,
+   "end": 955.14,
+   "speaker": null,
+   "text": "uptrend again so i asked myself okay if i need to go with the trend how do i detect the trend"
+  },
+  {
+   "start": 955.14,
+   "end": 962.12,
+   "speaker": null,
+   "text": "because on different time frame the trend looks very different it can be the opposite"
+  },
+  {
+   "start": 962.12,
+   "end": 969.22,
+   "speaker": null,
+   "text": "even between 15 minutes and one minute the trend can look differently so i was confused"
+  },
+  {
+   "start": 969.22,
+   "end": 980.99,
+   "speaker": null,
+   "text": "at first and then i understood that uh i need to look for tools or techniques that can give me a"
+  },
+  {
+   "start": 980.99,
+   "end": 989.33,
+   "speaker": null,
+   "text": "clue of what the market wants to do ahead of time and not lag so at first you know i saw okay the"
+  },
+  {
+   "start": 989.33,
+   "end": 996.45,
+   "speaker": null,
+   "text": "market went up the market went up so i bought and it was the high of the day then it reversed on me"
+  },
+  {
+   "start": 996.45,
+   "end": 1002.97,
+   "speaker": null,
+   "text": "then I said okay I need to change the technique it doesn't make any sense that every time I enter"
+  },
+  {
+   "start": 1002.97,
+   "end": 1010.63,
+   "speaker": null,
+   "text": "a trade it just immediately reverses on me something's wrong with what I'm doing so maybe"
+  },
+  {
+   "start": 1010.63,
+   "end": 1017.07,
+   "speaker": null,
+   "text": "I need to go the opposite maybe if I want to go long if I see an uptrend maybe I need to change"
+  },
+  {
+   "start": 1017.07,
+   "end": 1023.37,
+   "speaker": null,
+   "text": "and and go short but then okay it retraced a little I didn't know where I knew I need to"
+  },
+  {
+   "start": 1023.37,
+   "end": 1028.93,
+   "speaker": null,
+   "text": "take my profit and then it went up then I said okay I had to stay in a position so"
+  },
+  {
+   "start": 1028.93,
+   "end": 1038.01,
+   "speaker": null,
+   "text": "slowly relying on a trend I saw that it wasn't enough for me to manage my risk to understand"
+  },
+  {
+   "start": 1038.01,
+   "end": 1046.43,
+   "speaker": null,
+   "text": "where the price is likely to react where should I where I should cut my loss where I should take"
+  },
+  {
+   "start": 1046.43,
+   "end": 1055.61,
+   "speaker": null,
+   "text": "my profit i didn't when i started i didn't have a system that can give me better position management"
+  },
+  {
+   "start": 1055.61,
+   "end": 1066.49,
+   "speaker": null,
+   "text": "insights right tools techniques where i realized that the market goes against me or in my favor"
+  },
+  {
+   "start": 1066.49,
+   "end": 1072.87,
+   "speaker": null,
+   "text": "where i should enter to get the lowest drawdown and one of the most important things i realized"
+  },
+  {
+   "start": 1072.87,
+   "end": 1079.07,
+   "speaker": null,
+   "text": "is that about the risk-to-reward ratio."
+  },
+  {
+   "start": 1080.91,
+   "end": 1086.41,
+   "speaker": null,
+   "text": "Because statistically, I want to optimize, yeah,"
+  },
+  {
+   "start": 1086.53,
+   "end": 1090.41,
+   "speaker": null,
+   "text": "there's a trade-off between risk-to-reward ratio,"
+  },
+  {
+   "start": 1091.09,
+   "end": 1095.39,
+   "speaker": null,
+   "text": "success rate, maximum drawdown, maximum profit,"
+  },
+  {
+   "start": 1096.13,
+   "end": 1097.43,
+   "speaker": null,
+   "text": "there's trade-off."
+  },
+  {
+   "start": 1097.43,
+   "end": 1105.69,
+   "speaker": null,
+   "text": "So I tried to optimize this to get profitable with the lowest drawdown."
+  },
+  {
+   "start": 1106.29,
+   "end": 1108.31,
+   "speaker": null,
+   "text": "So I struggled with it."
+  },
+  {
+   "start": 1108.89,
+   "end": 1113.71,
+   "speaker": null,
+   "text": "Did you start off with the intention to be a day trader right from the get-go?"
+  },
+  {
+   "start": 1114.55,
+   "end": 1121.25,
+   "speaker": null,
+   "text": "And if so, did you know anyone else who were traders who you were influenced by?"
+  },
+  {
+   "start": 1121.45,
+   "end": 1123.79,
+   "speaker": null,
+   "text": "Or how did you kind of educate yourself?"
+  },
+  {
+   "start": 1124.03,
+   "end": 1126.33,
+   "speaker": null,
+   "text": "Or did you read books, videos, that kind of thing?"
+  },
+  {
+   "start": 1127.43,
+   "end": 1136.65,
+   "speaker": null,
+   "text": "I had a friend who was very old to the trading world, giving me some indicators, you know, code of indicators to explore."
+  },
+  {
+   "start": 1137.41,
+   "end": 1140.33,
+   "speaker": null,
+   "text": "And it was very interesting because he was very profitable."
+  },
+  {
+   "start": 1140.87,
+   "end": 1145.33,
+   "speaker": null,
+   "text": "So he was he was a good friend, but he was also my mentor."
+  },
+  {
+   "start": 1145.71,
+   "end": 1147.27,
+   "speaker": null,
+   "text": "I tried to mimic him."
+  },
+  {
+   "start": 1147.27,
+   "end": 1153.23,
+   "speaker": null,
+   "text": "I tried to view the market the way he viewed and he gave me some indicators."
+  },
+  {
+   "start": 1153.55,
+   "end": 1157.33,
+   "speaker": null,
+   "text": "He he tried to model the way he viewed the market."
+  },
+  {
+   "start": 1157.43,
+   "end": 1164.35,
+   "speaker": null,
+   "text": "And he found scripts of indicators asking me to explore them."
+  },
+  {
+   "start": 1164.77,
+   "end": 1174.27,
+   "speaker": null,
+   "text": "And then I saw in my eyes that they repaint, they give signals after the fact and things like this."
+  },
+  {
+   "start": 1174.27,
+   "end": 1184.95,
+   "speaker": null,
+   "text": "And when I tried to model the way he viewed the market, I saw that he looks for specific prices to look for opportunities there."
+  },
+  {
+   "start": 1184.95,
+   "end": 1197.47,
+   "speaker": null,
+   "text": "so my journey started by engaging with all the traders trying to model the way they view the"
+  },
+  {
+   "start": 1197.47,
+   "end": 1203.37,
+   "speaker": null,
+   "text": "market understanding what works and what doesn't work what can be modeled and what can't"
+  },
+  {
+   "start": 1203.37,
+   "end": 1211.17,
+   "speaker": null,
+   "text": "and and once i learned how they view the market trying to mimic the way they view the market"
+  },
+  {
+   "start": 1211.17,
+   "end": 1218.77,
+   "speaker": null,
+   "text": "Then I get similar view on the market."
+  },
+  {
+   "start": 1219.03,
+   "end": 1221.91,
+   "speaker": null,
+   "text": "And right now I'm trading for myself."
+  },
+  {
+   "start": 1223.05,
+   "end": 1229.03,
+   "speaker": null,
+   "text": "So my journey began from trying to model profitable traders."
+  },
+  {
+   "start": 1229.45,
+   "end": 1235.75,
+   "speaker": null,
+   "text": "By the time I try to understand exactly what they are looking at to model them,"
+  },
+  {
+   "start": 1235.75,
+   "end": 1242.89,
+   "speaker": null,
+   "text": "I got similar view and now I have, I'm using them for my own advantage."
+  },
+  {
+   "start": 1243.21,
+   "end": 1247.93,
+   "speaker": null,
+   "text": "You mentioned about, indicated about kind of creating your own system."
+  },
+  {
+   "start": 1248.81,
+   "end": 1255.05,
+   "speaker": null,
+   "text": "What about all the numerous indicators that come standard with every brokerage account?"
+  },
+  {
+   "start": 1255.25,
+   "end": 1262.15,
+   "speaker": null,
+   "text": "You know, just countless thousands of indicators I've lost count, at least in my platform, that come default."
+  },
+  {
+   "start": 1262.15,
+   "end": 1270.63,
+   "speaker": null,
+   "text": "And so it's like, why would we want to reinvent anything new when we already have all these tools that have been created for us in the past?"
+  },
+  {
+   "start": 1271.61,
+   "end": 1280.01,
+   "speaker": null,
+   "text": "Okay, my common sense is use whatever everybody already have does not give you an edge."
+  },
+  {
+   "start": 1280.43,
+   "end": 1282.53,
+   "speaker": null,
+   "text": "Okay, this is my common sense."
+  },
+  {
+   "start": 1282.53,
+   "end": 1290.09,
+   "speaker": null,
+   "text": "if everyone uses it you know there's a basic rule in in physics that there's no"
+  },
+  {
+   "start": 1290.09,
+   "end": 1299.69,
+   "speaker": null,
+   "text": "we cannot expect everyone to win to succeed in trading you have to have an edge if you use tools"
+  },
+  {
+   "start": 1299.69,
+   "end": 1306.55,
+   "speaker": null,
+   "text": "that everyone uses then by definition you don't have an edge now there's a difference between"
+  },
+  {
+   "start": 1306.55,
+   "end": 1313.55,
+   "speaker": null,
+   "text": "tool that you use and a strategy tool is not a strategy that's correct so people can have"
+  },
+  {
+   "start": 1313.55,
+   "end": 1321.61,
+   "speaker": null,
+   "text": "one tool and trade completely differently but to reduce emotions i try to build a system"
+  },
+  {
+   "start": 1321.61,
+   "end": 1333.15,
+   "speaker": null,
+   "text": "that gives you an end-to-end clue about entries stop loss profit taken meaning from transforming"
+  },
+  {
+   "start": 1333.15,
+   "end": 1343.97,
+   "speaker": null,
+   "text": "from indicators to more like concrete strategies and i built my own system to have an edge"
+  },
+  {
+   "start": 1343.97,
+   "end": 1353.63,
+   "speaker": null,
+   "text": "on the topic of ai uh have you used um a variety of different llms and do you notice a difference"
+  },
+  {
+   "start": 1353.63,
+   "end": 1362.35,
+   "speaker": null,
+   "text": "a significant difference um between them when it comes to using ai for market purposes during my"
+  },
+  {
+   "start": 1362.35,
+   "end": 1373.03,
+   "speaker": null,
+   "text": "PhD studies I worked with the biggest researchers in the world people who invented the LLMs they"
+  },
+  {
+   "start": 1373.03,
+   "end": 1381.71,
+   "speaker": null,
+   "text": "invented the LSTMs they created them from scratch I worked with them I learned from them"
+  },
+  {
+   "start": 1381.71,
+   "end": 1389.39,
+   "speaker": null,
+   "text": "the algorithm I created was not published in a paper it's a proprietary machine learning"
+  },
+  {
+   "start": 1389.39,
+   "end": 1398.83,
+   "speaker": null,
+   "text": "algorithm. It's not similar to anything published in the academia. Like there's an LLM, there's an"
+  },
+  {
+   "start": 1398.83,
+   "end": 1408.01,
+   "speaker": null,
+   "text": "LSTM, there's a decision tree, you know, there are common models, algorithms. Mine is the hidden one."
+  },
+  {
+   "start": 1408.91,
+   "end": 1418.09,
+   "speaker": null,
+   "text": "It doesn't have a name. It doesn't have a name yet. So, well, then question from your"
+  },
+  {
+   "start": 1418.09,
+   "end": 1424.75,
+   "speaker": null,
+   "text": "videos that i saw previously that you have two patents and written eight academic papers uh"
+  },
+  {
+   "start": 1424.75,
+   "end": 1431.85,
+   "speaker": null,
+   "text": "have you attempted or have you already patented uh this system or whatever that you've developed"
+  },
+  {
+   "start": 1431.85,
+   "end": 1439.75,
+   "speaker": null,
+   "text": "in trading it's problematic to patent because then you need to make it published so no i haven't"
+  },
+  {
+   "start": 1439.75,
+   "end": 1444.73,
+   "speaker": null,
+   "text": "I haven't, but this is a tool."
+  },
+  {
+   "start": 1445.45,
+   "end": 1450.39,
+   "speaker": null,
+   "text": "The methodology on how to use the tool is published."
+  },
+  {
+   "start": 1453.53,
+   "end": 1456.09,
+   "speaker": null,
+   "text": "So tell us about the tool."
+  },
+  {
+   "start": 1457.69,
+   "end": 1460.21,
+   "speaker": null,
+   "text": "Okay, so my trading style involves"
+  },
+  {
+   "start": 1460.21,
+   "end": 1463.23,
+   "speaker": null,
+   "text": "peak skill levels that refresh every day"
+  },
+  {
+   "start": 1463.23,
+   "end": 1464.97,
+   "speaker": null,
+   "text": "because I'm a day trader."
+  },
+  {
+   "start": 1465.85,
+   "end": 1467.91,
+   "speaker": null,
+   "text": "What they really do is capture"
+  },
+  {
+   "start": 1467.91,
+   "end": 1472.31,
+   "speaker": null,
+   "text": "where the statistical imbalance lies between buyers and sellers."
+  },
+  {
+   "start": 1472.89,
+   "end": 1477.33,
+   "speaker": null,
+   "text": "So I think of them as x-ray vision"
+  },
+  {
+   "start": 1477.33,
+   "end": 1480.41,
+   "speaker": null,
+   "text": "into where big players are likely to make the move"
+  },
+  {
+   "start": 1480.41,
+   "end": 1483.57,
+   "speaker": null,
+   "text": "without broadcasting into the tape."
+  },
+  {
+   "start": 1484.43,
+   "end": 1489.11,
+   "speaker": null,
+   "text": "And the methodology takes into consideration"
+  },
+  {
+   "start": 1489.11,
+   "end": 1492.85,
+   "speaker": null,
+   "text": "that there are statistical errors of the key levels."
+  },
+  {
+   "start": 1493.35,
+   "end": 1495.29,
+   "speaker": null,
+   "text": "So I build a statistical model"
+  },
+  {
+   "start": 1495.29,
+   "end": 1498.59,
+   "speaker": null,
+   "text": "that gives me these fixed key levels daily,"
+  },
+  {
+   "start": 1499.05,
+   "end": 1502.79,
+   "speaker": null,
+   "text": "still not all of them work with 100%."
+  },
+  {
+   "start": 1502.79,
+   "end": 1506.47,
+   "speaker": null,
+   "text": "So to higher the percentage,"
+  },
+  {
+   "start": 1506.73,
+   "end": 1508.87,
+   "speaker": null,
+   "text": "to higher the success rate,"
+  },
+  {
+   "start": 1509.59,
+   "end": 1514.59,
+   "speaker": null,
+   "text": "my methodology is about intersecting"
+  },
+  {
+   "start": 1514.59,
+   "end": 1517.49,
+   "speaker": null,
+   "text": "between correlated markets"
+  },
+  {
+   "start": 1517.49,
+   "end": 1521.27,
+   "speaker": null,
+   "text": "along with their key levels"
+  },
+  {
+   "start": 1521.27,
+   "end": 1522.67,
+   "speaker": null,
+   "text": "to get a higher chance."
+  },
+  {
+   "start": 1522.67,
+   "end": 1529.11,
+   "speaker": null,
+   "text": "chat with traders is proud to collaborate with sage trader a featured broker on chat with traders"
+  },
+  {
+   "start": 1529.11,
+   "end": 1534.89,
+   "speaker": null,
+   "text": "as traders we know the little things add up commissions executions routing platform costs"
+  },
+  {
+   "start": 1534.89,
+   "end": 1539.19,
+   "speaker": null,
+   "text": "and even being able to locate the stock you actually want to trade sage trader gives traders"
+  },
+  {
+   "start": 1539.19,
+   "end": 1543.75,
+   "speaker": null,
+   "text": "two ways to trade you can trade commission free u.s equities through their web and mobile platform"
+  },
+  {
+   "start": 1543.75,
+   "end": 1549.53,
+   "speaker": null,
+   "text": "or step up to sage trader pro if you're a day or swing trader looking for low cost active trading"
+  },
+  {
+   "start": 1549.53,
+   "end": 1555.59,
+   "speaker": null,
+   "text": "advanced order routing short locates options and access to platforms including dos trader pro and"
+  },
+  {
+   "start": 1555.59,
+   "end": 1561.63,
+   "speaker": null,
+   "text": "black arrow for high volume traders say trader pro offers equity commissions as low as three"
+  },
+  {
+   "start": 1561.63,
+   "end": 1567.43,
+   "speaker": null,
+   "text": "mils per share and options as low as 10 cents per contract and their sage trader lab an ai powered"
+  },
+  {
+   "start": 1567.43,
+   "end": 1572.55,
+   "speaker": null,
+   "text": "stock screener a full performance analytics dashboard and built-in risk controls so you're"
+  },
+  {
+   "start": 1572.55,
+   "end": 1577.23,
+   "speaker": null,
+   "text": "not just trading you're actually tracking and improving how you trade with every trade they"
+  },
+  {
+   "start": 1577.23,
+   "end": 1581.31,
+   "speaker": null,
+   "text": "give back to the Sage Trader Foundation. Choose commission-free trading or enjoy"
+  },
+  {
+   "start": 1581.31,
+   "end": 1586.77,
+   "speaker": null,
+   "text": "five mils of share commissions on Sage Trader Pro for your first month. Claim your offer at"
+  },
+  {
+   "start": 1586.77,
+   "end": 1592.67,
+   "speaker": null,
+   "text": "sagetrader.com slash CWT. Sage Trader is a member of FINRA and SIPC. Trading involves substantial"
+  },
+  {
+   "start": 1592.67,
+   "end": 1598.61,
+   "speaker": null,
+   "text": "risk. Terms, fees, and eligibility requirements apply. Ever watch a stock rip and think,"
+  },
+  {
+   "start": 1598.61,
+   "end": 1604.13,
+   "speaker": null,
+   "text": "I could have nailed that if I had real capital. The truth is many capable traders never reach"
+  },
+  {
+   "start": 1604.13,
+   "end": 1609.39,
+   "speaker": null,
+   "text": "their potential. Not due to lack of skill, but lack of scale. Trade the Pool was built to solve"
+  },
+  {
+   "start": 1609.39,
+   "end": 1614.67,
+   "speaker": null,
+   "text": "exactly that. A firm designed for serious individuals who want access to the U.S. equity"
+  },
+  {
+   "start": 1614.67,
+   "end": 1620.19,
+   "speaker": null,
+   "text": "markets with meaningful buying power up to $200,000 without committing their own capital."
+  },
+  {
+   "start": 1620.19,
+   "end": 1625.13,
+   "speaker": null,
+   "text": "Get access to virtually every stock and ETF. Go long or short freely with the flexibility"
+  },
+  {
+   "start": 1625.13,
+   "end": 1630.57,
+   "speaker": null,
+   "text": "professional traders expect. You're evaluated on one thing, your ability to manage risk and"
+  },
+  {
+   "start": 1630.57,
+   "end": 1636.17,
+   "speaker": null,
+   "text": "execute with consistency, meet the standard, and you trade at scale. No subscriptions,"
+  },
+  {
+   "start": 1636.47,
+   "end": 1640.91,
+   "speaker": null,
+   "text": "no ongoing commitments. Whether you're still refining your strategy, a trader with experience"
+  },
+  {
+   "start": 1640.91,
+   "end": 1646.15,
+   "speaker": null,
+   "text": "who hasn't yet broken through, or a seasoned professional simply looking for more capital,"
+  },
+  {
+   "start": 1646.73,
+   "end": 1651.13,
+   "speaker": null,
+   "text": "Trade the Pool is built to meet you where you are and take you that next step further."
+  },
+  {
+   "start": 1651.45,
+   "end": 1657.19,
+   "speaker": null,
+   "text": "The markets have evolved, access has evolved, now so has the way traders operate within them."
+  },
+  {
+   "start": 1657.49,
+   "end": 1658.27,
+   "speaker": null,
+   "text": "Trade the Pool."
+  },
+  {
+   "start": 1658.27,
+   "end": 1662.38,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed."
+  },
+  {
+   "start": 1662.9,
+   "end": 1664.64,
+   "speaker": null,
+   "text": "You're ready to level up your business,"
+  },
+  {
+   "start": 1664.9,
+   "end": 1668.64,
+   "speaker": null,
+   "text": "but the pressure to find the right person to make that happen is intense."
+  },
+  {
+   "start": 1669.16,
+   "end": 1671.32,
+   "speaker": null,
+   "text": "Indeed Sponsored Jobs can help carry the load."
+  },
+  {
+   "start": 1671.8,
+   "end": 1674.92,
+   "speaker": null,
+   "text": "It boosts your job post to help it reach quality talent fast."
+  },
+  {
+   "start": 1675.38,
+   "end": 1677.62,
+   "speaker": null,
+   "text": "Cut through the chaos with Indeed Sponsored Jobs."
+  },
+  {
+   "start": 1677.98,
+   "end": 1682.08,
+   "speaker": null,
+   "text": "Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 1682.52,
+   "end": 1683.6,
+   "speaker": null,
+   "text": "Terms and conditions apply."
+  },
+  {
+   "start": 1684.24,
+   "end": 1684.84,
+   "speaker": null,
+   "text": "Hiring now?"
+  },
+  {
+   "start": 1685.12,
+   "end": 1687.46,
+   "speaker": null,
+   "text": "Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 1687.46,
+   "end": 1702.63,
+   "speaker": null,
+   "text": "Because if you look at correlated assets, let's say ES, NQ, RTY, and YM, you see that they bounce at specific price points together."
+  },
+  {
+   "start": 1702.85,
+   "end": 1705.99,
+   "speaker": null,
+   "text": "That's why they create similar shapes."
+  },
+  {
+   "start": 1706.75,
+   "end": 1710.85,
+   "speaker": null,
+   "text": "ES and NQ look very similar."
+  },
+  {
+   "start": 1710.85,
+   "end": 1721.11,
+   "speaker": null,
+   "text": "why because they bounced together from from a certain point whether from below or from above"
+  },
+  {
+   "start": 1721.11,
+   "end": 1729.07,
+   "speaker": null,
+   "text": "they bounce back together these are the key levels we're looking for probably the highest"
+  },
+  {
+   "start": 1729.07,
+   "end": 1736.95,
+   "speaker": null,
+   "text": "probable one so my methodology is about taking the key levels for each instrument and whenever"
+  },
+  {
+   "start": 1736.95,
+   "end": 1747.07,
+   "speaker": null,
+   "text": "they hit their key levels together, it looks at synchronous reaction of three or four correlated"
+  },
+  {
+   "start": 1747.07,
+   "end": 1753.21,
+   "speaker": null,
+   "text": "assets to their key levels. This is where I find the highest probability trade."
+  },
+  {
+   "start": 1754.43,
+   "end": 1760.79,
+   "speaker": null,
+   "text": "So the key levels, are they different then for, say, you have the S&P 500 or the NASDAQ,"
+  },
+  {
+   "start": 1760.79,
+   "end": 1769.17,
+   "speaker": null,
+   "text": "what have you is does do they have their own key levels that and if so are they can they be quite"
+  },
+  {
+   "start": 1769.17,
+   "end": 1776.55,
+   "speaker": null,
+   "text": "different from each other exactly exactly so the algorithm i developed creates key levels daily"
+  },
+  {
+   "start": 1776.55,
+   "end": 1784.81,
+   "speaker": null,
+   "text": "and my methodology is about monitoring for correlated assets whenever they hit their key"
+  },
+  {
+   "start": 1784.81,
+   "end": 1792.11,
+   "speaker": null,
+   "text": "levels together simultaneously, I find that this is the highest probability trade. Yes."
+  },
+  {
+   "start": 1793.63,
+   "end": 1798.65,
+   "speaker": null,
+   "text": "So the key levels, is that something, I mean, most traders have been used to just visually"
+  },
+  {
+   "start": 1798.65,
+   "end": 1802.75,
+   "speaker": null,
+   "text": "looking on the chart and say, hey, this is the support level and this is the resistance level."
+  },
+  {
+   "start": 1802.85,
+   "end": 1808.25,
+   "speaker": null,
+   "text": "And you can see it here. It's fairly clear, you know, people eyeballing it. How different is"
+  },
+  {
+   "start": 1808.25,
+   "end": 1814.71,
+   "speaker": null,
+   "text": "what you do versus what traders have done for many, many years of being able to just visually"
+  },
+  {
+   "start": 1814.71,
+   "end": 1822.33,
+   "speaker": null,
+   "text": "you see it on the chart? That's a great question. So we understand that to monitor correlated assets"
+  },
+  {
+   "start": 1822.33,
+   "end": 1828.15,
+   "speaker": null,
+   "text": "whenever they hit their key levels, it means that the key levels should be there already,"
+  },
+  {
+   "start": 1828.15,
+   "end": 1837.67,
+   "speaker": null,
+   "text": "not lag. In many cases, traders identify these key zones after they have been reacted already,"
+  },
+  {
+   "start": 1837.67,
+   "end": 1847.99,
+   "speaker": null,
+   "text": "making it in many cases too late to act so this is one huge difference another difference"
+  },
+  {
+   "start": 1847.99,
+   "end": 1857.81,
+   "speaker": null,
+   "text": "if you if you speak about drawing manually it's not trivial to draw a single tick line"
+  },
+  {
+   "start": 1858.37,
+   "end": 1867.13,
+   "speaker": null,
+   "text": "so if you draw if you identify zones of reactions usually if you draw it manually you draw a zone"
+  },
+  {
+   "start": 1867.13,
+   "end": 1877.37,
+   "speaker": null,
+   "text": "of resistance and a zone of support my algorithm creates single tick levels that when the market"
+  },
+  {
+   "start": 1877.37,
+   "end": 1887.85,
+   "speaker": null,
+   "text": "hits for instance from below there's a high chance of bouncing back and when it breaks retest"
+  },
+  {
+   "start": 1887.85,
+   "end": 1900.59,
+   "speaker": null,
+   "text": "in many cases it turns into support so the more the line is wider the harder to anticipate whether"
+  },
+  {
+   "start": 1900.59,
+   "end": 1908.07,
+   "speaker": null,
+   "text": "it's true break or a false break so these levels are single tick levels when i'm looking at"
+  },
+  {
+   "start": 1908.07,
+   "end": 1915.61,
+   "speaker": null,
+   "text": "correlated assets whenever they hit their single tick levels it helps me understand whether the"
+  },
+  {
+   "start": 1915.61,
+   "end": 1924.29,
+   "speaker": null,
+   "text": "line holds or breaks it's not a zone a wide zone of resistance where i don't know where exactly i"
+  },
+  {
+   "start": 1924.29,
+   "end": 1932.07,
+   "speaker": null,
+   "text": "need what should i do with the zone you know in a zone the market can turn resistance into support"
+  },
+  {
+   "start": 1932.07,
+   "end": 1938.85,
+   "speaker": null,
+   "text": "and you don't really understand what's going on in a zone so the edge the algorithm gave me"
+  },
+  {
+   "start": 1938.85,
+   "end": 1947.47,
+   "speaker": null,
+   "text": "because it analyzes the order flow historically the edge it gave me is clear understanding"
+  },
+  {
+   "start": 1947.47,
+   "end": 1954.25,
+   "speaker": null,
+   "text": "how the market reacts to these key levels whether the resistance or the market wants to"
+  },
+  {
+   "start": 1954.25,
+   "end": 1961.41,
+   "speaker": null,
+   "text": "immediately turns into support i see the retest in many cases with a very low drawdown"
+  },
+  {
+   "start": 1961.41,
+   "end": 1971.95,
+   "speaker": null,
+   "text": "Again, because the algorithm analyzes the order flow and understanding specific ticks where the market is likely to react."
+  },
+  {
+   "start": 1973.09,
+   "end": 1978.47,
+   "speaker": null,
+   "text": "Do you use any options data like gamma exposure for key levels?"
+  },
+  {
+   "start": 1978.47,
+   "end": 1992.99,
+   "speaker": null,
+   "text": "Yes, my algorithm does not create key levels for options, but it utilizes market data of options to understand on the futures market where the market is likely to react."
+  },
+  {
+   "start": 1994.33,
+   "end": 2005.69,
+   "speaker": null,
+   "text": "I see. So you use that data in conjunction with your other data to help create a more pinpointed area of support and resistance on a tick level. Is that correct?"
+  },
+  {
+   "start": 2006.45,
+   "end": 2007.77,
+   "speaker": null,
+   "text": "That's correct. Yeah."
+  },
+  {
+   "start": 2007.77,
+   "end": 2020.71,
+   "speaker": null,
+   "text": "I see. So what happened? You're using like a one-minute chart, five-minute chart, or when you say tick, are we literally talking like a tick or a minute chart, for example?"
+  },
+  {
+   "start": 2020.71,
+   "end": 2030.09,
+   "speaker": null,
+   "text": "the line is single tick it's not a zone when i trade uh i i do not take into consideration"
+  },
+  {
+   "start": 2030.09,
+   "end": 2039.63,
+   "speaker": null,
+   "text": "consideration the time frame because i trade prices whenever the the market hits a key level"
+  },
+  {
+   "start": 2039.63,
+   "end": 2046.03,
+   "speaker": null,
+   "text": "this is where i start looking to take my trades regardless of the time frame it can be one minute"
+  },
+  {
+   "start": 2046.03,
+   "end": 2058.87,
+   "speaker": null,
+   "text": "five minute one hour i trade from e-levels with pinpoint precision i see so um so what do you do"
+  },
+  {
+   "start": 2058.87,
+   "end": 2064.17,
+   "speaker": null,
+   "text": "with your orders then i mean if you know in advance uh of what these levels are uh these"
+  },
+  {
+   "start": 2064.17,
+   "end": 2068.97,
+   "speaker": null,
+   "text": "tick levels are wouldn't you just say hey i'll just go ahead and put my my buy order in now"
+  },
+  {
+   "start": 2068.97,
+   "end": 2074.31,
+   "speaker": null,
+   "text": "and i'll go out and go get some coffee and get filled when i come back or or not because it's"
+  },
+  {
+   "start": 2074.31,
+   "end": 2080.33,
+   "speaker": null,
+   "text": "already set. I already know what it is. Yeah, because my strategy relies on synchronous reaction"
+  },
+  {
+   "start": 2080.33,
+   "end": 2086.33,
+   "speaker": null,
+   "text": "of correlated assets, there is a need to wait for synchronous reaction and then to take the trade."
+  },
+  {
+   "start": 2086.33,
+   "end": 2094.25,
+   "speaker": null,
+   "text": "So yes, I'm entering a trade with a limit order, but not immediately. In many cases, time my entry"
+  },
+  {
+   "start": 2094.25,
+   "end": 2103.01,
+   "speaker": null,
+   "text": "at the exact timing when I see that correlated asset hits their key levels, this is where I take"
+  },
+  {
+   "start": 2103.01,
+   "end": 2110.77,
+   "speaker": null,
+   "text": "my trades off say okay so what makes you decide uh which to go long or short between these"
+  },
+  {
+   "start": 2110.77,
+   "end": 2118.05,
+   "speaker": null,
+   "text": "correlated assets nq or you know uh es or rty or whatever do you wake up in the morning and say"
+  },
+  {
+   "start": 2118.05,
+   "end": 2121.83,
+   "speaker": null,
+   "text": "well i i'm just going to choose this one and then the other correlated assets are going to be"
+  },
+  {
+   "start": 2121.83,
+   "end": 2128.45,
+   "speaker": null,
+   "text": "supporting me or how do you go about your choosing the rule is pretty simple buy at support and set"
+  },
+  {
+   "start": 2128.45,
+   "end": 2137.51,
+   "speaker": null,
+   "text": "that resistance i see for any so you just choose on the fly like okay rty just hit this level okay"
+  },
+  {
+   "start": 2137.51,
+   "end": 2145.73,
+   "speaker": null,
+   "text": "i'm going to buy that instead of spy or okay yeah so first of all uh let's say i open my chart i"
+  },
+  {
+   "start": 2145.73,
+   "end": 2151.13,
+   "speaker": null,
+   "text": "look at the market i see where the levels are located relative to the market everything above"
+  },
+  {
+   "start": 2151.13,
+   "end": 2158.85,
+   "speaker": null,
+   "text": "is resistance everything below is support this is simple now and and i know that statistically"
+  },
+  {
+   "start": 2158.85,
+   "end": 2165.69,
+   "speaker": null,
+   "text": "i have backtested the the the key levels and i know that statistically there is a high chance"
+  },
+  {
+   "start": 2165.69,
+   "end": 2172.13,
+   "speaker": null,
+   "text": "of rejection there's a high chance of reaction still to reduce errors and false positives"
+  },
+  {
+   "start": 2172.13,
+   "end": 2182.13,
+   "speaker": null,
+   "text": "i filter out key levels where i do not identify correlated ones hitting their key levels at the"
+  },
+  {
+   "start": 2182.13,
+   "end": 2190.01,
+   "speaker": null,
+   "text": "same moment so the basic rule is buy at support and sell at resistance not every support and not"
+  },
+  {
+   "start": 2190.01,
+   "end": 2191.15,
+   "speaker": null,
+   "text": "every resistance"
+  },
+  {
+   "start": 2191.15,
+   "end": 2192.43,
+   "speaker": null,
+   "text": "but only"
+  },
+  {
+   "start": 2192.43,
+   "end": 2193.53,
+   "speaker": null,
+   "text": "the correlated"
+  },
+  {
+   "start": 2193.53,
+   "end": 2194.35,
+   "speaker": null,
+   "text": "ones"
+  },
+  {
+   "start": 2194.35,
+   "end": 2196.81,
+   "speaker": null,
+   "text": "correlated"
+  },
+  {
+   "start": 2196.81,
+   "end": 2198.33,
+   "speaker": null,
+   "text": "points"
+  },
+  {
+   "start": 2198.33,
+   "end": 2199.53,
+   "speaker": null,
+   "text": "correlated"
+  },
+  {
+   "start": 2199.53,
+   "end": 2200.51,
+   "speaker": null,
+   "text": "prices"
+  },
+  {
+   "start": 2200.51,
+   "end": 2201.91,
+   "speaker": null,
+   "text": "meaning"
+  },
+  {
+   "start": 2201.91,
+   "end": 2203.45,
+   "speaker": null,
+   "text": "price points"
+  },
+  {
+   "start": 2203.45,
+   "end": 2203.87,
+   "speaker": null,
+   "text": "where"
+  },
+  {
+   "start": 2203.87,
+   "end": 2204.39,
+   "speaker": null,
+   "text": "I know"
+  },
+  {
+   "start": 2204.39,
+   "end": 2204.83,
+   "speaker": null,
+   "text": "that there's"
+  },
+  {
+   "start": 2204.83,
+   "end": 2205.27,
+   "speaker": null,
+   "text": "a high"
+  },
+  {
+   "start": 2205.27,
+   "end": 2205.79,
+   "speaker": null,
+   "text": "chance of"
+  },
+  {
+   "start": 2205.79,
+   "end": 2206.25,
+   "speaker": null,
+   "text": "rejection"
+  },
+  {
+   "start": 2206.25,
+   "end": 2207.29,
+   "speaker": null,
+   "text": "but"
+  },
+  {
+   "start": 2207.29,
+   "end": 2209.07,
+   "speaker": null,
+   "text": "simultaneously"
+  },
+  {
+   "start": 2209.07,
+   "end": 2210.59,
+   "speaker": null,
+   "text": "hitting them"
+  },
+  {
+   "start": 2210.59,
+   "end": 2211.67,
+   "speaker": null,
+   "text": "with correlated"
+  },
+  {
+   "start": 2211.67,
+   "end": 2212.27,
+   "speaker": null,
+   "text": "assets"
+  },
+  {
+   "start": 2212.27,
+   "end": 2213.93,
+   "speaker": null,
+   "text": "I see"
+  },
+  {
+   "start": 2213.93,
+   "end": 2214.39,
+   "speaker": null,
+   "text": "so"
+  },
+  {
+   "start": 2214.39,
+   "end": 2215.29,
+   "speaker": null,
+   "text": "say you're"
+  },
+  {
+   "start": 2215.29,
+   "end": 2215.91,
+   "speaker": null,
+   "text": "looking to go"
+  },
+  {
+   "start": 2215.91,
+   "end": 2217.27,
+   "speaker": null,
+   "text": "long the S&P"
+  },
+  {
+   "start": 2217.27,
+   "end": 2217.91,
+   "speaker": null,
+   "text": "and it"
+  },
+  {
+   "start": 2217.91,
+   "end": 2218.87,
+   "speaker": null,
+   "text": "goes down"
+  },
+  {
+   "start": 2218.87,
+   "end": 2219.37,
+   "speaker": null,
+   "text": "and it hits"
+  },
+  {
+   "start": 2219.37,
+   "end": 2219.69,
+   "speaker": null,
+   "text": "that"
+  },
+  {
+   "start": 2220.01,
+   "end": 2226.35,
+   "speaker": null,
+   "text": "key level of support, but the correlated assets are slightly lagging behind and they hit their"
+  },
+  {
+   "start": 2226.35,
+   "end": 2232.47,
+   "speaker": null,
+   "text": "support level, say a minute or two or five minutes later. Would you still want to get in the trade or"
+  },
+  {
+   "start": 2232.47,
+   "end": 2237.23,
+   "speaker": null,
+   "text": "do you just scratch the whole idea because no, they didn't simultaneously hit all the exact same"
+  },
+  {
+   "start": 2237.23,
+   "end": 2242.55,
+   "speaker": null,
+   "text": "time. So I'm just going to wait for the next opportunity. That's a great question. I can tell"
+  },
+  {
+   "start": 2242.55,
+   "end": 2250.07,
+   "speaker": null,
+   "text": "you from my back testing and i have many many many screenshots where i i looked at one minute"
+  },
+  {
+   "start": 2250.07,
+   "end": 2260.23,
+   "speaker": null,
+   "text": "time frame identifying one candle of one minute time frame hit its key level es nq and rty at the"
+  },
+  {
+   "start": 2260.23,
+   "end": 2269.43,
+   "speaker": null,
+   "text": "exact same moment it's a matter of 10 seconds and how often does that happen like you say during the"
+  },
+  {
+   "start": 2269.43,
+   "end": 2274.89,
+   "speaker": null,
+   "text": "trading day or trading week, what percentage of the time do these correlated assets all"
+  },
+  {
+   "start": 2274.89,
+   "end": 2281.25,
+   "speaker": null,
+   "text": "tick and hit at the exact same moment? That's a great question. It depends on how"
+  },
+  {
+   "start": 2282.09,
+   "end": 2289.99,
+   "speaker": null,
+   "text": "strict or how, whether you want to rely on four assets hitting their levels or many,"
+  },
+  {
+   "start": 2289.99,
+   "end": 2296.51,
+   "speaker": null,
+   "text": "two of them are enough for you. You know, the more the assets you require to hit"
+  },
+  {
+   "start": 2296.51,
+   "end": 2305.09,
+   "speaker": null,
+   "text": "their levels together the lower the chances you have to take trades right so my setup is"
+  },
+  {
+   "start": 2305.09,
+   "end": 2313.83,
+   "speaker": null,
+   "text": "trade when there are three assets hitting their key levels as long as the fourth one does not"
+  },
+  {
+   "start": 2313.83,
+   "end": 2321.75,
+   "speaker": null,
+   "text": "contradict what is the meaning by contradiction it means that if they hit their support lines at"
+  },
+  {
+   "start": 2321.75,
+   "end": 2329.13,
+   "speaker": null,
+   "text": "the same time contradicting means that it hit its resistance line while they are hitting their"
+  },
+  {
+   "start": 2329.13,
+   "end": 2336.15,
+   "speaker": null,
+   "text": "support this is a contradiction why because we expect when they hit support we expect them to go"
+  },
+  {
+   "start": 2336.15,
+   "end": 2344.21,
+   "speaker": null,
+   "text": "up when they hit resistance we expect them to go down so if there are two correlated assets let's"
+  },
+  {
+   "start": 2344.21,
+   "end": 2351.49,
+   "speaker": null,
+   "text": "Let's say ES and NQ, ES hits its support and NQ hits its resistance because they correlate."
+  },
+  {
+   "start": 2352.49,
+   "end": 2355.61,
+   "speaker": null,
+   "text": "One of them will break its level."
+  },
+  {
+   "start": 2356.61,
+   "end": 2359.95,
+   "speaker": null,
+   "text": "We don't know who's going to be the leader."
+  },
+  {
+   "start": 2359.95,
+   "end": 2366.63,
+   "speaker": null,
+   "text": "The leader is the one who's going to respect its level and the follower is the asset who's"
+  },
+  {
+   "start": 2366.63,
+   "end": 2368.51,
+   "speaker": null,
+   "text": "going to break its level."
+  },
+  {
+   "start": 2368.67,
+   "end": 2373.01,
+   "speaker": null,
+   "text": "Since we don't know who's going to be the follower and who's going to be the leader,"
+  },
+  {
+   "start": 2373.01,
+   "end": 2380.31,
+   "speaker": null,
+   "text": "it's like coin flipping in trading we want to avoid coin flipping taking you know a plus setups"
+  },
+  {
+   "start": 2380.31,
+   "end": 2390.85,
+   "speaker": null,
+   "text": "these setups were are established where correlated assets agree on the direction now the direction"
+  },
+  {
+   "start": 2390.85,
+   "end": 2397.99,
+   "speaker": null,
+   "text": "is defined as whether they hit a key level or not if they hit support we expect them to go up"
+  },
+  {
+   "start": 2397.99,
+   "end": 2401.79,
+   "speaker": null,
+   "text": "If they hit resistance, we expect them to go down."
+  },
+  {
+   "start": 2402.19,
+   "end": 2407.85,
+   "speaker": null,
+   "text": "If they hit in the opposite, ES support and NQ hits its resistance, we don't know."
+  },
+  {
+   "start": 2408.87,
+   "end": 2410.31,
+   "speaker": null,
+   "text": "So we don't take trades."
+  },
+  {
+   "start": 2411.69,
+   "end": 2412.41,
+   "speaker": null,
+   "text": "I see."
+  },
+  {
+   "start": 2412.67,
+   "end": 2414.99,
+   "speaker": null,
+   "text": "And then where do you set stop limits?"
+  },
+  {
+   "start": 2415.75,
+   "end": 2419.37,
+   "speaker": null,
+   "text": "And if so, where do you place them once you get into the trade?"
+  },
+  {
+   "start": 2420.39,
+   "end": 2420.73,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 2421.47,
+   "end": 2425.77,
+   "speaker": null,
+   "text": "My approach with trading is the lowest drawdown as you can."
+  },
+  {
+   "start": 2425.77,
+   "end": 2436.35,
+   "speaker": null,
+   "text": "uh i'm driven by reducing the risk rather than increasing the profit this is i'm driven by and"
+  },
+  {
+   "start": 2436.35,
+   "end": 2442.49,
+   "speaker": null,
+   "text": "it's not trivial many traders many people around the world are looking to increase their profit"
+  },
+  {
+   "start": 2442.49,
+   "end": 2450.75,
+   "speaker": null,
+   "text": "yeah like asking me uh how many how much money do you make a week so okay if it if i tell you"
+  },
+  {
+   "start": 2450.75,
+   "end": 2460.33,
+   "speaker": null,
+   "text": "how much money i make without telling me what risk i i should have taken it's really meaningless so"
+  },
+  {
+   "start": 2460.33,
+   "end": 2471.03,
+   "speaker": null,
+   "text": "i'm looking to time my entry to get the lowest drawdown so i work with constant constant stop"
+  },
+  {
+   "start": 2471.03,
+   "end": 2478.29,
+   "speaker": null,
+   "text": "loss but i time my entry to me the stop loss should not get hit okay my approach is that"
+  },
+  {
+   "start": 2478.29,
+   "end": 2486.45,
+   "speaker": null,
+   "text": "stop losses are for catastrophic scenarios uh they should not get hit okay so they are they are"
+  },
+  {
+   "start": 2486.45,
+   "end": 2494.73,
+   "speaker": null,
+   "text": "there to uh keep me out of catastrophic but they should not get hit so i'm driven by timing my"
+  },
+  {
+   "start": 2494.73,
+   "end": 2502.71,
+   "speaker": null,
+   "text": "entry rather than play uh than estimating the location of the stop loss whether it should be"
+  },
+  {
+   "start": 2502.71,
+   "end": 2510.57,
+   "speaker": null,
+   "text": "here or here so i'm working with mental stop loss stop loss or whatever you want to call it"
+  },
+  {
+   "start": 2510.57,
+   "end": 2518.69,
+   "speaker": null,
+   "text": "and so do you do you have a certain percentage that you target for your stop loss or do you set"
+  },
+  {
+   "start": 2518.69,
+   "end": 2523.87,
+   "speaker": null,
+   "text": "it at say a lower level of support or resistance or i mean certain indicators on the chart that"
+  },
+  {
+   "start": 2523.87,
+   "end": 2531.61,
+   "speaker": null,
+   "text": "help you choose your stop the way i the way i enter my position is by timing my entry according"
+  },
+  {
+   "start": 2531.61,
+   "end": 2538.63,
+   "speaker": null,
+   "text": "to what the correlated assets do relative to their key levels so my stop loss is initially"
+  },
+  {
+   "start": 2538.63,
+   "end": 2547.51,
+   "speaker": null,
+   "text": "constant sized tight but i have a buffer i allow myself to to move my stop loss why because in many"
+  },
+  {
+   "start": 2547.51,
+   "end": 2559.29,
+   "speaker": null,
+   "text": "cases assets the market likes to retest a key level so let's say i go long on nq and i identify"
+  },
+  {
+   "start": 2559.29,
+   "end": 2567.87,
+   "speaker": null,
+   "text": "that rty wants to retest its support to retest its support it's need to go lower and nq must"
+  },
+  {
+   "start": 2567.87,
+   "end": 2576.57,
+   "speaker": null,
+   "text": "follow it and i know that it's not a break it it's probably because rty wants to hit its support"
+  },
+  {
+   "start": 2576.57,
+   "end": 2585.09,
+   "speaker": null,
+   "text": "and then to go back up so there's an initial stop loss i use against catastrophic and there's a"
+  },
+  {
+   "start": 2585.09,
+   "end": 2593.53,
+   "speaker": null,
+   "text": "buffer i allow myself to to move my stop loss a little to give room not necessarily to the asset"
+  },
+  {
+   "start": 2593.53,
+   "end": 2601.87,
+   "speaker": null,
+   "text": "i trade but to its correlated ones to test their levels and then to go up so this is my strategy"
+  },
+  {
+   "start": 2601.87,
+   "end": 2609.75,
+   "speaker": null,
+   "text": "another thing as i mentioned beforehand the risk reward ratio is very important so i do not take"
+  },
+  {
+   "start": 2609.75,
+   "end": 2617.47,
+   "speaker": null,
+   "text": "every correlated key levels I take them as long as I identify that each one of them has enough"
+  },
+  {
+   "start": 2617.47,
+   "end": 2625.85,
+   "speaker": null,
+   "text": "room to go in my favor this is very important so I take my trades my setups are when three"
+  },
+  {
+   "start": 2625.85,
+   "end": 2634.05,
+   "speaker": null,
+   "text": "or four correlated assets hit their pinpointed key levels however my requirement is that each"
+  },
+  {
+   "start": 2634.05,
+   "end": 2642.85,
+   "speaker": null,
+   "text": "of which has enough room to go in my favor and it gives me more flexible I can flex manage my"
+  },
+  {
+   "start": 2642.85,
+   "end": 2651.05,
+   "speaker": null,
+   "text": "stop loss in more flexible manner again to increase the risk to reward ratio I know that statistically"
+  },
+  {
+   "start": 2651.05,
+   "end": 2658.29,
+   "speaker": null,
+   "text": "they will go up they will give me enough movement let's say from support they will give me enough"
+  },
+  {
+   "start": 2658.29,
+   "end": 2667.21,
+   "speaker": null,
+   "text": "movement to the upside. So the risk to reward ratio statistically should be higher than three"
+  },
+  {
+   "start": 2667.21,
+   "end": 2673.89,
+   "speaker": null,
+   "text": "to one or four to one. So you're looking, even after you get into, say, the NQ, for example,"
+  },
+  {
+   "start": 2673.93,
+   "end": 2680.71,
+   "speaker": null,
+   "text": "and you go long, you're looking at the other correlated assets as time unfolds to help you"
+  },
+  {
+   "start": 2680.71,
+   "end": 2686.81,
+   "speaker": null,
+   "text": "create a flexible approach to adjust your stop loss orders, because you're looking"
+  },
+  {
+   "start": 2686.81,
+   "end": 2690.65,
+   "speaker": null,
+   "text": "at the movement as a family together?"
+  },
+  {
+   "start": 2691.91,
+   "end": 2694.65,
+   "speaker": null,
+   "text": "Yeah, I monitor them to time my entry"
+  },
+  {
+   "start": 2694.65,
+   "end": 2696.33,
+   "speaker": null,
+   "text": "to get the lowest drawdown."
+  },
+  {
+   "start": 2696.79,
+   "end": 2699.59,
+   "speaker": null,
+   "text": "I have a buffer where I allow myself"
+  },
+  {
+   "start": 2699.59,
+   "end": 2701.03,
+   "speaker": null,
+   "text": "to move my stop loss."
+  },
+  {
+   "start": 2701.03,
+   "end": 2704.19,
+   "speaker": null,
+   "text": "And the setups I take are setups"
+  },
+  {
+   "start": 2704.19,
+   "end": 2706.77,
+   "speaker": null,
+   "text": "where there's a high chance"
+  },
+  {
+   "start": 2706.77,
+   "end": 2708.59,
+   "speaker": null,
+   "text": "of giving me a large movement."
+  },
+  {
+   "start": 2709.43,
+   "end": 2712.03,
+   "speaker": null,
+   "text": "So even if my stop loss is big,"
+  },
+  {
+   "start": 2712.85,
+   "end": 2715.07,
+   "speaker": null,
+   "text": "yeah, it's all relative to your profit,"
+  },
+  {
+   "start": 2715.07,
+   "end": 2724.91,
+   "speaker": null,
+   "text": "Still, I anticipate that the movement they give me is big enough to statistically give me a high risk to reward ratio."
+  },
+  {
+   "start": 2727.33,
+   "end": 2734.21,
+   "speaker": null,
+   "text": "And how do you how do you what's your target to get out and what kind of risk reward ratios are you looking for?"
+  },
+  {
+   "start": 2735.03,
+   "end": 2741.67,
+   "speaker": null,
+   "text": "Great. So first of all, I enter a trade whenever I identify that there is a large room for each one of the instrument."
+  },
+  {
+   "start": 2741.67,
+   "end": 2747.41,
+   "speaker": null,
+   "text": "So my initial entry is statistically good."
+  },
+  {
+   "start": 2747.91,
+   "end": 2755.11,
+   "speaker": null,
+   "text": "Now, how I manage my position, I combine between trailing my stop loss, again, against catastrophic."
+  },
+  {
+   "start": 2756.49,
+   "end": 2770.49,
+   "speaker": null,
+   "text": "You know, in many cases, I entered a position, it worked in my favor, and then news, and then, you know, Trump, the Fed started talking without any announcement beforehand."
+  },
+  {
+   "start": 2770.49,
+   "end": 2776.27,
+   "speaker": null,
+   "text": "So again, I'm driven by securing profit, reducing risk."
+  },
+  {
+   "start": 2777.09,
+   "end": 2784.97,
+   "speaker": null,
+   "text": "So whenever they hit a certain percentage of the movement I expect, then I trade my"
+  },
+  {
+   "start": 2784.97,
+   "end": 2789.67,
+   "speaker": null,
+   "text": "stop loss to break even a little above if it's support to cover the commission."
+  },
+  {
+   "start": 2790.37,
+   "end": 2797.71,
+   "speaker": null,
+   "text": "And from that point, my profit targets mainly depend on correlated assets key levels."
+  },
+  {
+   "start": 2797.71,
+   "end": 2806.97,
+   "speaker": null,
+   "text": "Because remember, if I go long and there's a correlated asset hitting its resistance, there's a high chance of rejecting."
+  },
+  {
+   "start": 2807.47,
+   "end": 2809.55,
+   "speaker": null,
+   "text": "This is where I take partials."
+  },
+  {
+   "start": 2810.27,
+   "end": 2811.13,
+   "speaker": null,
+   "text": "Oh, I see."
+  },
+  {
+   "start": 2812.59,
+   "end": 2821.97,
+   "speaker": null,
+   "text": "So, say, if you're long the NQ and the S&P and the RTY are hitting its resistance, or at least one of its resistance,"
+  },
+  {
+   "start": 2821.97,
+   "end": 2832.19,
+   "speaker": null,
+   "text": "Does that then encourage you to scale out of the position that you're long in, even though your position hasn't yet achieved the resistance levels?"
+  },
+  {
+   "start": 2832.85,
+   "end": 2838.37,
+   "speaker": null,
+   "text": "Exactly. Exactly. This is where partials come into play."
+  },
+  {
+   "start": 2838.65,
+   "end": 2842.75,
+   "speaker": null,
+   "text": "The way I see trading, you know, everything relies on statistics."
+  },
+  {
+   "start": 2842.75,
+   "end": 2851.57,
+   "speaker": null,
+   "text": "Trading is about statistics. Still, I want to give Nasdaq, I trade Nasdaq and gold in the crude oil."
+  },
+  {
+   "start": 2851.97,
+   "end": 2855.95,
+   "speaker": null,
+   "text": "I want to give them the opportunity to give me the large movement I expect."
+  },
+  {
+   "start": 2856.53,
+   "end": 2864.53,
+   "speaker": null,
+   "text": "So I leave a runner, but I manage my position considering the correlated assets resistance."
+  },
+  {
+   "start": 2864.53,
+   "end": 2874.31,
+   "speaker": null,
+   "text": "If I go long, you know, this is the way I optimize my profit and drawdown."
+  },
+  {
+   "start": 2875.49,
+   "end": 2878.45,
+   "speaker": null,
+   "text": "So you're looking for just a day trade only?"
+  },
+  {
+   "start": 2878.45,
+   "end": 2886.99,
+   "speaker": null,
+   "text": "yeah only day trade only day trade i see i see and as you mentioned other assets uh do you"
+  },
+  {
+   "start": 2886.99,
+   "end": 2893.37,
+   "speaker": null,
+   "text": "are there any other markets that you apply this to um precious metals or grains or anything else"
+  },
+  {
+   "start": 2893.37,
+   "end": 2903.85,
+   "speaker": null,
+   "text": "yeah exactly yeah so i trade nasdaq in correlation with esrty and and uh and ym i trade gold in"
+  },
+  {
+   "start": 2903.85,
+   "end": 2914.41,
+   "speaker": null,
+   "text": "correlation with silver, copper, and platinum. And I use CL, crude oil, in correlation with"
+  },
+  {
+   "start": 2915.13,
+   "end": 2927.49,
+   "speaker": null,
+   "text": "HB. I even don't remember the name. I don't trade the other instruments. RB and HO."
+  },
+  {
+   "start": 2928.91,
+   "end": 2934.65,
+   "speaker": null,
+   "text": "What are those symbols for our listeners? They stand for what? Heating oil?"
+  },
+  {
+   "start": 2934.65,
+   "end": 2935.01,
+   "speaker": null,
+   "text": "and"
+  },
+  {
+   "start": 2935.01,
+   "end": 2937.09,
+   "speaker": null,
+   "text": "yeah I can tell you"
+  },
+  {
+   "start": 2937.09,
+   "end": 2939.09,
+   "speaker": null,
+   "text": "honestly"
+  },
+  {
+   "start": 2939.09,
+   "end": 2940.17,
+   "speaker": null,
+   "text": "they are new"
+  },
+  {
+   "start": 2940.17,
+   "end": 2940.71,
+   "speaker": null,
+   "text": "to"
+  },
+  {
+   "start": 2940.71,
+   "end": 2941.41,
+   "speaker": null,
+   "text": "to my"
+  },
+  {
+   "start": 2941.41,
+   "end": 2942.69,
+   "speaker": null,
+   "text": "to my algorithm"
+  },
+  {
+   "start": 2942.69,
+   "end": 2944.15,
+   "speaker": null,
+   "text": "so RB"
+  },
+  {
+   "start": 2944.15,
+   "end": 2944.83,
+   "speaker": null,
+   "text": "is"
+  },
+  {
+   "start": 2944.83,
+   "end": 2945.31,
+   "speaker": null,
+   "text": "a"
+  },
+  {
+   "start": 2945.31,
+   "end": 2948.11,
+   "speaker": null,
+   "text": "RB"
+  },
+  {
+   "start": 2948.11,
+   "end": 2949.37,
+   "speaker": null,
+   "text": "a"
+  },
+  {
+   "start": 2949.37,
+   "end": 2950.11,
+   "speaker": null,
+   "text": "gasoline"
+  },
+  {
+   "start": 2950.11,
+   "end": 2951.05,
+   "speaker": null,
+   "text": "physical"
+  },
+  {
+   "start": 2951.05,
+   "end": 2951.71,
+   "speaker": null,
+   "text": "futures"
+  },
+  {
+   "start": 2951.71,
+   "end": 2953.27,
+   "speaker": null,
+   "text": "this is RB"
+  },
+  {
+   "start": 2953.27,
+   "end": 2954.73,
+   "speaker": null,
+   "text": "and"
+  },
+  {
+   "start": 2954.73,
+   "end": 2955.33,
+   "speaker": null,
+   "text": "HO"
+  },
+  {
+   "start": 2955.33,
+   "end": 2957.53,
+   "speaker": null,
+   "text": "stands for"
+  },
+  {
+   "start": 2957.53,
+   "end": 2959.21,
+   "speaker": null,
+   "text": "HARBOR"
+  },
+  {
+   "start": 2959.21,
+   "end": 2961.11,
+   "speaker": null,
+   "text": "ULSD"
+  },
+  {
+   "start": 2961.11,
+   "end": 2962.43,
+   "speaker": null,
+   "text": "NY"
+  },
+  {
+   "start": 2962.43,
+   "end": 2965.07,
+   "speaker": null,
+   "text": "okay"
+  },
+  {
+   "start": 2965.07,
+   "end": 2965.91,
+   "speaker": null,
+   "text": "you got"
+  },
+  {
+   "start": 2965.93,
+   "end": 2966.83,
+   "speaker": null,
+   "text": "Yeah, quite a bit there."
+  },
+  {
+   "start": 2967.19,
+   "end": 2969.21,
+   "speaker": null,
+   "text": "So I'm curious about the-"
+  },
+  {
+   "start": 2969.21,
+   "end": 2970.03,
+   "speaker": null,
+   "text": "I do not trade them."
+  },
+  {
+   "start": 2970.63,
+   "end": 2971.59,
+   "speaker": null,
+   "text": "Oh, you don't trade them?"
+  },
+  {
+   "start": 2971.61,
+   "end": 2971.95,
+   "speaker": null,
+   "text": "I just use them."
+  },
+  {
+   "start": 2972.25,
+   "end": 2973.21,
+   "speaker": null,
+   "text": "No, no, I don't trade them."
+  },
+  {
+   "start": 2973.27,
+   "end": 2974.41,
+   "speaker": null,
+   "text": "I use them as reference"
+  },
+  {
+   "start": 2974.41,
+   "end": 2978.27,
+   "speaker": null,
+   "text": "because they correlate with the asset I trade,"
+  },
+  {
+   "start": 2978.39,
+   "end": 2979.19,
+   "speaker": null,
+   "text": "which is crude oil."
+  },
+  {
+   "start": 2980.09,
+   "end": 2980.45,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 2981.59,
+   "end": 2984.51,
+   "speaker": null,
+   "text": "So you also mentioned precious metals and gold."
+  },
+  {
+   "start": 2985.15,
+   "end": 2986.95,
+   "speaker": null,
+   "text": "That's a market I've been following for a while."
+  },
+  {
+   "start": 2987.15,
+   "end": 2990.81,
+   "speaker": null,
+   "text": "I'm just curious how correlated do the assets need to be?"
+  },
+  {
+   "start": 2990.91,
+   "end": 2991.97,
+   "speaker": null,
+   "text": "Because for example,"
+  },
+  {
+   "start": 2991.97,
+   "end": 2994.83,
+   "speaker": null,
+   "text": "if I do a comparison between gold and silver"
+  },
+  {
+   "start": 2994.83,
+   "end": 2998.25,
+   "speaker": null,
+   "text": "or platinum and palladium and copper,"
+  },
+  {
+   "start": 2998.45,
+   "end": 3001.51,
+   "speaker": null,
+   "text": "they can have wildly different correlations"
+  },
+  {
+   "start": 3001.51,
+   "end": 3003.31,
+   "speaker": null,
+   "text": "depending on the timeframe,"
+  },
+  {
+   "start": 3003.47,
+   "end": 3006.49,
+   "speaker": null,
+   "text": "whether it's a week, a month, years, five years."
+  },
+  {
+   "start": 3007.77,
+   "end": 3010.99,
+   "speaker": null,
+   "text": "Do you have a minimum target for correlation?"
+  },
+  {
+   "start": 3011.99,
+   "end": 3014.41,
+   "speaker": null,
+   "text": "My definition of correlation is very,"
+  },
+  {
+   "start": 3014.41,
+   "end": 3018.25,
+   "speaker": null,
+   "text": "it seems to be very different than what other,"
+  },
+  {
+   "start": 3018.83,
+   "end": 3021.39,
+   "speaker": null,
+   "text": "how other define correlation."
+  },
+  {
+   "start": 3022.35,
+   "end": 3024.09,
+   "speaker": null,
+   "text": "And it has to do with the trend"
+  },
+  {
+   "start": 3024.09,
+   "end": 3026.09,
+   "speaker": null,
+   "text": "we talked about a few minutes"
+  },
+  {
+   "start": 3026.09,
+   "end": 3027.95,
+   "speaker": null,
+   "text": "before that on different"
+  },
+  {
+   "start": 3027.95,
+   "end": 3030.31,
+   "speaker": null,
+   "text": "time frame the trend looks different"
+  },
+  {
+   "start": 3030.31,
+   "end": 3032.17,
+   "speaker": null,
+   "text": "so on different time frame"
+  },
+  {
+   "start": 3032.17,
+   "end": 3032.95,
+   "speaker": null,
+   "text": "the"
+  },
+  {
+   "start": 3032.95,
+   "end": 3036.23,
+   "speaker": null,
+   "text": "correlation"
+  },
+  {
+   "start": 3036.23,
+   "end": 3037.87,
+   "speaker": null,
+   "text": "between them also"
+  },
+  {
+   "start": 3037.87,
+   "end": 3040.17,
+   "speaker": null,
+   "text": "varies so my"
+  },
+  {
+   "start": 3040.17,
+   "end": 3041.95,
+   "speaker": null,
+   "text": "definition of correlated assets"
+  },
+  {
+   "start": 3041.95,
+   "end": 3044.09,
+   "speaker": null,
+   "text": "has to do with key"
+  },
+  {
+   "start": 3044.09,
+   "end": 3045.77,
+   "speaker": null,
+   "text": "levels if they react"
+  },
+  {
+   "start": 3045.77,
+   "end": 3047.25,
+   "speaker": null,
+   "text": "to their key levels"
+  },
+  {
+   "start": 3047.25,
+   "end": 3050.07,
+   "speaker": null,
+   "text": "when they're hitting at the same moment"
+  },
+  {
+   "start": 3050.07,
+   "end": 3052.39,
+   "speaker": null,
+   "text": "similarly they correlate"
+  },
+  {
+   "start": 3052.39,
+   "end": 3059.71,
+   "speaker": null,
+   "text": "i see so you don't care whether they've disconnected years ago or or what have you"
+  },
+  {
+   "start": 3059.71,
+   "end": 3069.49,
+   "speaker": null,
+   "text": "exactly it's time frame agnostic my approach in trading is time frame agnostic if they hit their"
+  },
+  {
+   "start": 3069.49,
+   "end": 3076.67,
+   "speaker": null,
+   "text": "support line together at the same moment and they react together at the same moment even if they are"
+  },
+  {
+   "start": 3076.67,
+   "end": 3078.89,
+   "speaker": null,
+   "text": "in an opposite trend."
+  },
+  {
+   "start": 3079.51,
+   "end": 3082.63,
+   "speaker": null,
+   "text": "In many cases, I see that RTY is a downtrend."
+  },
+  {
+   "start": 3082.89,
+   "end": 3084.31,
+   "speaker": null,
+   "text": "We speak about day trading,"
+  },
+  {
+   "start": 3084.47,
+   "end": 3086.35,
+   "speaker": null,
+   "text": "so let's say in 15-minute timeframe."
+  },
+  {
+   "start": 3086.87,
+   "end": 3089.85,
+   "speaker": null,
+   "text": "In many cases, I can see that RTY is a downtrend,"
+  },
+  {
+   "start": 3090.51,
+   "end": 3092.33,
+   "speaker": null,
+   "text": "while NQ is an uptrend."
+  },
+  {
+   "start": 3092.99,
+   "end": 3097.35,
+   "speaker": null,
+   "text": "But every time RTY hits its critical level,"
+  },
+  {
+   "start": 3097.87,
+   "end": 3102.29,
+   "speaker": null,
+   "text": "NQ reacts, meaning RTY is in a downtrend,"
+  },
+  {
+   "start": 3102.93,
+   "end": 3105.75,
+   "speaker": null,
+   "text": "broke support, turned into resistance."
+  },
+  {
+   "start": 3105.75,
+   "end": 3108.13,
+   "speaker": null,
+   "text": "It reacts to resistance."
+  },
+  {
+   "start": 3109.37,
+   "end": 3112.37,
+   "speaker": null,
+   "text": "Looking at NQ, when I look at NQ and this happens,"
+  },
+  {
+   "start": 3112.47,
+   "end": 3114.81,
+   "speaker": null,
+   "text": "I see that NQ makes a pullback."
+  },
+  {
+   "start": 3115.41,
+   "end": 3117.63,
+   "speaker": null,
+   "text": "Then RTY hits support."
+  },
+  {
+   "start": 3118.09,
+   "end": 3120.97,
+   "speaker": null,
+   "text": "Then it goes up with its direction."
+  },
+  {
+   "start": 3122.37,
+   "end": 3124.87,
+   "speaker": null,
+   "text": "So even though they are in a different,"
+  },
+  {
+   "start": 3125.31,
+   "end": 3127.05,
+   "speaker": null,
+   "text": "in an opposite trend,"
+  },
+  {
+   "start": 3127.93,
+   "end": 3131.39,
+   "speaker": null,
+   "text": "their reaction to the key levels simultaneously"
+  },
+  {
+   "start": 3131.39,
+   "end": 3133.59,
+   "speaker": null,
+   "text": "is identical."
+  },
+  {
+   "start": 3136.41,
+   "end": 3137.05,
+   "speaker": null,
+   "text": "Interesting."
+  },
+  {
+   "start": 3137.83,
+   "end": 3152.93,
+   "speaker": null,
+   "text": "So what about your percentage win rate with this kind of strategy? What percentage of the time do you get stopped out? What percentage, you know, turn into winners and losers?"
+  },
+  {
+   "start": 3152.93,
+   "end": 3176.37,
+   "speaker": null,
+   "text": "Okay. I run a live trading room. Every day I go live and trade. Take on average between five to six trades a day with my audience. They report 85% success rate when they follow me."
+  },
+  {
+   "start": 3176.37,
+   "end": 3183.57,
+   "speaker": null,
+   "text": "Well, your listeners or your followers in your systems report an 85% win rate."
+  },
+  {
+   "start": 3184.09,
+   "end": 3188.78,
+   "speaker": null,
+   "text": "That's, wow, that's quite astounding."
+  },
+  {
+   "start": 3190.58,
+   "end": 3196.84,
+   "speaker": null,
+   "text": "How does that translate into an annual, say like an annual percentage gain?"
+  },
+  {
+   "start": 3197.6,
+   "end": 3200.32,
+   "speaker": null,
+   "text": "Regarding the P&L percentage."
+  },
+  {
+   "start": 3201.16,
+   "end": 3205.74,
+   "speaker": null,
+   "text": "So for instance, one reason I like about ProFirm is the leverage I get."
+  },
+  {
+   "start": 3205.74,
+   "end": 3222.3,
+   "speaker": null,
+   "text": "I do not trade a live account because I realized that to get, let's say, $1,000 payout from ProFirm, I need to risk $90 buying this account."
+  },
+  {
+   "start": 3222.78,
+   "end": 3224.32,
+   "speaker": null,
+   "text": "This leverage is outstanding."
+  },
+  {
+   "start": 3224.84,
+   "end": 3233.24,
+   "speaker": null,
+   "text": "There's no reason for me to open a real account, putting whatever I need to get enough margin."
+  },
+  {
+   "start": 3233.24,
+   "end": 3243.58,
+   "speaker": null,
+   "text": "uh when i when when i um win one thousand dollars when i get um my trade gives me one thousand"
+  },
+  {
+   "start": 3243.58,
+   "end": 3252.54,
+   "speaker": null,
+   "text": "dollars it's real i win one thousand dollars if i lose one thousand i only lose ninety dollars"
+  },
+  {
+   "start": 3252.54,
+   "end": 3261.68,
+   "speaker": null,
+   "text": "this is the cost of the account so overall my risk to reward ratio i mean i risk ninety dollars"
+  },
+  {
+   "start": 3261.68,
+   "end": 3274.98,
+   "speaker": null,
+   "text": "The last month I got a payout of $11K from five accounts I bought each for $90."
+  },
+  {
+   "start": 3276.04,
+   "end": 3282.5,
+   "speaker": null,
+   "text": "Whenever my followers are not watching me, it's not mandatory for me to follow the trading"
+  },
+  {
+   "start": 3282.5,
+   "end": 3286.16,
+   "speaker": null,
+   "text": "rules and I can be more humans and make more mistakes."
+  },
+  {
+   "start": 3286.16,
+   "end": 3297.02,
+   "speaker": null,
+   "text": "uh-huh yeah so i i realized that i want the live trading room to uh keep running"
+  },
+  {
+   "start": 3297.02,
+   "end": 3306.3,
+   "speaker": null,
+   "text": "because then i have uh i i must follow the rules because i cannot do something different than what"
+  },
+  {
+   "start": 3306.3,
+   "end": 3315.6,
+   "speaker": null,
+   "text": "i teach my followers so it turns out that trading live helps me more uh consistently profitable"
+  },
+  {
+   "start": 3315.6,
+   "end": 3323.34,
+   "speaker": null,
+   "text": "than trading alone because I follow my rules because they are watching me I cannot do the"
+  },
+  {
+   "start": 3323.34,
+   "end": 3331.84,
+   "speaker": null,
+   "text": "opposite so it's not surprising that my success rate when they are watching me is very high"
+  },
+  {
+   "start": 3331.84,
+   "end": 3338.82,
+   "speaker": null,
+   "text": "because I cannot make human mistakes now still I'm I'm making human mistakes even when they"
+  },
+  {
+   "start": 3338.82,
+   "end": 3348.52,
+   "speaker": null,
+   "text": "are watching me but much less than when i trade alone oh well maybe that's a good uh habit for"
+  },
+  {
+   "start": 3348.52,
+   "end": 3354.44,
+   "speaker": null,
+   "text": "all of us to get in uh to follow right to have where other people can hold us accountable and"
+  },
+  {
+   "start": 3354.44,
+   "end": 3362.0,
+   "speaker": null,
+   "text": "we hold them accountable and so we're less likely to fall vulnerable to our own instincts exactly"
+  },
+  {
+   "start": 3362.0,
+   "end": 3370.56,
+   "speaker": null,
+   "text": "the thing is that not everyone can trade live in front of other people so it's not easy to trade"
+  },
+  {
+   "start": 3370.56,
+   "end": 3378.42,
+   "speaker": null,
+   "text": "when people are watching you but i found it very beneficial because they judge me i cannot make"
+  },
+  {
+   "start": 3378.42,
+   "end": 3385.2,
+   "speaker": null,
+   "text": "make you know huge mistakes i make mistakes of course i do i do things that you know"
+  },
+  {
+   "start": 3385.2,
+   "end": 3394.42,
+   "speaker": null,
+   "text": "on average four times a week i'm profitable and uh the fifth day i'm not yeah i have it's a losing"
+  },
+  {
+   "start": 3394.42,
+   "end": 3401.9,
+   "speaker": null,
+   "text": "day and they're like shocked oh dr levy what what the hell did you do here okay so i'm a human"
+  },
+  {
+   "start": 3401.9,
+   "end": 3410.8,
+   "speaker": null,
+   "text": "i'm a human but overall i find that it's beneficial for me to trade when when they watch me"
+  },
+  {
+   "start": 3411.64,
+   "end": 3412.76,
+   "speaker": null,
+   "text": "I follow my rules."
+  },
+  {
+   "start": 3413.06,
+   "end": 3415.22,
+   "speaker": null,
+   "text": "I cannot go against my own rules."
+  },
+  {
+   "start": 3416.04,
+   "end": 3416.92,
+   "speaker": null,
+   "text": "This is Kevin."
+  },
+  {
+   "start": 3417.22,
+   "end": 3419.1,
+   "speaker": null,
+   "text": "We hope you're enjoying this episode so far."
+  },
+  {
+   "start": 3419.42,
+   "end": 3421.5,
+   "speaker": null,
+   "text": "If you are, take a second to leave a comment."
+  },
+  {
+   "start": 3421.86,
+   "end": 3424.38,
+   "speaker": null,
+   "text": "We read them all and truly care about what you think."
+  },
+  {
+   "start": 3424.58,
+   "end": 3428.88,
+   "speaker": null,
+   "text": "And if you haven't yet subscribed to our email list, visit chatwithtraders.com and click"
+  },
+  {
+   "start": 3428.88,
+   "end": 3432.2,
+   "speaker": null,
+   "text": "subscribe so we can keep you posted on information that matters."
+  },
+  {
+   "start": 3432.6,
+   "end": 3434.32,
+   "speaker": null,
+   "text": "Now, back to the chat with our guest."
+  },
+  {
+   "start": 3435.52,
+   "end": 3436.0,
+   "speaker": null,
+   "text": "Right."
+  },
+  {
+   "start": 3436.0,
+   "end": 3451.66,
+   "speaker": null,
+   "text": "Right. So just curious, when you get into a trade, has there ever been a time where the trend is looking so good with the asset that you're in and the correlated assets where you feel tempted to hold overnight and say, hey, this thing looks like it's going to continue to run?"
+  },
+  {
+   "start": 3451.66,
+   "end": 3458.54,
+   "speaker": null,
+   "text": "Or do you just simply, no matter what, you exit the position before the end of the day and then you try it again the next day?"
+  },
+  {
+   "start": 3458.54,
+   "end": 3463.32,
+   "speaker": null,
+   "text": "And because I trade pro firm, I cannot trade over."
+  },
+  {
+   "start": 3463.42,
+   "end": 3466.08,
+   "speaker": null,
+   "text": "I cannot stay overnight position open."
+  },
+  {
+   "start": 3466.2,
+   "end": 3468.28,
+   "speaker": null,
+   "text": "I need to close it before the market closes."
+  },
+  {
+   "start": 3471.02,
+   "end": 3471.8,
+   "speaker": null,
+   "text": "I see."
+  },
+  {
+   "start": 3473.18,
+   "end": 3480.16,
+   "speaker": null,
+   "text": "Do you have your own personal account or you just simply go through the prop firm because of the leverage that it provides?"
+  },
+  {
+   "start": 3480.16,
+   "end": 3492.94,
+   "speaker": null,
+   "text": "I applied for a live account and then I realized that I need to risk $90 to get on average, on average $1,000."
+  },
+  {
+   "start": 3493.94,
+   "end": 3497.98,
+   "speaker": null,
+   "text": "Nothing will give me this leverage."
+  },
+  {
+   "start": 3498.88,
+   "end": 3509.36,
+   "speaker": null,
+   "text": "So, so far, I do not find any reason to trade a live account because of the leverage I mentioned."
+  },
+  {
+   "start": 3509.36,
+   "end": 3513.12,
+   "speaker": null,
+   "text": "When I win $1,000, I win $1,000."
+  },
+  {
+   "start": 3513.72,
+   "end": 3517.7,
+   "speaker": null,
+   "text": "When I lose $1,000, I lose $90."
+  },
+  {
+   "start": 3519.12,
+   "end": 3520.68,
+   "speaker": null,
+   "text": "Well, then why wouldn't everybody?"
+  },
+  {
+   "start": 3520.88,
+   "end": 3528.0,
+   "speaker": null,
+   "text": "It's simply just everyone ditch their live accounts and just go with the prop firm and everyone will be happier, hopefully."
+  },
+  {
+   "start": 3529.22,
+   "end": 3530.14,
+   "speaker": null,
+   "text": "That's correct."
+  },
+  {
+   "start": 3530.14,
+   "end": 3538.52,
+   "speaker": null,
+   "text": "So the way they manage their risk, they rely on a very low percentage of profitable traders."
+  },
+  {
+   "start": 3539.36,
+   "end": 3547.8,
+   "speaker": null,
+   "text": "to pay to the profitable ones right this is their business model but in in the long term my plan"
+  },
+  {
+   "start": 3547.8,
+   "end": 3556.3,
+   "speaker": null,
+   "text": "and it's more a mental plan okay i don't like to lose money no no no one likes so my plan is to"
+  },
+  {
+   "start": 3556.3,
+   "end": 3563.78,
+   "speaker": null,
+   "text": "make enough profit from profits trading take the money and put it on a live account where i can be"
+  },
+  {
+   "start": 3563.78,
+   "end": 3571.58,
+   "speaker": null,
+   "text": "more flexible you know to hold trades overnight and especially for swing trades that I cannot take"
+  },
+  {
+   "start": 3571.58,
+   "end": 3580.34,
+   "speaker": null,
+   "text": "on profit accounts and to trade these accounts mentally it will be easier for me to trade"
+  },
+  {
+   "start": 3580.34,
+   "end": 3591.7,
+   "speaker": null,
+   "text": "real money that I got without risk so my mental strategy is to be stable to be consistently"
+  },
+  {
+   "start": 3591.7,
+   "end": 3600.42,
+   "speaker": null,
+   "text": "stable profitable with for firms to take this money open a real account and trade this real"
+  },
+  {
+   "start": 3600.42,
+   "end": 3609.92,
+   "speaker": null,
+   "text": "account without risk right i mean trading is risky but if you made this this money without risk"
+  },
+  {
+   "start": 3609.92,
+   "end": 3617.22,
+   "speaker": null,
+   "text": "even though you trade your live account it's like trading without restrictions of profits"
+  },
+  {
+   "start": 3617.22,
+   "end": 3618.9,
+   "speaker": null,
+   "text": "and without the risk"
+  },
+  {
+   "start": 3618.9,
+   "end": 3621.5,
+   "speaker": null,
+   "text": "because you made the money without risk."
+  },
+  {
+   "start": 3622.86,
+   "end": 3624.86,
+   "speaker": null,
+   "text": "So this is a mental strategy."
+  },
+  {
+   "start": 3626.66,
+   "end": 3628.9,
+   "speaker": null,
+   "text": "So I can trade my live account"
+  },
+  {
+   "start": 3628.9,
+   "end": 3632.58,
+   "speaker": null,
+   "text": "using money I made without risk from trading."
+  },
+  {
+   "start": 3634.2,
+   "end": 3635.66,
+   "speaker": null,
+   "text": "To wrap things up,"
+  },
+  {
+   "start": 3636.2,
+   "end": 3638.78,
+   "speaker": null,
+   "text": "so what do you find are the biggest challenges"
+  },
+  {
+   "start": 3638.78,
+   "end": 3640.24,
+   "speaker": null,
+   "text": "for you as a trader?"
+  },
+  {
+   "start": 3641.94,
+   "end": 3643.44,
+   "speaker": null,
+   "text": "There are many challenges,"
+  },
+  {
+   "start": 3644.14,
+   "end": 3645.54,
+   "speaker": null,
+   "text": "mental challenges,"
+  },
+  {
+   "start": 3645.54,
+   "end": 3658.34,
+   "speaker": null,
+   "text": "like okay there are scenarios when i get anxious and then over leverage you know let's say"
+  },
+  {
+   "start": 3658.34,
+   "end": 3669.36,
+   "speaker": null,
+   "text": "if i have a row too many losers in a row i want to get my money back so i go against my rules"
+  },
+  {
+   "start": 3669.36,
+   "end": 3671.84,
+   "speaker": null,
+   "text": "trying to leverage"
+  },
+  {
+   "start": 3671.84,
+   "end": 3674.58,
+   "speaker": null,
+   "text": "this is one scenario"
+  },
+  {
+   "start": 3674.58,
+   "end": 3677.26,
+   "speaker": null,
+   "text": "if I have too many winners in a row"
+  },
+  {
+   "start": 3677.26,
+   "end": 3679.0,
+   "speaker": null,
+   "text": "this is also a dangerous"
+  },
+  {
+   "start": 3679.0,
+   "end": 3681.14,
+   "speaker": null,
+   "text": "scenario"
+  },
+  {
+   "start": 3681.14,
+   "end": 3682.98,
+   "speaker": null,
+   "text": "I need to identify"
+  },
+  {
+   "start": 3682.98,
+   "end": 3685.06,
+   "speaker": null,
+   "text": "because after so many"
+  },
+  {
+   "start": 3685.06,
+   "end": 3687.0,
+   "speaker": null,
+   "text": "winners getting the"
+  },
+  {
+   "start": 3687.0,
+   "end": 3689.26,
+   "speaker": null,
+   "text": "first loser and it will"
+  },
+  {
+   "start": 3689.26,
+   "end": 3691.26,
+   "speaker": null,
+   "text": "come statistically at some point"
+  },
+  {
+   "start": 3691.26,
+   "end": 3693.2,
+   "speaker": null,
+   "text": "I have a losing trade"
+  },
+  {
+   "start": 3693.2,
+   "end": 3695.24,
+   "speaker": null,
+   "text": "after so many winners"
+  },
+  {
+   "start": 3695.24,
+   "end": 3696.64,
+   "speaker": null,
+   "text": "I feel"
+  },
+  {
+   "start": 3696.64,
+   "end": 3708.56,
+   "speaker": null,
+   "text": "uh high confident so when the loser comes in then i feel so confident that i can make my money back"
+  },
+  {
+   "start": 3708.56,
+   "end": 3720.06,
+   "speaker": null,
+   "text": "i over leverage and the account can get blown immediately so my challenge is identify"
+  },
+  {
+   "start": 3720.06,
+   "end": 3728.44,
+   "speaker": null,
+   "text": "the scenarios when i have a high probability of making these mistakes that can get me completely"
+  },
+  {
+   "start": 3728.44,
+   "end": 3740.9,
+   "speaker": null,
+   "text": "down to a huge drawdown like too many winners too many losers uh losing an a plus setup in many"
+  },
+  {
+   "start": 3740.9,
+   "end": 3747.1,
+   "speaker": null,
+   "text": "cases i come to the computer and i see oh my god this was an a plus setup how can i i didn't take"
+  },
+  {
+   "start": 3747.1,
+   "end": 3754.8,
+   "speaker": null,
+   "text": "it it's very dangerous if i lose an a plus if i miss an a plus setup if i have too many losers"
+  },
+  {
+   "start": 3754.8,
+   "end": 3761.4,
+   "speaker": null,
+   "text": "if i have too many winners and if there was an a plus setup that did not work"
+  },
+  {
+   "start": 3761.4,
+   "end": 3768.34,
+   "speaker": null,
+   "text": "this is where the ego come into play yeah how often do you see a plus setups"
+  },
+  {
+   "start": 3768.34,
+   "end": 3775.28,
+   "speaker": null,
+   "text": "after the fact or once they're alive while you're while you're there live"
+  },
+  {
+   "start": 3775.28,
+   "end": 3782.48,
+   "speaker": null,
+   "text": "once a day okay once a day after the fact then once a day"
+  },
+  {
+   "start": 3782.48,
+   "end": 3789.26,
+   "speaker": null,
+   "text": "when i'm speaking after the fact i'm not i'm not saying that after the fact i see okay it worked"
+  },
+  {
+   "start": 3789.26,
+   "end": 3796.2,
+   "speaker": null,
+   "text": "i mean if i if i monitor the correlated assets when as they have as these happened it was an"
+  },
+  {
+   "start": 3796.2,
+   "end": 3804.22,
+   "speaker": null,
+   "text": "a plus setup it's the a plus a plus setup is not after the fact but after they hit their key levels"
+  },
+  {
+   "start": 3804.22,
+   "end": 3810.88,
+   "speaker": null,
+   "text": "together and they bounce back it's it's after the fact for me okay but if i was in front of the"
+  },
+  {
+   "start": 3810.88,
+   "end": 3821.4,
+   "speaker": null,
+   "text": "screen i wouldn't miss it good uh so tell us about uh whether you do any back testing i've"
+  },
+  {
+   "start": 3821.4,
+   "end": 3830.4,
+   "speaker": null,
+   "text": "backtested the system i created because i'm a programmer before before uh before i'm a trader"
+  },
+  {
+   "start": 3830.4,
+   "end": 3842.38,
+   "speaker": null,
+   "text": "i'm a programmer and i've backtested um my strategy my signals i see um and then a lot of"
+  },
+  {
+   "start": 3842.38,
+   "end": 3850.26,
+   "speaker": null,
+   "text": "talk about backtesting um is the issue of curve fitting how do you get around curve fitting or"
+  },
+  {
+   "start": 3850.26,
+   "end": 3851.82,
+   "speaker": null,
+   "text": "How do you avoid curve fitting?"
+  },
+  {
+   "start": 3852.0,
+   "end": 3852.88,
+   "speaker": null,
+   "text": "What do you do?"
+  },
+  {
+   "start": 3853.86,
+   "end": 3861.38,
+   "speaker": null,
+   "text": "I define strict, simple rules of A-plus setups."
+  },
+  {
+   "start": 3862.28,
+   "end": 3864.8,
+   "speaker": null,
+   "text": "The rules are pretty simple, right?"
+  },
+  {
+   "start": 3864.8,
+   "end": 3869.88,
+   "speaker": null,
+   "text": "When three or more correlated assets hit their key levels at the same moment."
+  },
+  {
+   "start": 3871.02,
+   "end": 3871.72,
+   "speaker": null,
+   "text": "This is the rule."
+  },
+  {
+   "start": 3873.02,
+   "end": 3875.58,
+   "speaker": null,
+   "text": "So I cannot overfit anything."
+  },
+  {
+   "start": 3875.58,
+   "end": 3886.64,
+   "speaker": null,
+   "text": "Then I measure the maximum drawdown and the maximum profit to see that these entries are not random."
+  },
+  {
+   "start": 3887.9,
+   "end": 3893.68,
+   "speaker": null,
+   "text": "That these entries on average give you more reward than risk."
+  },
+  {
+   "start": 3895.4,
+   "end": 3897.78,
+   "speaker": null,
+   "text": "There's nothing about overfitting here."
+  },
+  {
+   "start": 3899.82,
+   "end": 3903.24,
+   "speaker": null,
+   "text": "So is there anything you're looking forward to next?"
+  },
+  {
+   "start": 3903.24,
+   "end": 3905.06,
+   "speaker": null,
+   "text": "yeah"
+  },
+  {
+   "start": 3905.06,
+   "end": 3906.92,
+   "speaker": null,
+   "text": "to embed"
+  },
+  {
+   "start": 3906.92,
+   "end": 3908.16,
+   "speaker": null,
+   "text": "more statistics"
+  },
+  {
+   "start": 3908.16,
+   "end": 3909.68,
+   "speaker": null,
+   "text": "into the"
+  },
+  {
+   "start": 3909.68,
+   "end": 3910.16,
+   "speaker": null,
+   "text": "position"
+  },
+  {
+   "start": 3910.16,
+   "end": 3910.86,
+   "speaker": null,
+   "text": "management"
+  },
+  {
+   "start": 3910.86,
+   "end": 3912.98,
+   "speaker": null,
+   "text": "technique"
+  },
+  {
+   "start": 3912.98,
+   "end": 3915.46,
+   "speaker": null,
+   "text": "like"
+  },
+  {
+   "start": 3915.46,
+   "end": 3916.82,
+   "speaker": null,
+   "text": "anticipating"
+  },
+  {
+   "start": 3916.82,
+   "end": 3918.44,
+   "speaker": null,
+   "text": "how far"
+  },
+  {
+   "start": 3918.44,
+   "end": 3919.54,
+   "speaker": null,
+   "text": "the market"
+  },
+  {
+   "start": 3919.54,
+   "end": 3920.4,
+   "speaker": null,
+   "text": "can go"
+  },
+  {
+   "start": 3920.4,
+   "end": 3921.78,
+   "speaker": null,
+   "text": "to go"
+  },
+  {
+   "start": 3921.78,
+   "end": 3922.2,
+   "speaker": null,
+   "text": "out"
+  },
+  {
+   "start": 3922.2,
+   "end": 3924.62,
+   "speaker": null,
+   "text": "maybe"
+  },
+  {
+   "start": 3924.62,
+   "end": 3925.42,
+   "speaker": null,
+   "text": "partially"
+  },
+  {
+   "start": 3925.42,
+   "end": 3925.82,
+   "speaker": null,
+   "text": "but"
+  },
+  {
+   "start": 3925.82,
+   "end": 3929.5,
+   "speaker": null,
+   "text": "like you"
+  },
+  {
+   "start": 3929.5,
+   "end": 3929.76,
+   "speaker": null,
+   "text": "know to"
+  },
+  {
+   "start": 3929.76,
+   "end": 3930.74,
+   "speaker": null,
+   "text": "catch larger"
+  },
+  {
+   "start": 3930.74,
+   "end": 3931.36,
+   "speaker": null,
+   "text": "moves"
+  },
+  {
+   "start": 3931.36,
+   "end": 3932.44,
+   "speaker": null,
+   "text": "based on"
+  },
+  {
+   "start": 3933.24,
+   "end": 3940.66,
+   "speaker": null,
+   "text": "statistically how far the market can go great uh well dr levy i'd like to thank you for coming on"
+  },
+  {
+   "start": 3940.66,
+   "end": 3948.46,
+   "speaker": null,
+   "text": "chat with traders uh you're welcome thank you uh for inviting me yeah uh how can our listeners"
+  },
+  {
+   "start": 3948.46,
+   "end": 3957.0,
+   "speaker": null,
+   "text": "get in touch with you so they can visit my website or email me directly uh my my website"
+  },
+  {
+   "start": 3957.0,
+   "end": 3960.12,
+   "speaker": null,
+   "text": "is called the cdpacademy.com"
+  },
+  {
+   "start": 3960.12,
+   "end": 3962.26,
+   "speaker": null,
+   "text": "or they can email me"
+  },
+  {
+   "start": 3962.26,
+   "end": 3964.02,
+   "speaker": null,
+   "text": "if they have any questions,"
+  },
+  {
+   "start": 3964.74,
+   "end": 3966.52,
+   "speaker": null,
+   "text": "thoughts they like to share"
+  },
+  {
+   "start": 3966.52,
+   "end": 3969.9,
+   "speaker": null,
+   "text": "at ifrat.levy"
+  },
+  {
+   "start": 3969.9,
+   "end": 3973.56,
+   "speaker": null,
+   "text": "at egindicators.com."
+  },
+  {
+   "start": 3974.76,
+   "end": 3975.9,
+   "speaker": null,
+   "text": "Great, fantastic."
+  },
+  {
+   "start": 3976.04,
+   "end": 3976.9,
+   "speaker": null,
+   "text": "Thanks for coming on the show."
+  },
+  {
+   "start": 3978.06,
+   "end": 3978.96,
+   "speaker": null,
+   "text": "You're welcome."
+  },
+  {
+   "start": 3980.48,
+   "end": 3981.88,
+   "speaker": null,
+   "text": "Okay, Dr. Levy,"
+  },
+  {
+   "start": 3982.18,
+   "end": 3983.26,
+   "speaker": null,
+   "text": "I have to say,"
+  },
+  {
+   "start": 3983.46,
+   "end": 3985.1,
+   "speaker": null,
+   "text": "I really envy"
+  },
+  {
+   "start": 3985.1,
+   "end": 3991.72,
+   "speaker": null,
+   "text": "your computer science background with those programming skills that you've built into your"
+  },
+  {
+   "start": 3991.72,
+   "end": 3998.46,
+   "speaker": null,
+   "text": "you know your system your trading system your proprietary machine learning algos and then"
+  },
+  {
+   "start": 3998.46,
+   "end": 4005.62,
+   "speaker": null,
+   "text": "you're able to apply them to the markets you know I noticed that traders that have a programming"
+  },
+  {
+   "start": 4005.62,
+   "end": 4012.26,
+   "speaker": null,
+   "text": "background they might actually have a really great advantage maybe sometimes even unfair but"
+  },
+  {
+   "start": 4012.26,
+   "end": 4019.66,
+   "speaker": null,
+   "text": "i would say great great advantage over traders who don't have the same skill set so what are"
+  },
+  {
+   "start": 4019.66,
+   "end": 4025.6,
+   "speaker": null,
+   "text": "your thoughts on that i mean for traders who don't have the programming background um"
+  },
+  {
+   "start": 4025.6,
+   "end": 4032.14,
+   "speaker": null,
+   "text": "what do you think that the best way for them to still capture you know kind of some of the"
+  },
+  {
+   "start": 4032.14,
+   "end": 4039.74,
+   "speaker": null,
+   "text": "the concepts that you you use in your trading okay that's a great question um"
+  },
+  {
+   "start": 4039.74,
+   "end": 4048.4,
+   "speaker": null,
+   "text": "one option for traders who do not have the programming skills is collaborate with someone"
+  },
+  {
+   "start": 4048.4,
+   "end": 4055.6,
+   "speaker": null,
+   "text": "who has the programming skills you know in many cases professional traders have spent"
+  },
+  {
+   "start": 4055.6,
+   "end": 4064.56,
+   "speaker": null,
+   "text": "many hours of their life to learn how to trade and to learn the market to learn to read the market"
+  },
+  {
+   "start": 4064.56,
+   "end": 4077.72,
+   "speaker": null,
+   "text": "And they have, I would say, advantage relative to computer science engineers that most of their life they spend on learning computer science and programming."
+  },
+  {
+   "start": 4077.72,
+   "end": 4082.86,
+   "speaker": null,
+   "text": "So I think that at the end of the day, they can complement each other."
+  },
+  {
+   "start": 4083.78,
+   "end": 4100.1,
+   "speaker": null,
+   "text": "And I don't think it will be, I mean, for traders who are really professional, it should not be hard to find a highly skilled programmer where they can collaborate and take advantage one from each other."
+  },
+  {
+   "start": 4100.1,
+   "end": 4107.58,
+   "speaker": null,
+   "text": "yeah so you're saying like working you know like maybe hire a programmer and work with them or"
+  },
+  {
+   "start": 4107.58,
+   "end": 4114.1,
+   "speaker": null,
+   "text": "work with a programmer who has a trading experience as well yeah okay not just with"
+  },
+  {
+   "start": 4114.1,
+   "end": 4121.14,
+   "speaker": null,
+   "text": "a programmer who has a trading experience i think um you know at the end of the day we are"
+  },
+  {
+   "start": 4121.14,
+   "end": 4132.18,
+   "speaker": null,
+   "text": "time limited so for highly skilled programmers you know um they spend lots of time in learning"
+  },
+  {
+   "start": 4132.18,
+   "end": 4144.92,
+   "speaker": null,
+   "text": "and getting those skills while the traders have spent time to get trading skills so"
+  },
+  {
+   "start": 4144.92,
+   "end": 4156.87,
+   "speaker": null,
+   "text": "each other so they can complement each other yeah this is my opinion statistically got it but even"
+  },
+  {
+   "start": 4156.87,
+   "end": 4163.97,
+   "speaker": null,
+   "text": "with you even you with your deep you know computer science background programming experience you still"
+  },
+  {
+   "start": 4163.97,
+   "end": 4172.07,
+   "speaker": null,
+   "text": "had to still collaborate with other professionals as well right exactly my trading journey started"
+  },
+  {
+   "start": 4172.07,
+   "end": 4181.07,
+   "speaker": null,
+   "text": "with learning from professional traders trying to model the way they view the market and then"
+  },
+  {
+   "start": 4181.07,
+   "end": 4191.79,
+   "speaker": null,
+   "text": "I went trying to implement to program what they taught me so you know it was a mutual"
+  },
+  {
+   "start": 4191.79,
+   "end": 4202.03,
+   "speaker": null,
+   "text": "relationship mutual collaboration yes thank you for that um so another thing is"
+  },
+  {
+   "start": 4202.03,
+   "end": 4209.67,
+   "speaker": null,
+   "text": "you've mentioned that building your own system helps reduce emotions and trading by giving you"
+  },
+  {
+   "start": 4209.67,
+   "end": 4216.29,
+   "speaker": null,
+   "text": "more of a systematic, you know, like more clear entries and things like that based on key levels"
+  },
+  {
+   "start": 4216.29,
+   "end": 4225.27,
+   "speaker": null,
+   "text": "and all that. Can you talk about how much of trading success in your view comes down to"
+  },
+  {
+   "start": 4225.27,
+   "end": 4235.41,
+   "speaker": null,
+   "text": "managing emotions versus having the perfect system um if i understand you correctly what"
+  },
+  {
+   "start": 4235.41,
+   "end": 4242.11,
+   "speaker": null,
+   "text": "you're trying to understand is how how much the software system i've built helped me in managing"
+  },
+  {
+   "start": 4242.11,
+   "end": 4247.61,
+   "speaker": null,
+   "text": "my emotions is that correct in other words like you know like even with a system that"
+  },
+  {
+   "start": 4247.61,
+   "end": 4254.65,
+   "speaker": null,
+   "text": "helps to remove reduce the emotions um you know help you manage your emotions because you have a"
+  },
+  {
+   "start": 4254.65,
+   "end": 4261.31,
+   "speaker": null,
+   "text": "more of a systematic approach you have a system do you notice like even with that though do you"
+  },
+  {
+   "start": 4261.31,
+   "end": 4268.59,
+   "speaker": null,
+   "text": "notice certain moments where emotions still slip in and and how do you catch yourself when that"
+  },
+  {
+   "start": 4268.59,
+   "end": 4282.35,
+   "speaker": null,
+   "text": "happens yes of course emotions still step in the way i catch it is by trying to"
+  },
+  {
+   "start": 4282.35,
+   "end": 4292.03,
+   "speaker": null,
+   "text": "identify the moment where the emotions kick in trying to build a software or"
+  },
+  {
+   "start": 4292.03,
+   "end": 4301.99,
+   "speaker": null,
+   "text": "an indicator or you know subsystem that can help me in those scenarios but the the real challenge"
+  },
+  {
+   "start": 4301.99,
+   "end": 4311.75,
+   "speaker": null,
+   "text": "is identify the scenarios where my emotions you know take control over me once i identify it i"
+  },
+  {
+   "start": 4311.75,
+   "end": 4318.67,
+   "speaker": null,
+   "text": "can build a software system that can help me but it's not easy to identify the scenarios to model"
+  },
+  {
+   "start": 4318.67,
+   "end": 4332.39,
+   "speaker": null,
+   "text": "them like you know for instance traders who have a lot of a lot of winning in a row for instance"
+  },
+  {
+   "start": 4332.39,
+   "end": 4339.79,
+   "speaker": null,
+   "text": "then you know statistically the loser will eventually come so if you have a system that"
+  },
+  {
+   "start": 4339.79,
+   "end": 4347.65,
+   "speaker": null,
+   "text": "can track it and identify that there is a high chance that the next trade will be a loser because"
+  },
+  {
+   "start": 4347.65,
+   "end": 4356.21,
+   "speaker": null,
+   "text": "statistically eventually a loser will come it can help you by you know just blocking the trade"
+  },
+  {
+   "start": 4356.21,
+   "end": 4366.55,
+   "speaker": null,
+   "text": "or things like this but the trick is that emotionally we will not install this system"
+  },
+  {
+   "start": 4366.55,
+   "end": 4376.99,
+   "speaker": null,
+   "text": "we will probably disable it you know our emotions can control us disabling even systems that"
+  },
+  {
+   "start": 4376.99,
+   "end": 4383.53,
+   "speaker": null,
+   "text": "yeah build to overwrite us emotionally yeah that that's the emotion will"
+  },
+  {
+   "start": 4383.53,
+   "end": 4391.33,
+   "speaker": null,
+   "text": "this is exactly what our emotions can do making it i mean"
+  },
+  {
+   "start": 4391.33,
+   "end": 4403.01,
+   "speaker": null,
+   "text": "yeah i i so like for example even though you have your system and um you know you you wait"
+  },
+  {
+   "start": 4403.01,
+   "end": 4410.43,
+   "speaker": null,
+   "text": "for the indicators you wait for the signal to get in but maybe you might see something on the chart"
+  },
+  {
+   "start": 4410.43,
+   "end": 4420.87,
+   "speaker": null,
+   "text": "um or something happening and you're like you know like uh maybe the price moved up and you"
+  },
+  {
+   "start": 4420.87,
+   "end": 4426.23,
+   "speaker": null,
+   "text": "feel the excitement and you feel the FOMO have you ever still just kind of went for it even though"
+  },
+  {
+   "start": 4426.23,
+   "end": 4436.01,
+   "speaker": null,
+   "text": "your system yeah i could tell you a real example from the past i had a friend who was a professional"
+  },
+  {
+   "start": 4436.01,
+   "end": 4444.79,
+   "speaker": null,
+   "text": "trader she reached out to me asking me to build an uh bot and automation that after"
+  },
+  {
+   "start": 4444.79,
+   "end": 4455.25,
+   "speaker": null,
+   "text": "five trades it just disables all the trades for the day uh it just disables cancels you know"
+  },
+  {
+   "start": 4455.25,
+   "end": 4466.09,
+   "speaker": null,
+   "text": "shutting down so i built i built it for her and she installed it and it took two days for her"
+  },
+  {
+   "start": 4466.09,
+   "end": 4472.49,
+   "speaker": null,
+   "text": "to remove it from her computer oh you know as part of the emotions"
+  },
+  {
+   "start": 4472.49,
+   "end": 4483.47,
+   "speaker": null,
+   "text": "well is she still using it now or how is she doing with that now i'm not sure i didn't ask"
+  },
+  {
+   "start": 4483.47,
+   "end": 4488.87,
+   "speaker": null,
+   "text": "her but what i'm trying to say that even though you have you know the best system that can help"
+  },
+  {
+   "start": 4488.87,
+   "end": 4497.47,
+   "speaker": null,
+   "text": "you control your emotions your emotions still can kick in disabling the system and you know"
+  },
+  {
+   "start": 4497.47,
+   "end": 4500.09,
+   "speaker": null,
+   "text": "letting you do whatever you want exactly"
+  },
+  {
+   "start": 4500.09,
+   "end": 4507.43,
+   "speaker": null,
+   "text": "still have control so that's a part of trading you know that we have to forever"
+  },
+  {
+   "start": 4507.43,
+   "end": 4515.93,
+   "speaker": null,
+   "text": "manage i feel like you know we're humans so um you know it's not like we can mask i don't think"
+  },
+  {
+   "start": 4515.93,
+   "end": 4523.13,
+   "speaker": null,
+   "text": "it's like we can ever ever um you know master emotions because we have our days right no matter"
+  },
+  {
+   "start": 4523.13,
+   "end": 4528.99,
+   "speaker": null,
+   "text": "what we have our days and even after many many years of trading it's like a challenge we also"
+  },
+  {
+   "start": 4528.99,
+   "end": 4536.17,
+   "speaker": null,
+   "text": "always have to deal with you know exactly exactly but overall i think yeah programmers have"
+  },
+  {
+   "start": 4536.17,
+   "end": 4546.97,
+   "speaker": null,
+   "text": "advantage because you know it gives you a systematic you know how would I say it"
+  },
+  {
+   "start": 4546.97,
+   "end": 4555.17,
+   "speaker": null,
+   "text": "you stick to the system and if you have a loser you know it can be because of the system not"
+  },
+  {
+   "start": 4555.17,
+   "end": 4562.37,
+   "speaker": null,
+   "text": "because of you so you know less bad emotions are getting involved the more you use software"
+  },
+  {
+   "start": 4562.37,
+   "end": 4571.83,
+   "speaker": null,
+   "text": "I would say and it it helps you stick to rules and not to you know only rely on what the market"
+  },
+  {
+   "start": 4571.83,
+   "end": 4585.39,
+   "speaker": null,
+   "text": "has done or or you know your own perspective about the market like the responsibility"
+  },
+  {
+   "start": 4585.39,
+   "end": 4594.79,
+   "speaker": null,
+   "text": "is moving from your side to the software side making it emotionally easier for trading"
+  },
+  {
+   "start": 4594.79,
+   "end": 4603.51,
+   "speaker": null,
+   "text": "oh just to be clear you're not a hundred percent um autumn automated though right you still have"
+  },
+  {
+   "start": 4603.51,
+   "end": 4610.35,
+   "speaker": null,
+   "text": "to even though your system gives you signals when to get in you still have to make the decision to"
+  },
+  {
+   "start": 4610.35,
+   "end": 4615.93,
+   "speaker": null,
+   "text": "get in or not right it's not like it takes yeah it doesn't take the entry for you automatically"
+  },
+  {
+   "start": 4615.93,
+   "end": 4625.53,
+   "speaker": null,
+   "text": "exactly exactly but since in most cases it will not give me the signals then you know this is"
+  },
+  {
+   "start": 4625.53,
+   "end": 4634.83,
+   "speaker": null,
+   "text": "so it it reduces over trading which is a good which is a great advantage yeah you know most"
+  },
+  {
+   "start": 4634.83,
+   "end": 4641.35,
+   "speaker": null,
+   "text": "most traders i think that most traders feel lonely and whenever they have a system that"
+  },
+  {
+   "start": 4641.35,
+   "end": 4650.63,
+   "speaker": null,
+   "text": "has been built for them you know aligning with their trading style it can help them feel less"
+  },
+  {
+   "start": 4650.63,
+   "end": 4660.95,
+   "speaker": null,
+   "text": "lonely and maybe perform better in their trading yeah i think a lot of people say that i mean i"
+  },
+  {
+   "start": 4660.95,
+   "end": 4669.57,
+   "speaker": null,
+   "text": "i can totally see it um you know trading is a very individual very solo type of uh business i"
+  },
+  {
+   "start": 4669.57,
+   "end": 4676.95,
+   "speaker": null,
+   "text": "guess you can say um and when you're alone you sometimes make up like things in your mind"
+  },
+  {
+   "start": 4676.95,
+   "end": 4687.41,
+   "speaker": null,
+   "text": "that make you uh trade when you shouldn't trade or things like that right um exactly i can see"
+  },
+  {
+   "start": 4687.41,
+   "end": 4693.07,
+   "speaker": null,
+   "text": "what you're saying with you feel more responsible for your trading performance while when you have"
+  },
+  {
+   "start": 4693.07,
+   "end": 4700.13,
+   "speaker": null,
+   "text": "a software system you know some of the responsibility is is it less pressure in a way too"
+  },
+  {
+   "start": 4700.13,
+   "end": 4710.77,
+   "speaker": null,
+   "text": "yes of course i think so yeah so not only does it help you to um you know to not have to"
+  },
+  {
+   "start": 4710.77,
+   "end": 4716.47,
+   "speaker": null,
+   "text": "have too many like you know decisions in your brain like that you have to make decisions"
+  },
+  {
+   "start": 4716.47,
+   "end": 4722.21,
+   "speaker": null,
+   "text": "because the system kind of makes you know kind of gives you the indicators the the signals to get in"
+  },
+  {
+   "start": 4722.21,
+   "end": 4727.89,
+   "speaker": null,
+   "text": "and get out um you kind of like have to trust the system you kind of have to trust the process"
+  },
+  {
+   "start": 4727.89,
+   "end": 4734.73,
+   "speaker": null,
+   "text": "and i think it comes down to trusting the process trusting the system that yeah and feeling that"
+  },
+  {
+   "start": 4734.73,
+   "end": 4741.75,
+   "speaker": null,
+   "text": "you're not the only one who is responsible for for the trading performance yeah like you share"
+  },
+  {
+   "start": 4741.75,
+   "end": 4751.93,
+   "speaker": null,
+   "text": "responsibility with someone yeah that's a good point um so then you also said that"
+  },
+  {
+   "start": 4751.93,
+   "end": 4759.79,
+   "speaker": null,
+   "text": "i remember in the interview that too many losses and or even too many wins can be dangerous because"
+  },
+  {
+   "start": 4759.79,
+   "end": 4766.71,
+   "speaker": null,
+   "text": "they tempt you to over leverage or break your rules um how do you recognize when you're starting"
+  },
+  {
+   "start": 4766.71,
+   "end": 4772.81,
+   "speaker": null,
+   "text": "to tilt and what's your process for pulling yourself back before it affects your trading"
+  },
+  {
+   "start": 4772.81,
+   "end": 4779.17,
+   "speaker": null,
+   "text": "that's a great that's a great question i can tell you from my perspective"
+  },
+  {
+   "start": 4779.17,
+   "end": 4784.83,
+   "speaker": null,
+   "text": "as long as you have a well-defined strategy with strict rules"
+  },
+  {
+   "start": 4784.83,
+   "end": 4795.93,
+   "speaker": null,
+   "text": "and you only need to stick to to a plus setups regardless of how many losers or winners you've"
+  },
+  {
+   "start": 4795.93,
+   "end": 4808.09,
+   "speaker": null,
+   "text": "already had um i think the trade traders need to separate between emotions or i would say"
+  },
+  {
+   "start": 4808.09,
+   "end": 4815.09,
+   "speaker": null,
+   "text": "things that has have nothing nothing to do with statistics they need okay they need to know"
+  },
+  {
+   "start": 4815.09,
+   "end": 4823.79,
+   "speaker": null,
+   "text": "their strategies statistics and and stick to it meaning uh for instance"
+  },
+  {
+   "start": 4823.79,
+   "end": 4833.25,
+   "speaker": null,
+   "text": "yeah i mean statistically after too many winners in a row there's a high chance of getting the"
+  },
+  {
+   "start": 4833.25,
+   "end": 4839.75,
+   "speaker": null,
+   "text": "the loser eventually right but this is not because of your emotions this is because of the"
+  },
+  {
+   "start": 4839.75,
+   "end": 4848.05,
+   "speaker": null,
+   "text": "strategies statistics that's how traders should threat the performance of their trading"
+  },
+  {
+   "start": 4848.05,
+   "end": 4865.31,
+   "speaker": null,
+   "text": "I'm not saying, for instance, to me, it doesn't make any sense to limit the number of trades because, you know, to reduce the chances of losers."
+  },
+  {
+   "start": 4865.31,
+   "end": 4872.21,
+   "speaker": null,
+   "text": "it makes more sense to me to stick to the strategy understanding that whenever a loser comes"
+  },
+  {
+   "start": 4872.21,
+   "end": 4879.69,
+   "speaker": null,
+   "text": "it's due to the strategies statistics and has nothing to do with how many winners you had so"
+  },
+  {
+   "start": 4879.69,
+   "end": 4888.61,
+   "speaker": null,
+   "text": "far and you know things and all the emotions involved in it yeah so like track track your"
+  },
+  {
+   "start": 4888.61,
+   "end": 4896.31,
+   "speaker": null,
+   "text": "actual performance track what you've actually been how your strategy just track how your strategy"
+  },
+  {
+   "start": 4896.31,
+   "end": 4903.99,
+   "speaker": null,
+   "text": "has been actually performing and then um you know uh review the the numbers like the you know the"
+  },
+  {
+   "start": 4903.99,
+   "end": 4911.29,
+   "speaker": null,
+   "text": "win percentage and the risk reward and exactly that's why journaling is very important yes"
+  },
+  {
+   "start": 4911.29,
+   "end": 4919.43,
+   "speaker": null,
+   "text": "journaling. And, and what do you think of, this is what I also do. Um, I, I not only track, um,"
+  },
+  {
+   "start": 4919.49,
+   "end": 4925.73,
+   "speaker": null,
+   "text": "my, you know, actual performance, um, but I also model, I do some forecasting,"
+  },
+  {
+   "start": 4925.73,
+   "end": 4932.93,
+   "speaker": null,
+   "text": "like visualization model in Excel, you know, to, um, so that it helps me know that, oh,"
+  },
+  {
+   "start": 4932.93,
+   "end": 4937.85,
+   "speaker": null,
+   "text": "these are just the statistic numbers. Like if I get two losses in a row, okay. You know,"
+  },
+  {
+   "start": 4937.85,
+   "end": 4943.47,
+   "speaker": null,
+   "text": "just trust it because statistically, um, some wins will come back, you know, or something like"
+  },
+  {
+   "start": 4943.47,
+   "end": 4949.35,
+   "speaker": null,
+   "text": "that. That's why it's, it's, it's incredibly important to backtest your strategy, to know"
+  },
+  {
+   "start": 4949.35,
+   "end": 4957.35,
+   "speaker": null,
+   "text": "the statistics of the strategy and backtest your performance relative to this strategy. Once you"
+  },
+  {
+   "start": 4957.35,
+   "end": 4965.29,
+   "speaker": null,
+   "text": "have sufficient backtest results, you need to stick to it, you know, uh, understanding how,"
+  },
+  {
+   "start": 4965.29,
+   "end": 4972.93,
+   "speaker": null,
+   "text": "what you can expect once you go live trading this strategy and then you need to read and then"
+  },
+  {
+   "start": 4972.93,
+   "end": 4979.67,
+   "speaker": null,
+   "text": "emotions can be dramatically reduced in my opinion because whenever a loser comes as you said"
+  },
+  {
+   "start": 4979.67,
+   "end": 4988.71,
+   "speaker": null,
+   "text": "then traders understand that it has to do with this with their strategy statistics"
+  },
+  {
+   "start": 4988.71,
+   "end": 4995.07,
+   "speaker": null,
+   "text": "nothing about their emotions exactly that that is really good that's a good point"
+  },
+  {
+   "start": 4995.07,
+   "end": 5003.75,
+   "speaker": null,
+   "text": "um yes so it helps you to remove the you know you you don't take it as personally right exactly"
+  },
+  {
+   "start": 5003.75,
+   "end": 5011.01,
+   "speaker": null,
+   "text": "right yeah so you don't identify yourself with the losses but more with hey this is the strategy"
+  },
+  {
+   "start": 5011.01,
+   "end": 5018.39,
+   "speaker": null,
+   "text": "this is part of the game um it's it's a numbers game in a way right exactly because uh"
+  },
+  {
+   "start": 5018.39,
+   "end": 5026.61,
+   "speaker": null,
+   "text": "there's something called self-destruction which is I think the biggest enemy of traders"
+  },
+  {
+   "start": 5026.61,
+   "end": 5035.89,
+   "speaker": null,
+   "text": "they punish themselves due to I don't know one loser they had they punish themselves"
+  },
+  {
+   "start": 5035.89,
+   "end": 5044.65,
+   "speaker": null,
+   "text": "and then the self-destruction kicks in whenever they separate the trading performance from"
+  },
+  {
+   "start": 5044.65,
+   "end": 5052.41,
+   "speaker": null,
+   "text": "their own you know uh i mean taking less responsibility personal responsibility"
+  },
+  {
+   "start": 5052.41,
+   "end": 5064.43,
+   "speaker": null,
+   "text": "and just know your strategies statistics and then all the bad uh things like you know self-destruction"
+  },
+  {
+   "start": 5064.43,
+   "end": 5073.91,
+   "speaker": null,
+   "text": "and just you know all of them are being reduced dramatically i think yeah and but you know what"
+  },
+  {
+   "start": 5073.91,
+   "end": 5082.15,
+   "speaker": null,
+   "text": "if your strategy sucks though um then then i mean okay so journaling is good you have to review"
+  },
+  {
+   "start": 5082.15,
+   "end": 5088.57,
+   "speaker": null,
+   "text": "strategy but if you notice your strategy um you know it's not that great it doesn't have an edge"
+  },
+  {
+   "start": 5088.57,
+   "end": 5094.49,
+   "speaker": null,
+   "text": "then it's not so good to stop stop that or see what's wrong with your strategy how can you improve"
+  },
+  {
+   "start": 5094.49,
+   "end": 5101.09,
+   "speaker": null,
+   "text": "the the win percentage or how can you improve the risk reward and this is the real advantage"
+  },
+  {
+   "start": 5101.09,
+   "end": 5104.91,
+   "speaker": null,
+   "text": "that programmers have that traders"
+  },
+  {
+   "start": 5104.91,
+   "end": 5108.19,
+   "speaker": null,
+   "text": "who do not have the programming skills don't have."
+  },
+  {
+   "start": 5108.73,
+   "end": 5111.19,
+   "speaker": null,
+   "text": "Because when you have a programming skills,"
+  },
+  {
+   "start": 5111.63,
+   "end": 5114.05,
+   "speaker": null,
+   "text": "when you have programming skills,"
+  },
+  {
+   "start": 5114.49,
+   "end": 5117.53,
+   "speaker": null,
+   "text": "you can really backtest your strategy"
+  },
+  {
+   "start": 5117.53,
+   "end": 5120.51,
+   "speaker": null,
+   "text": "and not rely on, okay, let's look left."
+  },
+  {
+   "start": 5120.69,
+   "end": 5123.63,
+   "speaker": null,
+   "text": "Let's see what, let's analyze the chart"
+  },
+  {
+   "start": 5123.63,
+   "end": 5126.13,
+   "speaker": null,
+   "text": "three, four, five days backward."
+  },
+  {
+   "start": 5126.27,
+   "end": 5127.41,
+   "speaker": null,
+   "text": "And this is my backtesting."
+  },
+  {
+   "start": 5127.83,
+   "end": 5130.05,
+   "speaker": null,
+   "text": "When you have the programming skills,"
+  },
+  {
+   "start": 5130.05,
+   "end": 5138.11,
+   "speaker": null,
+   "text": "You can check hundreds of scenarios in the past, making you feel more confident in your strategy."
+  },
+  {
+   "start": 5139.25,
+   "end": 5143.31,
+   "speaker": null,
+   "text": "And this is the real advantage, as I see, that programmers have."
+  },
+  {
+   "start": 5143.73,
+   "end": 5145.99,
+   "speaker": null,
+   "text": "They can really backtest their strategy."
+  },
+  {
+   "start": 5146.19,
+   "end": 5154.95,
+   "speaker": null,
+   "text": "They can rely on hundreds or even thousands of scenarios in the past, and the statistics is stable."
+  },
+  {
+   "start": 5155.41,
+   "end": 5157.19,
+   "speaker": null,
+   "text": "They can rely on the statistics."
+  },
+  {
+   "start": 5157.19,
+   "end": 5161.01,
+   "speaker": null,
+   "text": "So there are two phases here."
+  },
+  {
+   "start": 5161.57,
+   "end": 5168.87,
+   "speaker": null,
+   "text": "To trust your strategy, this is one phase."
+  },
+  {
+   "start": 5169.15,
+   "end": 5171.77,
+   "speaker": null,
+   "text": "The second phase is to trust your statistics."
+  },
+  {
+   "start": 5173.37,
+   "end": 5179.45,
+   "speaker": null,
+   "text": "So if you do not trust your statistics about this strategy, you cannot trust your strategy."
+  },
+  {
+   "start": 5179.45,
+   "end": 5196.67,
+   "speaker": null,
+   "text": "And programmers can trust their strategy because they have the ability to backtest, you know, one year, two years, three years, even 10 years of backtesting."
+  },
+  {
+   "start": 5197.89,
+   "end": 5200.73,
+   "speaker": null,
+   "text": "The statistics are more reliable."
+  },
+  {
+   "start": 5200.73,
+   "end": 5209.91,
+   "speaker": null,
+   "text": "therefore they can trust the strategy even more than traders who have yet to backtest their system"
+  },
+  {
+   "start": 5209.91,
+   "end": 5219.03,
+   "speaker": null,
+   "text": "yeah due to lack of programming skills yeah yes but it's a good point so many traders can complain"
+  },
+  {
+   "start": 5219.03,
+   "end": 5227.89,
+   "speaker": null,
+   "text": "okay how how how can i control my emotions if i don't trust the strategy and then you know"
+  },
+  {
+   "start": 5227.89,
+   "end": 5237.93,
+   "speaker": null,
+   "text": "everything uh becomes very confusing okay uh my tilt is due to to what to emotions but i trust"
+  },
+  {
+   "start": 5237.93,
+   "end": 5242.75,
+   "speaker": null,
+   "text": "the strategy emotions and i don't trust the strategy you know everything becomes"
+  },
+  {
+   "start": 5242.75,
+   "end": 5251.95,
+   "speaker": null,
+   "text": "more confusing i think so the basic thing is to have the ability to backtest your your strategy"
+  },
+  {
+   "start": 5251.95,
+   "end": 5259.47,
+   "speaker": null,
+   "text": "then once you back tested it you know enough enough trades then you can trust the strategy"
+  },
+  {
+   "start": 5259.47,
+   "end": 5266.37,
+   "speaker": null,
+   "text": "and once you trust the strategy it can be very helpful in reducing emotions around it"
+  },
+  {
+   "start": 5266.37,
+   "end": 5275.27,
+   "speaker": null,
+   "text": "why because you can trust your strategy yes right so programmers have that advantage like you said"
+  },
+  {
+   "start": 5275.27,
+   "end": 5284.29,
+   "speaker": null,
+   "text": "with access to or the ability to quickly you know confidently get the data to go back many years and"
+  },
+  {
+   "start": 5284.29,
+   "end": 5289.27,
+   "speaker": null,
+   "text": "things like that they have the infrastructure to do that but I think you know non-programmers like"
+  },
+  {
+   "start": 5289.27,
+   "end": 5296.49,
+   "speaker": null,
+   "text": "myself I feel it I'm very confident in my in my strategy very very very confident and one reason"
+  },
+  {
+   "start": 5296.49,
+   "end": 5304.67,
+   "speaker": null,
+   "text": "for it is because I know the statistics over hundreds of trades yeah because I programmed it"
+  },
+  {
+   "start": 5304.67,
+   "end": 5314.07,
+   "speaker": null,
+   "text": "and i could see it when with non for non-programmers um they still have access i"
+  },
+  {
+   "start": 5314.07,
+   "end": 5321.71,
+   "speaker": null,
+   "text": "believe there are you know um services out there too that allow you to um you know have access to"
+  },
+  {
+   "start": 5321.71,
+   "end": 5328.55,
+   "speaker": null,
+   "text": "data and and things like that to to go back and use for testing right exactly there are back"
+  },
+  {
+   "start": 5328.55,
+   "end": 5334.65,
+   "speaker": null,
+   "text": "testing systems yeah that's correct there are systems traders can use for back testing their"
+  },
+  {
+   "start": 5334.65,
+   "end": 5349.29,
+   "speaker": null,
+   "text": "strategies however however right now the technology does not allow for modeling the the way humans"
+  },
+  {
+   "start": 5349.29,
+   "end": 5360.25,
+   "speaker": null,
+   "text": "see many uh things in the market meaning to backtest your strategy you have to have"
+  },
+  {
+   "start": 5360.25,
+   "end": 5371.07,
+   "speaker": null,
+   "text": "advanced technology that can model the way you trade so you can rely on this on these statistics"
+  },
+  {
+   "start": 5371.07,
+   "end": 5382.77,
+   "speaker": null,
+   "text": "i know um and there are still there are things that can be modeled that can be back tested"
+  },
+  {
+   "start": 5382.77,
+   "end": 5390.21,
+   "speaker": null,
+   "text": "and this is what i've done meaning i had to build a system that i can back test"
+  },
+  {
+   "start": 5390.21,
+   "end": 5398.99,
+   "speaker": null,
+   "text": "that as close as close as much as possible to the way i view the market but you know it wasn't a"
+  },
+  {
+   "start": 5398.99,
+   "end": 5408.03,
+   "speaker": null,
+   "text": "hundred percent when i say that i've backtested my strategy it means that i could partially"
+  },
+  {
+   "start": 5408.03,
+   "end": 5419.37,
+   "speaker": null,
+   "text": "model the way i trade and backtest whatever i could because it was uh because it partially"
+  },
+  {
+   "start": 5419.37,
+   "end": 5431.41,
+   "speaker": null,
+   "text": "modeled the way i trade okay it means that it was uh its performance was the reports"
+  },
+  {
+   "start": 5431.41,
+   "end": 5443.15,
+   "speaker": null,
+   "text": "the success rate was less than my manual trading success rate that's what i'm trying to say i mean"
+  },
+  {
+   "start": 5443.15,
+   "end": 5450.57,
+   "speaker": null,
+   "text": "The performance you get from such a system is the lower bound of the statistics of your strategy."
+  },
+  {
+   "start": 5451.17,
+   "end": 5452.61,
+   "speaker": null,
+   "text": "This is the point."
+  },
+  {
+   "start": 5453.25,
+   "end": 5462.95,
+   "speaker": null,
+   "text": "Because right now, the technology does not allow completely modeling the way humans see the market."
+  },
+  {
+   "start": 5462.95,
+   "end": 5474.73,
+   "speaker": null,
+   "text": "what programmers usually do is approximation of the way they see the market"
+  },
+  {
+   "start": 5474.73,
+   "end": 5485.41,
+   "speaker": null,
+   "text": "and they backtest it the approximated system do you think in the future that's going to change"
+  },
+  {
+   "start": 5485.41,
+   "end": 5493.59,
+   "speaker": null,
+   "text": "like more and more, there will be the ability to customize it so that it can trade the way"
+  },
+  {
+   "start": 5493.59,
+   "end": 5496.27,
+   "speaker": null,
+   "text": "you would really see the market more and more."
+  },
+  {
+   "start": 5496.75,
+   "end": 5502.09,
+   "speaker": null,
+   "text": "It's like asking whether I believe that there will be autonomous driving system."
+  },
+  {
+   "start": 5502.09,
+   "end": 5513.41,
+   "speaker": null,
+   "text": "You know, researchers have been working on building autonomous drivers for decades"
+  },
+  {
+   "start": 5513.41,
+   "end": 5524.13,
+   "speaker": null,
+   "text": "and still no success no success it's happening not really I mean if you look at it carefully"
+  },
+  {
+   "start": 5524.13,
+   "end": 5532.71,
+   "speaker": null,
+   "text": "you see that it's happening for in in a very well-defined environment when they have well-defined"
+  },
+  {
+   "start": 5532.71,
+   "end": 5542.25,
+   "speaker": null,
+   "text": "roads where they can drive it's it's more of a train and not a real autonomous driving"
+  },
+  {
+   "start": 5542.25,
+   "end": 5551.27,
+   "speaker": null,
+   "text": "there are very specific specific areas where they can drive and that's it"
+  },
+  {
+   "start": 5551.27,
+   "end": 5558.31,
+   "speaker": null,
+   "text": "yeah so it's under controlled a controlled environment in some way exactly it's a controlled"
+  },
+  {
+   "start": 5558.31,
+   "end": 5565.01,
+   "speaker": null,
+   "text": "environment well-defined environment they ensure that there are i don't know there are no humans"
+  },
+  {
+   "start": 5565.01,
+   "end": 5572.39,
+   "speaker": null,
+   "text": "around or i don't know exactly the details but the fact is that you cannot take the same car"
+  },
+  {
+   "start": 5572.39,
+   "end": 5581.77,
+   "speaker": null,
+   "text": "uh autonomous car and put it in tel aviv in jerusalem in i don't know in new york okay"
+  },
+  {
+   "start": 5581.77,
+   "end": 5588.29,
+   "speaker": null,
+   "text": "new york is very crowded zone you cannot you cannot take this car this autonomous driving car"
+  },
+  {
+   "start": 5588.29,
+   "end": 5596.67,
+   "speaker": null,
+   "text": "and put it in new york why why you can't do it because it requires very specific conditions"
+  },
+  {
+   "start": 5596.67,
+   "end": 5607.01,
+   "speaker": null,
+   "text": "to perform so it's limited that's what i'm trying to say so the technology is still limited whenever"
+  },
+  {
+   "start": 5607.01,
+   "end": 5621.33,
+   "speaker": null,
+   "text": "Whenever I see an autonomous driving system driving in New York streets, then I'll understand, okay, the technology is there, but it's not the case."
+  },
+  {
+   "start": 5622.15,
+   "end": 5622.95,
+   "speaker": null,
+   "text": "It's not the case."
+  },
+  {
+   "start": 5623.49,
+   "end": 5624.29,
+   "speaker": null,
+   "text": "Not yet."
+  },
+  {
+   "start": 5624.29,
+   "end": 5634.89,
+   "speaker": null,
+   "text": "So as long as there's no autonomous driving system driving in New York, there will not be fully automatic traders."
+  },
+  {
+   "start": 5636.27,
+   "end": 5636.43,
+   "speaker": null,
+   "text": "Wow."
+  },
+  {
+   "start": 5636.43,
+   "end": 5642.55,
+   "speaker": null,
+   "text": "Therefore, there will not be complete systems that can backtest your strategy."
+  },
+  {
+   "start": 5643.11,
+   "end": 5644.41,
+   "speaker": null,
+   "text": "It's only approximation."
+  },
+  {
+   "start": 5645.17,
+   "end": 5652.79,
+   "speaker": null,
+   "text": "You know, it's like, you know, these autonomous driving systems can only trade specific environments."
+  },
+  {
+   "start": 5653.09,
+   "end": 5654.05,
+   "speaker": null,
+   "text": "They are limited."
+  },
+  {
+   "start": 5655.57,
+   "end": 5660.71,
+   "speaker": null,
+   "text": "And in similar, your backtesting system is limited."
+  },
+  {
+   "start": 5662.25,
+   "end": 5664.03,
+   "speaker": null,
+   "text": "It's exactly the same."
+  },
+  {
+   "start": 5664.21,
+   "end": 5665.41,
+   "speaker": null,
+   "text": "It's exactly the same."
+  },
+  {
+   "start": 5665.41,
+   "end": 5679.07,
+   "speaker": null,
+   "text": "However, since it's limited, then if the performance is sufficient, then it's the lower bound of the performance to me."
+  },
+  {
+   "start": 5679.85,
+   "end": 5681.43,
+   "speaker": null,
+   "text": "That makes sense to me."
+  },
+  {
+   "start": 5682.11,
+   "end": 5687.39,
+   "speaker": null,
+   "text": "I know our time is kind of limited, but do you have one or two more minutes for?"
+  },
+  {
+   "start": 5687.39,
+   "end": 5695.07,
+   "speaker": null,
+   "text": "i i started doing this very uh rapid fire uh questions um and you know you can just answer"
+  },
+  {
+   "start": 5695.07,
+   "end": 5699.79,
+   "speaker": null,
+   "text": "them quickly it's just kind of fun if you could only trade one market forever which would it be"
+  },
+  {
+   "start": 5700.43,
+   "end": 5711.03,
+   "speaker": null,
+   "text": "futures okay um candles bars or lines so what's your go-to chart view i i do not um"
+  },
+  {
+   "start": 5711.03,
+   "end": 5719.51,
+   "speaker": null,
+   "text": "consider candles where where they closed where they opened you know in day trading i slowly rely"
+  },
+  {
+   "start": 5719.51,
+   "end": 5726.13,
+   "speaker": null,
+   "text": "on price and this is what i trade i can enter my position in the middle of the candle before it"
+  },
+  {
+   "start": 5726.13,
+   "end": 5732.95,
+   "speaker": null,
+   "text": "closed after just the first tick of it's open it doesn't matter because i slowly rely on key"
+  },
+  {
+   "start": 5732.95,
+   "end": 5741.53,
+   "speaker": null,
+   "text": "okay coffee tea or something else before the screens coffee do you have any quirks"
+  },
+  {
+   "start": 5741.53,
+   "end": 5751.73,
+   "speaker": null,
+   "text": "habits or lucky charms when you trade uh not something specific okay if you can spend one"
+  },
+  {
+   "start": 5751.73,
+   "end": 5757.93,
+   "speaker": null,
+   "text": "day trading side by side with anyone past or present who would it be i think my business"
+  },
+  {
+   "start": 5757.93,
+   "end": 5767.17,
+   "speaker": null,
+   "text": "spartner love it well thanks for playing along dr levy thanks for the update you've reached the end"
+  },
+  {
+   "start": 5767.17,
+   "end": 5772.61,
+   "speaker": null,
+   "text": "of this episode of chat with traders but rest assured there are more episodes loaded with"
+  },
+  {
+   "start": 5772.61,
+   "end": 5779.35,
+   "speaker": null,
+   "text": "real market insight and zero hype on the way soon so to stay updated with each great new release"
+  },
+  {
+   "start": 5779.35,
+   "end": 5784.09,
+   "speaker": null,
+   "text": "subscribe to the podcast and itunes and we'd love it if you leave a rating and review"
+  },
+  {
+   "start": 5784.09,
+   "end": 5787.05,
+   "speaker": null,
+   "text": "we'll catch you next time on chat with traders"
+  },
+  {
+   "start": 5825.69,
+   "end": 5828.47,
+   "speaker": null,
+   "text": "Unlike other AI, Slackbot lives in Slack."
+  },
+  {
+   "start": 5828.75,
+   "end": 5831.23,
+   "speaker": null,
+   "text": "It understands you, your team, and your work,"
+  },
+  {
+   "start": 5831.37,
+   "end": 5833.53,
+   "speaker": null,
+   "text": "so you can ask it for help with anything."
+  },
+  {
+   "start": 5833.79,
+   "end": 5835.63,
+   "speaker": null,
+   "text": "Can I ask it to summarize client feedback?"
+  },
+  {
+   "start": 5835.83,
+   "end": 5836.21,
+   "speaker": null,
+   "text": "Yes."
+  },
+  {
+   "start": 5836.43,
+   "end": 5838.19,
+   "speaker": null,
+   "text": "Can I ask it to find time for a meeting?"
+  },
+  {
+   "start": 5838.31,
+   "end": 5838.71,
+   "speaker": null,
+   "text": "Absolutely."
+  },
+  {
+   "start": 5839.07,
+   "end": 5842.07,
+   "speaker": null,
+   "text": "Can I ask it to turn our meeting notes into a launch plan?"
+  },
+  {
+   "start": 5842.21,
+   "end": 5842.53,
+   "speaker": null,
+   "text": "Sure."
+  },
+  {
+   "start": 5842.63,
+   "end": 5845.07,
+   "speaker": null,
+   "text": "Can I ask it to call me the boss?"
+  },
+  {
+   "start": 5845.93,
+   "end": 5847.27,
+   "speaker": null,
+   "text": "Actually, you can."
+  },
+  {
+   "start": 5847.39,
+   "end": 5848.53,
+   "speaker": null,
+   "text": "The boss."
+  },
+  {
+   "start": 5848.89,
+   "end": 5851.91,
+   "speaker": null,
+   "text": "See how Slackbot can turn you into the boss"
+  },
+  {
+   "start": 5851.91,
+   "end": 5854.59,
+   "speaker": null,
+   "text": "at slack.com slash meet Slackbot."
+  }
+ ]
+}

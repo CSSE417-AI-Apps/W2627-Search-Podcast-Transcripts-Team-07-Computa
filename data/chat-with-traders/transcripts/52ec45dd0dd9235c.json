@@ -1,0 +1,3042 @@
+{
+ "filename": "52ec45dd0dd9235c",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: 229: Lance Breitstein – The Ultimate Day Trader, Pt. 2"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: Lance Breitstein was a Senior Trader at proprietary trading firm Trillium and Manager of the Chicago office. He has trained, mentored and refined dozens of top discretionary intraday traders, while arguably being Trillium’s best trader in the firm’s history."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "This episode was recorded in 2019, prior to Lance going on to set the firm’s all-time PNL record, with landslide wins as ‘Top Trader’ in both 2020 and 2021 after consecutive 8-figure years."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "At the beginning of 2022, Lance resigned from Trillium to better focus on alternative growth opportunities and philanthropy."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "In part two of our (two part) conversation, Lance speaks to the uncertainty in stock markets and methods of developing pattern recognition, trading technology and optimisation, avoiding mediocrity, efforts in philanthropy and establishing the Impact Competition, plus more."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "This podcast solely reflects the views of Lance and is not representative of Trillium’s views. Learn more about your ad choices. Visit megaphone.fm/adchoices"
+  },
+  {
+   "start": 0.98,
+   "end": 3.26,
+   "speaker": null,
+   "text": "This episode is brought to you by Google Chrome."
+  },
+  {
+   "start": 3.48,
+   "end": 6.48,
+   "speaker": null,
+   "text": "You think you know a browser, but Gemini and Chrome, that's new."
+  },
+  {
+   "start": 6.76,
+   "end": 8.7,
+   "speaker": null,
+   "text": "It can help you with practically anything on the web,"
+  },
+  {
+   "start": 8.98,
+   "end": 12.38,
+   "speaker": null,
+   "text": "like restoring a vintage motorcycle from a 50-page restoration block,"
+  },
+  {
+   "start": 12.48,
+   "end": 15.44,
+   "speaker": null,
+   "text": "or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 15.88,
+   "end": 17.22,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 17.5,
+   "end": 19.26,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 19.62,
+   "end": 20.94,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 21.24,
+   "end": 24.56,
+   "speaker": null,
+   "text": "Check responses set up required, compatibility and availability varies 18+."
+  },
+  {
+   "start": 24.56,
+   "end": 28.44,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed."
+  },
+  {
+   "start": 28.8,
+   "end": 30.7,
+   "speaker": null,
+   "text": "You're ready to level up your business,"
+  },
+  {
+   "start": 30.7,
+   "end": 36.36,
+   "speaker": null,
+   "text": "but the pressure to find the right person to make that happen is intense. Indeed Sponsored Jobs can"
+  },
+  {
+   "start": 36.36,
+   "end": 41.78,
+   "speaker": null,
+   "text": "help carry the load. It boosts your job post to help it reach quality talent fast. Cut through"
+  },
+  {
+   "start": 41.78,
+   "end": 48.14,
+   "speaker": null,
+   "text": "the chaos with Indeed Sponsored Jobs. Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 48.56,
+   "end": 53.52,
+   "speaker": null,
+   "text": "Terms and conditions apply. Hiring now? Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 54.06,
+   "end": 63.74,
+   "speaker": null,
+   "text": "Markets, speculation, and risk. This is the Chat with Traders podcast,"
+  },
+  {
+   "start": 63.74,
+   "end": 73.06,
+   "speaker": null,
+   "text": "hosted by Aaron Fifield. Welcome back everyone for part two of my chat with Lance Breitstein."
+  },
+  {
+   "start": 73.72,
+   "end": 80.22,
+   "speaker": null,
+   "text": "It seems part one has been a real hit and I'm fairly certain this episode will be no different."
+  },
+  {
+   "start": 80.32,
+   "end": 88.66,
+   "speaker": null,
+   "text": "If you missed part one, start there. It was episode 228. Otherwise, just to jog your memory,"
+  },
+  {
+   "start": 89.44,
+   "end": 95.52,
+   "speaker": null,
+   "text": "Lance was a senior trader at Trillium and headed up the firm's Chicago office where he trained"
+  },
+  {
+   "start": 95.52,
+   "end": 103.86,
+   "speaker": null,
+   "text": "and mentored dozens of top intraday traders. Lance put up consecutive eight-figure years in 2020"
+  },
+  {
+   "start": 103.86,
+   "end": 111.68,
+   "speaker": null,
+   "text": "and 21 and holds the firm record for all-time P&L by a considerable buffer, might I add."
+  },
+  {
+   "start": 112.36,
+   "end": 118.88,
+   "speaker": null,
+   "text": "Earlier this year, however, being 2022, Lance resigned from Trillium. And like I mentioned"
+  },
+  {
+   "start": 118.88,
+   "end": 124.42,
+   "speaker": null,
+   "text": "last time, it has meant we're now able to make this interview public as it's been locked away"
+  },
+  {
+   "start": 124.42,
+   "end": 131.58,
+   "speaker": null,
+   "text": "in the Chat with Traders vault since recording in 2019. So I'll once again point out this podcast"
+  },
+  {
+   "start": 131.58,
+   "end": 137.18,
+   "speaker": null,
+   "text": "solely reflects the views of Lance and is not representative of Trillium's views."
+  },
+  {
+   "start": 137.18,
+   "end": 144.94,
+   "speaker": null,
+   "text": "now continuing from where we left off on part one lance speaks to the heightened uncertainty"
+  },
+  {
+   "start": 144.94,
+   "end": 151.94,
+   "speaker": null,
+   "text": "in stock markets and methods of developing pattern recognition next trading technology"
+  },
+  {
+   "start": 151.94,
+   "end": 158.58,
+   "speaker": null,
+   "text": "and optimization i suggest paying attention here while some of it may seem rather simple"
+  },
+  {
+   "start": 158.58,
+   "end": 165.0,
+   "speaker": null,
+   "text": "i think there's plenty of value in what lance has to share during this bit then lessons from"
+  },
+  {
+   "start": 165.0,
+   "end": 171.22,
+   "speaker": null,
+   "text": "overseeing others and avoiding mediocrity. And last, I asked Lance about his efforts in"
+  },
+  {
+   "start": 171.22,
+   "end": 177.18,
+   "speaker": null,
+   "text": "philanthropy and establishing the Impact Competition. This is his organization that"
+  },
+  {
+   "start": 177.18,
+   "end": 182.96,
+   "speaker": null,
+   "text": "challenges university students to solve real-world social issues in their communities."
+  },
+  {
+   "start": 183.84,
+   "end": 187.86,
+   "speaker": null,
+   "text": "When you get to this bit, you'll note Lance talks of getting a website online."
+  },
+  {
+   "start": 188.62,
+   "end": 193.0,
+   "speaker": null,
+   "text": "Well, as we're a couple years on now, the website is up, and if you are interested,"
+  },
+  {
+   "start": 193.0,
+   "end": 197.2,
+   "speaker": null,
+   "text": "It is impactcompetition.org."
+  },
+  {
+   "start": 197.92,
+   "end": 200.54,
+   "speaker": null,
+   "text": "All right, the moment you've been waiting for,"
+  },
+  {
+   "start": 200.8,
+   "end": 203.42,
+   "speaker": null,
+   "text": "there is a brief overlap here from part one"
+  },
+  {
+   "start": 203.42,
+   "end": 205.02,
+   "speaker": null,
+   "text": "just to smooth the transition."
+  },
+  {
+   "start": 205.44,
+   "end": 206.42,
+   "speaker": null,
+   "text": "If you don't need it,"
+  },
+  {
+   "start": 206.48,
+   "end": 208.22,
+   "speaker": null,
+   "text": "then simply skip ahead a couple minutes."
+  },
+  {
+   "start": 208.7,
+   "end": 211.46,
+   "speaker": null,
+   "text": "But folks, I present to you once more,"
+  },
+  {
+   "start": 211.94,
+   "end": 213.36,
+   "speaker": null,
+   "text": "Lance Breitstein."
+  },
+  {
+   "start": 216.89,
+   "end": 219.27,
+   "speaker": null,
+   "text": "Lance, I think a good question to ask you"
+  },
+  {
+   "start": 219.27,
+   "end": 221.21,
+   "speaker": null,
+   "text": "around these trades"
+  },
+  {
+   "start": 221.21,
+   "end": 223.51,
+   "speaker": null,
+   "text": "just before we move on to something else"
+  },
+  {
+   "start": 223.51,
+   "end": 225.27,
+   "speaker": null,
+   "text": "would be,"
+  },
+  {
+   "start": 225.69,
+   "end": 231.57,
+   "speaker": null,
+   "text": "What have you intentionally done to get better at these trades? Obviously, these trades, I'm sure,"
+  },
+  {
+   "start": 231.57,
+   "end": 237.55,
+   "speaker": null,
+   "text": "make up a big percentage of your P&L at the end of the year. And it's something that you've really"
+  },
+  {
+   "start": 237.55,
+   "end": 243.45,
+   "speaker": null,
+   "text": "tried to develop and improve on. What are the things you've intentionally done to get there?"
+  },
+  {
+   "start": 244.69,
+   "end": 249.29,
+   "speaker": null,
+   "text": "Sure. And I think this kind of goes back to my obsession with meta learning,"
+  },
+  {
+   "start": 249.29,
+   "end": 254.01,
+   "speaker": null,
+   "text": "Just the art of how can I go about efficiently getting better?"
+  },
+  {
+   "start": 254.31,
+   "end": 269.41,
+   "speaker": null,
+   "text": "And I think a lot of what the literature tells us is you really want to have deliberate practice, deliberate reflection, and systematically go about each part of the job building reps."
+  },
+  {
+   "start": 269.41,
+   "end": 275.91,
+   "speaker": null,
+   "text": "so if there's the example i always give my trainees is there's going to be the person"
+  },
+  {
+   "start": 275.91,
+   "end": 283.21,
+   "speaker": null,
+   "text": "that you know if you take two traders one trader sits in the seat during market hours and say that"
+  },
+  {
+   "start": 283.21,
+   "end": 288.39,
+   "speaker": null,
+   "text": "during the course of the week they put in 50 hours you can have another trader that puts in 50 hours"
+  },
+  {
+   "start": 288.39,
+   "end": 293.69,
+   "speaker": null,
+   "text": "but it's not just about the hours right it's about the quality of those who's the person that's just"
+  },
+  {
+   "start": 293.69,
+   "end": 298.65,
+   "speaker": null,
+   "text": "sitting brainless typing up tickers all day you know looking at charts but not really doing any"
+  },
+  {
+   "start": 298.65,
+   "end": 303.83,
+   "speaker": null,
+   "text": "deep reflection. That's going to be way, way, way different from the trader spending those same"
+  },
+  {
+   "start": 303.83,
+   "end": 309.61,
+   "speaker": null,
+   "text": "hours, but is going to the right stock selection and is studying those stocks in depth and writing"
+  },
+  {
+   "start": 309.61,
+   "end": 314.83,
+   "speaker": null,
+   "text": "them up in depth. And those couple great plays a day, you need to really systemize those. And"
+  },
+  {
+   "start": 314.83,
+   "end": 321.73,
+   "speaker": null,
+   "text": "maybe you need to rewatch tape, or maybe you need to systemize the pros of the trade, systemize the"
+  },
+  {
+   "start": 321.73,
+   "end": 327.89,
+   "speaker": null,
+   "text": "cons of the trade, find analogies to what other trades it reminds you of. It's going to be such"
+  },
+  {
+   "start": 327.89,
+   "end": 336.85,
+   "speaker": null,
+   "text": "a different learning factor when you're the person doing all those factors and incorporating"
+  },
+  {
+   "start": 336.85,
+   "end": 342.01,
+   "speaker": null,
+   "text": "all those different types of learning versus the person that's just the body in the chair."
+  },
+  {
+   "start": 342.47,
+   "end": 347.79,
+   "speaker": null,
+   "text": "So I think with anything, the best example is if you were to take two people trying to"
+  },
+  {
+   "start": 347.79,
+   "end": 355.01,
+   "speaker": null,
+   "text": "learn basketball, and they've done these studies before, and you'd have them take 10 free throw"
+  },
+  {
+   "start": 355.01,
+   "end": 360.53,
+   "speaker": null,
+   "text": "shots. The person that takes 10 shots and doesn't reflect, he doesn't really get that much better"
+  },
+  {
+   "start": 360.53,
+   "end": 366.15,
+   "speaker": null,
+   "text": "that quickly. But if you have somebody take 10 shots, and after each shot, he writes down how"
+  },
+  {
+   "start": 366.15,
+   "end": 372.07,
+   "speaker": null,
+   "text": "he missed, oh, I went left, or oh, I was a little bit short, I went right. The person that writes"
+  },
+  {
+   "start": 372.07,
+   "end": 378.31,
+   "speaker": null,
+   "text": "down where their shot missed, and then tries to make corrective action with the next shot,"
+  },
+  {
+   "start": 378.31,
+   "end": 383.47,
+   "speaker": null,
+   "text": "The rate of learning is just exponentially higher."
+  },
+  {
+   "start": 383.93,
+   "end": 387.55,
+   "speaker": null,
+   "text": "And so those same concepts I try to apply to learning the trades."
+  },
+  {
+   "start": 387.93,
+   "end": 401.81,
+   "speaker": null,
+   "text": "And even with my trainees, I try to make their learning as optimal as possible, which really comes down to studying the best opportunities, the easiest opportunities, making it as realistic for them to practice them again and again and again."
+  },
+  {
+   "start": 401.81,
+   "end": 418.39,
+   "speaker": null,
+   "text": "If it's a slow week, for example, you might only get maybe three or four good plays to study. But if you build a database of great plays that have occurred in the past, you don't need to be limited to those three or four plays per week."
+  },
+  {
+   "start": 418.39,
+   "end": 429.99,
+   "speaker": null,
+   "text": "You can restudy and even visualize and mentally rehearse trading 40 or 50 plays, and you're effectively getting 10 times the reps per week as somebody else."
+  },
+  {
+   "start": 430.37,
+   "end": 435.41,
+   "speaker": null,
+   "text": "So I'm one of those people where with my trainees, it's not about just your time at the seat."
+  },
+  {
+   "start": 435.55,
+   "end": 442.91,
+   "speaker": null,
+   "text": "Time in the seat counts, but we want to be as productive as possible, getting the most reps on the most important plays."
+  },
+  {
+   "start": 442.91,
+   "end": 451.95,
+   "speaker": null,
+   "text": "And that's something that I think is applicable to really any area of proficiency that you're trying to develop."
+  },
+  {
+   "start": 454.4,
+   "end": 458.66,
+   "speaker": null,
+   "text": "Maybe we can go into this a little more because the basketball analogy was interesting."
+  },
+  {
+   "start": 459.46,
+   "end": 470.84,
+   "speaker": null,
+   "text": "But I think in markets, something might happen one time is not going to happen, is not necessarily going to happen again in the same order, you know, and play out the same way."
+  },
+  {
+   "start": 470.84,
+   "end": 477.66,
+   "speaker": null,
+   "text": "what you're getting at is with trading there's still always heightened uncertainty with everything"
+  },
+  {
+   "start": 477.66,
+   "end": 483.96,
+   "speaker": null,
+   "text": "where it's always it's unlike poker where it's a known set of outcomes in hands with trading"
+  },
+  {
+   "start": 483.96,
+   "end": 489.44,
+   "speaker": null,
+   "text": "there's always different nuances and how can you kind of strategize around that is that what you're"
+  },
+  {
+   "start": 489.44,
+   "end": 496.72,
+   "speaker": null,
+   "text": "getting at yeah pretty much for example you can have a company uh just a very simple example a"
+  },
+  {
+   "start": 496.72,
+   "end": 504.24,
+   "speaker": null,
+   "text": "company can release a massive increase in revenue and a profit upgrade or whatever, but still might"
+  },
+  {
+   "start": 504.24,
+   "end": 509.76,
+   "speaker": null,
+   "text": "have a major sell-off that day. And you think, well, that seemed like good news. Market didn't"
+  },
+  {
+   "start": 509.76,
+   "end": 515.52,
+   "speaker": null,
+   "text": "react well to it though. You can also have examples where stock has really poor earnings,"
+  },
+  {
+   "start": 515.52,
+   "end": 521.62,
+   "speaker": null,
+   "text": "but runs up higher all day long. So, you know, what are the sort of things which you actually"
+  },
+  {
+   "start": 521.62,
+   "end": 528.5,
+   "speaker": null,
+   "text": "really want to drill down into and you know reflect upon to try and get better at you know"
+  },
+  {
+   "start": 528.5,
+   "end": 536.58,
+   "speaker": null,
+   "text": "whatever your play might be gotcha well so i think i think in what you just said there's there's a lot"
+  },
+  {
+   "start": 536.58,
+   "end": 544.18,
+   "speaker": null,
+   "text": "of beauty in that in that with the stock market so frequently the most obvious things end up being"
+  },
+  {
+   "start": 544.18,
+   "end": 550.26,
+   "speaker": null,
+   "text": "dead wrong or whatever you expect like the classic sell the rumor but buy the news sell the rumor or"
+  },
+  {
+   "start": 550.26,
+   "end": 558.24,
+   "speaker": null,
+   "text": "however that saying goes. And the opportunity there lies in constantly reverse engineering"
+  },
+  {
+   "start": 558.24,
+   "end": 568.94,
+   "speaker": null,
+   "text": "everything. Okay, some stock had bad earnings, missed everything, and it went up. Why? How can"
+  },
+  {
+   "start": 568.94,
+   "end": 575.32,
+   "speaker": null,
+   "text": "I systemize the factors that led to that? Clearly, they were quote unquote bad, but they must have"
+  },
+  {
+   "start": 575.32,
+   "end": 582.74,
+   "speaker": null,
+   "text": "not been so bad. So maybe, maybe the stock already, you know, maybe like, yeah, the numbers"
+  },
+  {
+   "start": 582.74,
+   "end": 587.9,
+   "speaker": null,
+   "text": "were bad, but people were expecting even worse for some reason. Or maybe, maybe people bought"
+  },
+  {
+   "start": 587.9,
+   "end": 592.98,
+   "speaker": null,
+   "text": "because this is the signs of it's going to be the bottom. And it's at least as far as the earning"
+  },
+  {
+   "start": 592.98,
+   "end": 601.08,
+   "speaker": null,
+   "text": "cycle. And I think then the quality questions to ask might be like, okay, like, if, if my view is"
+  },
+  {
+   "start": 601.08,
+   "end": 606.34,
+   "speaker": null,
+   "text": "wrong or if the way I'm structuring a trade is wrong, how can I then identify what criteria"
+  },
+  {
+   "start": 606.34,
+   "end": 614.8,
+   "speaker": null,
+   "text": "prove me wrong? For example, one, and this will sound so, so silly, but I think it's just having"
+  },
+  {
+   "start": 614.8,
+   "end": 620.46,
+   "speaker": null,
+   "text": "mental flexibility to process things. There absolutely are times when news comes out and I"
+  },
+  {
+   "start": 620.46,
+   "end": 627.78,
+   "speaker": null,
+   "text": "short thinking, oh my God, this news is awful and the stock goes up. And I think that's also where"
+  },
+  {
+   "start": 627.78,
+   "end": 631.1,
+   "speaker": null,
+   "text": "You need to make sure you have the trade structure around to protect yourself."
+  },
+  {
+   "start": 631.78,
+   "end": 634.82,
+   "speaker": null,
+   "text": "And then you can also go back and reverse engineer."
+  },
+  {
+   "start": 634.82,
+   "end": 643.76,
+   "speaker": null,
+   "text": "And even with certain news, the beauty of news as well is you can also see in the end, especially if you have Bloomberg and stuff, what do the analysts say?"
+  },
+  {
+   "start": 644.18,
+   "end": 646.28,
+   "speaker": null,
+   "text": "What does Bloomberg first word say?"
+  },
+  {
+   "start": 646.4,
+   "end": 650.32,
+   "speaker": null,
+   "text": "What does your various news sources or the people on CNBC say?"
+  },
+  {
+   "start": 650.68,
+   "end": 654.48,
+   "speaker": null,
+   "text": "And so often you can say like, oh, wow, like, you know what?"
+  },
+  {
+   "start": 654.48,
+   "end": 659.76,
+   "speaker": null,
+   "text": "This company was supposed to get, everybody thought it was going to get a $5 billion fine"
+  },
+  {
+   "start": 659.76,
+   "end": 662.4,
+   "speaker": null,
+   "text": "and it got a $6 billion fine, which seems bad."
+  },
+  {
+   "start": 662.94,
+   "end": 666.26,
+   "speaker": null,
+   "text": "But nevertheless, the stock went up because this was a clearing event."
+  },
+  {
+   "start": 666.46,
+   "end": 672.96,
+   "speaker": null,
+   "text": "People didn't want to own the stock into that news because they were afraid of catastrophe."
+  },
+  {
+   "start": 673.46,
+   "end": 678.34,
+   "speaker": null,
+   "text": "Whether it might be like the J&J with the talc or the opioid stuff or like, you know,"
+  },
+  {
+   "start": 678.36,
+   "end": 682.74,
+   "speaker": null,
+   "text": "you have all those drug distributors or maybe, you know, there's been all sorts of, like"
+  },
+  {
+   "start": 682.74,
+   "end": 689.2,
+   "speaker": null,
+   "text": "take even PCG right now with the wildfire liability. Maybe, and I'm no expert on PCG,"
+  },
+  {
+   "start": 689.66,
+   "end": 694.44,
+   "speaker": null,
+   "text": "the electric utility by any means, but maybe one day there's going to be some court ruling where"
+  },
+  {
+   "start": 694.44,
+   "end": 701.56,
+   "speaker": null,
+   "text": "you're like, oh my God, that number is so much worse than expected. But that court ruling now"
+  },
+  {
+   "start": 701.56,
+   "end": 706.66,
+   "speaker": null,
+   "text": "cleared the way for the stock to actually be ownable without bankruptcy risk. So I think"
+  },
+  {
+   "start": 706.66,
+   "end": 711.34,
+   "speaker": null,
+   "text": "anytime something does something that you don't expect and that you don't understand,"
+  },
+  {
+   "start": 711.34,
+   "end": 718.36,
+   "speaker": null,
+   "text": "there's such an opportunity there to reverse engineer it and figure out why and i think that's"
+  },
+  {
+   "start": 718.36,
+   "end": 724.02,
+   "speaker": null,
+   "text": "also then replicable in the future because by the same reason that you were caught off sides"
+  },
+  {
+   "start": 724.02,
+   "end": 730.9,
+   "speaker": null,
+   "text": "using very very sound logic there's there's so many times when other people are going to use"
+  },
+  {
+   "start": 730.9,
+   "end": 735.82,
+   "speaker": null,
+   "text": "similarly sound logic and you're going to be like wait a second i've i've seen this before like"
+  },
+  {
+   "start": 735.82,
+   "end": 741.32,
+   "speaker": null,
+   "text": "yeah that does make total sense but making total sense is unfortunately wrong sometimes in the"
+  },
+  {
+   "start": 741.32,
+   "end": 745.7,
+   "speaker": null,
+   "text": "stock market and then you can be the person where like when that stock starts to go up you can be"
+  },
+  {
+   "start": 745.7,
+   "end": 750.48,
+   "speaker": null,
+   "text": "like oh my god this might be that clearing event i might try you know if this starts to trend i"
+  },
+  {
+   "start": 750.48,
+   "end": 758.84,
+   "speaker": null,
+   "text": "might really really want to go with this and so much of the stock market it's just human it's it's"
+  },
+  {
+   "start": 758.84,
+   "end": 765.62,
+   "speaker": null,
+   "text": "just a true human test of pattern recognition um and trying to build a system that best best"
+  },
+  {
+   "start": 765.62,
+   "end": 770.84,
+   "speaker": null,
+   "text": "captures the pat the ever-changing patterns in the stock market and that's the issue where you"
+  },
+  {
+   "start": 770.84,
+   "end": 777.02,
+   "speaker": null,
+   "text": "have all these trend followers that try to use, not even trend followers, but just programs or"
+  },
+  {
+   "start": 777.02,
+   "end": 784.0,
+   "speaker": null,
+   "text": "systems and algos that try to use one type of logic and not adapt. But in reality, markets are"
+  },
+  {
+   "start": 784.0,
+   "end": 790.0,
+   "speaker": null,
+   "text": "dynamic and you need to constantly be reverse engineering any system and constantly optimizing"
+  },
+  {
+   "start": 790.0,
+   "end": 795.18,
+   "speaker": null,
+   "text": "it for how these things change. There just isn't some black and white when you're dealing with the"
+  },
+  {
+   "start": 795.18,
+   "end": 803.18,
+   "speaker": null,
+   "text": "aggregate of how people value things emotionally and and and intellectually i think that's a that's"
+  },
+  {
+   "start": 803.18,
+   "end": 807.92,
+   "speaker": null,
+   "text": "a brilliant answer there lance i'm glad i did ask that question let's move this along a little bit"
+  },
+  {
+   "start": 807.92,
+   "end": 815.66,
+   "speaker": null,
+   "text": "into uh technology because when you came out here to sydney um and we were talking one of the things"
+  },
+  {
+   "start": 815.66,
+   "end": 822.6,
+   "speaker": null,
+   "text": "which i remembered from that conversation was you you said something along the lines and i'm not"
+  },
+  {
+   "start": 822.6,
+   "end": 828.5,
+   "speaker": null,
+   "text": "quoting you exactly here but it went something like I can go all day long pretty much without"
+  },
+  {
+   "start": 828.5,
+   "end": 834.62,
+   "speaker": null,
+   "text": "touching my mouse and I just thought that was really interesting so I'd like to hear a little"
+  },
+  {
+   "start": 834.62,
+   "end": 839.02,
+   "speaker": null,
+   "text": "bit about I don't even know necessarily what the right question to ask about this is but"
+  },
+  {
+   "start": 839.02,
+   "end": 846.86,
+   "speaker": null,
+   "text": "how are you set up I guess to to trade during the day like what's the technology which you"
+  },
+  {
+   "start": 846.86,
+   "end": 855.12,
+   "speaker": null,
+   "text": "you lean heavily upon sure and so this will this will be super commonplace in the states is"
+  },
+  {
+   "start": 855.12,
+   "end": 860.42,
+   "speaker": null,
+   "text": "i don't know if you if you played many video games as a kid or like computer games or anything"
+  },
+  {
+   "start": 860.42,
+   "end": 868.24,
+   "speaker": null,
+   "text": "but essentially the same way modern computer games have like a zillion hotkeys where a lot of them"
+  },
+  {
+   "start": 868.24,
+   "end": 876.52,
+   "speaker": null,
+   "text": "it's it's just all based on keyboard hotkeys and so for us day trading it was equally shocking for"
+  },
+  {
+   "start": 876.52,
+   "end": 883.36,
+   "speaker": null,
+   "text": "me to hear that you guys don't do that as as a standard just because so so much especially in"
+  },
+  {
+   "start": 883.36,
+   "end": 889.56,
+   "speaker": null,
+   "text": "in the fast moving american markets you're really fighting for every every second or every tenth of"
+  },
+  {
+   "start": 889.56,
+   "end": 896.9,
+   "speaker": null,
+   "text": "a second and anytime you you move and reach to touch that mouse uh it's it's just too slow a"
+  },
+  {
+   "start": 896.9,
+   "end": 903.68,
+   "speaker": null,
+   "text": "medium uh you know to to move your hand move the mouse pinpoint something click it uh it's just a"
+  },
+  {
+   "start": 903.68,
+   "end": 911.74,
+   "speaker": null,
+   "text": "very slow way of doing things. And so when you're trying to search for that ever optimal solution"
+  },
+  {
+   "start": 911.74,
+   "end": 916.12,
+   "speaker": null,
+   "text": "and kind of like everything you do, a very common practice in day trading world is for just"
+  },
+  {
+   "start": 916.12,
+   "end": 923.6,
+   "speaker": null,
+   "text": "everything to be hockeyed from different order types to go on a certain tickers or to doing"
+  },
+  {
+   "start": 923.6,
+   "end": 929.8,
+   "speaker": null,
+   "text": "any sort of thing. We're just trying to reduce the friction as much as possible. And along those"
+  },
+  {
+   "start": 929.8,
+   "end": 936.02,
+   "speaker": null,
+   "text": "lines, I think that's just kind of the path of just human improvement in general. Like even"
+  },
+  {
+   "start": 936.02,
+   "end": 941.36,
+   "speaker": null,
+   "text": "reading like some of that Elon Musk stuff, how he eventually wants like the neural link, like how"
+  },
+  {
+   "start": 941.36,
+   "end": 947.44,
+   "speaker": null,
+   "text": "cool would it be if one day our trading software, you know, you wore some little visor thing on your"
+  },
+  {
+   "start": 947.44,
+   "end": 952.82,
+   "speaker": null,
+   "text": "head and you're able to make just literally millisecond decisions where it can read your"
+  },
+  {
+   "start": 952.82,
+   "end": 958.44,
+   "speaker": null,
+   "text": "mind. And I think the hotkey stuff in the States is simply just trying to minimize all those"
+  },
+  {
+   "start": 958.44,
+   "end": 965.06,
+   "speaker": null,
+   "text": "frictions so you can essentially find the fastest most optimal way because if you're not the fastest"
+  },
+  {
+   "start": 965.06,
+   "end": 971.86,
+   "speaker": null,
+   "text": "and if you're not optimized uh this is a world where you're too late uh if if anybody's trying"
+  },
+  {
+   "start": 971.86,
+   "end": 978.48,
+   "speaker": null,
+   "text": "to point and click with the mouse you you're just just hugely uncompetitive out here"
+  },
+  {
+   "start": 978.48,
+   "end": 984.3,
+   "speaker": null,
+   "text": "how about beyond hotkeys like is there any other technology which you use"
+  },
+  {
+   "start": 984.3,
+   "end": 992.58,
+   "speaker": null,
+   "text": "either in the way to assist you with executing and getting positions on and off and even managing"
+  },
+  {
+   "start": 992.58,
+   "end": 999.74,
+   "speaker": null,
+   "text": "positions maybe yeah i mean i won't speak necessarily so much about about our firm"
+  },
+  {
+   "start": 999.74,
+   "end": 1007.72,
+   "speaker": null,
+   "text": "but even even in general in the trading world i think while most people think of of algorithmic"
+  },
+  {
+   "start": 1007.72,
+   "end": 1016.58,
+   "speaker": null,
+   "text": "trading and programmatic trading as as kind of this this this crazy computerized thing like"
+  },
+  {
+   "start": 1016.58,
+   "end": 1025.44,
+   "speaker": null,
+   "text": "there's there's a lot of ways where even even day traders now can can be v whopping orders or can"
+  },
+  {
+   "start": 1025.44,
+   "end": 1034.58,
+   "speaker": null,
+   "text": "have even just using certain stop orders or doing just just more sophisticated order routing i think"
+  },
+  {
+   "start": 1034.58,
+   "end": 1042.74,
+   "speaker": null,
+   "text": "really it's it's one of those jobs where you really reflect on any way that technology can"
+  },
+  {
+   "start": 1042.74,
+   "end": 1048.02,
+   "speaker": null,
+   "text": "make anything easier it's it's gonna say this will sound crazy but like i i try you want to"
+  },
+  {
+   "start": 1048.02,
+   "end": 1052.84,
+   "speaker": null,
+   "text": "try and use any technological edge you have or even even something i've i've been really obsessed"
+  },
+  {
+   "start": 1052.84,
+   "end": 1059.46,
+   "speaker": null,
+   "text": "on is is optimizing my sleep and so even for something as sleep goes back to the caveman"
+  },
+  {
+   "start": 1059.46,
+   "end": 1066.48,
+   "speaker": null,
+   "text": "period, you know, from from our basic human times. But now with like some of the sleep wearables and"
+  },
+  {
+   "start": 1066.48,
+   "end": 1071.12,
+   "speaker": null,
+   "text": "that technology, you can start to track sleep better and you can optimize sleep better. So I"
+  },
+  {
+   "start": 1071.12,
+   "end": 1078.56,
+   "speaker": null,
+   "text": "wouldn't even say it's just just trading and order entry. But like, you know, are there are there"
+  },
+  {
+   "start": 1078.56,
+   "end": 1083.98,
+   "speaker": null,
+   "text": "ways that I can use any form of technology to make anything more seamless? And that goes to traders"
+  },
+  {
+   "start": 1083.98,
+   "end": 1085.72,
+   "speaker": null,
+   "text": "that backtest their trading."
+  },
+  {
+   "start": 1085.84,
+   "end": 1088.7,
+   "speaker": null,
+   "text": "That goes to traders that run algorithms"
+  },
+  {
+   "start": 1088.7,
+   "end": 1090.38,
+   "speaker": null,
+   "text": "to get them in and out of positions."
+  },
+  {
+   "start": 1090.38,
+   "end": 1094.66,
+   "speaker": null,
+   "text": "That runs to traders that, you know,"
+  },
+  {
+   "start": 1095.0,
+   "end": 1097.68,
+   "speaker": null,
+   "text": "to news aggregation services, to everything."
+  },
+  {
+   "start": 1098.12,
+   "end": 1101.28,
+   "speaker": null,
+   "text": "I think to stay competitive in this world"
+  },
+  {
+   "start": 1101.28,
+   "end": 1103.1,
+   "speaker": null,
+   "text": "or to be optimized in any sense,"
+  },
+  {
+   "start": 1103.74,
+   "end": 1106.88,
+   "speaker": null,
+   "text": "technology is a huge aid and you need to find,"
+  },
+  {
+   "start": 1107.32,
+   "end": 1109.22,
+   "speaker": null,
+   "text": "if there's any friction where you say to yourself,"
+  },
+  {
+   "start": 1109.34,
+   "end": 1111.74,
+   "speaker": null,
+   "text": "man, like that's annoying or man, that's pretty slow,"
+  },
+  {
+   "start": 1111.74,
+   "end": 1115.86,
+   "speaker": null,
+   "text": "So, especially with coding and programming, there's got to be some solution."
+  },
+  {
+   "start": 1116.56,
+   "end": 1124.68,
+   "speaker": null,
+   "text": "You know, even something as simple as, like, if I'm trying to think without getting, like, too proprietary, what a good example might be."
+  },
+  {
+   "start": 1125.58,
+   "end": 1131.06,
+   "speaker": null,
+   "text": "I mean, something as dumb as, and we'll go so non-proprietary as possible."
+  },
+  {
+   "start": 1131.06,
+   "end": 1157.8,
+   "speaker": null,
+   "text": "But if every single morning you turn on your computer and you individually open nine different programs and you do all these things on the computer, you know, if it's the same routine, if you're doing the same thing every day, there's some way where you can program something where it's like, hey, I'm going to turn on my computer, click this one button and nine programs will open, you know."
+  },
+  {
+   "start": 1157.8,
+   "end": 1176.34,
+   "speaker": null,
+   "text": "And so taking it away from trading, I think there's just ways to use technology to get the right data, the right answers, and to just remove any friction so you really can approach that theoretical just peak performance where you're just operating as you should be."
+  },
+  {
+   "start": 1177.3,
+   "end": 1179.66,
+   "speaker": null,
+   "text": "A program like that would be very helpful, actually."
+  },
+  {
+   "start": 1182.28,
+   "end": 1184.54,
+   "speaker": null,
+   "text": "This episode is brought to you by Google Chrome."
+  },
+  {
+   "start": 1184.54,
+   "end": 1187.76,
+   "speaker": null,
+   "text": "You think you know a browser, but Gemini and Chrome, that's new."
+  },
+  {
+   "start": 1187.8,
+   "end": 1196.72,
+   "speaker": null,
+   "text": "It can help you with practically anything on the web, like restoring a vintage motorcycle from a 50-page restoration block, or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 1197.14,
+   "end": 1198.5,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 1198.78,
+   "end": 1200.54,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 1200.9,
+   "end": 1202.22,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 1202.52,
+   "end": 1205.84,
+   "speaker": null,
+   "text": "Check responses set up required, compatibility and availability varies 18+."
+  },
+  {
+   "start": 1205.84,
+   "end": 1209.72,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed."
+  },
+  {
+   "start": 1210.24,
+   "end": 1215.98,
+   "speaker": null,
+   "text": "You're ready to level up your business, but the pressure to find the right person to make that happen is intense."
+  },
+  {
+   "start": 1216.16,
+   "end": 1218.66,
+   "speaker": null,
+   "text": "Indeed-sponsored jobs can help carry the load."
+  },
+  {
+   "start": 1219.14,
+   "end": 1224.14,
+   "speaker": null,
+   "text": "it boosts your job post to help it reach quality talent fast. Cut through the chaos with Indeed"
+  },
+  {
+   "start": 1224.14,
+   "end": 1230.48,
+   "speaker": null,
+   "text": "Sponsored Jobs. Get a $75 sponsored job credit at indeed.com slash podcast. Terms and conditions"
+  },
+  {
+   "start": 1230.48,
+   "end": 1239.04,
+   "speaker": null,
+   "text": "apply. Hiring now? Then this is a job for Indeed Sponsored Jobs. Just moving on subjects a little"
+  },
+  {
+   "start": 1239.04,
+   "end": 1244.7,
+   "speaker": null,
+   "text": "bit, given the position you're in, it's quite interesting as you head up the Chicago office"
+  },
+  {
+   "start": 1244.7,
+   "end": 1252.76,
+   "speaker": null,
+   "text": "for the firm there you're kind of in a position where you oversee the traders you see some who"
+  },
+  {
+   "start": 1252.76,
+   "end": 1259.5,
+   "speaker": null,
+   "text": "are excelling some who aren't doing so well and also the fact that you're one of the top traders"
+  },
+  {
+   "start": 1259.5,
+   "end": 1265.88,
+   "speaker": null,
+   "text": "at the firm I think I have to ask you like how do you avoid becoming mediocre like how do you"
+  },
+  {
+   "start": 1265.88,
+   "end": 1273.06,
+   "speaker": null,
+   "text": "really excel and become one of the the better traders yeah absolutely so I think totally and"
+  },
+  {
+   "start": 1273.06,
+   "end": 1282.08,
+   "speaker": null,
+   "text": "I think what is just a common theme to life and trading has come up in a few areas is"
+  },
+  {
+   "start": 1282.08,
+   "end": 1288.02,
+   "speaker": null,
+   "text": "you need to always be constantly improving and adapting with the markets."
+  },
+  {
+   "start": 1288.02,
+   "end": 1293.36,
+   "speaker": null,
+   "text": "It's almost a cliche, I think, for many traders, but I think it's a cliche that's true because"
+  },
+  {
+   "start": 1293.36,
+   "end": 1300.08,
+   "speaker": null,
+   "text": "in general, every year markets progress towards higher levels of efficiency."
+  },
+  {
+   "start": 1300.68,
+   "end": 1306.22,
+   "speaker": null,
+   "text": "So if you're going to be extracting your same earnings level or higher, you're competing"
+  },
+  {
+   "start": 1306.22,
+   "end": 1307.06,
+   "speaker": null,
+   "text": "at a higher level."
+  },
+  {
+   "start": 1307.14,
+   "end": 1309.64,
+   "speaker": null,
+   "text": "So you need to be getting better at a faster rate."
+  },
+  {
+   "start": 1310.24,
+   "end": 1314.56,
+   "speaker": null,
+   "text": "And that's why I think the people that take their foot off the gas thinking, oh, I can"
+  },
+  {
+   "start": 1314.56,
+   "end": 1315.22,
+   "speaker": null,
+   "text": "just coast."
+  },
+  {
+   "start": 1315.68,
+   "end": 1318.72,
+   "speaker": null,
+   "text": "The reality is you don't end up coasting and staying level."
+  },
+  {
+   "start": 1318.72,
+   "end": 1322.42,
+   "speaker": null,
+   "text": "You end up seeing year over year declines in your P&L."
+  },
+  {
+   "start": 1323.32,
+   "end": 1329.34,
+   "speaker": null,
+   "text": "And so I think the truly great people, and not that I would necessarily group myself"
+  },
+  {
+   "start": 1329.34,
+   "end": 1334.86,
+   "speaker": null,
+   "text": "there. But I think the great people that really see the year over year improvement every year"
+  },
+  {
+   "start": 1334.86,
+   "end": 1342.0,
+   "speaker": null,
+   "text": "and what's led me to have such success and see similar growth is just that mindset of just"
+  },
+  {
+   "start": 1342.0,
+   "end": 1350.68,
+   "speaker": null,
+   "text": "constant improvement. And to this day, every single day, I don't view the day as a win or a"
+  },
+  {
+   "start": 1350.68,
+   "end": 1356.8,
+   "speaker": null,
+   "text": "loss based on the P&L. And one of the best things I did this year, and this was my number one goal"
+  },
+  {
+   "start": 1356.8,
+   "end": 1364.6,
+   "speaker": null,
+   "text": "for 2019 was rather than set a P&L goal, my overarching goal was to be productive and improve"
+  },
+  {
+   "start": 1364.6,
+   "end": 1371.16,
+   "speaker": null,
+   "text": "1% on 200 days or more. And it's, yeah, it's a little qualitative. You don't actually know when"
+  },
+  {
+   "start": 1371.16,
+   "end": 1377.9,
+   "speaker": null,
+   "text": "you improve 1%, but I have this tally mark. So on January 1st, I put a little notepad with 200,"
+  },
+  {
+   "start": 1377.9,
+   "end": 1385.7,
+   "speaker": null,
+   "text": "with a 200 countdown to zero. And every single day, my only goal, especially when you took a"
+  },
+  {
+   "start": 1385.7,
+   "end": 1391.92,
+   "speaker": null,
+   "text": "big loss, you had a bad day or you were negative. It's so important that I don't let the P&L affect"
+  },
+  {
+   "start": 1391.92,
+   "end": 1398.12,
+   "speaker": null,
+   "text": "me. And instead I ask myself, what can I do better? What can I learn from today? What can I"
+  },
+  {
+   "start": 1398.12,
+   "end": 1406.18,
+   "speaker": null,
+   "text": "extract that's going to make me that 1% better? And so many people don't have that emotional"
+  },
+  {
+   "start": 1406.18,
+   "end": 1412.28,
+   "speaker": null,
+   "text": "fortitude where they'll take a loss or they'll take a little licking and they let that negativity"
+  },
+  {
+   "start": 1412.28,
+   "end": 1417.3,
+   "speaker": null,
+   "text": "compound where, okay, fuck, I had a bad day. I'm going to, I'm just going to leave earlier. I'm"
+  },
+  {
+   "start": 1417.3,
+   "end": 1423.18,
+   "speaker": null,
+   "text": "going to go home. Like, oh, this day sucked. Like that was bullshit. But not only are they taking"
+  },
+  {
+   "start": 1423.18,
+   "end": 1430.02,
+   "speaker": null,
+   "text": "the loss, but they're, they're essentially taking an even bigger loss. And that, that negative P&L"
+  },
+  {
+   "start": 1430.02,
+   "end": 1434.94,
+   "speaker": null,
+   "text": "prevented them from getting better that day. They didn't learn from their mistake. They didn't"
+  },
+  {
+   "start": 1434.94,
+   "end": 1440.86,
+   "speaker": null,
+   "text": "propose solutions to avoid that loss. Again, they might come in the next day and take that same"
+  },
+  {
+   "start": 1440.86,
+   "end": 1446.82,
+   "speaker": null,
+   "text": "loss. And that in my world and what I try to foster culturally is making that unacceptable."
+  },
+  {
+   "start": 1447.48,
+   "end": 1454.92,
+   "speaker": null,
+   "text": "Mistakes happen. Bad trades happen. I'm the king of big losses. But that will always happen and"
+  },
+  {
+   "start": 1454.92,
+   "end": 1459.76,
+   "speaker": null,
+   "text": "is always unavoidable. And all we can do in life is when we get knocked down or when we mess up,"
+  },
+  {
+   "start": 1459.82,
+   "end": 1465.28,
+   "speaker": null,
+   "text": "all we can do is learn from it and not just identify the failure, but most importantly,"
+  },
+  {
+   "start": 1465.28,
+   "end": 1471.74,
+   "speaker": null,
+   "text": "take that one step further and figure out a real solution to prevent that from happening again."
+  },
+  {
+   "start": 1472.3,
+   "end": 1478.46,
+   "speaker": null,
+   "text": "And so actually, when I was in Vegas at that conference, a lot of what I spoke about was"
+  },
+  {
+   "start": 1478.46,
+   "end": 1484.5,
+   "speaker": null,
+   "text": "when you identify these things, it's not enough to simply do that. But you want to make the"
+  },
+  {
+   "start": 1484.5,
+   "end": 1489.5,
+   "speaker": null,
+   "text": "strongest system possible. And so the example I used there was say you missed a trade because"
+  },
+  {
+   "start": 1489.5,
+   "end": 1496.38,
+   "speaker": null,
+   "text": "you're on your cell phone, like texting or something. Just identifying that isn't enough."
+  },
+  {
+   "start": 1496.58,
+   "end": 1500.14,
+   "speaker": null,
+   "text": "If you just say, oh, crap, I missed that trade because I was on my phone, guess what? You're"
+  },
+  {
+   "start": 1500.14,
+   "end": 1505.28,
+   "speaker": null,
+   "text": "going to miss it again tomorrow or the next week or next year. But if you say to yourself,"
+  },
+  {
+   "start": 1505.6,
+   "end": 1510.72,
+   "speaker": null,
+   "text": "what can I extract and how can I prevent this? Okay, tomorrow I'm going to put my phone in my"
+  },
+  {
+   "start": 1510.72,
+   "end": 1515.38,
+   "speaker": null,
+   "text": "desk. And maybe you get bored and you take your phone right back out and you're texting again and"
+  },
+  {
+   "start": 1515.38,
+   "end": 1520.32,
+   "speaker": null,
+   "text": "you miss another trade so you say to yourself crap that was that was a solution it was worth"
+  },
+  {
+   "start": 1520.32,
+   "end": 1525.5,
+   "speaker": null,
+   "text": "a try but it wasn't good enough so how can I go one step further and so then maybe you give your"
+  },
+  {
+   "start": 1525.5,
+   "end": 1530.54,
+   "speaker": null,
+   "text": "cell phone to a co-worker to hold during market hours so you can't then get distracted and text"
+  },
+  {
+   "start": 1530.54,
+   "end": 1537.76,
+   "speaker": null,
+   "text": "at all and that might work and so what I've really tried to embody through leading by example and"
+  },
+  {
+   "start": 1537.76,
+   "end": 1544.78,
+   "speaker": null,
+   "text": "then just impressing upon others as a culture is is every day I want to identify what was the"
+  },
+  {
+   "start": 1544.78,
+   "end": 1550.52,
+   "speaker": null,
+   "text": "easiest or best money. We're like, what change? This is probably the million-dollar question for"
+  },
+  {
+   "start": 1550.52,
+   "end": 1556.26,
+   "speaker": null,
+   "text": "every single person listening to this, whether it's in trading or life. What change could you"
+  },
+  {
+   "start": 1556.26,
+   "end": 1562.38,
+   "speaker": null,
+   "text": "have made today? What easiest change could you have made that would have had the largest positive"
+  },
+  {
+   "start": 1562.38,
+   "end": 1568.8,
+   "speaker": null,
+   "text": "impact on your trading or your day? That doesn't mean just a gainer. It might mean, how could I"
+  },
+  {
+   "start": 1568.8,
+   "end": 1574.72,
+   "speaker": null,
+   "text": "have easily avoided some loss? There might be a trade you could have done, but that trade"
+  },
+  {
+   "start": 1574.72,
+   "end": 1578.98,
+   "speaker": null,
+   "text": "might have been extremely exceptionally hard and maybe it wasn't reasonable that you would capture"
+  },
+  {
+   "start": 1578.98,
+   "end": 1586.66,
+   "speaker": null,
+   "text": "it. But what was the easiest change? And just really focusing on that easy change you could"
+  },
+  {
+   "start": 1586.66,
+   "end": 1592.94,
+   "speaker": null,
+   "text": "make with the largest impact, if you just do that every single day, ruthlessly and relentlessly"
+  },
+  {
+   "start": 1592.94,
+   "end": 1600.7,
+   "speaker": null,
+   "text": "analyze that and attack that, you're going to accomplish really anything. The sky's the limit"
+  },
+  {
+   "start": 1600.7,
+   "end": 1605.52,
+   "speaker": null,
+   "text": "because it is that powerful of a simple use of your time."
+  },
+  {
+   "start": 1606.14,
+   "end": 1608.92,
+   "speaker": null,
+   "text": "For so many people, you can have,"
+  },
+  {
+   "start": 1609.46,
+   "end": 1611.18,
+   "speaker": null,
+   "text": "I mean, so take a friend of mine in the firm,"
+  },
+  {
+   "start": 1611.58,
+   "end": 1613.88,
+   "speaker": null,
+   "text": "very good trader, very experienced,"
+  },
+  {
+   "start": 1614.46,
+   "end": 1617.92,
+   "speaker": null,
+   "text": "but he's just been bleeding money out of his ass"
+  },
+  {
+   "start": 1617.92,
+   "end": 1619.26,
+   "speaker": null,
+   "text": "trading earnings after hours."
+  },
+  {
+   "start": 1619.38,
+   "end": 1621.18,
+   "speaker": null,
+   "text": "It's something he doesn't do well in."
+  },
+  {
+   "start": 1621.3,
+   "end": 1622.24,
+   "speaker": null,
+   "text": "He doesn't have edge in."
+  },
+  {
+   "start": 1622.62,
+   "end": 1628.06,
+   "speaker": null,
+   "text": "So for him to make the money he has lost in a new strategy,"
+  },
+  {
+   "start": 1628.06,
+   "end": 1629.62,
+   "speaker": null,
+   "text": "for him to learn something new"
+  },
+  {
+   "start": 1629.62,
+   "end": 1636.32,
+   "speaker": null,
+   "text": "might be extremely difficult. It might be a matter of investing 100 plus hours of study"
+  },
+  {
+   "start": 1636.32,
+   "end": 1642.92,
+   "speaker": null,
+   "text": "to make six figures in a new strategy. But for literally zero time investment,"
+  },
+  {
+   "start": 1643.52,
+   "end": 1648.2,
+   "speaker": null,
+   "text": "if he just simply says, hey, my new rule is to stop trading after hours earnings,"
+  },
+  {
+   "start": 1648.7,
+   "end": 1653.3,
+   "speaker": null,
+   "text": "that simple rule that involves zero time and zero investment and minimal reflection,"
+  },
+  {
+   "start": 1653.72,
+   "end": 1657.68,
+   "speaker": null,
+   "text": "that one rule is going to add six figures or more to his bottom line."
+  },
+  {
+   "start": 1657.68,
+   "end": 1665.56,
+   "speaker": null,
+   "text": "And I'm all about trying to identify what those things are each day that are going to have that outsized impact."
+  },
+  {
+   "start": 1665.82,
+   "end": 1682.22,
+   "speaker": null,
+   "text": "And the people that I think excel the most from beginner to intermediate to elite and the people that get elite are those people that do the best job of not just identifying but making those changes."
+  },
+  {
+   "start": 1682.22,
+   "end": 1689.0,
+   "speaker": null,
+   "text": "And most people struggle to make the changes, but that's where the rubber meets the road in a way."
+  },
+  {
+   "start": 1690.5,
+   "end": 1702.46,
+   "speaker": null,
+   "text": "One of the ideas you shared just there, which I thought was quite interesting, was how you said that your goal for 2019 was to improve by 1% on 200 days."
+  },
+  {
+   "start": 1703.24,
+   "end": 1707.44,
+   "speaker": null,
+   "text": "How did you determine whether you had improved by 1% or not?"
+  },
+  {
+   "start": 1707.44,
+   "end": 1713.86,
+   "speaker": null,
+   "text": "I know you said as well, it was not exactly the easiest thing to quantify, but can you give"
+  },
+  {
+   "start": 1713.86,
+   "end": 1719.9,
+   "speaker": null,
+   "text": "maybe a couple of examples of recent days where you were able to put a check there and say,"
+  },
+  {
+   "start": 1719.9,
+   "end": 1727.06,
+   "speaker": null,
+   "text": "today I did improve by 1%? Yeah, absolutely. And so I think the biggest thing"
+  },
+  {
+   "start": 1727.06,
+   "end": 1737.9,
+   "speaker": null,
+   "text": "is by having that there, it makes me consciously assess and honest with myself. And obviously the"
+  },
+  {
+   "start": 1737.9,
+   "end": 1745.44,
+   "speaker": null,
+   "text": "1% is totally made up. But to give you an example of how I measure this, I recently started with"
+  },
+  {
+   "start": 1745.44,
+   "end": 1749.58,
+   "speaker": null,
+   "text": "there's some other guys in the top 10 with me, like other strong traders. And so at the end of"
+  },
+  {
+   "start": 1749.58,
+   "end": 1754.92,
+   "speaker": null,
+   "text": "each month, we'll review our trading month together and discuss the opportunities, the winners,"
+  },
+  {
+   "start": 1755.06,
+   "end": 1762.92,
+   "speaker": null,
+   "text": "the losers, what we could have done better, like share kind of best practices. And so if I do that,"
+  },
+  {
+   "start": 1762.92,
+   "end": 1769.76,
+   "speaker": null,
+   "text": "you know we it probably takes an hour and a half or so for us to go in detail and if I do that on"
+  },
+  {
+   "start": 1769.76,
+   "end": 1776.78,
+   "speaker": null,
+   "text": "on a day that is a win you can't quantify the value and the edge and benefit I get from it"
+  },
+  {
+   "start": 1776.78,
+   "end": 1781.98,
+   "speaker": null,
+   "text": "it's impossible to quantify but I know that like hey I spent that hour and a half and I invested"
+  },
+  {
+   "start": 1781.98,
+   "end": 1788.92,
+   "speaker": null,
+   "text": "that that was good if I trade a day and I take some big loss and I say oh this job sucks I hate"
+  },
+  {
+   "start": 1788.92,
+   "end": 1794.58,
+   "speaker": null,
+   "text": "this shit, like, I'm out of here. I'm just going to go to the bar and, you know, drink myself into"
+  },
+  {
+   "start": 1794.58,
+   "end": 1801.1,
+   "speaker": null,
+   "text": "a stupor. That's not a winning day. So that doesn't get a checkmark. If I'm rushed, or if I"
+  },
+  {
+   "start": 1801.1,
+   "end": 1808.1,
+   "speaker": null,
+   "text": "have outside obligations, you know, I have some other interests that I kind of pursue. So if I"
+  },
+  {
+   "start": 1808.1,
+   "end": 1813.42,
+   "speaker": null,
+   "text": "need to leave right after the close, and I can't, if I can't do my daily reflection, and if I don't"
+  },
+  {
+   "start": 1813.42,
+   "end": 1819.78,
+   "speaker": null,
+   "text": "take the half hour or hour to really find what was that best place I can improve. I don't view"
+  },
+  {
+   "start": 1819.78,
+   "end": 1829.56,
+   "speaker": null,
+   "text": "that as a checkmark. And I found that simple 200 tally goal just so, so powerful. And I speak"
+  },
+  {
+   "start": 1829.56,
+   "end": 1836.66,
+   "speaker": null,
+   "text": "about this a lot and read about this a lot, but it's almost like the Jerry Seinfeld, don't break"
+  },
+  {
+   "start": 1836.66,
+   "end": 1844.34,
+   "speaker": null,
+   "text": "the chain i know i feel guilt leaving the work day if i haven't crossed off that tally so even"
+  },
+  {
+   "start": 1844.34,
+   "end": 1850.22,
+   "speaker": null,
+   "text": "if i take if i take a big loss or have a bad day or if it's super slow and especially lately it's"
+  },
+  {
+   "start": 1850.22,
+   "end": 1856.26,
+   "speaker": null,
+   "text": "been slow so most most traders will say like look there was nothing there was nothing to learn today"
+  },
+  {
+   "start": 1856.26,
+   "end": 1862.58,
+   "speaker": null,
+   "text": "i barely traded the market was slow look it's just a slow week i'm getting the hell out of here like"
+  },
+  {
+   "start": 1862.58,
+   "end": 1868.86,
+   "speaker": null,
+   "text": "oh, it's almost Thanksgiving. I'm getting the hell out of here. But no, I don't care how slow"
+  },
+  {
+   "start": 1868.86,
+   "end": 1873.98,
+   "speaker": null,
+   "text": "it was. On the slowest day of the year, the slowest day you've ever seen, if the market isn't"
+  },
+  {
+   "start": 1873.98,
+   "end": 1881.2,
+   "speaker": null,
+   "text": "even open, there is something out there for you to learn and to improve. I don't even care if it's"
+  },
+  {
+   "start": 1881.2,
+   "end": 1886.34,
+   "speaker": null,
+   "text": "a Sunday. I can add a tally mark on a Sunday. If I go into the office on Sundays, which I tend to do,"
+  },
+  {
+   "start": 1886.34,
+   "end": 1896.0,
+   "speaker": null,
+   "text": "And if I look over tape and if I assess my trading and if I help the rookies out and if I write up some best practices, that's a tally mark."
+  },
+  {
+   "start": 1896.44,
+   "end": 1907.84,
+   "speaker": null,
+   "text": "And so really it just comes down to building that best practice of not truly defining a 1%, but did I put in true, honest effort to make myself better?"
+  },
+  {
+   "start": 1907.84,
+   "end": 1927.14,
+   "speaker": null,
+   "text": "And yeah, you never know whether it adds value or not. But it's just like, I think it's so powerful because we're in a game where every day your P&L is measured by green or red. You could have done everything right, done all the trades according to your system, and you might have lost $20,000, $30,000 that day."
+  },
+  {
+   "start": 1927.14,
+   "end": 1943.88,
+   "speaker": null,
+   "text": "But look, that's not a failure. If I let that day be viewed as a failure and I don't get any work done or if I'm pissed off or if I'm upset or if I'm sad moping around because I took a loss and had a negative day, then I'm not productive and I'm not getting better."
+  },
+  {
+   "start": 1943.88,
+   "end": 1953.34,
+   "speaker": null,
+   "text": "So it shifts the mindset so powerfully away from judging the success of a day from being green or red, which is market dependent and often out of your control."
+  },
+  {
+   "start": 1954.04,
+   "end": 1959.56,
+   "speaker": null,
+   "text": "And it then shifts the mindset to viewing the day based on did you get better."
+  },
+  {
+   "start": 1960.08,
+   "end": 1967.32,
+   "speaker": null,
+   "text": "And so even on the biggest of losses, those are almost most opportune for you to learn the most and better protect yourself in the future."
+  },
+  {
+   "start": 1967.32,
+   "end": 1985.54,
+   "speaker": null,
+   "text": "And that's, man, it sounds so dumb and so simple, but I think there's just a lot of just power behind that concept of judging your day and measuring yourself just based on am I better than the prior day, regardless of what that dumb colored number on my screen says."
+  },
+  {
+   "start": 1986.36,
+   "end": 1988.06,
+   "speaker": null,
+   "text": "Yeah, I really love this idea."
+  },
+  {
+   "start": 1988.18,
+   "end": 1989.56,
+   "speaker": null,
+   "text": "I think it's really neat."
+  },
+  {
+   "start": 1990.04,
+   "end": 1995.56,
+   "speaker": null,
+   "text": "And I'm sure there's going to be people who listen to this podcast and probably take that and apply it themselves."
+  },
+  {
+   "start": 1995.56,
+   "end": 2001.16,
+   "speaker": null,
+   "text": "it also allows you to take days for recovery there's going to be realistically days where"
+  },
+  {
+   "start": 2001.16,
+   "end": 2006.6,
+   "speaker": null,
+   "text": "you're truly not in the mood or you're truly you you have other obligations but all it says is"
+  },
+  {
+   "start": 2006.6,
+   "end": 2013.5,
+   "speaker": null,
+   "text": "during the majority of the year uh to the best of my ability i will uh you know call it 250 trading"
+  },
+  {
+   "start": 2013.5,
+   "end": 2018.12,
+   "speaker": null,
+   "text": "days or something like that you know so four out of five days i will try to be a better version of"
+  },
+  {
+   "start": 2018.12,
+   "end": 2024.02,
+   "speaker": null,
+   "text": "myself and just trust in the process that that will result in the pnl number i want in the long"
+  },
+  {
+   "start": 2024.02,
+   "end": 2029.72,
+   "speaker": null,
+   "text": "run. It will result in me being the person I want in the long run. And ultimately, I won't burn"
+  },
+  {
+   "start": 2029.72,
+   "end": 2035.32,
+   "speaker": null,
+   "text": "myself out getting so emotionally invested on these losing days where I see so many traders"
+  },
+  {
+   "start": 2035.32,
+   "end": 2039.76,
+   "speaker": null,
+   "text": "around me just they take everything so personally and get so upset when it's like, look, man, like"
+  },
+  {
+   "start": 2039.76,
+   "end": 2044.82,
+   "speaker": null,
+   "text": "my job, I'm not concerned with my daily performance. I'm concerned with the actions I'm"
+  },
+  {
+   "start": 2044.82,
+   "end": 2050.64,
+   "speaker": null,
+   "text": "taking now that will make me better in the future. You know, today's the second that market"
+  },
+  {
+   "start": 2050.64,
+   "end": 2055.96,
+   "speaker": null,
+   "text": "belt closes the days in the past you can't change that number but i can take the actions to make"
+  },
+  {
+   "start": 2055.96,
+   "end": 2062.58,
+   "speaker": null,
+   "text": "sure that i traded better the next day and it's it's just a huge psychological edge i think to do"
+  },
+  {
+   "start": 2062.58,
+   "end": 2070.26,
+   "speaker": null,
+   "text": "that in any and you could apply that to anything yeah it's certainly not easy to do either no"
+  },
+  {
+   "start": 2070.26,
+   "end": 2076.46,
+   "speaker": null,
+   "text": "but uh it's it's definitely something to strive for and it's obviously something that you've been"
+  },
+  {
+   "start": 2076.46,
+   "end": 2082.62,
+   "speaker": null,
+   "text": "willing to do after what, like nine years in the game now? Yeah, I think that with many things,"
+  },
+  {
+   "start": 2082.74,
+   "end": 2088.16,
+   "speaker": null,
+   "text": "it's always the question of like, what price are you willing to pay? And I don't mean that in dollar"
+  },
+  {
+   "start": 2088.16,
+   "end": 2094.62,
+   "speaker": null,
+   "text": "terms, but everything in life is a trade-off. And we see so many people that don't make it in this"
+  },
+  {
+   "start": 2094.62,
+   "end": 2101.04,
+   "speaker": null,
+   "text": "job and in this industry. And like I said, when we hire everyone, everybody's gung-ho, bright-eyed"
+  },
+  {
+   "start": 2101.04,
+   "end": 2109.07,
+   "speaker": null,
+   "text": "and you know bushy-tailed or whatever the saying is and so many people weren't when I when I when"
+  },
+  {
+   "start": 2109.07,
+   "end": 2113.31,
+   "speaker": null,
+   "text": "I went out to Princeton to learn from the best there were so many people that weren't willing"
+  },
+  {
+   "start": 2113.31,
+   "end": 2120.65,
+   "speaker": null,
+   "text": "to pay the price they weren't willing to pay the price in in social cost and in in not having fun"
+  },
+  {
+   "start": 2120.65,
+   "end": 2126.55,
+   "speaker": null,
+   "text": "times and in reputation and not being able to say oh I'm a Wall Street trader oh I'm living in New"
+  },
+  {
+   "start": 2126.55,
+   "end": 2132.19,
+   "speaker": null,
+   "text": "York trading you know people weren't willing to give that up to have a better chance at success"
+  },
+  {
+   "start": 2132.19,
+   "end": 2147.43,
+   "speaker": null,
+   "text": "And so many people that fail, it's so hard for people to go all in and pay the price of admission to succeed at this job, which is the price is high."
+  },
+  {
+   "start": 2147.43,
+   "end": 2155.23,
+   "speaker": null,
+   "text": "It's not any, you know, if you look at some other jobs, like say you're just running Excel spreadsheets at some accounting firm."
+  },
+  {
+   "start": 2155.75,
+   "end": 2165.43,
+   "speaker": null,
+   "text": "Yeah, there's it's a lot of people can do that and it's a great job, but it doesn't have the same price of sacrifice that you need to pay to succeed at this one."
+  },
+  {
+   "start": 2165.51,
+   "end": 2175.77,
+   "speaker": null,
+   "text": "And a lot of people don't realize that they're signing up to really sacrifice blood, sweat and tears for a couple of years and then followed up by constant improvement to stay relevant."
+  },
+  {
+   "start": 2175.77,
+   "end": 2180.81,
+   "speaker": null,
+   "text": "And so many people might have the passion, but they don't have the hunger. And so many people"
+  },
+  {
+   "start": 2180.81,
+   "end": 2186.81,
+   "speaker": null,
+   "text": "might be hungry to succeed, but aren't passionate about stocks. And right now, even when we talk"
+  },
+  {
+   "start": 2186.81,
+   "end": 2194.11,
+   "speaker": null,
+   "text": "about recruiting, in my view, you really do need so many factors combined to find the person that's"
+  },
+  {
+   "start": 2194.11,
+   "end": 2201.91,
+   "speaker": null,
+   "text": "willing to pay the price of admission and be passionate and be coachable and focus on"
+  },
+  {
+   "start": 2201.91,
+   "end": 2208.07,
+   "speaker": null,
+   "text": "self-improvement and be detached to money so that he feels okay risking and can deal with the"
+  },
+  {
+   "start": 2208.07,
+   "end": 2214.21,
+   "speaker": null,
+   "text": "constructive feedback and the criticism and you know can bounce back yeah it's it's just hard to"
+  },
+  {
+   "start": 2214.21,
+   "end": 2220.17,
+   "speaker": null,
+   "text": "find those those qualities it's it's tough and demanding this episode is brought to you by google"
+  },
+  {
+   "start": 2220.17,
+   "end": 2224.61,
+   "speaker": null,
+   "text": "chrome you think you know a browser but gemini and chrome that's new it can help you with"
+  },
+  {
+   "start": 2224.61,
+   "end": 2229.07,
+   "speaker": null,
+   "text": "practically anything on the web like restoring a vintage motorcycle from a 50-page restoration"
+  },
+  {
+   "start": 2229.07,
+   "end": 2233.91,
+   "speaker": null,
+   "text": "block or finally break down that long article you've had open for weeks gemini and chrome is"
+  },
+  {
+   "start": 2233.91,
+   "end": 2239.03,
+   "speaker": null,
+   "text": "here for it ready to make anything online make sense there's no place like chrome check responses"
+  },
+  {
+   "start": 2239.03,
+   "end": 2245.23,
+   "speaker": null,
+   "text": "set up required compatibility and availability varies 18 plus last subject i'm going to throw"
+  },
+  {
+   "start": 2245.23,
+   "end": 2249.85,
+   "speaker": null,
+   "text": "out there and i'm not sure if this is maybe even something that you'd like to talk about on the"
+  },
+  {
+   "start": 2249.85,
+   "end": 2258.83,
+   "speaker": null,
+   "text": "recording if not we can take it out otherwise i believe um again through a mutual friend i had a"
+  },
+  {
+   "start": 2258.83,
+   "end": 2265.93,
+   "speaker": null,
+   "text": "little tip you'd like to give back a lot with some of the money you've made from trading i don't know"
+  },
+  {
+   "start": 2265.93,
+   "end": 2271.71,
+   "speaker": null,
+   "text": "exactly in what way i just thought i'd ask you about that yeah i think that's that's a fun one"
+  },
+  {
+   "start": 2271.71,
+   "end": 2279.67,
+   "speaker": null,
+   "text": "i'll be i'll be happy to approach okay so i'm actually very philosophically i guess buddhist"
+  },
+  {
+   "start": 2279.67,
+   "end": 2286.35,
+   "speaker": null,
+   "text": "in a way not like religious buddhist but as far as freedom from attachment and and how can we be"
+  },
+  {
+   "start": 2286.35,
+   "end": 2294.37,
+   "speaker": null,
+   "text": "happy with what we have. And I've been very fortunate in many ways. Every day I'm loving"
+  },
+  {
+   "start": 2294.37,
+   "end": 2304.91,
+   "speaker": null,
+   "text": "life. Life is great. And ultimately, I try to wake up and tell myself, and I think this is true for"
+  },
+  {
+   "start": 2304.91,
+   "end": 2313.67,
+   "speaker": null,
+   "text": "most people, even though they'll deny it and come up with some excuse. 99.9% of the people listening"
+  },
+  {
+   "start": 2313.67,
+   "end": 2321.29,
+   "speaker": null,
+   "text": "to this podcast have everything in their life that they need to be happy. Yeah, everybody wants"
+  },
+  {
+   "start": 2321.29,
+   "end": 2330.55,
+   "speaker": null,
+   "text": "the Ferrari. Everybody wants the $5 million beach house. But as far as not wants, but what you need"
+  },
+  {
+   "start": 2330.55,
+   "end": 2337.95,
+   "speaker": null,
+   "text": "to be happy, you have it. You have the roof over your head. You can feed yourself. You most likely"
+  },
+  {
+   "start": 2337.95,
+   "end": 2348.15,
+   "speaker": null,
+   "text": "have your health, even if everybody has their issues here and there. So 99.99% of us are as"
+  },
+  {
+   "start": 2348.15,
+   "end": 2356.11,
+   "speaker": null,
+   "text": "fortunate as can be. And chasing after those other wants won't likely give you the happiness"
+  },
+  {
+   "start": 2356.11,
+   "end": 2363.67,
+   "speaker": null,
+   "text": "that you can already have. It's just a decision. And so my realization was being a finance person"
+  },
+  {
+   "start": 2363.67,
+   "end": 2370.01,
+   "speaker": null,
+   "text": "and thinking about compounding of progress, compounding of money, is ultimately in the same"
+  },
+  {
+   "start": 2370.01,
+   "end": 2377.39,
+   "speaker": null,
+   "text": "way that money compounds, so does philanthropy. And I'm a huge Buffett fan, but my one gripe is"
+  },
+  {
+   "start": 2377.39,
+   "end": 2382.29,
+   "speaker": null,
+   "text": "Warren Buffett is one of the smartest people on earth and one of the smartest people in"
+  },
+  {
+   "start": 2382.29,
+   "end": 2388.11,
+   "speaker": null,
+   "text": "understanding compounding. And yes, he's donated a lot to the Bill Gates Foundation and will be"
+  },
+  {
+   "start": 2388.11,
+   "end": 2395.03,
+   "speaker": null,
+   "text": "donating pretty much everything but all the money that he holds on to can for the last all these"
+  },
+  {
+   "start": 2395.03,
+   "end": 2400.41,
+   "speaker": null,
+   "text": "decades could have compounded philanthropically every life you can change or every impact you"
+  },
+  {
+   "start": 2400.41,
+   "end": 2407.15,
+   "speaker": null,
+   "text": "make reverberates essentially through the future forever and bill gates and his foundation which"
+  },
+  {
+   "start": 2407.15,
+   "end": 2412.63,
+   "speaker": null,
+   "text": "is also an awesome netflix documentary out right now bill gates is saving millions and millions of"
+  },
+  {
+   "start": 2412.63,
+   "end": 2417.79,
+   "speaker": null,
+   "text": "lives and making these this huge impact. A lot of it is with Buffett's money. But my main point"
+  },
+  {
+   "start": 2417.79,
+   "end": 2426.28,
+   "speaker": null,
+   "text": "being that, yes, money compounds, but so does philanthropy. And sometimes through through my"
+  },
+  {
+   "start": 2426.28,
+   "end": 2431.86,
+   "speaker": null,
+   "text": "mentorship at my alma mater, you know, you always get asked for the classic donation. And I've"
+  },
+  {
+   "start": 2431.86,
+   "end": 2436.44,
+   "speaker": null,
+   "text": "always shied away from it because I always wonder, like, where does it really go? I don't really want"
+  },
+  {
+   "start": 2436.44,
+   "end": 2442.84,
+   "speaker": null,
+   "text": "to do something unless it really has the maximum impact. And so I spent a lot of time over the last"
+  },
+  {
+   "start": 2442.84,
+   "end": 2451.54,
+   "speaker": null,
+   "text": "couple of years, trying to brainstorm, how can I find the highest philanthropic return for my time"
+  },
+  {
+   "start": 2451.54,
+   "end": 2458.26,
+   "speaker": null,
+   "text": "and minimal money? We're not talking anything that anybody can't do themselves, honestly."
+  },
+  {
+   "start": 2459.1,
+   "end": 2464.96,
+   "speaker": null,
+   "text": "And what I decided to do was essentially start what I call the impact competition."
+  },
+  {
+   "start": 2464.96,
+   "end": 2471.72,
+   "speaker": null,
+   "text": "And the impact competition is a case competition at my alma mater."
+  },
+  {
+   "start": 2472.5,
+   "end": 2478.84,
+   "speaker": null,
+   "text": "And so each year, what we organized was I fund the prize money and the cost of the competition."
+  },
+  {
+   "start": 2479.2,
+   "end": 2489.7,
+   "speaker": null,
+   "text": "And we ask the business students at the business school, or really anybody, to address one of the biggest social issues addressing their local community."
+  },
+  {
+   "start": 2489.7,
+   "end": 2517.46,
+   "speaker": null,
+   "text": "So this past year was our inaugural year. And we partnered with Habitat for Humanity, which is an organization that helps solve homelessness. And we asked the business school students, this is the mission of Habitat for Humanity. Their goal is to house all the local homeless in Bloomington, Indiana. But the number of people applying exceed their funding that they can cover with their mandate."
+  },
+  {
+   "start": 2517.46,
+   "end": 2524.24,
+   "speaker": null,
+   "text": "What is a solution that can help us house all these business or house all these homeless people?"
+  },
+  {
+   "start": 2525.12,
+   "end": 2546.0,
+   "speaker": null,
+   "text": "And so essentially, with a very nominal donation, I incentivize college students rather than trying to solve the next mobile app or try and, you know, become, you know, the next Facebook founder, whatever, to focus instead of money, focus on social need in the community."
+  },
+  {
+   "start": 2546.0,
+   "end": 2554.1,
+   "speaker": null,
+   "text": "And in the end, with this case competition, the students became involved with the Habitat build."
+  },
+  {
+   "start": 2554.22,
+   "end": 2555.62,
+   "speaker": null,
+   "text": "They learned about Habitat's mission."
+  },
+  {
+   "start": 2556.1,
+   "end": 2564.94,
+   "speaker": null,
+   "text": "They said, wow, like there actually really is need and suffering and people in way worse off situations than myself right here in my backyard on this college campus."
+  },
+  {
+   "start": 2565.8,
+   "end": 2573.36,
+   "speaker": null,
+   "text": "And so not only did they then get involved, but the students essentially had such great, great solutions."
+  },
+  {
+   "start": 2573.36,
+   "end": 2576.54,
+   "speaker": null,
+   "text": "The presentations they gave blew everyone's mind."
+  },
+  {
+   "start": 2576.96,
+   "end": 2586.52,
+   "speaker": null,
+   "text": "And essentially, the winning solution was a solution based on building tiny homes for a fraction of the cost of the traditional homes that Habitat builds."
+  },
+  {
+   "start": 2587.2,
+   "end": 2599.5,
+   "speaker": null,
+   "text": "And this solution, when implemented, which is ongoing, essentially would allow Habitat for Humanity, the local chapter, to house every single person that applies."
+  },
+  {
+   "start": 2599.5,
+   "end": 2603.12,
+   "speaker": null,
+   "text": "Something that seemed like a pipe dream before we challenged the students."
+  },
+  {
+   "start": 2603.36,
+   "end": 2607.36,
+   "speaker": null,
+   "text": "All the traditional solutions were based upon increasing fundraising efforts."
+  },
+  {
+   "start": 2607.78,
+   "end": 2611.56,
+   "speaker": null,
+   "text": "But increasing fundraising is a very kind of linear, difficult solution."
+  },
+  {
+   "start": 2612.04,
+   "end": 2614.84,
+   "speaker": null,
+   "text": "But this solution essentially changed the whole game."
+  },
+  {
+   "start": 2614.84,
+   "end": 2629.4,
+   "speaker": null,
+   "text": "And so now you've got to ask yourself, that nominal donation that the average working professional listener could have made, we got probably 100 applicants thinking about not-for-profits."
+  },
+  {
+   "start": 2629.4,
+   "end": 2634.32,
+   "speaker": null,
+   "text": "We got 100 applicants and competitors helping out with the habitat build."
+  },
+  {
+   "start": 2634.76,
+   "end": 2638.58,
+   "speaker": null,
+   "text": "We got solutions that helped solve the mandate for habitat."
+  },
+  {
+   "start": 2638.78,
+   "end": 2642.54,
+   "speaker": null,
+   "text": "So they're going to be housing, hopefully, dozens of extra people per year."
+  },
+  {
+   "start": 2643.02,
+   "end": 2647.08,
+   "speaker": null,
+   "text": "Now, how will those dozens of homeless people that now have a home and a community, how"
+  },
+  {
+   "start": 2647.08,
+   "end": 2648.38,
+   "speaker": null,
+   "text": "will that change their life?"
+  },
+  {
+   "start": 2649.3,
+   "end": 2655.12,
+   "speaker": null,
+   "text": "And maybe other habitats, I'm ideally building a website to highlight the best practices"
+  },
+  {
+   "start": 2655.12,
+   "end": 2656.4,
+   "speaker": null,
+   "text": "of each solution."
+  },
+  {
+   "start": 2656.4,
+   "end": 2662.8,
+   "speaker": null,
+   "text": "how will other habitats in the country possibly learn from our case study and and learn and apply"
+  },
+  {
+   "start": 2662.8,
+   "end": 2671.3,
+   "speaker": null,
+   "text": "some of these best practices and essentially what i really sought to do after all all this was try"
+  },
+  {
+   "start": 2671.3,
+   "end": 2676.26,
+   "speaker": null,
+   "text": "and figure out like how can we just you know bill gates is tackling the big issues in the world like"
+  },
+  {
+   "start": 2676.26,
+   "end": 2682.24,
+   "speaker": null,
+   "text": "malaria so how can the little man like myself with with limited funding try to really find a"
+  },
+  {
+   "start": 2682.24,
+   "end": 2691.28,
+   "speaker": null,
+   "text": "solution that compounds. And that was really what I've found. It was the first year and it was a"
+  },
+  {
+   "start": 2691.28,
+   "end": 2698.04,
+   "speaker": null,
+   "text": "huge success. And I've been trying to incorporate it at the University of Chicago. And I've got"
+  },
+  {
+   "start": 2698.04,
+   "end": 2703.74,
+   "speaker": null,
+   "text": "this vision that one day, maybe through the help of many other people, maybe this becomes a"
+  },
+  {
+   "start": 2703.74,
+   "end": 2708.68,
+   "speaker": null,
+   "text": "countrywide best practice where universities can all share their solutions to help their local"
+  },
+  {
+   "start": 2708.68,
+   "end": 2714.12,
+   "speaker": null,
+   "text": "community. And I think with the power of compounding, the impact this could make really"
+  },
+  {
+   "start": 2714.12,
+   "end": 2722.8,
+   "speaker": null,
+   "text": "will or at least could change the world. And the biggest message I have is nobody wants to take"
+  },
+  {
+   "start": 2722.8,
+   "end": 2726.36,
+   "speaker": null,
+   "text": "that initiative, right? Everybody thinks, oh, there's some billionaire out there,"
+  },
+  {
+   "start": 2726.46,
+   "end": 2732.76,
+   "speaker": null,
+   "text": "some millionaire that can do that donation. But everybody, we're so fortunate. We are part of that"
+  },
+  {
+   "start": 2732.76,
+   "end": 2738.1,
+   "speaker": null,
+   "text": "population. No matter who you are, if you're listening to this, you have some portion of"
+  },
+  {
+   "start": 2738.1,
+   "end": 2744.56,
+   "speaker": null,
+   "text": "money that can help somebody in need. Or you have some time that you can invest and help somebody"
+  },
+  {
+   "start": 2744.56,
+   "end": 2749.98,
+   "speaker": null,
+   "text": "else less fortunate. And I really just do believe that some of these things can compound"
+  },
+  {
+   "start": 2749.98,
+   "end": 2754.46,
+   "speaker": null,
+   "text": "in pretty crazy ways if you're just willing to be the person that starts the snowball."
+  },
+  {
+   "start": 2755.98,
+   "end": 2762.24,
+   "speaker": null,
+   "text": "Yeah, that's incredible, man. Well done. And congrats to you. It's quite amazing because"
+  },
+  {
+   "start": 2762.24,
+   "end": 2768.58,
+   "speaker": null,
+   "text": "you know a lot of people probably think about trading on the surface as a very capitalistic"
+  },
+  {
+   "start": 2768.58,
+   "end": 2775.88,
+   "speaker": null,
+   "text": "kind of job yet uh just recently i had larry height on the podcast who's veteran trend follower"
+  },
+  {
+   "start": 2775.88,
+   "end": 2783.78,
+   "speaker": null,
+   "text": "uh who's big into philanthropy uh nowadays also i've got a podcast with um the author who wrote"
+  },
+  {
+   "start": 2783.78,
+   "end": 2789.92,
+   "speaker": null,
+   "text": "about uh jim simons uh obviously the the multi-billionaire behind renaissance technologies"
+  },
+  {
+   "start": 2789.92,
+   "end": 2796.6,
+   "speaker": null,
+   "text": "um who's also very big on philanthropy yeah i think uh i think you're headed in the right"
+  },
+  {
+   "start": 2796.6,
+   "end": 2802.0,
+   "speaker": null,
+   "text": "direction too i mean look even look even at uh ken griffin of citadel and the thing is though"
+  },
+  {
+   "start": 2802.0,
+   "end": 2807.46,
+   "speaker": null,
+   "text": "and especially right now with the upcoming presidential election and elizabeth warren"
+  },
+  {
+   "start": 2807.46,
+   "end": 2813.3,
+   "speaker": null,
+   "text": "like you do have this populist movement but we do have all these people just doing incredible things"
+  },
+  {
+   "start": 2813.3,
+   "end": 2836.5,
+   "speaker": null,
+   "text": "And they're doing a lot of heavy lifting. But the truth is, is everybody else can help too. Because everybody, you know, you can be the 99% in America and say, oh, the 1% needs to do more. But at the same time, the 99% of America is still the 0.1% of fortunate people in this world."
+  },
+  {
+   "start": 2836.5,
+   "end": 2845.28,
+   "speaker": null,
+   "text": "And I think you can always say somebody else should do more, but you need in the end to kind of be the change you want to be yourself."
+  },
+  {
+   "start": 2846.08,
+   "end": 2852.46,
+   "speaker": null,
+   "text": "And I don't know of a single person who doesn't have some ability to help somebody else."
+  },
+  {
+   "start": 2853.1,
+   "end": 2862.7,
+   "speaker": null,
+   "text": "And I think ultimately the best way to snowball change and really change the world isn't to solve one problem through my impact competition."
+  },
+  {
+   "start": 2862.7,
+   "end": 2871.36,
+   "speaker": null,
+   "text": "But the whole end goal is to get more people and these business students thinking how can they change the world as well and getting more people involved."
+  },
+  {
+   "start": 2871.7,
+   "end": 2877.3,
+   "speaker": null,
+   "text": "Because if you can even get 10 more people volunteering, then those 10 people tell their friends."
+  },
+  {
+   "start": 2877.58,
+   "end": 2881.6,
+   "speaker": null,
+   "text": "Or if you get 10 more people donating, they all have a friend that can donate as well."
+  },
+  {
+   "start": 2881.6,
+   "end": 2894.4,
+   "speaker": null,
+   "text": "So it's really a question, in my view, of how can you get not just a couple philanthropists trying to make big change, but how can you get everybody doing their small part?"
+  },
+  {
+   "start": 2895.08,
+   "end": 2901.46,
+   "speaker": null,
+   "text": "You know, because it's those, everybody, it's power in numbers doing small things to make just enormous change."
+  },
+  {
+   "start": 2901.68,
+   "end": 2908.16,
+   "speaker": null,
+   "text": "And that's something I think a lot and will hopefully try to solve better over the coming years, I think."
+  },
+  {
+   "start": 2908.16,
+   "end": 2915.56,
+   "speaker": null,
+   "text": "Now you said something like you're working on a website for this or when's that likely to be up?"
+  },
+  {
+   "start": 2916.28,
+   "end": 2921.08,
+   "speaker": null,
+   "text": "I'm just thinking like if someone who listens to this, you did say there was a website coming, didn't you?"
+  },
+  {
+   "start": 2921.82,
+   "end": 2928.76,
+   "speaker": null,
+   "text": "I've not built anything yet because I'm really just kind of flying by the seam of my pants with a lot of this stuff."
+  },
+  {
+   "start": 2928.76,
+   "end": 2942.06,
+   "speaker": null,
+   "text": "But I do I do envision a world where where Indiana University attacks the issue of homelessness with partnered with Habitat for Humanity."
+  },
+  {
+   "start": 2942.06,
+   "end": 2956.4,
+   "speaker": null,
+   "text": "Then I post those solutions online under, you know, say the impact competition dot org, you know, and other habitats can then learn from that or other case competitions can then learn from those best practices."
+  },
+  {
+   "start": 2956.4,
+   "end": 2974.58,
+   "speaker": null,
+   "text": "Or maybe then we tackle an environmental issue or maybe a topic on mental wellness, and maybe I get enough schools doing their own impact competition, so maybe I can have 10 schools at a time tackle mental wellness in the community."
+  },
+  {
+   "start": 2974.58,
+   "end": 2980.76,
+   "speaker": null,
+   "text": "And then every school, I can post their best practice and their best solution all in one spot."
+  },
+  {
+   "start": 2981.08,
+   "end": 2984.74,
+   "speaker": null,
+   "text": "So maybe there's going to be practitioners out there that want to make change."
+  },
+  {
+   "start": 2984.82,
+   "end": 2992.48,
+   "speaker": null,
+   "text": "And this is going to just be ideally a centralized website of kind of just the best solutions from some of the top business schools in the world."
+  },
+  {
+   "start": 2993.46,
+   "end": 3006.94,
+   "speaker": null,
+   "text": "And that's kind of the end goal where I think, how cool would it be if Habitats for Humanities from all over the country can see these students and their solutions and be like, wow, how can I learn from that?"
+  },
+  {
+   "start": 3007.0,
+   "end": 3008.08,
+   "speaker": null,
+   "text": "How can I learn from this?"
+  },
+  {
+   "start": 3008.08,
+   "end": 3011.5,
+   "speaker": null,
+   "text": "And I think that's what's really going to add the snowballing."
+  },
+  {
+   "start": 3011.68,
+   "end": 3018.52,
+   "speaker": null,
+   "text": "But it's just a matter of me just building the website and kind of juggling a lot of balls at once."
+  },
+  {
+   "start": 3018.52,
+   "end": 3035.56,
+   "speaker": null,
+   "text": "But hopefully and certainly I'm hoping by the end of this year, maybe in 2020, there will be the impact competition dot org and it will be just the central place for me to write and kind of confer everything."
+  },
+  {
+   "start": 3036.16,
+   "end": 3038.68,
+   "speaker": null,
+   "text": "Nice. Yeah. Well, you have to keep me posted on that."
+  },
+  {
+   "start": 3038.76,
+   "end": 3041.92,
+   "speaker": null,
+   "text": "And obviously I'll do what I can to to help spread the word."
+  },
+  {
+   "start": 3041.92,
+   "end": 3043.8,
+   "speaker": null,
+   "text": "So, yeah, good on you, man."
+  },
+  {
+   "start": 3043.88,
+   "end": 3044.76,
+   "speaker": null,
+   "text": "That's that's awesome."
+  },
+  {
+   "start": 3044.76,
+   "end": 3051.44,
+   "speaker": null,
+   "text": "and we should probably call it a wrap around here before we go on for another hour I do want to say"
+  },
+  {
+   "start": 3051.44,
+   "end": 3057.04,
+   "speaker": null,
+   "text": "to you Lance I really appreciate you doing the podcast I feel very fortunate and very lucky to"
+  },
+  {
+   "start": 3057.04,
+   "end": 3061.54,
+   "speaker": null,
+   "text": "have had this conversation with you and to get it on the record I know a lot of people listening"
+  },
+  {
+   "start": 3061.54,
+   "end": 3066.32,
+   "speaker": null,
+   "text": "are going to get a ton of value from this it's it's been massive so really appreciate it man"
+  },
+  {
+   "start": 3066.32,
+   "end": 3074.16,
+   "speaker": null,
+   "text": "thanks a lot yeah yeah thank you I mean from from a chance coincidence and a beer in Bondi"
+  },
+  {
+   "start": 3074.16,
+   "end": 3079.5,
+   "speaker": null,
+   "text": "Beach. It's been a real pleasure. And I appreciate all the work you do with your podcast and the"
+  },
+  {
+   "start": 3079.5,
+   "end": 3084.24,
+   "speaker": null,
+   "text": "impact it's made on people. Absolutely. No trouble at all. Thanks a lot, man. We'll call it a wrap."
+  },
+  {
+   "start": 3085.08,
+   "end": 3085.56,
+   "speaker": null,
+   "text": "Thanks, Aaron."
+  },
+  {
+   "start": 3088.05,
+   "end": 3092.27,
+   "speaker": null,
+   "text": "You've reached the end of this episode of Chat with Traders. But rest assured,"
+  },
+  {
+   "start": 3092.47,
+   "end": 3098.19,
+   "speaker": null,
+   "text": "there are more episodes loaded with real market insight and zero hype on the way soon."
+  },
+  {
+   "start": 3098.71,
+   "end": 3104.19,
+   "speaker": null,
+   "text": "So to stay updated with each great new release, subscribe to the podcast on iTunes. And we'd"
+  },
+  {
+   "start": 3104.19,
+   "end": 3105.99,
+   "speaker": null,
+   "text": "Love it if you'd leave a rating and review."
+  },
+  {
+   "start": 3106.49,
+   "end": 3108.99,
+   "speaker": null,
+   "text": "We'll catch you next time on Chat with Traders."
+  },
+  {
+   "start": 3148.24,
+   "end": 3150.56,
+   "speaker": null,
+   "text": "Sam's Club is the club for every holiday club."
+  },
+  {
+   "start": 3150.88,
+   "end": 3152.34,
+   "speaker": null,
+   "text": "Guess who's joining the club this season?"
+  },
+  {
+   "start": 3152.6,
+   "end": 3153.34,
+   "speaker": null,
+   "text": "Walmart Plus."
+  },
+  {
+   "start": 3153.68,
+   "end": 3157.98,
+   "speaker": null,
+   "text": "Yep, Sam's Club Plus membership now comes with Walmart Plus at no extra cost."
+  },
+  {
+   "start": 3158.28,
+   "end": 3159.84,
+   "speaker": null,
+   "text": "Two memberships, one great price."
+  },
+  {
+   "start": 3160.14,
+   "end": 3163.32,
+   "speaker": null,
+   "text": "Just $120 a year can save you time and over $700."
+  },
+  {
+   "start": 3163.98,
+   "end": 3165.74,
+   "speaker": null,
+   "text": "Want to get in on the membership duo of the century?"
+  },
+  {
+   "start": 3165.94,
+   "end": 3167.2,
+   "speaker": null,
+   "text": "Visit samsclub.com."
+  },
+  {
+   "start": 3167.48,
+   "end": 3168.16,
+   "speaker": null,
+   "text": "Come join us."
+  },
+  {
+   "start": 3168.64,
+   "end": 3169.14,
+   "speaker": null,
+   "text": "Sam's Club."
+  },
+  {
+   "start": 3169.14,
+   "end": 3175.42,
+   "speaker": null,
+   "text": "Annual plan only, auto renews, TNC apply, estimate based on average combined Walmart Plus and Sam's Club Plus savings among members of both for one plus year versus non-member or club member pricing slash fees."
+  },
+  {
+   "start": 3175.58,
+   "end": 3176.32,
+   "speaker": null,
+   "text": "Excludes membership fees."
+  },
+  {
+   "start": 3176.4,
+   "end": 3178.1,
+   "speaker": null,
+   "text": "See Walmart Plus terms and Sam's Club terms for more info."
+  }
+ ]
+}

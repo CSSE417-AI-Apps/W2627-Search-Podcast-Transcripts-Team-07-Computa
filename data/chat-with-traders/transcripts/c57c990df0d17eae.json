@@ -1,0 +1,4566 @@
+{
+ "filename": "c57c990df0d17eae",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: 205: Michael Katz – Day Trading: The Questions You Want Answered"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: Active equities trader and managing partner of proprietary trading firm Seven Points Capital, Michael Katz, returns for a third appearance on Chat With Traders."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "As we’ve previously done a 'regular' interview and an episode analysing how Mike traded the Lyft IPO, we’ve tweaked the format again and this time Mike’s answering questions submitted by listeners of the show."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "There were many brilliant questions sent in, which I’ve sorted into four categories: Strategy, Trade Management, Trader Development and Prop Trading. Learn more about your ad choices. Visit megaphone.fm/adchoices"
+  },
+  {
+   "start": 0.98,
+   "end": 3.26,
+   "speaker": null,
+   "text": "This episode is brought to you by Google Chrome."
+  },
+  {
+   "start": 3.5,
+   "end": 6.48,
+   "speaker": null,
+   "text": "You think you know a browser, but Gemini and Chrome, that's new."
+  },
+  {
+   "start": 6.76,
+   "end": 8.7,
+   "speaker": null,
+   "text": "It can help you with practically anything on the web,"
+  },
+  {
+   "start": 8.9,
+   "end": 12.38,
+   "speaker": null,
+   "text": "like restoring a vintage motorcycle from a 50-page restoration block,"
+  },
+  {
+   "start": 12.48,
+   "end": 15.44,
+   "speaker": null,
+   "text": "or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 15.88,
+   "end": 17.22,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 17.5,
+   "end": 19.26,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 19.62,
+   "end": 20.92,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 21.24,
+   "end": 24.56,
+   "speaker": null,
+   "text": "Check responses set up required, compatibility and availability varies 18+."
+  },
+  {
+   "start": 24.56,
+   "end": 31.29,
+   "speaker": null,
+   "text": "I was an Avenger, but I'm not a hero anymore."
+  },
+  {
+   "start": 31.29,
+   "end": 39.53,
+   "speaker": null,
+   "text": "the vision returns for the final chapter of the groundbreaking trilogy that family wasn't real"
+  },
+  {
+   "start": 39.53,
+   "end": 43.23,
+   "speaker": null,
+   "text": "you sure about that i had a father called vision how is this possible"
+  },
+  {
+   "start": 43.23,
+   "end": 48.73,
+   "speaker": null,
+   "text": "don't miss the two-episode premiere of marvel television's vision quest"
+  },
+  {
+   "start": 48.73,
+   "end": 55.01,
+   "speaker": null,
+   "text": "nothing bonds a family together quite like mortal jeopardy now streaming on disney plus"
+  },
+  {
+   "start": 58.96,
+   "end": 65.44,
+   "speaker": null,
+   "text": "Markets, speculation, and risk. This is the Chat with Traders podcast, hosted by Aaron"
+  },
+  {
+   "start": 65.44,
+   "end": 66.18,
+   "speaker": null,
+   "text": "Fifield."
+  },
+  {
+   "start": 67.26,
+   "end": 73.94,
+   "speaker": null,
+   "text": "What's up, everyone? I'm your host, Aaron Fifield. This is episode 205, and returning"
+  },
+  {
+   "start": 73.94,
+   "end": 81.06,
+   "speaker": null,
+   "text": "to the show is Michael Katz. Mike, of course, is an active equities trader and a managing"
+  },
+  {
+   "start": 81.06,
+   "end": 87.8,
+   "speaker": null,
+   "text": "partner of proprietary trading firm Seven Points Capital. As this is Mike's third appearance"
+  },
+  {
+   "start": 87.8,
+   "end": 94.64,
+   "speaker": null,
+   "text": "on Chat with Traders, I figured we'd tweak the format a little bit. Previously, we did more or"
+  },
+  {
+   "start": 94.64,
+   "end": 103.06,
+   "speaker": null,
+   "text": "less a regular interview. That was episode 156. We also did an episode analyzing how Mike traded"
+  },
+  {
+   "start": 103.06,
+   "end": 113.4,
+   "speaker": null,
+   "text": "the Lyft IPO. See episode 173. And now this time, Mike is answering your questions. So that means"
+  },
+  {
+   "start": 113.4,
+   "end": 119.54,
+   "speaker": null,
+   "text": "each and every one of the questions I asked Mike during this episode was submitted by listeners of"
+  },
+  {
+   "start": 119.54,
+   "end": 126.76,
+   "speaker": null,
+   "text": "the show. There were many great questions sent in of which I sorted into four categories. Strategy,"
+  },
+  {
+   "start": 127.58,
+   "end": 134.72,
+   "speaker": null,
+   "text": "trade management, trader development, and lastly, proprietary trading. And as usual,"
+  },
+  {
+   "start": 134.94,
+   "end": 141.0,
+   "speaker": null,
+   "text": "Mike is a standout guest, so I'm sure the next 60 minutes will be beneficial. Here we go."
+  },
+  {
+   "start": 141.0,
+   "end": 147.84,
+   "speaker": null,
+   "text": "because there's a whole bunch of questions here. I'm not sure if we'll get through all of them,"
+  },
+  {
+   "start": 147.9,
+   "end": 152.3,
+   "speaker": null,
+   "text": "but we'll see how we go for time. So, what I've done is I've taken the questions,"
+  },
+  {
+   "start": 152.5,
+   "end": 157.42,
+   "speaker": null,
+   "text": "I've kind of organized them a little bit, sorted them into categories. So, the first category"
+  },
+  {
+   "start": 157.42,
+   "end": 164.34,
+   "speaker": null,
+   "text": "is broadly around strategy. And these first couple of questions, more specifically,"
+  },
+  {
+   "start": 164.9,
+   "end": 170.8,
+   "speaker": null,
+   "text": "are with regards to kind of developing a strategy. So, the first question I'll throw at you, Mike,"
+  },
+  {
+   "start": 170.8,
+   "end": 179.96,
+   "speaker": null,
+   "text": "what are the best strategies or setups to learn for new traders good one good question"
+  },
+  {
+   "start": 179.96,
+   "end": 190.56,
+   "speaker": null,
+   "text": "i think as a trader we have to be in a mindset where our skill set matches the skills that are"
+  },
+  {
+   "start": 190.56,
+   "end": 196.5,
+   "speaker": null,
+   "text": "needed for any particular strategy right so if if my skill set is not on par with what's needed"
+  },
+  {
+   "start": 196.96,
+   "end": 198.1,
+   "speaker": null,
+   "text": "then I'm going to have a hard time."
+  },
+  {
+   "start": 198.54,
+   "end": 204.26,
+   "speaker": null,
+   "text": "So as a beginning trader, while a lot of strategies might really look interesting or very sexy,"
+  },
+  {
+   "start": 204.26,
+   "end": 207.86,
+   "speaker": null,
+   "text": "I just have to make sure that they're not too difficult to execute, right?"
+  },
+  {
+   "start": 207.86,
+   "end": 211.12,
+   "speaker": null,
+   "text": "Because then I'll run into some trouble, I'll be deterred really easily,"
+  },
+  {
+   "start": 211.52,
+   "end": 214.48,
+   "speaker": null,
+   "text": "and I won't be able to execute and I won't be able to enter that flow state."
+  },
+  {
+   "start": 215.18,
+   "end": 221.58,
+   "speaker": null,
+   "text": "So for beginning traders, I would say strategies that help you join trend without chasing"
+  },
+  {
+   "start": 221.58,
+   "end": 230.22,
+   "speaker": null,
+   "text": "are probably my favorite, as opposed to strategies where you are trying to fade a trend and pick a"
+  },
+  {
+   "start": 230.22,
+   "end": 235.08,
+   "speaker": null,
+   "text": "reversal. Those are very popular with beginning traders, but I think they're more difficult."
+  },
+  {
+   "start": 235.5,
+   "end": 242.66,
+   "speaker": null,
+   "text": "And the reward to risk ratio is not great there. So I would say strategies where you can buy a dip"
+  },
+  {
+   "start": 242.66,
+   "end": 248.06,
+   "speaker": null,
+   "text": "in an uptrend, whether it's a pullback to a moving average or a pullback to a previous breakout area"
+  },
+  {
+   "start": 248.06,
+   "end": 253.86,
+   "speaker": null,
+   "text": "in an uptrend those are really good risk reward strategies that you can join with the bigger"
+  },
+  {
+   "start": 253.86,
+   "end": 260.76,
+   "speaker": null,
+   "text": "picture what's going on there you're buying cheap stock in the short term with the big picture in"
+  },
+  {
+   "start": 260.76,
+   "end": 265.98,
+   "speaker": null,
+   "text": "mind those tend to be easier strategies for beginning traders and vice versa for shorts"
+  },
+  {
+   "start": 265.98,
+   "end": 272.58,
+   "speaker": null,
+   "text": "right if it's something selling off and and trending lower you're looking at bounces to join"
+  },
+  {
+   "start": 272.58,
+   "end": 279.68,
+   "speaker": null,
+   "text": "the downtrend bounces to get short how do you go about developing new strategies"
+  },
+  {
+   "start": 279.68,
+   "end": 289.38,
+   "speaker": null,
+   "text": "so i kind of like to develop new strategies first theoretically it's got to make sense to me"
+  },
+  {
+   "start": 289.38,
+   "end": 297.98,
+   "speaker": null,
+   "text": "i like to back test where i can i like to try it small on a very small scale like think of it like"
+  },
+  {
+   "start": 297.98,
+   "end": 303.3,
+   "speaker": null,
+   "text": "Because it's a lab where there are a bunch of strategies in there and we're trying different things."
+  },
+  {
+   "start": 303.4,
+   "end": 308.18,
+   "speaker": null,
+   "text": "And if it graduates to becoming a real strategy, then we allocate more and more capital to it."
+  },
+  {
+   "start": 308.78,
+   "end": 312.54,
+   "speaker": null,
+   "text": "But developing new strategies takes the form of, first, it's got to make sense for us."
+  },
+  {
+   "start": 313.42,
+   "end": 318.42,
+   "speaker": null,
+   "text": "I like to think that there's a thesis behind why I'm in."
+  },
+  {
+   "start": 318.7,
+   "end": 321.04,
+   "speaker": null,
+   "text": "So big picture, is there a catalyst?"
+  },
+  {
+   "start": 321.04,
+   "end": 324.24,
+   "speaker": null,
+   "text": "Is there a catalyst that's going to get the stock to move?"
+  },
+  {
+   "start": 324.34,
+   "end": 327.82,
+   "speaker": null,
+   "text": "Is there a catalyst that's going to get large participants to want to transact?"
+  },
+  {
+   "start": 327.98,
+   "end": 330.92,
+   "speaker": null,
+   "text": "and cause an imbalance in the symbol, right?"
+  },
+  {
+   "start": 331.5,
+   "end": 333.14,
+   "speaker": null,
+   "text": "That's the main thing that we look for."
+  },
+  {
+   "start": 333.26,
+   "end": 336.76,
+   "speaker": null,
+   "text": "And if that's there, then the next thing we want to try to figure out"
+  },
+  {
+   "start": 336.76,
+   "end": 339.52,
+   "speaker": null,
+   "text": "is what are some optimal entries where we can risk X"
+  },
+  {
+   "start": 339.52,
+   "end": 341.6,
+   "speaker": null,
+   "text": "and potentially make multiples of that."
+  },
+  {
+   "start": 341.96,
+   "end": 343.1,
+   "speaker": null,
+   "text": "That's what I'm looking for."
+  },
+  {
+   "start": 343.2,
+   "end": 346.66,
+   "speaker": null,
+   "text": "So when we're developing strategies, we're really interested in"
+  },
+  {
+   "start": 346.66,
+   "end": 349.62,
+   "speaker": null,
+   "text": "what's the catalyst, what's the reason I'm in there,"
+  },
+  {
+   "start": 349.62,
+   "end": 351.94,
+   "speaker": null,
+   "text": "and then what are the best spots to get in there"
+  },
+  {
+   "start": 351.94,
+   "end": 354.24,
+   "speaker": null,
+   "text": "and risk very little to make more."
+  },
+  {
+   "start": 355.12,
+   "end": 359.94,
+   "speaker": null,
+   "text": "And then when they do graduate out of the lab that we call it,"
+  },
+  {
+   "start": 360.22,
+   "end": 362.54,
+   "speaker": null,
+   "text": "then we start allocating more capital to it"
+  },
+  {
+   "start": 362.54,
+   "end": 365.4,
+   "speaker": null,
+   "text": "and just keep sizing up as long as it keeps working."
+  },
+  {
+   "start": 366.12,
+   "end": 368.4,
+   "speaker": null,
+   "text": "So development, some of it is with coding,"
+  },
+  {
+   "start": 368.92,
+   "end": 371.6,
+   "speaker": null,
+   "text": "some of it is with backtesting,"
+  },
+  {
+   "start": 371.6,
+   "end": 374.74,
+   "speaker": null,
+   "text": "but a lot of it is for us as discretionary traders"
+  },
+  {
+   "start": 374.74,
+   "end": 378.74,
+   "speaker": null,
+   "text": "is trying it small and sizing up on what does work."
+  },
+  {
+   "start": 379.76,
+   "end": 382.84,
+   "speaker": null,
+   "text": "And I presume a lot of the thesis for these strategies"
+  },
+  {
+   "start": 382.84,
+   "end": 389.9,
+   "speaker": null,
+   "text": "just comes from screen time like being there observing the market absolutely absolutely so"
+  },
+  {
+   "start": 389.9,
+   "end": 394.78,
+   "speaker": null,
+   "text": "you know what gets the stock to move because you've seen it before right so that's where"
+  },
+  {
+   "start": 394.78,
+   "end": 400.98,
+   "speaker": null,
+   "text": "screen time really comes in handy uh you know that if a ceo gets ousted that's not good for"
+  },
+  {
+   "start": 400.98,
+   "end": 407.02,
+   "speaker": null,
+   "text": "the stock hence nicola is going to be heading lower and um there's the certain catalysts will"
+  },
+  {
+   "start": 407.02,
+   "end": 412.0,
+   "speaker": null,
+   "text": "get a lot of order flow to want to come and participate and that's where you want to be"
+  },
+  {
+   "start": 412.0,
+   "end": 418.44,
+   "speaker": null,
+   "text": "that's where you have the largest imbalances and screen time teaches you that so over time it's"
+  },
+  {
+   "start": 418.44,
+   "end": 423.76,
+   "speaker": null,
+   "text": "really good idea to take notes of these catalysts the ones that cause these massive moves one way"
+  },
+  {
+   "start": 423.76,
+   "end": 428.7,
+   "speaker": null,
+   "text": "or another and then you start taking notes and developing strategies around that and before you"
+  },
+  {
+   "start": 428.7,
+   "end": 435.82,
+   "speaker": null,
+   "text": "know it you've got yourself a playbook as a new trader should i look into new strategies because"
+  },
+  {
+   "start": 435.82,
+   "end": 442.42,
+   "speaker": null,
+   "text": "of a slow market although i'm still trying to master my first strategy so i think the rationale"
+  },
+  {
+   "start": 442.42,
+   "end": 449.8,
+   "speaker": null,
+   "text": "behind this question is this person has probably heard someone say you know master one strategy"
+  },
+  {
+   "start": 449.8,
+   "end": 455.26,
+   "speaker": null,
+   "text": "before you go on and try something else but perhaps that strategy isn't as effective in a"
+  },
+  {
+   "start": 455.26,
+   "end": 460.96,
+   "speaker": null,
+   "text": "slow market so should they continue sort of pushing on to try and find another type of"
+  },
+  {
+   "start": 460.96,
+   "end": 467.8,
+   "speaker": null,
+   "text": "strategy that might be more fitting to the current market yeah i'm all for that i'm all for trying"
+  },
+  {
+   "start": 467.8,
+   "end": 473.6,
+   "speaker": null,
+   "text": "new things but definitely do it on a small scale right you don't want to try anything new and size"
+  },
+  {
+   "start": 473.6,
+   "end": 479.84,
+   "speaker": null,
+   "text": "up early on you want to first figure out that there is edge there you want to figure out um"
+  },
+  {
+   "start": 479.84,
+   "end": 484.24,
+   "speaker": null,
+   "text": "when you're getting in when you're getting out how much you're risking and make sure that um"
+  },
+  {
+   "start": 484.24,
+   "end": 493.5,
+   "speaker": null,
+   "text": "you're not going very hard very very uh very soon early on so i'd say yes it gets quiet"
+  },
+  {
+   "start": 493.5,
+   "end": 500.3,
+   "speaker": null,
+   "text": "try different things but don't risk your whole account on it and then size up if it does work"
+  },
+  {
+   "start": 500.3,
+   "end": 507.1,
+   "speaker": null,
+   "text": "now beginning traders and developing traders and experienced traders you know one of the"
+  },
+  {
+   "start": 507.1,
+   "end": 511.54,
+   "speaker": null,
+   "text": "challenges is to sit on your hands and not do a whole lot whenever the market gets quiet right"
+  },
+  {
+   "start": 511.54,
+   "end": 515.88,
+   "speaker": null,
+   "text": "you want to hit it whenever it's really busy you want to hit it whenever the opportunities are there"
+  },
+  {
+   "start": 515.88,
+   "end": 522.36,
+   "speaker": null,
+   "text": "and then just do a lot less when it gets quiet so you guys have to be careful not to fall into the"
+  },
+  {
+   "start": 522.36,
+   "end": 527.5,
+   "speaker": null,
+   "text": "trap of it's quiet therefore i'm going to try new things therefore here i am all of a sudden"
+  },
+  {
+   "start": 527.5,
+   "end": 535.02,
+   "speaker": null,
+   "text": "very active it's okay to try it on a small scale to see if you can figure out some some setups but"
+  },
+  {
+   "start": 535.02,
+   "end": 542.7,
+   "speaker": null,
+   "text": "make sure it's not just to get you to you know get very active again right how to chase edge"
+  },
+  {
+   "start": 542.7,
+   "end": 548.42,
+   "speaker": null,
+   "text": "and constantly shifting markets and I guess this is probably quite relevant given the sort of"
+  },
+  {
+   "start": 548.42,
+   "end": 556.12,
+   "speaker": null,
+   "text": "market conditions we've seen over the past you know 12 months or so oh yeah I don't like chasing"
+  },
+  {
+   "start": 556.12,
+   "end": 561.96,
+   "speaker": null,
+   "text": "edge you know chasing edge has that connotation of whatever's working now I'm running after it"
+  },
+  {
+   "start": 561.96,
+   "end": 563.82,
+   "speaker": null,
+   "text": "and I'm sizing, I'm always behind the curve."
+  },
+  {
+   "start": 564.24,
+   "end": 565.9,
+   "speaker": null,
+   "text": "That's kind of how I see chasing edge."
+  },
+  {
+   "start": 567.1,
+   "end": 570.26,
+   "speaker": null,
+   "text": "First of all, I want to know what to expect from my strategy"
+  },
+  {
+   "start": 570.26,
+   "end": 571.92,
+   "speaker": null,
+   "text": "so when it starts to underperform,"
+  },
+  {
+   "start": 572.98,
+   "end": 575.74,
+   "speaker": null,
+   "text": "I can figure out if it's me that's underperforming,"
+  },
+  {
+   "start": 575.86,
+   "end": 580.36,
+   "speaker": null,
+   "text": "is it just a bad market for this particular setup,"
+  },
+  {
+   "start": 580.76,
+   "end": 583.52,
+   "speaker": null,
+   "text": "or has the setup lost edge?"
+  },
+  {
+   "start": 583.52,
+   "end": 585.38,
+   "speaker": null,
+   "text": "I really want to try to figure that out"
+  },
+  {
+   "start": 585.38,
+   "end": 589.7,
+   "speaker": null,
+   "text": "before I start chasing edge and moving on."
+  },
+  {
+   "start": 590.2,
+   "end": 591.58,
+   "speaker": null,
+   "text": "I know what I want to execute,"
+  },
+  {
+   "start": 591.58,
+   "end": 597.58,
+   "speaker": null,
+   "text": "what works for me and while sometimes it does slow down i'll do less than them but just make"
+  },
+  {
+   "start": 597.58,
+   "end": 604.4,
+   "speaker": null,
+   "text": "sure that you're not chasing edge always chasing the next thing that that's looks like it's working"
+  },
+  {
+   "start": 604.4,
+   "end": 610.52,
+   "speaker": null,
+   "text": "by the time you realize that it's already changing how to detect a short squeeze now these next"
+  },
+  {
+   "start": 610.52,
+   "end": 617.58,
+   "speaker": null,
+   "text": "couple questions i think are probably going to be around shorting parabolics which often occur"
+  },
+  {
+   "start": 617.58,
+   "end": 625.06,
+   "speaker": null,
+   "text": "from a short squeeze or can do sure yeah we see that a lot we have a lot of these low floats that"
+  },
+  {
+   "start": 625.06,
+   "end": 632.84,
+   "speaker": null,
+   "text": "can really get extremely parabolic and trap a lot of shorts how do you detect that um what we've"
+  },
+  {
+   "start": 632.84,
+   "end": 639.1,
+   "speaker": null,
+   "text": "noticed with a lot of these symbols that do end up trapping shorts and creating a squeeze is that"
+  },
+  {
+   "start": 639.1,
+   "end": 645.76,
+   "speaker": null,
+   "text": "whenever they look like they're weak they're not really going down so you have to spot what"
+  },
+  {
+   "start": 645.76,
+   "end": 652.64,
+   "speaker": null,
+   "text": "isn't happening and should be happening so if a trash name looks like it's going lower it breaks"
+  },
+  {
+   "start": 652.64,
+   "end": 658.54,
+   "speaker": null,
+   "text": "previous support and it just peaks below it and has no follow-through that's information right"
+  },
+  {
+   "start": 658.54,
+   "end": 663.12,
+   "speaker": null,
+   "text": "that's telling us there isn't any follow-through there's a lot of soaking a lot of buying going on"
+  },
+  {
+   "start": 663.12,
+   "end": 669.06,
+   "speaker": null,
+   "text": "there that's a lot of times a precursor to a squeeze later on right so that's the first thing"
+  },
+  {
+   "start": 669.06,
+   "end": 674.14,
+   "speaker": null,
+   "text": "we'll look for the other thing we're interested in is the time of day a lot of these low floats"
+  },
+  {
+   "start": 674.14,
+   "end": 677.26,
+   "speaker": null,
+   "text": "that end up running and having a multi-day run,"
+  },
+  {
+   "start": 678.02,
+   "end": 681.36,
+   "speaker": null,
+   "text": "they're making new highs after 10.30, 11 o'clock."
+  },
+  {
+   "start": 681.96,
+   "end": 684.16,
+   "speaker": null,
+   "text": "Most of these low floats, when they gap up,"
+  },
+  {
+   "start": 684.26,
+   "end": 686.06,
+   "speaker": null,
+   "text": "they're fading sometimes pre-market."
+  },
+  {
+   "start": 686.22,
+   "end": 687.72,
+   "speaker": null,
+   "text": "They've already given up a lot of the gains."
+  },
+  {
+   "start": 688.28,
+   "end": 691.08,
+   "speaker": null,
+   "text": "Sometimes they've given up a lot of the gains by 10, 10.30,"
+  },
+  {
+   "start": 691.62,
+   "end": 692.72,
+   "speaker": null,
+   "text": "and they continue lower."
+  },
+  {
+   "start": 692.72,
+   "end": 696.94,
+   "speaker": null,
+   "text": "So if they're making new highs after 10.30, 11 o'clock,"
+  },
+  {
+   "start": 697.08,
+   "end": 703.06,
+   "speaker": null,
+   "text": "that's another huge red flag saying this is potentially a squeeze"
+  },
+  {
+   "start": 703.06,
+   "end": 708.66,
+   "speaker": null,
+   "text": "that there could be a squeeze coming here so those are the two main ones when you're expecting"
+  },
+  {
+   "start": 708.66,
+   "end": 714.14,
+   "speaker": null,
+   "text": "something to happen and it doesn't just be careful and make sure that you know where your exits are"
+  },
+  {
+   "start": 714.14,
+   "end": 720.22,
+   "speaker": null,
+   "text": "before you even get in that way if it does not work you're not just being forced out of the trade"
+  },
+  {
+   "start": 720.22,
+   "end": 724.68,
+   "speaker": null,
+   "text": "you already know where you're getting out beforehand just as you mentioned pre-market"
+  },
+  {
+   "start": 724.68,
+   "end": 731.18,
+   "speaker": null,
+   "text": "there i'll ask you this question which came through is pre-market trading bad or as bad"
+  },
+  {
+   "start": 731.18,
+   "end": 736.54,
+   "speaker": null,
+   "text": "as the retail world says it is. So let me just rephrase that. I mean, what are your thoughts on"
+  },
+  {
+   "start": 736.54,
+   "end": 743.28,
+   "speaker": null,
+   "text": "pre-market trading? Yeah, we trade actively pre-market, but we won't just trade anything."
+  },
+  {
+   "start": 743.28,
+   "end": 748.72,
+   "speaker": null,
+   "text": "Obviously, it's got to have a reason for us to be in there. It has to have volume. When you pull up"
+  },
+  {
+   "start": 748.72,
+   "end": 754.1,
+   "speaker": null,
+   "text": "the chart, when you pull up the stock, it has to look like the market's already open and has to be"
+  },
+  {
+   "start": 754.1,
+   "end": 759.86,
+   "speaker": null,
+   "text": "trading with that type of liquidity. Otherwise, we won't look at it, right? So we're okay with"
+  },
+  {
+   "start": 759.86,
+   "end": 764.74,
+   "speaker": null,
+   "text": "trading pre-market it's just you got to make sure that it's not something very thin that you're not"
+  },
+  {
+   "start": 764.74,
+   "end": 771.12,
+   "speaker": null,
+   "text": "being moved around and being squeezed one way or another because there's no liquidity that's the"
+  },
+  {
+   "start": 771.12,
+   "end": 775.86,
+   "speaker": null,
+   "text": "main thing for us if it's got liquidity by all means we trade a pre-market we have no problem"
+  },
+  {
+   "start": 775.86,
+   "end": 783.24,
+   "speaker": null,
+   "text": "with that okay now just going back to the parabolic moves so i just previously asked you how to detect"
+  },
+  {
+   "start": 783.24,
+   "end": 788.4,
+   "speaker": null,
+   "text": "a short squeeze once the squeeze is over obviously i'm sort of simplifying it here"
+  },
+  {
+   "start": 788.4,
+   "end": 796.86,
+   "speaker": null,
+   "text": "how do you sense when a top may come in okay so to answer that let's back up a second let's talk"
+  },
+  {
+   "start": 796.86,
+   "end": 801.88,
+   "speaker": null,
+   "text": "about the short squeeze again what are the precursors for that short squeeze if you're"
+  },
+  {
+   "start": 801.88,
+   "end": 807.26,
+   "speaker": null,
+   "text": "trading the low flow let's say there's five million shares that's available on the market"
+  },
+  {
+   "start": 807.26,
+   "end": 819.3,
+   "speaker": null,
+   "text": "There's a float of 5 million, and the stock's already traded 20, 30, 50, 100 million shares by 10, 11 o'clock, and it's not really going down."
+  },
+  {
+   "start": 819.46,
+   "end": 820.2,
+   "speaker": null,
+   "text": "What does that tell you?"
+  },
+  {
+   "start": 820.66,
+   "end": 823.36,
+   "speaker": null,
+   "text": "It tells you that there's a lot of shares changing hands."
+  },
+  {
+   "start": 824.02,
+   "end": 832.08,
+   "speaker": null,
+   "text": "There are a lot of participants that are going in and out, and chances are whoever wanted to sell that got the ability to sell it there."
+  },
+  {
+   "start": 832.08,
+   "end": 849.58,
+   "speaker": null,
+   "text": "And if the price didn't really go down off of that, what we see with a lot of stocks that end up squeezing really hard is we have this theory on the desk that there's somebody that comes in, some big player that corners the float and says, okay, anything you want to sell, I'll buy it."
+  },
+  {
+   "start": 850.04,
+   "end": 858.72,
+   "speaker": null,
+   "text": "And then when they own most of the float, then they run it up and then they decide where to sell you the stock, right?"
+  },
+  {
+   "start": 858.72,
+   "end": 861.44,
+   "speaker": null,
+   "text": "So the shorts are pretty much in really bad shape."
+  },
+  {
+   "start": 862.08,
+   "end": 866.04,
+   "speaker": null,
+   "text": "And they're at the mercy of whenever that individual wants to sell them those shares."
+  },
+  {
+   "start": 866.8,
+   "end": 874.66,
+   "speaker": null,
+   "text": "So when something is running like that and it's a real parabolic, the slope is accelerating and it's going higher and higher."
+  },
+  {
+   "start": 875.2,
+   "end": 879.6,
+   "speaker": null,
+   "text": "And it's halting left and right and everybody's excited over the symbol."
+  },
+  {
+   "start": 881.1,
+   "end": 886.04,
+   "speaker": null,
+   "text": "Well, for that participant to be able to get out, he's going to leave a footprint behind."
+  },
+  {
+   "start": 886.4,
+   "end": 890.62,
+   "speaker": null,
+   "text": "And that usually tends to be with a lot of volume also at the top."
+  },
+  {
+   "start": 890.62,
+   "end": 919.78,
+   "speaker": null,
+   "text": "So we look for the parabolic. How do you know that it's the top? You look for the big volume. You want the volume because that's where the shorts are being forced out of their positions. That's where they're giving up. And that's where whoever cornered the float is saying, hey, I will sell it to you here. And they've decided when that happens. And from that point on, I'm guessing that that particular participant is now just selling on the way down and unwinding everything else that they have to sell."
+  },
+  {
+   "start": 920.62,
+   "end": 925.5,
+   "speaker": null,
+   "text": "Okay. This next question may sort of be referring to what you were talking about there,"
+  },
+  {
+   "start": 925.5,
+   "end": 931.16,
+   "speaker": null,
+   "text": "but how do you use order flow for execution on reversal setups?"
+  },
+  {
+   "start": 933.76,
+   "end": 941.98,
+   "speaker": null,
+   "text": "Yeah, exactly. So if it's extended, order flow could come in very handy. The velocity at which"
+  },
+  {
+   "start": 941.98,
+   "end": 951.04,
+   "speaker": null,
+   "text": "the tape is printing is important. The size of the prints is important and how they're being"
+  },
+  {
+   "start": 951.04,
+   "end": 957.74,
+   "speaker": null,
+   "text": "absorbed by the level two is also important. So if all of a sudden the stock has gone parabolic"
+  },
+  {
+   "start": 957.74,
+   "end": 964.02,
+   "speaker": null,
+   "text": "and it's extremely extended, let's say one ATR away from VWAP, two ATRs away from VWAP,"
+  },
+  {
+   "start": 964.52,
+   "end": 969.56,
+   "speaker": null,
+   "text": "very extended from short-term moving averages, and all of a sudden you have a lot of volume,"
+  },
+  {
+   "start": 969.68,
+   "end": 975.2,
+   "speaker": null,
+   "text": "the velocity picks up, and you have these massive prints that are going off, massive offers are"
+  },
+  {
+   "start": 975.2,
+   "end": 982.04,
+   "speaker": null,
+   "text": "coming in that tells us that the smart money the large players are selling there and then if if you"
+  },
+  {
+   "start": 982.04,
+   "end": 988.88,
+   "speaker": null,
+   "text": "see also a certain amount of soaking on the offer so let's say there's a thousand shares displayed"
+  },
+  {
+   "start": 988.88,
+   "end": 994.4,
+   "speaker": null,
+   "text": "and all of a sudden tens and hundreds of thousands of shares traded that price without that thousand"
+  },
+  {
+   "start": 994.4,
+   "end": 1000.38,
+   "speaker": null,
+   "text": "shares budging that tells us also that there's a lot of selling there so reading the tape there"
+  },
+  {
+   "start": 1000.38,
+   "end": 1007.12,
+   "speaker": null,
+   "text": "does come in handy but you got to be able to act quick and respond to that so volume velocity and"
+  },
+  {
+   "start": 1007.12,
+   "end": 1015.74,
+   "speaker": null,
+   "text": "soaking when shorting a parabolic move like we've been discussing here do you scale and slowly add"
+  },
+  {
+   "start": 1015.74,
+   "end": 1025.0,
+   "speaker": null,
+   "text": "into a top or do you wait for a clear lower high to get in short so the safer way to do it is to"
+  },
+  {
+   "start": 1025.0,
+   "end": 1031.82,
+   "speaker": null,
+   "text": "wait for that lower high right so something is going up is accelerating and it's it's peaking"
+  },
+  {
+   "start": 1031.82,
+   "end": 1036.94,
+   "speaker": null,
+   "text": "let's say now the top is in if we try to pick this top that's a very difficult trade and it's"
+  },
+  {
+   "start": 1036.94,
+   "end": 1042.52,
+   "speaker": null,
+   "text": "not really for beginners but that's where you get the most reward right but you have to be able to"
+  },
+  {
+   "start": 1042.52,
+   "end": 1047.68,
+   "speaker": null,
+   "text": "cut that trade off and and move on and close it if you're not right and try to get another time"
+  },
+  {
+   "start": 1047.68,
+   "end": 1052.04,
+   "speaker": null,
+   "text": "so that's a very difficult trade and it's not for beginners because a lot of times beginners will"
+  },
+  {
+   "start": 1052.04,
+   "end": 1058.32,
+   "speaker": null,
+   "text": "freeze up in that spot and and not cut that trade and something that's going as fast as it is as the"
+  },
+  {
+   "start": 1058.32,
+   "end": 1064.8,
+   "speaker": null,
+   "text": "symbol that we're talking about that can get far away from it really quickly and it can get ugly"
+  },
+  {
+   "start": 1064.8,
+   "end": 1071.44,
+   "speaker": null,
+   "text": "right so that top tick is very difficult our traders do it some like it and some do really"
+  },
+  {
+   "start": 1071.44,
+   "end": 1077.78,
+   "speaker": null,
+   "text": "well at it but it's not for newbies if you wait for that drop right so if the top is in"
+  },
+  {
+   "start": 1077.78,
+   "end": 1085.22,
+   "speaker": null,
+   "text": "the shorts covered they gave up the chasers got caught they chased in smart money is selling"
+  },
+  {
+   "start": 1085.22,
+   "end": 1090.52,
+   "speaker": null,
+   "text": "there chances are you're gonna have a big drop because there's that vacuum now there are those"
+  },
+  {
+   "start": 1090.52,
+   "end": 1096.06,
+   "speaker": null,
+   "text": "buyers that were chasing it up and bidding it up and not getting filled guess what the volume"
+  },
+  {
+   "start": 1096.06,
+   "end": 1102.78,
+   "speaker": null,
+   "text": "traded and now they're all filled who else is there nobody's there left anymore to um to buy"
+  },
+  {
+   "start": 1102.78,
+   "end": 1107.64,
+   "speaker": null,
+   "text": "the stock up right so there's a big drop and that's what the front side traders are looking to catch"
+  },
+  {
+   "start": 1107.64,
+   "end": 1113.84,
+   "speaker": null,
+   "text": "but then that lower high that comes afterwards if it's not able to make new highs on the next"
+  },
+  {
+   "start": 1113.84,
+   "end": 1120.6,
+   "speaker": null,
+   "text": "bounce the curl down there the age pattern lower high whatever you call it that's a safer entry"
+  },
+  {
+   "start": 1120.6,
+   "end": 1127.18,
+   "speaker": null,
+   "text": "and now you have a defined spot to trade against that high therefore if it does make all you know"
+  },
+  {
+   "start": 1127.18,
+   "end": 1133.26,
+   "speaker": null,
+   "text": "new highs again then you're getting out but that's a safer play and that's one that we like a lot"
+  },
+  {
+   "start": 1133.26,
+   "end": 1140.24,
+   "speaker": null,
+   "text": "this next question is not necessarily in regard to shorting parabolic moves"
+  },
+  {
+   "start": 1140.24,
+   "end": 1146.82,
+   "speaker": null,
+   "text": "but just in general how do you scale into positions and adjust risk accordingly"
+  },
+  {
+   "start": 1146.82,
+   "end": 1154.2,
+   "speaker": null,
+   "text": "unless my position is going to be so large that i have to scale in without choice"
+  },
+  {
+   "start": 1154.2,
+   "end": 1162.12,
+   "speaker": null,
+   "text": "i really prefer to do it in one or two shots i like to wait for the spot wait for my timing"
+  },
+  {
+   "start": 1162.12,
+   "end": 1168.28,
+   "speaker": null,
+   "text": "wait for the opportune time to hit it and then and then just go all in whenever whatever my risk"
+  },
+  {
+   "start": 1168.28,
+   "end": 1173.82,
+   "speaker": null,
+   "text": "allows me to go in I find that that's better for me because it allows me to sit on my hands more"
+  },
+  {
+   "start": 1173.82,
+   "end": 1181.16,
+   "speaker": null,
+   "text": "and wait as opposed to having some on and then scaling in and then allowing it to go against me"
+  },
+  {
+   "start": 1181.16,
+   "end": 1186.48,
+   "speaker": null,
+   "text": "and adding that's not the type of trader I am you know there are traders out there that that's what"
+  },
+  {
+   "start": 1186.48,
+   "end": 1191.16,
+   "speaker": null,
+   "text": "they like to do they as the higher it goes the more they'll add the more they like to trade and"
+  },
+  {
+   "start": 1191.16,
+   "end": 1196.24,
+   "speaker": null,
+   "text": "the more they'll short or as the stock is dropping and they're buying and they're keep on adding as"
+  },
+  {
+   "start": 1196.24,
+   "end": 1202.48,
+   "speaker": null,
+   "text": "it's going lower they might start with a starter and and get bigger as it confirms me personally"
+  },
+  {
+   "start": 1202.48,
+   "end": 1208.1,
+   "speaker": null,
+   "text": "i don't like to trade that way i like to just wait for my my opportune time and if i'm right"
+  },
+  {
+   "start": 1208.1,
+   "end": 1215.06,
+   "speaker": null,
+   "text": "and and i have been able to spot that inflection point where once i'm in there should be no turning"
+  },
+  {
+   "start": 1215.06,
+   "end": 1221.8,
+   "speaker": null,
+   "text": "back and then that's a great spot for me to enter and i want to have the full size on at that point"
+  },
+  {
+   "start": 1221.8,
+   "end": 1227.02,
+   "speaker": null,
+   "text": "and and if it's not that spot it's very easy for me to tell because the trade is going against me"
+  },
+  {
+   "start": 1227.02,
+   "end": 1234.68,
+   "speaker": null,
+   "text": "and i can get up other than parabolics what's one of your favorite small cap setups"
+  },
+  {
+   "start": 1234.68,
+   "end": 1241.04,
+   "speaker": null,
+   "text": "and what are some things within the setup that you're looking at to enter and exit the trade"
+  },
+  {
+   "start": 1241.04,
+   "end": 1248.44,
+   "speaker": null,
+   "text": "so parabolics is definitely a big one um the h pattern afterward after the parabolic that's key"
+  },
+  {
+   "start": 1248.44,
+   "end": 1254.58,
+   "speaker": null,
+   "text": "for us as well so something that's been running drops hard it's not able to make new highs that's"
+  },
+  {
+   "start": 1254.58,
+   "end": 1263.0,
+   "speaker": null,
+   "text": "a that's a secondary setup there really good you rarely see these small caps with like a rounding"
+  },
+  {
+   "start": 1263.0,
+   "end": 1269.3,
+   "speaker": null,
+   "text": "top you know rounding top means like every time it makes a new high it makes it by a lower and"
+  },
+  {
+   "start": 1269.3,
+   "end": 1274.32,
+   "speaker": null,
+   "text": "lower amount where it kind of slows down momentum is slowing and now it's shifting to the downside"
+  },
+  {
+   "start": 1274.32,
+   "end": 1286.62,
+   "speaker": null,
+   "text": "A lot of these small caps that we're talking about, they mostly end with some sort of acceleration to the upside and then just a sharp trap right afterwards."
+  },
+  {
+   "start": 1287.02,
+   "end": 1289.98,
+   "speaker": null,
+   "text": "So as far as small caps, those are my main ones."
+  },
+  {
+   "start": 1290.16,
+   "end": 1298.88,
+   "speaker": null,
+   "text": "Once it's backside, once it's already shown that it's backside, then the other thing that we could do is just get in on bounces."
+  },
+  {
+   "start": 1298.88,
+   "end": 1302.38,
+   "speaker": null,
+   "text": "If it's a downtrend and it's backside, we're looking for pops."
+  },
+  {
+   "start": 1302.38,
+   "end": 1312.3,
+   "speaker": null,
+   "text": "We're looking for sharp rallies that, you know, maybe it's short covering, maybe it's just some PR, some nonsense move, and we try to get in on those bounces."
+  },
+  {
+   "start": 1312.78,
+   "end": 1316.4,
+   "speaker": null,
+   "text": "So, those are the three real ways that we'll get in on small caps."
+  },
+  {
+   "start": 1317.04,
+   "end": 1322.88,
+   "speaker": null,
+   "text": "What if moving away from small caps, are there any long or short setups that are kind of like your go-to?"
+  },
+  {
+   "start": 1324.64,
+   "end": 1327.02,
+   "speaker": null,
+   "text": "In general, just any long or short setup?"
+  },
+  {
+   "start": 1327.02,
+   "end": 1328.64,
+   "speaker": null,
+   "text": "So, let's see."
+  },
+  {
+   "start": 1328.8,
+   "end": 1337.44,
+   "speaker": null,
+   "text": "So, in this market, since we bottomed in March, we've had a really strong rally off the lows, right?"
+  },
+  {
+   "start": 1337.66,
+   "end": 1341.2,
+   "speaker": null,
+   "text": "And the spies have put in pretty much a V bottom."
+  },
+  {
+   "start": 1342.12,
+   "end": 1343.42,
+   "speaker": null,
+   "text": "Nobody really expected that."
+  },
+  {
+   "start": 1344.18,
+   "end": 1349.9,
+   "speaker": null,
+   "text": "And we've had a lot of market-leading stocks that did extremely well."
+  },
+  {
+   "start": 1349.9,
+   "end": 1354.7,
+   "speaker": null,
+   "text": "You know, the Amazons, the Zooms, CRM, and NVIDIA."
+  },
+  {
+   "start": 1354.7,
+   "end": 1360.82,
+   "speaker": null,
+   "text": "So many symbols come to mind where not only did they bottom, they extremely outperformed the market."
+  },
+  {
+   "start": 1361.52,
+   "end": 1368.02,
+   "speaker": null,
+   "text": "So one of my favorite traits these days is to just look for these symbols that are really strong."
+  },
+  {
+   "start": 1369.08,
+   "end": 1375.66,
+   "speaker": null,
+   "text": "They might fit the CanSlim model where they're growing really well."
+  },
+  {
+   "start": 1376.28,
+   "end": 1380.16,
+   "speaker": null,
+   "text": "They have a new product that's disrupting the market, their segment."
+  },
+  {
+   "start": 1380.52,
+   "end": 1382.66,
+   "speaker": null,
+   "text": "It's really strong, making new highs."
+  },
+  {
+   "start": 1382.66,
+   "end": 1410.14,
+   "speaker": null,
+   "text": "And I tend to focus on the long side in those. I try to find dips within the trend or I try to find continuation patterns like flags and pennants to join the trend. But having that big picture of, hey, Peloton, they're really cornering the market. If their growth is through the roof, the stock's acting really well, let's find ways to trade on the long side during the day."
+  },
+  {
+   "start": 1410.14,
+   "end": 1425.94,
+   "speaker": null,
+   "text": "I'd rather not short those. And those ways might be, like I said, patterns such as retracements to a previous breakout, flags, and some failed short setups. So that's a key right there."
+  },
+  {
+   "start": 1425.94,
+   "end": 1428.26,
+   "speaker": null,
+   "text": "So big picture, it looks really good, right?"
+  },
+  {
+   "start": 1428.34,
+   "end": 1432.56,
+   "speaker": null,
+   "text": "It's strong on a daily, lots of catalysts, driving the stock up higher."
+  },
+  {
+   "start": 1433.3,
+   "end": 1444.86,
+   "speaker": null,
+   "text": "And then when we zoom in, whatever would get me in on a short setup, if that starts to fail, if a level gets broken and it can't follow through, now that becomes a long signal for me."
+  },
+  {
+   "start": 1445.54,
+   "end": 1445.78,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 1447.79,
+   "end": 1450.01,
+   "speaker": null,
+   "text": "This episode is brought to you by Google Chrome."
+  },
+  {
+   "start": 1450.25,
+   "end": 1453.25,
+   "speaker": null,
+   "text": "You think you know a browser, but Gemini and Chrome, that's new."
+  },
+  {
+   "start": 1453.25,
+   "end": 1455.47,
+   "speaker": null,
+   "text": "It can help you with practically anything on the web,"
+  },
+  {
+   "start": 1455.77,
+   "end": 1459.15,
+   "speaker": null,
+   "text": "like restoring a vintage motorcycle from a 50-page restoration block,"
+  },
+  {
+   "start": 1459.33,
+   "end": 1462.21,
+   "speaker": null,
+   "text": "or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 1462.63,
+   "end": 1463.97,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 1464.27,
+   "end": 1466.03,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 1466.39,
+   "end": 1467.69,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 1468.01,
+   "end": 1469.21,
+   "speaker": null,
+   "text": "Check responses set up required."
+  },
+  {
+   "start": 1469.37,
+   "end": 1471.35,
+   "speaker": null,
+   "text": "Compatibility and availability varies 18+."
+  },
+  {
+   "start": 1471.35,
+   "end": 1478.21,
+   "speaker": null,
+   "text": "I was an Avenger, but I'm not a hero anymore."
+  },
+  {
+   "start": 1480.55,
+   "end": 1484.37,
+   "speaker": null,
+   "text": "The Vision returns for the final chapter of the groundbreaking trilogy."
+  },
+  {
+   "start": 1484.55,
+   "end": 1486.29,
+   "speaker": null,
+   "text": "That family wasn't real."
+  },
+  {
+   "start": 1486.45,
+   "end": 1493.15,
+   "speaker": null,
+   "text": "sure about that? I had a father called Vision. How is this possible? Don't miss the two episode"
+  },
+  {
+   "start": 1493.15,
+   "end": 1498.65,
+   "speaker": null,
+   "text": "premiere of Marvel Television's Vision Quest. Nothing bonds a family together quite like"
+  },
+  {
+   "start": 1498.65,
+   "end": 1506.6,
+   "speaker": null,
+   "text": "Mortal Jeopardy. Now streaming only on Disney+. Someone has sent in a question here which I think"
+  },
+  {
+   "start": 1506.6,
+   "end": 1512.28,
+   "speaker": null,
+   "text": "is quite interesting. We'd love to hear how the firm traded big hype stocks like Kodak."
+  },
+  {
+   "start": 1512.28,
+   "end": 1519.56,
+   "speaker": null,
+   "text": "how do you manage risk with these massive spikes and stock holds max day losses sticking to trading"
+  },
+  {
+   "start": 1519.56,
+   "end": 1528.5,
+   "speaker": null,
+   "text": "rules managing emotion etc a lot of these symbols are just really wild um you know as a trader you"
+  },
+  {
+   "start": 1528.5,
+   "end": 1535.78,
+   "speaker": null,
+   "text": "look forward to these types of symbols you're like yay kodak can go from 20 to 60 in one day"
+  },
+  {
+   "start": 1535.78,
+   "end": 1544.48,
+   "speaker": null,
+   "text": "you can have spi the other day we had the stock go from a dollar to 40 and then back to 15 i think"
+  },
+  {
+   "start": 1544.48,
+   "end": 1550.7,
+   "speaker": null,
+   "text": "in the same day how do you manage risk as an intraday trader it's just incredible so as as"
+  },
+  {
+   "start": 1550.7,
+   "end": 1556.64,
+   "speaker": null,
+   "text": "traders we love that we want the volatility and we can't wait for a symbol to to move like that"
+  },
+  {
+   "start": 1556.64,
+   "end": 1561.22,
+   "speaker": null,
+   "text": "but now when you're wearing your risk manager hat on and you're monitoring traders and you want to"
+  },
+  {
+   "start": 1561.22,
+   "end": 1567.24,
+   "speaker": null,
+   "text": "make sure that nobody blows up you want to make sure that everybody's you know in a good spot to"
+  },
+  {
+   "start": 1567.24,
+   "end": 1571.26,
+   "speaker": null,
+   "text": "try to capitalize on it rather than get hurt then it's you got to approach a little bit differently"
+  },
+  {
+   "start": 1571.26,
+   "end": 1577.46,
+   "speaker": null,
+   "text": "one of the takeaway videos we did recently was about spi and i had to call a meeting"
+  },
+  {
+   "start": 1577.46,
+   "end": 1584.84,
+   "speaker": null,
+   "text": "spi and you mentioned kodak but it's the same idea spi midday we called the meeting we all"
+  },
+  {
+   "start": 1584.84,
+   "end": 1591.08,
+   "speaker": null,
+   "text": "jump on a zoom call and i said guys what the f are we doing here everybody's trading front"
+  },
+  {
+   "start": 1591.08,
+   "end": 1597.02,
+   "speaker": null,
+   "text": "side everybody's so convinced that the stock is going down meanwhile the stock's 18 or 15 or"
+  },
+  {
+   "start": 1597.02,
+   "end": 1602.28,
+   "speaker": null,
+   "text": "whatever it was and everybody you look at my screen and everybody's short and it's like it's"
+  },
+  {
+   "start": 1602.28,
+   "end": 1608.16,
+   "speaker": null,
+   "text": "a nightmare as as a risk manager because like well how many times is each trader going to try this"
+  },
+  {
+   "start": 1608.16,
+   "end": 1615.18,
+   "speaker": null,
+   "text": "thing before they realize okay maybe it's not going down and it really starts to add up right"
+  },
+  {
+   "start": 1615.18,
+   "end": 1625.42,
+   "speaker": null,
+   "text": "So on our part, it's really important to monitor those symbols and to be in touch with the traders throughout the day and just make sure, hey, make sure you're waiting for your setup."
+  },
+  {
+   "start": 1626.02,
+   "end": 1629.3,
+   "speaker": null,
+   "text": "Don't just be in emotionally because you know it's going down."
+  },
+  {
+   "start": 1629.9,
+   "end": 1631.94,
+   "speaker": null,
+   "text": "Make sure that you have a reason to be in."
+  },
+  {
+   "start": 1632.1,
+   "end": 1638.64,
+   "speaker": null,
+   "text": "Preferably wait for that backside because once the backside is in, that's going to be easier."
+  },
+  {
+   "start": 1638.64,
+   "end": 1642.92,
+   "speaker": null,
+   "text": "But then you look at SPI and this thing kept halting left and right."
+  },
+  {
+   "start": 1643.06,
+   "end": 1644.78,
+   "speaker": null,
+   "text": "It went from 20 to 30 to 40."
+  },
+  {
+   "start": 1645.18,
+   "end": 1647.7,
+   "speaker": null,
+   "text": "And then from 40, I think it opened down to 25."
+  },
+  {
+   "start": 1649.26,
+   "end": 1650.36,
+   "speaker": null,
+   "text": "It was just incredible."
+  },
+  {
+   "start": 1651.26,
+   "end": 1653.14,
+   "speaker": null,
+   "text": "It's very hard to manage risk that way."
+  },
+  {
+   "start": 1653.26,
+   "end": 1658.54,
+   "speaker": null,
+   "text": "So a lot of the traders just end up leaving it alone and saying, I'm going to wait."
+  },
+  {
+   "start": 1658.84,
+   "end": 1660.04,
+   "speaker": null,
+   "text": "I'm going to wait for this thing."
+  },
+  {
+   "start": 1660.18,
+   "end": 1668.28,
+   "speaker": null,
+   "text": "I don't care if it goes from 40 to 25 without me, but maybe when it goes to 25, it gives"
+  },
+  {
+   "start": 1668.28,
+   "end": 1671.82,
+   "speaker": null,
+   "text": "me a trade where I can try to make $5, $10, $15 on the way down."
+  },
+  {
+   "start": 1673.06,
+   "end": 1674.22,
+   "speaker": null,
+   "text": "So it's really hard."
+  },
+  {
+   "start": 1674.28,
+   "end": 1675.12,
+   "speaker": null,
+   "text": "How do we manage it?"
+  },
+  {
+   "start": 1675.18,
+   "end": 1685.28,
+   "speaker": null,
+   "text": "Position sizing, just constantly being in touch with the traders, making sure that they're not just trading emotionally, not just in and out for the sake of being in and out."
+  },
+  {
+   "start": 1685.74,
+   "end": 1687.76,
+   "speaker": null,
+   "text": "Really wait for the best setups in it."
+  },
+  {
+   "start": 1688.2,
+   "end": 1693.8,
+   "speaker": null,
+   "text": "Because if you run out of ammo, then you're not going to be able to hit it."
+  },
+  {
+   "start": 1694.3,
+   "end": 1698.56,
+   "speaker": null,
+   "text": "Opportunity looks great, but if you're out of ammo, a lot of times you're not going to be able to hit it again."
+  },
+  {
+   "start": 1698.56,
+   "end": 1702.1,
+   "speaker": null,
+   "text": "So it's important to just size down."
+  },
+  {
+   "start": 1702.1,
+   "end": 1706.46,
+   "speaker": null,
+   "text": "and we have traders just have no interest in trading those days in those symbols because"
+  },
+  {
+   "start": 1706.46,
+   "end": 1714.06,
+   "speaker": null,
+   "text": "it's just too difficult so when you have these like extraordinary situations like this"
+  },
+  {
+   "start": 1714.06,
+   "end": 1720.04,
+   "speaker": null,
+   "text": "do you increase the amount of risk that you're giving yourself on that day"
+  },
+  {
+   "start": 1720.04,
+   "end": 1726.32,
+   "speaker": null,
+   "text": "are you a little bit more flexible in that regard or is it still just the same as any other day"
+  },
+  {
+   "start": 1726.32,
+   "end": 1733.1,
+   "speaker": null,
+   "text": "so each trader has a lockout and we call that a speed bump where once they've hit a certain max"
+  },
+  {
+   "start": 1733.1,
+   "end": 1741.4,
+   "speaker": null,
+   "text": "loss they they are locked out of trading at that point they have to chat with their manager or with"
+  },
+  {
+   "start": 1741.4,
+   "end": 1748.24,
+   "speaker": null,
+   "text": "me or with mike and explain why they want to be unlocked right so if if it seems that the trader"
+  },
+  {
+   "start": 1748.24,
+   "end": 1757.2,
+   "speaker": null,
+   "text": "is not on tilt seems like the trader is just you know hit a few bad trades happen sometimes you get"
+  },
+  {
+   "start": 1757.2,
+   "end": 1764.0,
+   "speaker": null,
+   "text": "a streak of trades that don't work there's still opportunity there traders thinking clearly then we"
+  },
+  {
+   "start": 1764.0,
+   "end": 1770.28,
+   "speaker": null,
+   "text": "give him an unlock and he can keep going he gets more risk but if if we see that it's that the"
+  },
+  {
+   "start": 1770.28,
+   "end": 1777.2,
+   "speaker": null,
+   "text": "trader is not put on the best trades till now he's trading emotionally is afraid of missing out on the"
+  },
+  {
+   "start": 1777.2,
+   "end": 1782.94,
+   "speaker": null,
+   "text": "trade constantly, just getting back in after closing the trade. These are things that we"
+  },
+  {
+   "start": 1782.94,
+   "end": 1787.26,
+   "speaker": null,
+   "text": "don't like and they probably won't get unlocked that day. They'll have to come back in another day."
+  },
+  {
+   "start": 1787.56,
+   "end": 1796.01,
+   "speaker": null,
+   "text": "I think this question ties in neatly with the previous one around Kodak and SPI."
+  },
+  {
+   "start": 1796.71,
+   "end": 1802.01,
+   "speaker": null,
+   "text": "There's a question here with regard to SRNE. I'm not familiar with the story behind this,"
+  },
+  {
+   "start": 1802.01,
+   "end": 1805.09,
+   "speaker": null,
+   "text": "but I presume it's probably much long similar lines."
+  },
+  {
+   "start": 1806.09,
+   "end": 1808.31,
+   "speaker": null,
+   "text": "When you see a stock like SRNE"
+  },
+  {
+   "start": 1808.31,
+   "end": 1811.65,
+   "speaker": null,
+   "text": "gapping and developing bullish price action,"
+  },
+  {
+   "start": 1812.31,
+   "end": 1815.65,
+   "speaker": null,
+   "text": "do you stay bearish due to its fundamentals and filings"
+  },
+  {
+   "start": 1815.65,
+   "end": 1818.37,
+   "speaker": null,
+   "text": "or neutral and obey what the chart says?"
+  },
+  {
+   "start": 1820.05,
+   "end": 1822.49,
+   "speaker": null,
+   "text": "Right, so SRNE is that COVID stock"
+  },
+  {
+   "start": 1822.49,
+   "end": 1827.13,
+   "speaker": null,
+   "text": "that is working on developing a drug for COVID."
+  },
+  {
+   "start": 1827.81,
+   "end": 1830.49,
+   "speaker": null,
+   "text": "It's been in play, it's had a lot of strength."
+  },
+  {
+   "start": 1830.49,
+   "end": 1834.49,
+   "speaker": null,
+   "text": "The fundamentals say that this is a toxic stock."
+  },
+  {
+   "start": 1834.59,
+   "end": 1837.01,
+   "speaker": null,
+   "text": "Every time it gaps up, there's an offering."
+  },
+  {
+   "start": 1837.53,
+   "end": 1838.59,
+   "speaker": null,
+   "text": "They don't make any money."
+  },
+  {
+   "start": 1838.85,
+   "end": 1840.39,
+   "speaker": null,
+   "text": "This is going to go back down."
+  },
+  {
+   "start": 1841.19,
+   "end": 1842.33,
+   "speaker": null,
+   "text": "And now here you are."
+  },
+  {
+   "start": 1842.83,
+   "end": 1846.95,
+   "speaker": null,
+   "text": "You're short, and you know that the stock's going lower, but the stock is not, right?"
+  },
+  {
+   "start": 1846.99,
+   "end": 1847.87,
+   "speaker": null,
+   "text": "It's heading higher."
+  },
+  {
+   "start": 1848.91,
+   "end": 1852.65,
+   "speaker": null,
+   "text": "So we are price action traders."
+  },
+  {
+   "start": 1853.29,
+   "end": 1858.83,
+   "speaker": null,
+   "text": "We can have a thesis, whether it's fundamental or whatever it is, filings."
+  },
+  {
+   "start": 1858.83,
+   "end": 1865.89,
+   "speaker": null,
+   "text": "but if the price is not adhering to what we're we need the stock to do then then we have to get out"
+  },
+  {
+   "start": 1865.89,
+   "end": 1871.83,
+   "speaker": null,
+   "text": "there's just there's nothing else to it you can try it again another time maybe at a better"
+  },
+  {
+   "start": 1871.83,
+   "end": 1878.63,
+   "speaker": null,
+   "text": "opportunity maybe at a higher price maybe another day but you can't just be in there and say well"
+  },
+  {
+   "start": 1878.63,
+   "end": 1883.85,
+   "speaker": null,
+   "text": "this is a this is a trash company it's going to drop an offering i'm going to sit here and wait"
+  },
+  {
+   "start": 1883.85,
+   "end": 1890.05,
+   "speaker": null,
+   "text": "for them to drop that offering, or it's such a garbage company that every time it's run up,"
+  },
+  {
+   "start": 1890.11,
+   "end": 1895.47,
+   "speaker": null,
+   "text": "it's failed before. You can have a little bit of bias, but you can't just sit there and watch the"
+  },
+  {
+   "start": 1895.47,
+   "end": 1900.85,
+   "speaker": null,
+   "text": "thing go against you and keep running. You have to have the point where you're getting out. And"
+  },
+  {
+   "start": 1900.85,
+   "end": 1906.39,
+   "speaker": null,
+   "text": "it's better that you have that spot beforehand. You know what that is. Otherwise, if you don't"
+  },
+  {
+   "start": 1906.39,
+   "end": 1911.57,
+   "speaker": null,
+   "text": "have it, then the stock's going to find that spot and get you out. It's going to force you out."
+  },
+  {
+   "start": 1911.57,
+   "end": 1918.17,
+   "speaker": null,
+   "text": "it's happened to me so many times you know in preparation for this for this uh chat i went"
+  },
+  {
+   "start": 1918.17,
+   "end": 1922.65,
+   "speaker": null,
+   "text": "back and for the last couple years i pulled up all my biggest winners and biggest losers and i"
+  },
+  {
+   "start": 1922.65,
+   "end": 1927.01,
+   "speaker": null,
+   "text": "just you know i started looking at the biggest losers i'm like man every time i get into a stock"
+  },
+  {
+   "start": 1927.01,
+   "end": 1932.09,
+   "speaker": null,
+   "text": "and and i don't really have an idea of where my stop is where i'm going to call it quits on this"
+  },
+  {
+   "start": 1932.09,
+   "end": 1938.09,
+   "speaker": null,
+   "text": "symbol um that's the one i really get hurt and instead of me deciding where i'm getting out"
+  },
+  {
+   "start": 1938.09,
+   "end": 1945.53,
+   "speaker": null,
+   "text": "the market decides that and i say usually not at a good spot yeah i think it's if you don't"
+  },
+  {
+   "start": 1945.53,
+   "end": 1950.79,
+   "speaker": null,
+   "text": "cut the trade quickly and you let it run against run against you too far it's like"
+  },
+  {
+   "start": 1950.79,
+   "end": 1956.85,
+   "speaker": null,
+   "text": "you don't want to be cutting the top right it's it's that fair of cutting the top"
+  },
+  {
+   "start": 1956.85,
+   "end": 1962.31,
+   "speaker": null,
+   "text": "exactly and that's what you see with these symbols when they're running right like you"
+  },
+  {
+   "start": 1962.31,
+   "end": 1968.43,
+   "speaker": null,
+   "text": "see a trader get in they'll short it and then it goes up and they get stopped out and the worst"
+  },
+  {
+   "start": 1968.43,
+   "end": 1972.57,
+   "speaker": null,
+   "text": "thing for a trader is the second they close it out the thing goes right back down they're like"
+  },
+  {
+   "start": 1972.57,
+   "end": 1978.47,
+   "speaker": null,
+   "text": "oh shit i gotta get back in and then they chase in when it's going down and then guess what it's"
+  },
+  {
+   "start": 1978.47,
+   "end": 1983.41,
+   "speaker": null,
+   "text": "an uptrend you just shorted the bottom of a pullback in an uptrend and now it's going back up"
+  },
+  {
+   "start": 1983.41,
+   "end": 1989.63,
+   "speaker": null,
+   "text": "and i if you if yeah you really want to know where you're getting out let the let the price tell you"
+  },
+  {
+   "start": 1989.63,
+   "end": 1994.77,
+   "speaker": null,
+   "text": "where yeah your fundamentals are right but right now is not the right time try it another time"
+  },
+  {
+   "start": 1994.77,
+   "end": 2001.33,
+   "speaker": null,
+   "text": "and give yourself the ammo to to try it a couple of times are there traders that say hey this is"
+  },
+  {
+   "start": 2001.33,
+   "end": 2008.37,
+   "speaker": null,
+   "text": "a garbage symbol it's five it's 10 it's 15 and guess what i'm going to keep adding and i've got"
+  },
+  {
+   "start": 2008.37,
+   "end": 2015.31,
+   "speaker": null,
+   "text": "the bankroll and i can keep adding and it's not going to phase me i know the end result let's use"
+  },
+  {
+   "start": 2015.31,
+   "end": 2020.47,
+   "speaker": null,
+   "text": "laughing last are there traders that could do that yeah i'm sure there are i know of a couple"
+  },
+  {
+   "start": 2020.47,
+   "end": 2027.25,
+   "speaker": null,
+   "text": "but for the most part i most traders just puke it out at the worst time and and don't have the"
+  },
+  {
+   "start": 2027.25,
+   "end": 2033.95,
+   "speaker": null,
+   "text": "bankroll to to be able to ride that out so yeah i i'm all for just saying hey i've been wrong"
+  },
+  {
+   "start": 2033.95,
+   "end": 2041.87,
+   "speaker": null,
+   "text": "let me try it another time right so this next category of questions i've put into trade"
+  },
+  {
+   "start": 2041.87,
+   "end": 2046.81,
+   "speaker": null,
+   "text": "management that includes risk obviously we've talked about risk a little bit here but there's"
+  },
+  {
+   "start": 2046.81,
+   "end": 2053.75,
+   "speaker": null,
+   "text": "a few more questions on that topic how do you adjust your position size and daily risk after"
+  },
+  {
+   "start": 2053.75,
+   "end": 2059.41,
+   "speaker": null,
+   "text": "having multiple red days consecutively and how do you approach it when on a winning streak"
+  },
+  {
+   "start": 2059.41,
+   "end": 2066.59,
+   "speaker": null,
+   "text": "good one good question because we're faced with that every single day right it's either we got"
+  },
+  {
+   "start": 2066.59,
+   "end": 2073.31,
+   "speaker": null,
+   "text": "to size down or we got to size up or we just stay the course cut in half if i'm having a shitty run"
+  },
+  {
+   "start": 2073.31,
+   "end": 2078.85,
+   "speaker": null,
+   "text": "cut it in half my whatever my lockout is on the day cut it in half and if it's i'm still not"
+  },
+  {
+   "start": 2078.85,
+   "end": 2084.03,
+   "speaker": null,
+   "text": "running well cutting half again and keep doing that until i can get a green day until i could"
+  },
+  {
+   "start": 2084.03,
+   "end": 2089.77,
+   "speaker": null,
+   "text": "get another green day and i can get a consecutive run where i'm having some green days some momentum"
+  },
+  {
+   "start": 2089.77,
+   "end": 2095.47,
+   "speaker": null,
+   "text": "them. I'm thinking clearly again. I've got my confidence back. And then let's size back up."
+  },
+  {
+   "start": 2096.29,
+   "end": 2101.43,
+   "speaker": null,
+   "text": "So if I'm not running well, just cutting in half and cutting in half again. I keep doing that until"
+  },
+  {
+   "start": 2101.43,
+   "end": 2107.63,
+   "speaker": null,
+   "text": "you get your footing, until you stop that slide, stop the bleeding. And then there's always going"
+  },
+  {
+   "start": 2107.63,
+   "end": 2112.11,
+   "speaker": null,
+   "text": "to be a time to make that money back. But don't try to do it whenever things aren't working."
+  },
+  {
+   "start": 2112.59,
+   "end": 2117.65,
+   "speaker": null,
+   "text": "Don't try to do it whenever either you're not reading the market well, or your strategy is"
+  },
+  {
+   "start": 2117.65,
+   "end": 2123.71,
+   "speaker": null,
+   "text": "not lining up with the market well or for whatever reason we don't care why just cut in half and do"
+  },
+  {
+   "start": 2123.71,
+   "end": 2129.83,
+   "speaker": null,
+   "text": "less and then get your footing and and size up when the time becomes right and to answer the"
+  },
+  {
+   "start": 2129.83,
+   "end": 2135.77,
+   "speaker": null,
+   "text": "second part of that question how do you size up um you know stan who's been on your show before"
+  },
+  {
+   "start": 2135.77,
+   "end": 2144.01,
+   "speaker": null,
+   "text": "he kind of came up with this basic idea of hey let's take our 21 day average of our green trades"
+  },
+  {
+   "start": 2144.01,
+   "end": 2151.29,
+   "speaker": null,
+   "text": "of our green days so the average green day for the last 21 days and make that your lockout or"
+  },
+  {
+   "start": 2151.29,
+   "end": 2157.65,
+   "speaker": null,
+   "text": "some variation of that so that when you do get locked out you're kind of like just giving back"
+  },
+  {
+   "start": 2157.65,
+   "end": 2165.81,
+   "speaker": null,
+   "text": "one day's worth of losses right one day's worth of gains so if my average winning day is x for"
+  },
+  {
+   "start": 2165.81,
+   "end": 2172.61,
+   "speaker": null,
+   "text": "the last 21 days that's my lockout and then what that forces me to do is all of a sudden i'm like"
+  },
+  {
+   "start": 2172.61,
+   "end": 2177.99,
+   "speaker": null,
+   "text": "wow, I want to put this trade on, but I'm really going to be selective because I want to make sure"
+  },
+  {
+   "start": 2177.99,
+   "end": 2182.21,
+   "speaker": null,
+   "text": "that average stays high because that's what's going to get my lockout bumped even higher."
+  },
+  {
+   "start": 2182.95,
+   "end": 2189.03,
+   "speaker": null,
+   "text": "So traders become really aware of what they're trading and why they're doing it. Is this going"
+  },
+  {
+   "start": 2189.03,
+   "end": 2194.11,
+   "speaker": null,
+   "text": "to be the one that's going to allow me to bring up my average higher because I want to keep sizing"
+  },
+  {
+   "start": 2194.11,
+   "end": 2201.45,
+   "speaker": null,
+   "text": "up? I want to keep doing more. So just some metric of your average winning day, because you really"
+  },
+  {
+   "start": 2201.45,
+   "end": 2206.67,
+   "speaker": null,
+   "text": "don't want to give back more than one or two winning days if you give back a month's worth"
+  },
+  {
+   "start": 2206.67,
+   "end": 2214.25,
+   "speaker": null,
+   "text": "of trades of pnl in one trade then it's just it's a tough spot to be in as a trader i like that"
+  },
+  {
+   "start": 2214.25,
+   "end": 2219.77,
+   "speaker": null,
+   "text": "concept that's that seems quite clever yeah and a lot of guys started using it stan kind of"
+  },
+  {
+   "start": 2219.77,
+   "end": 2226.05,
+   "speaker": null,
+   "text": "made up this cool spreadsheet and and he chatted about it with our traders and more and more guys"
+  },
+  {
+   "start": 2226.05,
+   "end": 2232.71,
+   "speaker": null,
+   "text": "started using it and and yeah we like it a lot it's just if you're not making x on average per"
+  },
+  {
+   "start": 2232.71,
+   "end": 2241.57,
+   "speaker": null,
+   "text": "day you really shouldn't be losing that much yeah yeah okay nice during periods of tilt associated"
+  },
+  {
+   "start": 2241.57,
+   "end": 2248.67,
+   "speaker": null,
+   "text": "with one particular setup giving back a month's work of profit do you size down on that particular"
+  },
+  {
+   "start": 2248.67,
+   "end": 2256.45,
+   "speaker": null,
+   "text": "setup only or do you size down for all of your setups um did that yeah that question make sense"
+  },
+  {
+   "start": 2256.45,
+   "end": 2263.99,
+   "speaker": null,
+   "text": "yeah yeah yeah for sure i mean if if i don't care why if it's a one setup or if i'm not trading well"
+  },
+  {
+   "start": 2263.99,
+   "end": 2270.09,
+   "speaker": null,
+   "text": "if i'm giving back a month's worth of pnl and in one trade then i've got a size down because i'm"
+  },
+  {
+   "start": 2270.09,
+   "end": 2275.87,
+   "speaker": null,
+   "text": "i'm emotional i'm probably going to try to make it back um that's a pretty big loss to lose one"
+  },
+  {
+   "start": 2275.87,
+   "end": 2280.39,
+   "speaker": null,
+   "text": "months worth of P&L. So yeah, definitely size down overall, not just for that setup."
+  },
+  {
+   "start": 2280.85,
+   "end": 2291.54,
+   "speaker": null,
+   "text": "For short-term equity trading days, maybe weeks, how do you trail a stop? I guess asking you this"
+  },
+  {
+   "start": 2291.54,
+   "end": 2296.96,
+   "speaker": null,
+   "text": "question, it's probably more appropriate to ask about on an intraday basis. Yeah. How do you trail"
+  },
+  {
+   "start": 2296.96,
+   "end": 2303.16,
+   "speaker": null,
+   "text": "a stop or do you have a fixed target for where you exit the position? So I guess kind of talking"
+  },
+  {
+   "start": 2303.16,
+   "end": 2307.76,
+   "speaker": null,
+   "text": "about two different things there trailing a stop for managing the trade and then finally exiting"
+  },
+  {
+   "start": 2307.76,
+   "end": 2314.93,
+   "speaker": null,
+   "text": "the trade um when i get in i want to have an idea of what i can potentially make on the trade"
+  },
+  {
+   "start": 2314.93,
+   "end": 2319.83,
+   "speaker": null,
+   "text": "have some sort of a target it's not a hard target where if it gets there i'm closing the trade you"
+  },
+  {
+   "start": 2319.83,
+   "end": 2325.11,
+   "speaker": null,
+   "text": "know i'm up three hours thank you very much i'm done no it's more of like well i can kind of target"
+  },
+  {
+   "start": 2325.11,
+   "end": 2331.63,
+   "speaker": null,
+   "text": "three hours five hours whatever the setup calls for and and that's kind of where i'm targeting"
+  },
+  {
+   "start": 2331.63,
+   "end": 2333.69,
+   "speaker": null,
+   "text": "but I won't get out there just because it's hit it."
+  },
+  {
+   "start": 2333.75,
+   "end": 2334.73,
+   "speaker": null,
+   "text": "I want to try to make more."
+  },
+  {
+   "start": 2335.55,
+   "end": 2340.89,
+   "speaker": null,
+   "text": "And as far as trailing goes, I like to trail to previous pivots."
+  },
+  {
+   "start": 2341.41,
+   "end": 2343.91,
+   "speaker": null,
+   "text": "I don't like trailing by a fixed dollar amount,"
+  },
+  {
+   "start": 2344.59,
+   "end": 2350.11,
+   "speaker": null,
+   "text": "like by trailed a symbol by 20 cents or 50 cents or one ATR I've seen traders do."
+  },
+  {
+   "start": 2350.49,
+   "end": 2355.19,
+   "speaker": null,
+   "text": "I just like to say if there's a trend, let's say the stock's going up"
+  },
+  {
+   "start": 2355.19,
+   "end": 2357.93,
+   "speaker": null,
+   "text": "and every time the stock pulls back, it makes a higher low."
+  },
+  {
+   "start": 2358.59,
+   "end": 2366.87,
+   "speaker": null,
+   "text": "Well, if it's not able to get below a previous low, that's a good spot for me to put my stop because it's proven that there's support there."
+  },
+  {
+   "start": 2367.11,
+   "end": 2375.47,
+   "speaker": null,
+   "text": "It's proven that there's an inflection point there, that the buyers are in control, the sellers could not overpower the buyers, and the stock went up from there."
+  },
+  {
+   "start": 2376.13,
+   "end": 2379.05,
+   "speaker": null,
+   "text": "And that's how I tend to trail my stop."
+  },
+  {
+   "start": 2379.11,
+   "end": 2380.93,
+   "speaker": null,
+   "text": "Just move it to right below that spot."
+  },
+  {
+   "start": 2381.27,
+   "end": 2383.61,
+   "speaker": null,
+   "text": "If it breaks that, then that means the trend has changed."
+  },
+  {
+   "start": 2384.07,
+   "end": 2385.87,
+   "speaker": null,
+   "text": "Otherwise, I want to keep going and staying with the trade."
+  },
+  {
+   "start": 2386.59,
+   "end": 2386.81,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 2387.93,
+   "end": 2398.63,
+   "speaker": null,
+   "text": "This next question, the person says, I have been struggling with my exits lately. What criteria do you consider prior to exiting a profitable trade?"
+  },
+  {
+   "start": 2399.67,
+   "end": 2414.45,
+   "speaker": null,
+   "text": "Okay, good. So this is kind of a follow up to the previous one. I should say that, you know, I don't only trail my stops, right? So I do also take pieces off as it's working, but I do want to make sure that I have some for the bigger move."
+  },
+  {
+   "start": 2414.45,
+   "end": 2439.93,
+   "speaker": null,
+   "text": "All right, so if I'm trading a setup where on my parabolic, I am looking for a stock that's running up, and I tend to see from my history that I will make anywhere from like two to three R's on average on that setup, but with maybe like a 75% win rate, then I'm kind of going for that two to three to four R range, right?"
+  },
+  {
+   "start": 2439.93,
+   "end": 2445.51,
+   "speaker": null,
+   "text": "And I will trim when the stock gives me that, right?"
+  },
+  {
+   "start": 2445.57,
+   "end": 2447.63,
+   "speaker": null,
+   "text": "So a lot of it is very setup specific."
+  },
+  {
+   "start": 2448.13,
+   "end": 2458.69,
+   "speaker": null,
+   "text": "I'm going to trail my stock very differently for something that's parabolic and is now just coming back in line and coming back to the averages and coming back to earth."
+  },
+  {
+   "start": 2458.69,
+   "end": 2464.95,
+   "speaker": null,
+   "text": "and i'm going to trade trail that very differently than um a short that's trending down and making"
+  },
+  {
+   "start": 2464.95,
+   "end": 2472.49,
+   "speaker": null,
+   "text": "lower lower lower highs in in lower lower lower high setup i'm more likely to just trail it with"
+  },
+  {
+   "start": 2472.49,
+   "end": 2477.29,
+   "speaker": null,
+   "text": "with pivots just let it keep going and stop me out whenever you reclaim a previous high"
+  },
+  {
+   "start": 2477.29,
+   "end": 2484.05,
+   "speaker": null,
+   "text": "whereas if it's just more like a retracement uh mean reversion type of a trade then i'm kind of"
+  },
+  {
+   "start": 2484.05,
+   "end": 2490.35,
+   "speaker": null,
+   "text": "going for that preset number like two three four hours give it to me give me that high win rate and"
+  },
+  {
+   "start": 2490.35,
+   "end": 2495.89,
+   "speaker": null,
+   "text": "i'm out what would you suggest to someone who usually scalps out too early on trades"
+  },
+  {
+   "start": 2495.89,
+   "end": 2505.23,
+   "speaker": null,
+   "text": "force yourself to to trail a little bit maybe not the whole thing but some and and also try to"
+  },
+  {
+   "start": 2505.23,
+   "end": 2510.37,
+   "speaker": null,
+   "text": "explore what might be causing you to take a trade off too soon is it because you're too big and you"
+  },
+  {
+   "start": 2510.37,
+   "end": 2514.37,
+   "speaker": null,
+   "text": "see it you see the number on your screen and you see the pnl you're like i gotta grab it"
+  },
+  {
+   "start": 2514.37,
+   "end": 2516.89,
+   "speaker": null,
+   "text": "and that gets you emotional?"
+  },
+  {
+   "start": 2517.47,
+   "end": 2521.99,
+   "speaker": null,
+   "text": "Or is it maybe that you don't have a predetermined list"
+  },
+  {
+   "start": 2521.99,
+   "end": 2524.65,
+   "speaker": null,
+   "text": "of why you're allowed to exit, right?"
+  },
+  {
+   "start": 2524.73,
+   "end": 2525.85,
+   "speaker": null,
+   "text": "So make a list."
+  },
+  {
+   "start": 2526.15,
+   "end": 2527.83,
+   "speaker": null,
+   "text": "What are the reasons you're allowed to exit"
+  },
+  {
+   "start": 2527.83,
+   "end": 2529.63,
+   "speaker": null,
+   "text": "this particular setup?"
+  },
+  {
+   "start": 2530.07,
+   "end": 2531.97,
+   "speaker": null,
+   "text": "One might be approaching support."
+  },
+  {
+   "start": 2532.51,
+   "end": 2534.37,
+   "speaker": null,
+   "text": "One might be, let's say for short,"
+  },
+  {
+   "start": 2534.49,
+   "end": 2535.51,
+   "speaker": null,
+   "text": "you're approaching support."
+  },
+  {
+   "start": 2536.05,
+   "end": 2537.95,
+   "speaker": null,
+   "text": "Another one might be the trend has changed."
+  },
+  {
+   "start": 2538.59,
+   "end": 2541.63,
+   "speaker": null,
+   "text": "It's now a positive trend, reclaimed highs."
+  },
+  {
+   "start": 2541.67,
+   "end": 2542.53,
+   "speaker": null,
+   "text": "That's another reason."
+  },
+  {
+   "start": 2542.53,
+   "end": 2550.69,
+   "speaker": null,
+   "text": "um pr hits it gets extended to the downside uh it gets power at the inverse of parabolic it"
+  },
+  {
+   "start": 2550.69,
+   "end": 2556.25,
+   "speaker": null,
+   "text": "really shoots to the downside volume kicks in all the longs panic out that's another reason to exit"
+  },
+  {
+   "start": 2556.25,
+   "end": 2562.55,
+   "speaker": null,
+   "text": "so each setup is going to have that set of rules for me and say these are the ways that i'm allowed"
+  },
+  {
+   "start": 2562.55,
+   "end": 2569.27,
+   "speaker": null,
+   "text": "to exit this particular setup and now i have something to hold myself accountable to i have"
+  },
+  {
+   "start": 2569.27,
+   "end": 2573.41,
+   "speaker": null,
+   "text": "I can grade myself and say, okay, at the end of the day, what do you give yourself?"
+  },
+  {
+   "start": 2573.47,
+   "end": 2575.21,
+   "speaker": null,
+   "text": "What kind of grade on your exits?"
+  },
+  {
+   "start": 2575.37,
+   "end": 2579.65,
+   "speaker": null,
+   "text": "If you don't have that list, it's going to be very difficult to know what you did wrong."
+  },
+  {
+   "start": 2579.99,
+   "end": 2587.94,
+   "speaker": null,
+   "text": "This next category of questions I've classed as more development type of questions."
+  },
+  {
+   "start": 2589.78,
+   "end": 2593.66,
+   "speaker": null,
+   "text": "First one being, I'm currently a break-even trader."
+  },
+  {
+   "start": 2594.12,
+   "end": 2598.08,
+   "speaker": null,
+   "text": "How can I get to the next step and become a consistently profitable trader?"
+  },
+  {
+   "start": 2598.08,
+   "end": 2608.3,
+   "speaker": null,
+   "text": "just keep at it nobody goes from consistently red to consistently green and becoming a superstar"
+  },
+  {
+   "start": 2608.3,
+   "end": 2615.5,
+   "speaker": null,
+   "text": "overnight so whatever got you from going to from uh you know consistently red to break even"
+  },
+  {
+   "start": 2615.5,
+   "end": 2621.62,
+   "speaker": null,
+   "text": "that's that's an accomplishment you know in this market you know it's it's an accomplishment so"
+  },
+  {
+   "start": 2621.62,
+   "end": 2627.86,
+   "speaker": null,
+   "text": "whatever got you to that point keep at it and keep improving cut out the cut out the mediocre"
+  },
+  {
+   "start": 2627.86,
+   "end": 2633.52,
+   "speaker": null,
+   "text": "trades cut out the ones that are like okay should i be in it you're not sure leave them out just"
+  },
+  {
+   "start": 2633.52,
+   "end": 2638.38,
+   "speaker": null,
+   "text": "focus on your best trades and a lot of times that will get traders to the next level and now to just"
+  },
+  {
+   "start": 2638.38,
+   "end": 2646.22,
+   "speaker": null,
+   "text": "focus it on on really good trades what software do you use for backtesting and tracking data"
+  },
+  {
+   "start": 2646.22,
+   "end": 2653.86,
+   "speaker": null,
+   "text": "i've gotten better with python over the years so a lot of my backtesting i do in python i get the"
+  },
+  {
+   "start": 2653.86,
+   "end": 2660.04,
+   "speaker": null,
+   "text": "the tick data and then i load it and and i work on it in jupyter notebook we have other tools"
+  },
+  {
+   "start": 2660.04,
+   "end": 2666.12,
+   "speaker": null,
+   "text": "available you know such as trade station and some guys using thinkorswim and different one"
+  },
+  {
+   "start": 2666.12,
+   "end": 2672.1,
+   "speaker": null,
+   "text": "there's quantopian there's different ones out there but i personally lately have been i've"
+  },
+  {
+   "start": 2672.1,
+   "end": 2677.8,
+   "speaker": null,
+   "text": "been doing a lot in python just downloading raw data and and just building a back tester"
+  },
+  {
+   "start": 2677.8,
+   "end": 2683.58,
+   "speaker": null,
+   "text": "from scratch it's still time consuming but it really gets me gets me involved with the data"
+  },
+  {
+   "start": 2683.58,
+   "end": 2685.04,
+   "speaker": null,
+   "text": "and I know what I'm looking at"
+  },
+  {
+   "start": 2685.04,
+   "end": 2687.22,
+   "speaker": null,
+   "text": "as opposed to just looking at the results."
+  },
+  {
+   "start": 2688.22,
+   "end": 2689.36,
+   "speaker": null,
+   "text": "I can appreciate that answer."
+  },
+  {
+   "start": 2690.38,
+   "end": 2691.12,
+   "speaker": null,
+   "text": "Love it."
+  },
+  {
+   "start": 2691.76,
+   "end": 2694.32,
+   "speaker": null,
+   "text": "Do you track statistics on your trade setups?"
+  },
+  {
+   "start": 2694.84,
+   "end": 2697.02,
+   "speaker": null,
+   "text": "And if so, how many trades do you consider"
+  },
+  {
+   "start": 2697.02,
+   "end": 2700.18,
+   "speaker": null,
+   "text": "to be sufficient sample size for analyzing?"
+  },
+  {
+   "start": 2701.44,
+   "end": 2702.54,
+   "speaker": null,
+   "text": "The more the better."
+  },
+  {
+   "start": 2703.1,
+   "end": 2706.58,
+   "speaker": null,
+   "text": "I definitely track the stats on each setup."
+  },
+  {
+   "start": 2708.16,
+   "end": 2712.16,
+   "speaker": null,
+   "text": "I'd say at least 30, 40 trades is the minimum"
+  },
+  {
+   "start": 2712.16,
+   "end": 2715.84,
+   "speaker": null,
+   "text": "just to say, hey, this has enough data to go on."
+  },
+  {
+   "start": 2718.06,
+   "end": 2720.34,
+   "speaker": null,
+   "text": "But I definitely do track them or the better,"
+  },
+  {
+   "start": 2720.56,
+   "end": 2722.2,
+   "speaker": null,
+   "text": "and I like to track them by setup."
+  },
+  {
+   "start": 2723.86,
+   "end": 2725.54,
+   "speaker": null,
+   "text": "TraderView is a good tool for that."
+  },
+  {
+   "start": 2725.74,
+   "end": 2728.68,
+   "speaker": null,
+   "text": "Some traders have different accounts for different setups."
+  },
+  {
+   "start": 2728.68,
+   "end": 2733.46,
+   "speaker": null,
+   "text": "So on their front end, they select which account the trade goes into."
+  },
+  {
+   "start": 2734.38,
+   "end": 2737.96,
+   "speaker": null,
+   "text": "So that helps them in a couple of ways."
+  },
+  {
+   "start": 2737.96,
+   "end": 2742.36,
+   "speaker": null,
+   "text": "One is that they can track the stats a lot easier."
+  },
+  {
+   "start": 2742.52,
+   "end": 2744.2,
+   "speaker": null,
+   "text": "It's already segregated in separate accounts."
+  },
+  {
+   "start": 2745.06,
+   "end": 2749.04,
+   "speaker": null,
+   "text": "And then the other is that it gets them to think about the trades"
+  },
+  {
+   "start": 2749.04,
+   "end": 2751.96,
+   "speaker": null,
+   "text": "that they want to put on, see which bucket it belongs in."
+  },
+  {
+   "start": 2752.02,
+   "end": 2754.4,
+   "speaker": null,
+   "text": "Does it belong in this account or in that account?"
+  },
+  {
+   "start": 2754.88,
+   "end": 2756.66,
+   "speaker": null,
+   "text": "It allows them to be more selective."
+  },
+  {
+   "start": 2758.2,
+   "end": 2762.28,
+   "speaker": null,
+   "text": "In your opinion, what characteristics separate mediocre,"
+  },
+  {
+   "start": 2762.6,
+   "end": 2766.14,
+   "speaker": null,
+   "text": "consistently profitable traders from the very elite traders?"
+  },
+  {
+   "start": 2766.14,
+   "end": 2776.62,
+   "speaker": null,
+   "text": "oh man let's see so i'm gonna answer that two ways one is pre-corona and then post-corona how's"
+  },
+  {
+   "start": 2776.62,
+   "end": 2784.6,
+   "speaker": null,
+   "text": "that okay go for it pre-corona it's been you know it's the mindset that entrepreneurial mindset"
+  },
+  {
+   "start": 2784.6,
+   "end": 2789.98,
+   "speaker": null,
+   "text": "you're always learning you're always adapting you're always trying to get better you're very"
+  },
+  {
+   "start": 2789.98,
+   "end": 2795.84,
+   "speaker": null,
+   "text": "aware of your stats you're very aware of of what you're doing and what's working and keep doing"
+  },
+  {
+   "start": 2795.84,
+   "end": 2800.78,
+   "speaker": null,
+   "text": "more of what is working just just cut out all the noise and cut out all the mediocre trades that"
+  },
+  {
+   "start": 2800.78,
+   "end": 2806.0,
+   "speaker": null,
+   "text": "that tends to elevate traders to the next level and and elite traders are definitely doing that"
+  },
+  {
+   "start": 2806.0,
+   "end": 2812.14,
+   "speaker": null,
+   "text": "they really have a very good understanding of what it is that they do well what segments of"
+  },
+  {
+   "start": 2812.14,
+   "end": 2818.56,
+   "speaker": null,
+   "text": "the market they read well and and they focus there they're not they're not scattered um and"
+  },
+  {
+   "start": 2818.56,
+   "end": 2824.9,
+   "speaker": null,
+   "text": "and yeah it's still very true pre or post corona now that we've kind of been through corona and"
+  },
+  {
+   "start": 2824.9,
+   "end": 2829.4,
+   "speaker": null,
+   "text": "We've had the crazy volatility and we've had traders do extremely well."
+  },
+  {
+   "start": 2831.02,
+   "end": 2838.98,
+   "speaker": null,
+   "text": "I've seen traders all of a sudden just have positive performance, really elevate them to the next level."
+  },
+  {
+   "start": 2840.02,
+   "end": 2841.72,
+   "speaker": null,
+   "text": "It gave them more confidence."
+  },
+  {
+   "start": 2843.98,
+   "end": 2850.82,
+   "speaker": null,
+   "text": "Some of them made good money and now they're not worried about money as much or not really more focused on the trade."
+  },
+  {
+   "start": 2851.74,
+   "end": 2856.04,
+   "speaker": null,
+   "text": "So post-corona, I would say also it's just – it comes to you."
+  },
+  {
+   "start": 2856.14,
+   "end": 2860.28,
+   "speaker": null,
+   "text": "Over time, you've got to see it, and you've got to go through really good periods,"
+  },
+  {
+   "start": 2860.56,
+   "end": 2865.06,
+   "speaker": null,
+   "text": "and you've got to have some success, and all of a sudden that brings you to the next level."
+  },
+  {
+   "start": 2865.18,
+   "end": 2866.14,
+   "speaker": null,
+   "text": "It gives you the confidence."
+  },
+  {
+   "start": 2866.68,
+   "end": 2868.36,
+   "speaker": null,
+   "text": "You're not thinking about the money anymore."
+  },
+  {
+   "start": 2868.52,
+   "end": 2870.32,
+   "speaker": null,
+   "text": "Now you're really zoned in on the trades."
+  },
+  {
+   "start": 2871.1,
+   "end": 2875.64,
+   "speaker": null,
+   "text": "And I've seen that with a few traders where, oh, man, where did they come out of?"
+  },
+  {
+   "start": 2875.64,
+   "end": 2882.0,
+   "speaker": null,
+   "text": "like all of a sudden they're just putting up insane numbers that we weren't really expecting"
+  },
+  {
+   "start": 2882.0,
+   "end": 2887.44,
+   "speaker": null,
+   "text": "beforehand. So, you know, two pronouns are there. And at the same time, some people are just not"
+  },
+  {
+   "start": 2887.44,
+   "end": 2892.48,
+   "speaker": null,
+   "text": "going to make it to be an elite trader. And I'm sorry to say, you know, some people are just"
+  },
+  {
+   "start": 2892.48,
+   "end": 2898.92,
+   "speaker": null,
+   "text": "going to be consistently profitable traders, great traders, good traders, but not everybody's"
+  },
+  {
+   "start": 2898.92,
+   "end": 2905.58,
+   "speaker": null,
+   "text": "going to be an elite trader. Some of it does end up being talent. Everybody can get to the point"
+  },
+  {
+   "start": 2905.58,
+   "end": 2911.64,
+   "speaker": null,
+   "text": "where they're like okay traders consistent profitable traders but not everybody's going"
+  },
+  {
+   "start": 2911.64,
+   "end": 2917.92,
+   "speaker": null,
+   "text": "to be able to get to the point where they're superstars uh this these next questions are all"
+  },
+  {
+   "start": 2917.92,
+   "end": 2924.34,
+   "speaker": null,
+   "text": "around prop trading and questions around seven points now obviously it's you know doing this"
+  },
+  {
+   "start": 2924.34,
+   "end": 2929.82,
+   "speaker": null,
+   "text": "episode wasn't intended to be a promotional piece for seven points but there's a lot of questions"
+  },
+  {
+   "start": 2929.82,
+   "end": 2938.04,
+   "speaker": null,
+   "text": "around it. So people want answers to these types of things. And this first question might be a"
+  },
+  {
+   "start": 2938.04,
+   "end": 2942.38,
+   "speaker": null,
+   "text": "little bit similar to that last one. I'm not sure if it's worthwhile asking. You can tell me to move"
+  },
+  {
+   "start": 2942.38,
+   "end": 2949.04,
+   "speaker": null,
+   "text": "on if you think so. But with the current team at seven points, what's the number one skill attribute"
+  },
+  {
+   "start": 2949.04,
+   "end": 2958.01,
+   "speaker": null,
+   "text": "that your most consistent trader possesses? Yeah, just being able to sit on the sidelines"
+  },
+  {
+   "start": 2958.01,
+   "end": 2959.49,
+   "speaker": null,
+   "text": "and wait for their trades."
+  },
+  {
+   "start": 2959.65,
+   "end": 2962.21,
+   "speaker": null,
+   "text": "The best traders are just sitting and waiting"
+  },
+  {
+   "start": 2962.21,
+   "end": 2965.49,
+   "speaker": null,
+   "text": "and they're really pushing it hard whenever it lines up."
+  },
+  {
+   "start": 2965.83,
+   "end": 2968.49,
+   "speaker": null,
+   "text": "Whenever their setup lines up, the timing is right."
+  },
+  {
+   "start": 2969.25,
+   "end": 2970.51,
+   "speaker": null,
+   "text": "They're really pushing it hard"
+  },
+  {
+   "start": 2970.51,
+   "end": 2972.57,
+   "speaker": null,
+   "text": "and then they're just doing a lot less"
+  },
+  {
+   "start": 2972.57,
+   "end": 2976.97,
+   "speaker": null,
+   "text": "or very little of everything that doesn't meet that criteria."
+  },
+  {
+   "start": 2979.39,
+   "end": 2982.35,
+   "speaker": null,
+   "text": "In general, how long does it take for traders at seven points"
+  },
+  {
+   "start": 2982.35,
+   "end": 2987.09,
+   "speaker": null,
+   "text": "to become consistent in the case of no prior trading experience?"
+  },
+  {
+   "start": 2987.71,
+   "end": 2989.29,
+   "speaker": null,
+   "text": "And I'm not sure if you actually hire anyone,"
+  },
+  {
+   "start": 2989.45,
+   "end": 2994.39,
+   "speaker": null,
+   "text": "with no prior trading experience but yeah feel free to answer that however you see fit"
+  },
+  {
+   "start": 2994.39,
+   "end": 3002.11,
+   "speaker": null,
+   "text": "yeah we don't really hire traders with no prior experience we tend to focus on traders that have"
+  },
+  {
+   "start": 3002.11,
+   "end": 3010.09,
+   "speaker": null,
+   "text": "some profitability some consistency even if it's just where they've been trading for a year or two"
+  },
+  {
+   "start": 3010.09,
+   "end": 3015.45,
+   "speaker": null,
+   "text": "with a small account but they're learning the ropes they have the passion for trading"
+  },
+  {
+   "start": 3015.45,
+   "end": 3017.57,
+   "speaker": null,
+   "text": "they can't get enough of it"
+  },
+  {
+   "start": 3017.57,
+   "end": 3019.41,
+   "speaker": null,
+   "text": "they're learning, they're reaching out to people"
+  },
+  {
+   "start": 3019.41,
+   "end": 3023.65,
+   "speaker": null,
+   "text": "and they've learned that this is not"
+  },
+  {
+   "start": 3023.65,
+   "end": 3025.67,
+   "speaker": null,
+   "text": "just some pipe dream, they've learned that this is"
+  },
+  {
+   "start": 3025.67,
+   "end": 3026.27,
+   "speaker": null,
+   "text": "not just"
+  },
+  {
+   "start": 3026.27,
+   "end": 3029.65,
+   "speaker": null,
+   "text": "you go on some chat room"
+  },
+  {
+   "start": 3029.65,
+   "end": 3031.59,
+   "speaker": null,
+   "text": "and you become a millionaire, it's not"
+  },
+  {
+   "start": 3031.59,
+   "end": 3033.35,
+   "speaker": null,
+   "text": "like that, so yeah, that"
+  },
+  {
+   "start": 3033.35,
+   "end": 3035.69,
+   "speaker": null,
+   "text": "usually tends to weed out a lot of the beginning"
+  },
+  {
+   "start": 3035.69,
+   "end": 3037.39,
+   "speaker": null,
+   "text": "traders that are not going to make it"
+  },
+  {
+   "start": 3037.39,
+   "end": 3039.75,
+   "speaker": null,
+   "text": "if they've been doing it for a year"
+  },
+  {
+   "start": 3039.75,
+   "end": 3041.69,
+   "speaker": null,
+   "text": "or two on their own and now they're"
+  },
+  {
+   "start": 3041.69,
+   "end": 3043.73,
+   "speaker": null,
+   "text": "getting to the point where there might be"
+  },
+  {
+   "start": 3043.73,
+   "end": 3049.67,
+   "speaker": null,
+   "text": "break even on their own and now you put them under a trading umbrella where they have support from"
+  },
+  {
+   "start": 3049.67,
+   "end": 3056.97,
+   "speaker": null,
+   "text": "other traders they have managers they have feedback from other traders they have people"
+  },
+  {
+   "start": 3056.97,
+   "end": 3063.39,
+   "speaker": null,
+   "text": "helping them control their risk they have capital they're not just you know trading a tiny account"
+  },
+  {
+   "start": 3063.39,
+   "end": 3067.85,
+   "speaker": null,
+   "text": "all of a sudden those traders have a chance of making it and becoming a lot better so we don't"
+  },
+  {
+   "start": 3067.85,
+   "end": 3074.81,
+   "speaker": null,
+   "text": "really hire traders with zero experience, but we will look at traders that are still early in their"
+  },
+  {
+   "start": 3074.81,
+   "end": 3081.55,
+   "speaker": null,
+   "text": "development and have shown that they do have that chance to make it. So how long would you say it"
+  },
+  {
+   "start": 3081.55,
+   "end": 3087.03,
+   "speaker": null,
+   "text": "takes a trader to become consistent? Obviously, there's no one number there, but just broadly"
+  },
+  {
+   "start": 3087.03,
+   "end": 3093.65,
+   "speaker": null,
+   "text": "speaking, sort of an approximate on an expected timeframe. Yeah, it's really on a case-by-case"
+  },
+  {
+   "start": 3093.65,
+   "end": 3099.73,
+   "speaker": null,
+   "text": "basis we have had traders that you know can come in and sit down and within a month or two they're"
+  },
+  {
+   "start": 3099.73,
+   "end": 3104.49,
+   "speaker": null,
+   "text": "already putting up some really good numbers and that that does happen sometimes then we have"
+  },
+  {
+   "start": 3104.49,
+   "end": 3111.15,
+   "speaker": null,
+   "text": "traders that have been with us for a year year and a half and they're just still not doing great"
+  },
+  {
+   "start": 3111.15,
+   "end": 3114.83,
+   "speaker": null,
+   "text": "and we're never going to tell them look it's not working out because they're not really losing us"
+  },
+  {
+   "start": 3114.83,
+   "end": 3119.51,
+   "speaker": null,
+   "text": "money they're maybe making a little bit of money we're just constantly going to try to help them"
+  },
+  {
+   "start": 3119.51,
+   "end": 3126.65,
+   "speaker": null,
+   "text": "improve and make them better but i'd say on average six months a year should be plenty of"
+  },
+  {
+   "start": 3126.65,
+   "end": 3132.93,
+   "speaker": null,
+   "text": "time to become consistent and and making progress especially if you've done a lot of the basics on"
+  },
+  {
+   "start": 3132.93,
+   "end": 3138.93,
+   "speaker": null,
+   "text": "your own for a year where you learn a lot of the basics if you know what i mean okay what are the"
+  },
+  {
+   "start": 3138.93,
+   "end": 3148.6,
+   "speaker": null,
+   "text": "advantages and disadvantages of trading at a prop firm versus trading your own money yeah so the big"
+  },
+  {
+   "start": 3148.6,
+   "end": 3157.08,
+   "speaker": null,
+   "text": "one is capital. If you have a small account and you're limited to PDT and you're not really able"
+  },
+  {
+   "start": 3157.08,
+   "end": 3164.24,
+   "speaker": null,
+   "text": "to trade freely, that's a big one. Capital. Another one is just the support, having access"
+  },
+  {
+   "start": 3164.24,
+   "end": 3171.16,
+   "speaker": null,
+   "text": "to other traders that are trading well, are consistent, are profitable, have winning strategies"
+  },
+  {
+   "start": 3171.16,
+   "end": 3177.2,
+   "speaker": null,
+   "text": "and being able to get exposure to them. A lot of traders where we have the little clusters where"
+  },
+  {
+   "start": 3177.2,
+   "end": 3182.92,
+   "speaker": null,
+   "text": "even though that's not the trader's manager that they'll have a lot of clusters and discussions"
+  },
+  {
+   "start": 3182.92,
+   "end": 3188.42,
+   "speaker": null,
+   "text": "of throughout the day and they'll send each other report cards and they'll send each other"
+  },
+  {
+   "start": 3188.42,
+   "end": 3195.98,
+   "speaker": null,
+   "text": "their journals so having exposure to winning traders is definitely a big positive i think"
+  },
+  {
+   "start": 3195.98,
+   "end": 3202.12,
+   "speaker": null,
+   "text": "another big one is just having someone to hold you accountable that's key so if you're if you're"
+  },
+  {
+   "start": 3202.12,
+   "end": 3209.02,
+   "speaker": null,
+   "text": "constantly making the same mistake somebody would say hey why are you repeating these mistakes over"
+  },
+  {
+   "start": 3209.02,
+   "end": 3215.08,
+   "speaker": null,
+   "text": "and over let's work on putting in some processes in place to help us get rid of this mistake that's"
+  },
+  {
+   "start": 3215.08,
+   "end": 3220.8,
+   "speaker": null,
+   "text": "constantly coming up in your trading so having someone to answer to and to work with you on"
+  },
+  {
+   "start": 3220.8,
+   "end": 3227.42,
+   "speaker": null,
+   "text": "on becoming a better trader and and risk manager also right how many times do you see traders"
+  },
+  {
+   "start": 3227.42,
+   "end": 3236.2,
+   "speaker": null,
+   "text": "on their own blowing up um an spi or kodak um i mean it doesn't mean that we don't have bad days"
+  },
+  {
+   "start": 3236.2,
+   "end": 3242.38,
+   "speaker": null,
+   "text": "well we definitely do it's just we have these hard stops we have you know my partner mike who's"
+  },
+  {
+   "start": 3242.38,
+   "end": 3247.72,
+   "speaker": null,
+   "text": "just tremendous with managing risk and dealing with them with the back end of the business"
+  },
+  {
+   "start": 3247.72,
+   "end": 3253.72,
+   "speaker": null,
+   "text": "he's he's the one i gotta go to and say hey mike i'm locked out even i have to do that i'm locked"
+  },
+  {
+   "start": 3253.72,
+   "end": 3262.08,
+   "speaker": null,
+   "text": "out um what do you think about me continuing to trade right now so i even i need to have that um"
+  },
+  {
+   "start": 3262.08,
+   "end": 3269.5,
+   "speaker": null,
+   "text": "that backstop that guard railing place that says hey you cannot blow up you cannot risk your whole"
+  },
+  {
+   "start": 3269.5,
+   "end": 3274.14,
+   "speaker": null,
+   "text": "career just because you're having a bad day just because you're emotional just because things"
+  },
+  {
+   "start": 3274.14,
+   "end": 3281.82,
+   "speaker": null,
+   "text": "aren't really working for you so that guard railing place to say to help traders um not blow"
+  },
+  {
+   "start": 3281.82,
+   "end": 3287.92,
+   "speaker": null,
+   "text": "up and help them from just getting in trouble and keep them out of trouble from themselves."
+  },
+  {
+   "start": 3289.94,
+   "end": 3291.18,
+   "speaker": null,
+   "text": "Any disadvantages?"
+  },
+  {
+   "start": 3293.52,
+   "end": 3300.3,
+   "speaker": null,
+   "text": "Disadvantages? I guess maybe if you have a certain trading style that doesn't mesh with"
+  },
+  {
+   "start": 3300.3,
+   "end": 3306.78,
+   "speaker": null,
+   "text": "the firm that you're joining, that might be one. So you just got to make sure that the"
+  },
+  {
+   "start": 3306.78,
+   "end": 3310.74,
+   "speaker": null,
+   "text": "firm that you're joining, the strategy that you like to trade, the type of trader that"
+  },
+  {
+   "start": 3310.74,
+   "end": 3313.8,
+   "speaker": null,
+   "text": "You are kind of aligned with the firm that you're joining."
+  },
+  {
+   "start": 3314.52,
+   "end": 3321.04,
+   "speaker": null,
+   "text": "So if you're a futures firm, if you're a futures trader and you're joining an equity firm, that could be one."
+  },
+  {
+   "start": 3321.04,
+   "end": 3332.72,
+   "speaker": null,
+   "text": "If you're one that likes to swing for the fences and takes huge drawdowns and you're okay with that, but the firm you're joining doesn't let you draw down that big, that could be a disadvantage."
+  },
+  {
+   "start": 3334.2,
+   "end": 3335.8,
+   "speaker": null,
+   "text": "You might be a profitable trader."
+  },
+  {
+   "start": 3336.06,
+   "end": 3338.5,
+   "speaker": null,
+   "text": "You're just taking big drawdowns."
+  },
+  {
+   "start": 3338.64,
+   "end": 3339.5,
+   "speaker": null,
+   "text": "That's how you trade."
+  },
+  {
+   "start": 3339.5,
+   "end": 3345.6,
+   "speaker": null,
+   "text": "while it's not the most efficient way to trade you're profitable so that could be a disadvantage"
+  },
+  {
+   "start": 3345.6,
+   "end": 3352.44,
+   "speaker": null,
+   "text": "but i think in the long run definitely a lot more advantages will said do you think beginning"
+  },
+  {
+   "start": 3352.44,
+   "end": 3361.09,
+   "speaker": null,
+   "text": "retail traders have a chance or should they try joining a prop firm at first chance yeah we get"
+  },
+  {
+   "start": 3361.09,
+   "end": 3368.97,
+   "speaker": null,
+   "text": "that one a lot most prop firms are probably not going to be able to give you a seat and allocate"
+  },
+  {
+   "start": 3368.97,
+   "end": 3375.39,
+   "speaker": null,
+   "text": "capital to you if you don't have some experience if you're completely a beginner you're new to the"
+  },
+  {
+   "start": 3375.39,
+   "end": 3381.37,
+   "speaker": null,
+   "text": "game there's a lot to learn and you're not going to be able to hold on a seat in a prop firm while"
+  },
+  {
+   "start": 3381.37,
+   "end": 3388.85,
+   "speaker": null,
+   "text": "you're learning those basics so learn as much as you can on your own learn about the market"
+  },
+  {
+   "start": 3388.85,
+   "end": 3396.03,
+   "speaker": null,
+   "text": "structure learn about what you want to trade is it equities is it options is it futures is it what"
+  },
+  {
+   "start": 3396.03,
+   "end": 3400.27,
+   "speaker": null,
+   "text": "are you looking to trade and then learn what type of setups make sense to you try different things"
+  },
+  {
+   "start": 3400.27,
+   "end": 3405.35,
+   "speaker": null,
+   "text": "but make sure that you're you're doing that on a very small scale you don't want to risk you know"
+  },
+  {
+   "start": 3405.35,
+   "end": 3410.21,
+   "speaker": null,
+   "text": "your livelihood you want to risk your savings thankfully these days it's very easy to open a"
+  },
+  {
+   "start": 3410.21,
+   "end": 3417.55,
+   "speaker": null,
+   "text": "small account and no commissions and try things on a very small scale and then find yourself a"
+  },
+  {
+   "start": 3417.55,
+   "end": 3422.85,
+   "speaker": null,
+   "text": "mentor join a chat room here and there join a chat room for a month or two see what you could"
+  },
+  {
+   "start": 3422.85,
+   "end": 3426.21,
+   "speaker": null,
+   "text": "learn from there. I joined another one a month or two later, see what you could learn from there"
+  },
+  {
+   "start": 3426.21,
+   "end": 3431.71,
+   "speaker": null,
+   "text": "and then pick up some skills. And then you say, okay, I've tried it. I've gone from consistently"
+  },
+  {
+   "start": 3431.71,
+   "end": 3436.73,
+   "speaker": null,
+   "text": "read to less read. Maybe now I'm a break-even trader. I've realized that this is not an"
+  },
+  {
+   "start": 3436.73,
+   "end": 3443.93,
+   "speaker": null,
+   "text": "overnight success story. I've realized that it takes a lot of hard work. I'm amped up for it."
+  },
+  {
+   "start": 3443.99,
+   "end": 3449.05,
+   "speaker": null,
+   "text": "I'm willing to put in the time and I've tried it on a small scale. This is kind of what I'm"
+  },
+  {
+   "start": 3449.05,
+   "end": 3455.59,
+   "speaker": null,
+   "text": "interested in and can i find a prop firm that can i can align myself with and now become better"
+  },
+  {
+   "start": 3455.59,
+   "end": 3463.33,
+   "speaker": null,
+   "text": "with them i think that's the best way to do it what role do quants have at seven points if any"
+  },
+  {
+   "start": 3463.33,
+   "end": 3472.79,
+   "speaker": null,
+   "text": "um we have quantitative traders where they're doing a lot of back testing data mining we don't"
+  },
+  {
+   "start": 3472.79,
+   "end": 3481.35,
+   "speaker": null,
+   "text": "do automated trading but um you know we do use data and quantitative data to to figure out setups"
+  },
+  {
+   "start": 3481.35,
+   "end": 3489.61,
+   "speaker": null,
+   "text": "to figure out what works to write our indicators to write scanners um and and backtest ideas but um"
+  },
+  {
+   "start": 3489.61,
+   "end": 3496.59,
+   "speaker": null,
+   "text": "i would say we're more discretionary than than quant does seven points also hire swing traders"
+  },
+  {
+   "start": 3496.59,
+   "end": 3525.61,
+   "speaker": null,
+   "text": "Yes. Yes, definitely. A decent amount of my gains this year has been in the swing side. I think since the first time we spoke, my personal trading has changed to the point where I'm doing a lot more swing trading. The firm as a whole, we're holding positions overnight a little bit more. So if somebody has a good strategy that has edge, that doesn't have blow up risk overnight, we're definitely open to that."
+  },
+  {
+   "start": 3525.61,
+   "end": 3532.68,
+   "speaker": null,
+   "text": "I'm just curious to know myself a little bit about some of those swing trades like do they"
+  },
+  {
+   "start": 3532.68,
+   "end": 3538.48,
+   "speaker": null,
+   "text": "start out as a day trade which works it's you know picking up momentum in the afternoon you"
+  },
+  {
+   "start": 3538.48,
+   "end": 3543.0,
+   "speaker": null,
+   "text": "feel like there's going to be a gap up the next day is that the type of swing trade you're talking"
+  },
+  {
+   "start": 3543.0,
+   "end": 3550.2,
+   "speaker": null,
+   "text": "about or you sort of riding a hot sector or what's going to get you interested to swing a position"
+  },
+  {
+   "start": 3550.2,
+   "end": 3558.44,
+   "speaker": null,
+   "text": "yeah some of it is a day trade that translates into an overnight trade um never when it's a"
+  },
+  {
+   "start": 3558.44,
+   "end": 3565.18,
+   "speaker": null,
+   "text": "losing trade so the only way a day trade can become an overnight hold is if it's a winning"
+  },
+  {
+   "start": 3565.18,
+   "end": 3571.66,
+   "speaker": null,
+   "text": "trade we never want to extend uh more time to a losing trade uh but most of the trades they start"
+  },
+  {
+   "start": 3571.66,
+   "end": 3578.52,
+   "speaker": null,
+   "text": "out with swing in mind they stay are swing set up you know why you're in and uh you know where"
+  },
+  {
+   "start": 3578.52,
+   "end": 3584.12,
+   "speaker": null,
+   "text": "your out is you know where your stop goes um their sector is hot like an ev market right now"
+  },
+  {
+   "start": 3584.12,
+   "end": 3590.22,
+   "speaker": null,
+   "text": "all the ev stocks are going crazy um for a while that was good on the long side of some swing"
+  },
+  {
+   "start": 3590.22,
+   "end": 3596.44,
+   "speaker": null,
+   "text": "traders then on the back side as well um pot stocks for a while were extremely hot so yeah"
+  },
+  {
+   "start": 3596.44,
+   "end": 3601.24,
+   "speaker": null,
+   "text": "when when the sector becomes hot that could be good i personally have been doing a lot of swinging"
+  },
+  {
+   "start": 3601.24,
+   "end": 3607.7,
+   "speaker": null,
+   "text": "in these market leading stocks that we mentioned before the pelotons the zooms and i have you know"
+  },
+  {
+   "start": 3607.7,
+   "end": 3613.46,
+   "speaker": null,
+   "text": "a way of ranking these stocks that if they're outperforming, they're acting well."
+  },
+  {
+   "start": 3614.22,
+   "end": 3617.6,
+   "speaker": null,
+   "text": "I'm not just interested in day trades. I want to hold them for the bigger picture as well."
+  },
+  {
+   "start": 3618.1,
+   "end": 3624.22,
+   "speaker": null,
+   "text": "Okay, cool, cool. How can someone who wants to transition from a different career"
+  },
+  {
+   "start": 3624.22,
+   "end": 3629.98,
+   "speaker": null,
+   "text": "get a job with a prop trading firm? I appreciate this might be a little bit similar to some of"
+  },
+  {
+   "start": 3629.98,
+   "end": 3634.7,
+   "speaker": null,
+   "text": "those past questions, but it's an interesting way to put it."
+  },
+  {
+   "start": 3634.7,
+   "end": 3640.4,
+   "speaker": null,
+   "text": "yeah definitely it's similar to before just you're gonna have to learn a lot on your own"
+  },
+  {
+   "start": 3640.4,
+   "end": 3646.26,
+   "speaker": null,
+   "text": "you're gonna have to learn the basics at least on your own um i wouldn't be so quick to transition"
+  },
+  {
+   "start": 3646.26,
+   "end": 3654.44,
+   "speaker": null,
+   "text": "from current career what a lot of guys do is what we've seen work is if somebody is transitioning"
+  },
+  {
+   "start": 3654.44,
+   "end": 3661.28,
+   "speaker": null,
+   "text": "from another career they start out small they're they're trading part-time they figure out a way"
+  },
+  {
+   "start": 3661.28,
+   "end": 3668.9,
+   "speaker": null,
+   "text": "to make the two work together and slowly when trading is proven that it's profitable enough"
+  },
+  {
+   "start": 3668.9,
+   "end": 3675.84,
+   "speaker": null,
+   "text": "where they can live off of it, then they do more of that and then quit their career."
+  },
+  {
+   "start": 3675.96,
+   "end": 3681.7,
+   "speaker": null,
+   "text": "So I wouldn't quit your current career in hopes of trading, replacing that, especially"
+  },
+  {
+   "start": 3681.7,
+   "end": 3686.92,
+   "speaker": null,
+   "text": "if you're sitting home because of Corona and now you have some free time and you're"
+  },
+  {
+   "start": 3686.92,
+   "end": 3692.62,
+   "speaker": null,
+   "text": "in front of your computer, you got your Robinhood account going and all of a sudden you want to"
+  },
+  {
+   "start": 3692.62,
+   "end": 3699.18,
+   "speaker": null,
+   "text": "become a prop trader. Just make sure that you prove to yourself that you can do it. Do it on"
+  },
+  {
+   "start": 3699.18,
+   "end": 3703.98,
+   "speaker": null,
+   "text": "a small scale and then the market's not going anywhere. There's always going to be time for"
+  },
+  {
+   "start": 3703.98,
+   "end": 3709.74,
+   "speaker": null,
+   "text": "you to be able to quit your job and do it full time. What kind of profile are you looking for"
+  },
+  {
+   "start": 3709.74,
+   "end": 3720.26,
+   "speaker": null,
+   "text": "to fill remote trader positions it's the same as an in-house trader maybe with a little bit"
+  },
+  {
+   "start": 3720.26,
+   "end": 3726.56,
+   "speaker": null,
+   "text": "stricter because they're not sitting right next to us and um we it's a little bit more involved"
+  },
+  {
+   "start": 3726.56,
+   "end": 3732.46,
+   "speaker": null,
+   "text": "with managing that trader but it's the same idea they have to be profitable they have to show that"
+  },
+  {
+   "start": 3732.46,
+   "end": 3739.04,
+   "speaker": null,
+   "text": "they're growing that they have strategies that are scalable a lot of times when we come across"
+  },
+  {
+   "start": 3739.04,
+   "end": 3744.34,
+   "speaker": null,
+   "text": "remote traders is they might have they might be profitable but their strategies aren't really"
+  },
+  {
+   "start": 3744.34,
+   "end": 3750.72,
+   "speaker": null,
+   "text": "scalable you know so if they're trading off of one very small edge that um does can't really"
+  },
+  {
+   "start": 3750.72,
+   "end": 3756.46,
+   "speaker": null,
+   "text": "handle a lot of size we're not as interested in that because um there isn't a lot of room to grow"
+  },
+  {
+   "start": 3756.46,
+   "end": 3762.86,
+   "speaker": null,
+   "text": "there so um as far as remote traders where we've actually hired quite a few because of corona"
+  },
+  {
+   "start": 3762.86,
+   "end": 3765.66,
+   "speaker": null,
+   "text": "now that everybody's trading from home,"
+  },
+  {
+   "start": 3765.78,
+   "end": 3767.4,
+   "speaker": null,
+   "text": "our offices are all still closed,"
+  },
+  {
+   "start": 3768.18,
+   "end": 3770.94,
+   "speaker": null,
+   "text": "and it's going to remain that way for a little bit."
+  },
+  {
+   "start": 3772.14,
+   "end": 3773.98,
+   "speaker": null,
+   "text": "We've definitely hired some remote traders,"
+  },
+  {
+   "start": 3774.3,
+   "end": 3776.38,
+   "speaker": null,
+   "text": "and they've been great."
+  },
+  {
+   "start": 3776.48,
+   "end": 3778.56,
+   "speaker": null,
+   "text": "Some have been some great pickups,"
+  },
+  {
+   "start": 3778.88,
+   "end": 3782.92,
+   "speaker": null,
+   "text": "and they've been able to integrate into the firm really well."
+  },
+  {
+   "start": 3783.66,
+   "end": 3784.52,
+   "speaker": null,
+   "text": "It's the same idea."
+  },
+  {
+   "start": 3784.68,
+   "end": 3786.42,
+   "speaker": null,
+   "text": "A good trader that's going to sit next to you"
+  },
+  {
+   "start": 3786.42,
+   "end": 3788.92,
+   "speaker": null,
+   "text": "is going to be a good trader if he's sitting home remotely,"
+  },
+  {
+   "start": 3789.58,
+   "end": 3792.48,
+   "speaker": null,
+   "text": "involved with the team, or just right there live next to you."
+  },
+  {
+   "start": 3792.86,
+   "end": 3799.34,
+   "speaker": null,
+   "text": "last question mike any chance you're going to open an office in london"
+  },
+  {
+   "start": 3799.34,
+   "end": 3806.3,
+   "speaker": null,
+   "text": "you know we talk about it a lot as a matter of fact we just have a recent by the time this this"
+  },
+  {
+   "start": 3806.3,
+   "end": 3814.28,
+   "speaker": null,
+   "text": "airs we'll probably have a trader in london he's he's uh studying for the 57 um will it translate"
+  },
+  {
+   "start": 3814.28,
+   "end": 3821.84,
+   "speaker": null,
+   "text": "into an office in london maybe um we'd love to have a place there yeah that would be cool"
+  },
+  {
+   "start": 3821.84,
+   "end": 3843.76,
+   "speaker": null,
+   "text": "Yeah, right now it's going to be one trader in London, but if we can find enough talent, our thinking is where if we have a good team, if we have a good trader that can start an office and surround himself with talent, and there is that talent pool there, then we're interested in opening a location there."
+  },
+  {
+   "start": 3843.76,
+   "end": 3849.04,
+   "speaker": null,
+   "text": "with with with corona things are a little bit different and a lot of new offices are taking"
+  },
+  {
+   "start": 3849.04,
+   "end": 3855.54,
+   "speaker": null,
+   "text": "a pause right um but overall yeah we'd love to have an office there okay and what about australia"
+  },
+  {
+   "start": 3855.54,
+   "end": 3862.08,
+   "speaker": null,
+   "text": "office coming soon let's do it you know that the time frame is a little bit different how does it"
+  },
+  {
+   "start": 3862.08,
+   "end": 3869.66,
+   "speaker": null,
+   "text": "work um yeah it's it's tricky u.s markets i don't know no so you trade mostly australian markets"
+  },
+  {
+   "start": 3869.66,
+   "end": 3888.08,
+   "speaker": null,
+   "text": "Yeah, 100%. I think the market, I'm not sure what the time difference is at the moment, but I think it opens around about midnight here and then closes around 6, 7 a.m. in the morning. Something like that, depending on daylight savings, etc. So it's definitely the graveyard shift."
+  },
+  {
+   "start": 3888.86,
+   "end": 3889.4,
+   "speaker": null,
+   "text": "Yeah, exactly."
+  },
+  {
+   "start": 3889.54,
+   "end": 3891.38,
+   "speaker": null,
+   "text": "Mostly focusing probably on Asian markets."
+  },
+  {
+   "start": 3893.36,
+   "end": 3896.26,
+   "speaker": null,
+   "text": "But again, if the opportunity is right"
+  },
+  {
+   "start": 3896.26,
+   "end": 3898.02,
+   "speaker": null,
+   "text": "and we're aligned with the right people,"
+  },
+  {
+   "start": 3898.14,
+   "end": 3899.94,
+   "speaker": null,
+   "text": "it makes sense and we hit it off well with them."
+  },
+  {
+   "start": 3900.6,
+   "end": 3902.94,
+   "speaker": null,
+   "text": "We are interested in other offices."
+  },
+  {
+   "start": 3903.18,
+   "end": 3904.68,
+   "speaker": null,
+   "text": "It's just, it's got to make sense."
+  },
+  {
+   "start": 3905.08,
+   "end": 3905.36,
+   "speaker": null,
+   "text": "Awesome."
+  },
+  {
+   "start": 3905.84,
+   "end": 3907.6,
+   "speaker": null,
+   "text": "Now just throw in here,"
+  },
+  {
+   "start": 3907.6,
+   "end": 3910.68,
+   "speaker": null,
+   "text": "if you're interested about the hiring process"
+  },
+  {
+   "start": 3910.68,
+   "end": 3913.06,
+   "speaker": null,
+   "text": "and learning more about sort of the back end"
+  },
+  {
+   "start": 3913.06,
+   "end": 3914.16,
+   "speaker": null,
+   "text": "of a prop firm, et cetera,"
+  },
+  {
+   "start": 3914.68,
+   "end": 3918.0,
+   "speaker": null,
+   "text": "check out the episode I did with Mike Mangieri."
+  },
+  {
+   "start": 3918.08,
+   "end": 3924.2,
+   "speaker": null,
+   "text": "obviously i'm speaking to the listeners here uh mike mangeri is a co-founder and partner with"
+  },
+  {
+   "start": 3924.2,
+   "end": 3930.4,
+   "speaker": null,
+   "text": "mike cats and we did a podcast i don't know it must have been at least like six months ago"
+  },
+  {
+   "start": 3930.4,
+   "end": 3935.06,
+   "speaker": null,
+   "text": "probably longer but i'll link to that in the show notes so there's a lot more information around"
+  },
+  {
+   "start": 3935.06,
+   "end": 3941.86,
+   "speaker": null,
+   "text": "this particular topic which you'll pick up in that episode as well yeah that was a fun one"
+  },
+  {
+   "start": 3941.86,
+   "end": 3946.98,
+   "speaker": null,
+   "text": "yeah yeah mike was excellent well we've got through all the questions i'm actually quite"
+  },
+  {
+   "start": 3946.98,
+   "end": 3952.14,
+   "speaker": null,
+   "text": "surprised there was a lot there uh we've definitely covered a lot of ground um nice precise answers"
+  },
+  {
+   "start": 3952.14,
+   "end": 3957.14,
+   "speaker": null,
+   "text": "throughout i think definitely helped so um yeah that was amazing mike i really appreciate you"
+  },
+  {
+   "start": 3957.14,
+   "end": 3962.26,
+   "speaker": null,
+   "text": "making the time to do this and i'm sure uh everyone who submitted questions and and had"
+  },
+  {
+   "start": 3962.26,
+   "end": 3967.76,
+   "speaker": null,
+   "text": "answers will be grateful as well so yeah massive thank you um it's been an absolute pleasure to"
+  },
+  {
+   "start": 3967.76,
+   "end": 3974.2,
+   "speaker": null,
+   "text": "have you on the podcast again and i'd love to have you back sometime uh it's always fun chatting with"
+  },
+  {
+   "start": 3974.2,
+   "end": 3979.48,
+   "speaker": null,
+   "text": "you and uh what you've created here is just amazing i'll say it again and uh thanks for"
+  },
+  {
+   "start": 3979.48,
+   "end": 3984.72,
+   "speaker": null,
+   "text": "having me on and just stay safe and i wish everybody lots of health and success thank you"
+  },
+  {
+   "start": 3984.72,
+   "end": 3990.28,
+   "speaker": null,
+   "text": "and if someone wants to find out more about yourself uh twitter is probably a good place to"
+  },
+  {
+   "start": 3990.28,
+   "end": 3996.14,
+   "speaker": null,
+   "text": "go and maybe the seven points website uh would you like to share both those things sure so it's"
+  },
+  {
+   "start": 3996.14,
+   "end": 4004.84,
+   "speaker": null,
+   "text": "seven points capital.com and then my twitter handle is at michael underscore cats one one"
+  },
+  {
+   "start": 4004.84,
+   "end": 4012.88,
+   "speaker": null,
+   "text": "yep that's the one a lot of different uh um imposters out there so let's see at michael"
+  },
+  {
+   "start": 4012.88,
+   "end": 4019.02,
+   "speaker": null,
+   "text": "underscore cats 11 yeah yeah twitter's a proper mess at the moment with all these fake accounts"
+  },
+  {
+   "start": 4019.02,
+   "end": 4024.16,
+   "speaker": null,
+   "text": "popping up i know it's just every every week there's one of them popping up and then you know"
+  },
+  {
+   "start": 4024.16,
+   "end": 4029.9,
+   "speaker": null,
+   "text": "And the community keeps on sending me these images of how they're trying to extract money from them."
+  },
+  {
+   "start": 4029.92,
+   "end": 4030.74,
+   "speaker": null,
+   "text": "It's just terrible."
+  },
+  {
+   "start": 4031.32,
+   "end": 4035.08,
+   "speaker": null,
+   "text": "And I don't think you even get that checkmark anymore on Twitter, right?"
+  },
+  {
+   "start": 4035.1,
+   "end": 4035.92,
+   "speaker": null,
+   "text": "They don't do that anymore."
+  },
+  {
+   "start": 4035.92,
+   "end": 4038.16,
+   "speaker": null,
+   "text": "Yeah, I don't know how all that works."
+  },
+  {
+   "start": 4038.3,
+   "end": 4041.64,
+   "speaker": null,
+   "text": "But I mean, that would definitely help because it's not good."
+  },
+  {
+   "start": 4041.64,
+   "end": 4046.74,
+   "speaker": null,
+   "text": "I mean, people sort of using your name to try and scam money out of people like it's dodgy as."
+  },
+  {
+   "start": 4047.3,
+   "end": 4049.52,
+   "speaker": null,
+   "text": "Yeah, so if anybody reaches out to you"
+  },
+  {
+   "start": 4049.52,
+   "end": 4053.06,
+   "speaker": null,
+   "text": "and wants you to trade Nigerian dollars"
+  },
+  {
+   "start": 4053.06,
+   "end": 4055.6,
+   "speaker": null,
+   "text": "or whatever, Zimbabwe money or crypto,"
+  },
+  {
+   "start": 4055.76,
+   "end": 4056.64,
+   "speaker": null,
+   "text": "that's not us, okay?"
+  },
+  {
+   "start": 4057.94,
+   "end": 4060.12,
+   "speaker": null,
+   "text": "Make sure you're following the real Mike."
+  },
+  {
+   "start": 4061.72,
+   "end": 4063.74,
+   "speaker": null,
+   "text": "All right, Mike, let's call it a wrap."
+  },
+  {
+   "start": 4064.22,
+   "end": 4066.2,
+   "speaker": null,
+   "text": "Thanks once again, and we'll chat soon."
+  },
+  {
+   "start": 4067.0,
+   "end": 4067.54,
+   "speaker": null,
+   "text": "Thanks, bud."
+  },
+  {
+   "start": 4070.2,
+   "end": 4072.14,
+   "speaker": null,
+   "text": "You've reached the end of this episode"
+  },
+  {
+   "start": 4072.14,
+   "end": 4073.22,
+   "speaker": null,
+   "text": "of Chat with Traders,"
+  },
+  {
+   "start": 4073.56,
+   "end": 4076.1,
+   "speaker": null,
+   "text": "but rest assured there are more episodes"
+  },
+  {
+   "start": 4076.1,
+   "end": 4078.08,
+   "speaker": null,
+   "text": "loaded with real market insight"
+  },
+  {
+   "start": 4078.08,
+   "end": 4080.44,
+   "speaker": null,
+   "text": "and zero hype on the way soon."
+  },
+  {
+   "start": 4080.98,
+   "end": 4083.52,
+   "speaker": null,
+   "text": "So to stay updated with each great new release,"
+  },
+  {
+   "start": 4083.86,
+   "end": 4085.66,
+   "speaker": null,
+   "text": "subscribe to the podcast on iTunes,"
+  },
+  {
+   "start": 4085.96,
+   "end": 4088.24,
+   "speaker": null,
+   "text": "and we'd love it if you'd leave a rating and review."
+  },
+  {
+   "start": 4088.74,
+   "end": 4091.3,
+   "speaker": null,
+   "text": "We'll catch you next time on Chat with Traitors."
+  },
+  {
+   "start": 4092.34,
+   "end": 4134.79,
+   "speaker": null,
+   "text": "I was an Avenger, but I'm not a hero anymore."
+  },
+  {
+   "start": 4137.13,
+   "end": 4139.59,
+   "speaker": null,
+   "text": "The Vision returns for the final chapter"
+  },
+  {
+   "start": 4139.59,
+   "end": 4140.95,
+   "speaker": null,
+   "text": "of the groundbreaking trilogy."
+  },
+  {
+   "start": 4141.51,
+   "end": 4142.87,
+   "speaker": null,
+   "text": "That family wasn't real."
+  },
+  {
+   "start": 4142.95,
+   "end": 4143.73,
+   "speaker": null,
+   "text": "You sure about that?"
+  },
+  {
+   "start": 4143.89,
+   "end": 4145.19,
+   "speaker": null,
+   "text": "I had a father called Vision."
+  },
+  {
+   "start": 4145.45,
+   "end": 4146.57,
+   "speaker": null,
+   "text": "How is this possible?"
+  },
+  {
+   "start": 4147.25,
+   "end": 4152.07,
+   "speaker": null,
+   "text": "Don't miss the two-episode premiere of Marvel Television's Vision Quest."
+  },
+  {
+   "start": 4152.55,
+   "end": 4156.19,
+   "speaker": null,
+   "text": "Nothing bonds a family together quite like Mortal Jeopardy."
+  },
+  {
+   "start": 4156.39,
+   "end": 4158.31,
+   "speaker": null,
+   "text": "Now streaming on Disney+."
+  }
+ ]
+}

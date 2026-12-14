@@ -1,0 +1,3360 @@
+{
+ "filename": "d285b4bd29c0aee7",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: 225: Kyle Schultz – The Art and Science of Algorithmic Futures Trading"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: Kyle Schultz is the managing director of Ravinia Investment Management, a registered CTA, operating since April 2019."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "With an objective to diversify by market, strategy and timeframe, Kyle has developed multiple algorithmic strategies—for various futures products—that can be categorised into momentum and mean reversion, long and short, intraday and swing."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Through our conversation, Kyle expounds on the art and science of developing and managing automated trading systems, and his unique way of doing things... Learn more about your ad choices. Visit megaphone.fm/adchoices"
+  },
+  {
+   "start": 0.98,
+   "end": 3.26,
+   "speaker": null,
+   "text": "This episode is brought to you by Google Chrome."
+  },
+  {
+   "start": 3.48,
+   "end": 6.48,
+   "speaker": null,
+   "text": "You think you know a browser, but Gemini and Chrome, that's new."
+  },
+  {
+   "start": 6.76,
+   "end": 8.7,
+   "speaker": null,
+   "text": "It can help you with practically anything on the web,"
+  },
+  {
+   "start": 8.98,
+   "end": 12.38,
+   "speaker": null,
+   "text": "like restoring a vintage motorcycle from a 50-page restoration block,"
+  },
+  {
+   "start": 12.48,
+   "end": 15.44,
+   "speaker": null,
+   "text": "or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 15.88,
+   "end": 17.22,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 17.5,
+   "end": 19.26,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 19.62,
+   "end": 20.94,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 21.24,
+   "end": 24.56,
+   "speaker": null,
+   "text": "Check responses set up required, compatibility and availability varies 18+."
+  },
+  {
+   "start": 24.56,
+   "end": 28.52,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed."
+  },
+  {
+   "start": 28.8,
+   "end": 30.7,
+   "speaker": null,
+   "text": "You're ready to level up your business,"
+  },
+  {
+   "start": 30.7,
+   "end": 36.36,
+   "speaker": null,
+   "text": "but the pressure to find the right person to make that happen is intense. Indeed Sponsored Jobs can"
+  },
+  {
+   "start": 36.36,
+   "end": 41.78,
+   "speaker": null,
+   "text": "help carry the load. It boosts your job post to help it reach quality talent fast. Cut through"
+  },
+  {
+   "start": 41.78,
+   "end": 48.14,
+   "speaker": null,
+   "text": "the chaos with Indeed Sponsored Jobs. Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 48.56,
+   "end": 53.54,
+   "speaker": null,
+   "text": "Terms and conditions apply. Hiring now? Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 58.87,
+   "end": 63.69,
+   "speaker": null,
+   "text": "Markets, speculation, and risk. This is the Chat with Traders podcast,"
+  },
+  {
+   "start": 63.69,
+   "end": 72.97,
+   "speaker": null,
+   "text": "hosted by Aaron Fifield. Hey, what's good, everyone? Aaron here with episode 225."
+  },
+  {
+   "start": 73.41,
+   "end": 79.17,
+   "speaker": null,
+   "text": "Hopefully, you've had a chance by now to listen to those recent best of day trading episodes."
+  },
+  {
+   "start": 79.17,
+   "end": 85.55,
+   "speaker": null,
+   "text": "If not, I suggest making the time. But now, we return to regular programming."
+  },
+  {
+   "start": 86.63,
+   "end": 93.21,
+   "speaker": null,
+   "text": "My guest today is Kyle Schultz, the Managing Director of Ravinia Investment Management."
+  },
+  {
+   "start": 93.69,
+   "end": 97.77,
+   "speaker": null,
+   "text": "a registered CTA operating since April 2019."
+  },
+  {
+   "start": 98.79,
+   "end": 103.99,
+   "speaker": null,
+   "text": "With an objective to diversify by market, strategy, and timeframe,"
+  },
+  {
+   "start": 104.79,
+   "end": 109.85,
+   "speaker": null,
+   "text": "Kyle has developed multiple algorithmic strategies for various futures products"
+  },
+  {
+   "start": 109.85,
+   "end": 114.13,
+   "speaker": null,
+   "text": "that can be categorized into momentum and mean reversion,"
+  },
+  {
+   "start": 114.13,
+   "end": 117.49,
+   "speaker": null,
+   "text": "long and short, intraday, and swing."
+  },
+  {
+   "start": 118.29,
+   "end": 123.67,
+   "speaker": null,
+   "text": "So naturally, our chat revolves around the theme of developing systematic strategies"
+  },
+  {
+   "start": 123.67,
+   "end": 131.57,
+   "speaker": null,
+   "text": "and Kyle's way of doing things. This includes idea generation, backtesting, optimisation,"
+  },
+  {
+   "start": 132.13,
+   "end": 138.69,
+   "speaker": null,
+   "text": "live trading, volatility and diversification, plus some closing thoughts about being"
+  },
+  {
+   "start": 138.69,
+   "end": 144.93,
+   "speaker": null,
+   "text": "sufficiently capitalised. And that is all from me. Here is Kyle Schultz."
+  },
+  {
+   "start": 145.39,
+   "end": 152.48,
+   "speaker": null,
+   "text": "First of all, I mean, one of the big things we're going to talk about here is developing"
+  },
+  {
+   "start": 152.48,
+   "end": 158.54,
+   "speaker": null,
+   "text": "systematic trading strategies. But first of all, let's address the markets you're trading"
+  },
+  {
+   "start": 158.54,
+   "end": 164.86,
+   "speaker": null,
+   "text": "because you're not someone who's running algos across thousands of stocks. You don't have a"
+  },
+  {
+   "start": 164.86,
+   "end": 171.44,
+   "speaker": null,
+   "text": "massive universe there. You're trading a few specific futures products. So let me just ask"
+  },
+  {
+   "start": 171.44,
+   "end": 180.05,
+   "speaker": null,
+   "text": "you, what products are you trading? I'm currently trading equity index futures. So that's e-mini"
+  },
+  {
+   "start": 180.05,
+   "end": 190.07,
+   "speaker": null,
+   "text": "e-micro s&p 500 futures e-mini dows e-mini nasdaq and e-mini russell 2000 and then five-year treasury"
+  },
+  {
+   "start": 190.07,
+   "end": 198.25,
+   "speaker": null,
+   "text": "futures 10-year treasury futures and a few currency futures euro currency yen and australian dollar"
+  },
+  {
+   "start": 198.25,
+   "end": 205.77,
+   "speaker": null,
+   "text": "so it's pretty focused on uh financial futures right and is there any reason why you don't trade"
+  },
+  {
+   "start": 205.77,
+   "end": 214.09,
+   "speaker": null,
+   "text": "any commodity futures? Well, I think when you kind of figure out what works in the market and"
+  },
+  {
+   "start": 214.09,
+   "end": 219.99,
+   "speaker": null,
+   "text": "what works with your strategies, you focus on those specific markets and then kind of branch"
+  },
+  {
+   "start": 219.99,
+   "end": 226.25,
+   "speaker": null,
+   "text": "out from there. So although I focus more on financial futures, I am looking into different"
+  },
+  {
+   "start": 226.25,
+   "end": 232.35,
+   "speaker": null,
+   "text": "strategies and commodity futures. And I should say that in the past, I've traded a variety of"
+  },
+  {
+   "start": 232.35,
+   "end": 239.23,
+   "speaker": null,
+   "text": "different securities from equities, options on equities, iron condor option spreads on equity"
+  },
+  {
+   "start": 239.23,
+   "end": 247.65,
+   "speaker": null,
+   "text": "index futures, VIX futures, V-stocks futures. So I've had a wide array of experiences in different"
+  },
+  {
+   "start": 247.65,
+   "end": 256.91,
+   "speaker": null,
+   "text": "markets and have really honed in on equity index, treasury, and currency futures for the time being"
+  },
+  {
+   "start": 256.91,
+   "end": 264.11,
+   "speaker": null,
+   "text": "just because that creates the portfolio that I'm looking to construct that is diversified,"
+  },
+  {
+   "start": 264.31,
+   "end": 268.27,
+   "speaker": null,
+   "text": "but also has the ability to provide some type of crisis alpha."
+  },
+  {
+   "start": 269.41,
+   "end": 273.81,
+   "speaker": null,
+   "text": "Okay, got it. So it's not something that you've ruled out altogether. It's something you may"
+  },
+  {
+   "start": 273.81,
+   "end": 277.63,
+   "speaker": null,
+   "text": "add in the future. Yeah, it's been an evolution. Obviously,"
+  },
+  {
+   "start": 277.71,
+   "end": 283.35,
+   "speaker": null,
+   "text": "commodity futures are interesting because they are the true diversifiers, right? Some commodity"
+  },
+  {
+   "start": 283.35,
+   "end": 289.95,
+   "speaker": null,
+   "text": "markets are still pretty correlated with equity, such as crude oil futures, but soft grains and"
+  },
+  {
+   "start": 289.95,
+   "end": 296.31,
+   "speaker": null,
+   "text": "a variety of other commodity futures provide some diversification. So they're good additions"
+  },
+  {
+   "start": 296.31,
+   "end": 305.29,
+   "speaker": null,
+   "text": "to add into equity index futures, treasury futures, and currency futures. But like anything,"
+  },
+  {
+   "start": 305.59,
+   "end": 310.73,
+   "speaker": null,
+   "text": "my research and development and portfolio has been an evolution and will kind of continue to evolve,"
+  },
+  {
+   "start": 310.73,
+   "end": 316.87,
+   "speaker": null,
+   "text": "but that's that's essentially the next step right now obviously we'll get into your strategies"
+  },
+  {
+   "start": 316.87,
+   "end": 324.33,
+   "speaker": null,
+   "text": "a lot more as we get going here but i'm just curious to know do you trade the same systems"
+  },
+  {
+   "start": 324.33,
+   "end": 330.63,
+   "speaker": null,
+   "text": "or the same strategies across all the products you mentioned a few moments ago or have you"
+  },
+  {
+   "start": 330.63,
+   "end": 339.99,
+   "speaker": null,
+   "text": "developed almost like product specific strategies that's a good question i traded i trade similar"
+  },
+  {
+   "start": 339.99,
+   "end": 348.57,
+   "speaker": null,
+   "text": "strategies across all products, but I'm not using the same optimized parameters across each"
+  },
+  {
+   "start": 348.57,
+   "end": 355.23,
+   "speaker": null,
+   "text": "contract, right? Because each market moves so differently. And you'll especially find with the"
+  },
+  {
+   "start": 355.23,
+   "end": 360.57,
+   "speaker": null,
+   "text": "e-mini S&P 500 futures, which is the most actively traded market, certain strategies do very well in"
+  },
+  {
+   "start": 360.57,
+   "end": 368.27,
+   "speaker": null,
+   "text": "that market, but don't necessarily port over well to even the Dow's, Russell's, or Nasdaq's, right?"
+  },
+  {
+   "start": 368.27,
+   "end": 374.77,
+   "speaker": null,
+   "text": "So I look at each market separately, but I'm using similar strategies."
+  },
+  {
+   "start": 374.93,
+   "end": 379.73,
+   "speaker": null,
+   "text": "For example, I'm using maybe a mean reversion strategy on the open."
+  },
+  {
+   "start": 380.01,
+   "end": 386.53,
+   "speaker": null,
+   "text": "I'm using intraday momentum strategies, mid-frequency mean reversion strategies."
+  },
+  {
+   "start": 387.75,
+   "end": 396.19,
+   "speaker": null,
+   "text": "So same principles for developing the strategies and using them in each market, but they're"
+  },
+  {
+   "start": 396.19,
+   "end": 398.11,
+   "speaker": null,
+   "text": "optimized differently for each market."
+  },
+  {
+   "start": 398.27,
+   "end": 410.49,
+   "speaker": null,
+   "text": "Okay. So a strategy that you trade on, let's say the E-mini, is slightly different to the strategy or system you trade on the Russell index."
+  },
+  {
+   "start": 412.13,
+   "end": 422.45,
+   "speaker": null,
+   "text": "Yeah, exactly. So this creates the potential. So one of the arguments against this is that I'd be just overfitting to each market, right?"
+  },
+  {
+   "start": 423.35,
+   "end": 427.43,
+   "speaker": null,
+   "text": "But one thing I want to say is that I do a lot of different things to avoid overfitting."
+  },
+  {
+   "start": 427.89,
+   "end": 432.91,
+   "speaker": null,
+   "text": "The first being to not use too many parameters, only a handful of parameters."
+  },
+  {
+   "start": 433.67,
+   "end": 440.47,
+   "speaker": null,
+   "text": "Two, use walk-forward analysis to vary the in-sample and out-of-sample period of the back test."
+  },
+  {
+   "start": 441.17,
+   "end": 447.91,
+   "speaker": null,
+   "text": "And then three is really not optimizing to one specific thing."
+  },
+  {
+   "start": 447.91,
+   "end": 452.77,
+   "speaker": null,
+   "text": "I'm looking at different optimizations, but then kind of figuring out what risk return I want in"
+  },
+  {
+   "start": 452.77,
+   "end": 457.95,
+   "speaker": null,
+   "text": "the portfolio. I'm not just taking the output of an optimization and using that right away."
+  },
+  {
+   "start": 458.33,
+   "end": 463.77,
+   "speaker": null,
+   "text": "I'm making note here to ask you more about optimization and walk forward analysis."
+  },
+  {
+   "start": 464.55,
+   "end": 470.51,
+   "speaker": null,
+   "text": "Just before we move off the products you're trading here, I'm interested to know what is"
+  },
+  {
+   "start": 470.51,
+   "end": 479.77,
+   "speaker": null,
+   "text": "the advantage of you trading a strategy on you know the e-mini the dow the russell etc like"
+  },
+  {
+   "start": 479.77,
+   "end": 488.23,
+   "speaker": null,
+   "text": "this this whole range of equity indices when i imagine like the correlation between those"
+  },
+  {
+   "start": 488.23,
+   "end": 496.23,
+   "speaker": null,
+   "text": "products is very high like what added advantage or added benefit do you get from trading a strategy"
+  },
+  {
+   "start": 496.23,
+   "end": 504.19,
+   "speaker": null,
+   "text": "across um you know a bunch of products that are all highly correlated well they're they're not"
+  },
+  {
+   "start": 504.19,
+   "end": 511.57,
+   "speaker": null,
+   "text": "necessarily highly correlated and i do get a bit so for example if i look at the portfolio and i"
+  },
+  {
+   "start": 511.57,
+   "end": 518.11,
+   "speaker": null,
+   "text": "break out my portfolio and i say i want to have 30 to 40 percent of the portfolio in intraday"
+  },
+  {
+   "start": 518.11,
+   "end": 525.91,
+   "speaker": null,
+   "text": "momentum i think you get a little bit of diversification by instead of trading um"
+  },
+  {
+   "start": 526.23,
+   "end": 544.83,
+   "speaker": null,
+   "text": "Instead of just increasing your size on the E-mini S&P 500 futures, you could trade one contract of E, instead of trading five contracts of E-mini S&P 500 futures in an intraday momentum strategy, you can trade one contract in the Dow, one contract in the Russell, you know, and spread them out."
+  },
+  {
+   "start": 544.83,
+   "end": 549.69,
+   "speaker": null,
+   "text": "and you get a little bit of diversification, uh, to your point, those strategies are somewhat"
+  },
+  {
+   "start": 549.69,
+   "end": 555.31,
+   "speaker": null,
+   "text": "correlated, uh, but they're not perfectly correlated. And you do get a little bit of"
+  },
+  {
+   "start": 555.31,
+   "end": 560.65,
+   "speaker": null,
+   "text": "diversification, diversification, uh, from my perspective. And I've seen that, uh, in the,"
+  },
+  {
+   "start": 560.65,
+   "end": 569.01,
+   "speaker": null,
+   "text": "in the strategies where not, I might be trading the same strategy under each contract, but on any"
+  },
+  {
+   "start": 569.01,
+   "end": 575.93,
+   "speaker": null,
+   "text": "specific day maybe only two or three of those uh markets are trading and the other two didn't"
+  },
+  {
+   "start": 575.93,
+   "end": 583.51,
+   "speaker": null,
+   "text": "signal right so um i think i think you you do gain some diversification from it right i see"
+  },
+  {
+   "start": 583.51,
+   "end": 591.23,
+   "speaker": null,
+   "text": "what you're saying yeah that's a that's a fair point this may be uh for regulatory reasons given"
+  },
+  {
+   "start": 591.23,
+   "end": 597.63,
+   "speaker": null,
+   "text": "you're a registered cta um but what is your preference for trading the futures market you"
+  },
+  {
+   "start": 597.63,
+   "end": 605.57,
+   "speaker": null,
+   "text": "know over um let's just say single name stocks like do you find it's easier to develop or i don't"
+  },
+  {
+   "start": 605.57,
+   "end": 612.37,
+   "speaker": null,
+   "text": "like using that word easy when it comes to trading but do you find it's um is somewhat easier uh to"
+  },
+  {
+   "start": 612.37,
+   "end": 621.07,
+   "speaker": null,
+   "text": "develop strategies or there's less complications etc i think that's where i started my research"
+  },
+  {
+   "start": 621.07,
+   "end": 628.45,
+   "speaker": null,
+   "text": "and development in the future space. And then my whole concept is I want to develop"
+  },
+  {
+   "start": 628.45,
+   "end": 637.87,
+   "speaker": null,
+   "text": "a diversified portfolio of quantitatively traded strategies and then combine them together to get"
+  },
+  {
+   "start": 637.87,
+   "end": 643.11,
+   "speaker": null,
+   "text": "some of the diversification benefits from lower correlations and different investment styles,"
+  },
+  {
+   "start": 643.11,
+   "end": 651.35,
+   "speaker": null,
+   "text": "mean reversion, momentum, intraday, mid-frequency, swing. And so when I look at certain markets,"
+  },
+  {
+   "start": 652.13,
+   "end": 659.43,
+   "speaker": null,
+   "text": "the futures markets, obviously, with the leverage you get, you can create a portfolio,"
+  },
+  {
+   "start": 660.09,
+   "end": 666.69,
+   "speaker": null,
+   "text": "diversify, and really create the risk-return structure that you want through that by just"
+  },
+  {
+   "start": 666.69,
+   "end": 672.33,
+   "speaker": null,
+   "text": "determining what your trading level is or how much cash you want to keep in your account, right?"
+  },
+  {
+   "start": 672.33,
+   "end": 680.99,
+   "speaker": null,
+   "text": "So, like you said, there's unlimited things to trade in the equities market, options market, Forex."
+  },
+  {
+   "start": 681.65,
+   "end": 686.39,
+   "speaker": null,
+   "text": "But this has just kind of been an area that I've honed in on during my research."
+  },
+  {
+   "start": 686.55,
+   "end": 692.23,
+   "speaker": null,
+   "text": "I think sometimes, you know, you're turning over stones in your research and development."
+  },
+  {
+   "start": 692.23,
+   "end": 704.77,
+   "speaker": null,
+   "text": "And, you know, you turn one over and so you keep turning over stones in that area because that's where you've gained some leverage and some knowledge and insight into some strategies."
+  },
+  {
+   "start": 705.41,
+   "end": 708.19,
+   "speaker": null,
+   "text": "Yeah, that's where you have the specialized knowledge."
+  },
+  {
+   "start": 710.65,
+   "end": 721.55,
+   "speaker": null,
+   "text": "Talk to me about idea generation because I think there are probably quite a few people out there who go, you know, I can code."
+  },
+  {
+   "start": 721.55,
+   "end": 729.71,
+   "speaker": null,
+   "text": "i understand some of the good practices when it comes to uh back testing um and developing"
+  },
+  {
+   "start": 729.71,
+   "end": 735.39,
+   "speaker": null,
+   "text": "strategies but i'm just really stuck for ideas you know and they they don't really want to go"
+  },
+  {
+   "start": 735.39,
+   "end": 743.53,
+   "speaker": null,
+   "text": "down that path of just mashing together a bunch of random indicators what tips or how do you think"
+  },
+  {
+   "start": 743.53,
+   "end": 753.69,
+   "speaker": null,
+   "text": "about generating ideas when in those early stages of strategy development i think that my background"
+  },
+  {
+   "start": 753.69,
+   "end": 760.53,
+   "speaker": null,
+   "text": "is kind of unique in the sense that i used to do hedge fund manager research and allocations to"
+  },
+  {
+   "start": 760.53,
+   "end": 767.55,
+   "speaker": null,
+   "text": "very large hedge funds for an insurance company so i've got a portfolio construction background"
+  },
+  {
+   "start": 767.55,
+   "end": 773.29,
+   "speaker": null,
+   "text": "and mindset embedded in me when I create a portfolio and look at strategies."
+  },
+  {
+   "start": 774.39,
+   "end": 776.93,
+   "speaker": null,
+   "text": "So I think, I'll give you an example."
+  },
+  {
+   "start": 777.27,
+   "end": 781.13,
+   "speaker": null,
+   "text": "When I was first trading relative value volatility,"
+  },
+  {
+   "start": 781.13,
+   "end": 784.77,
+   "speaker": null,
+   "text": "I thought the volatility markets were just really unique and interesting."
+  },
+  {
+   "start": 785.69,
+   "end": 790.43,
+   "speaker": null,
+   "text": "And they created some interesting relative value pair trading strategies,"
+  },
+  {
+   "start": 790.43,
+   "end": 794.63,
+   "speaker": null,
+   "text": "like looking at VIX futures versus E-mini S&P 500 futures,"
+  },
+  {
+   "start": 794.63,
+   "end": 802.13,
+   "speaker": null,
+   "text": "or VIX futures, different maturities on the VIX futures curve, or VIX futures versus Vstocks"
+  },
+  {
+   "start": 802.13,
+   "end": 810.57,
+   "speaker": null,
+   "text": "futures, which is European volatility. So I started off looking at relative value strategies,"
+  },
+  {
+   "start": 811.11,
+   "end": 820.23,
+   "speaker": null,
+   "text": "but ultimately relative value strategies have some short vol exposure in the sense that typically"
+  },
+  {
+   "start": 820.23,
+   "end": 828.23,
+   "speaker": null,
+   "text": "when volatility increases, spreads blow out. So at the end of the day, those strategies are short"
+  },
+  {
+   "start": 828.23,
+   "end": 835.03,
+   "speaker": null,
+   "text": "vol. And when I was doing a lot of my research, I said, well, what's the best way to add long"
+  },
+  {
+   "start": 835.03,
+   "end": 842.57,
+   "speaker": null,
+   "text": "volatility to the portfolio? And ultimately, I was looking at VIX and E-mini. I was looking at"
+  },
+  {
+   "start": 842.57,
+   "end": 850.01,
+   "speaker": null,
+   "text": "different pairs. And what I discovered was that the best way to add long vol to the portfolio"
+  },
+  {
+   "start": 850.01,
+   "end": 855.89,
+   "speaker": null,
+   "text": "is to use intraday momentum strategies because these strategies can outperform significantly"
+  },
+  {
+   "start": 855.89,
+   "end": 862.33,
+   "speaker": null,
+   "text": "in periods of market crisis because typically the market surprises to the downside. I think"
+  },
+  {
+   "start": 862.33,
+   "end": 867.39,
+   "speaker": null,
+   "text": "there's that old adage, it's like the market takes the escalator up and the elevator down,"
+  },
+  {
+   "start": 867.47,
+   "end": 872.25,
+   "speaker": null,
+   "text": "right? So you have these violent down markets where intraday momentum strategies tend to perform"
+  },
+  {
+   "start": 872.25,
+   "end": 879.07,
+   "speaker": null,
+   "text": "well. And then you can also perform well in the up markets as well. So it doesn't have that kind"
+  },
+  {
+   "start": 879.07,
+   "end": 887.09,
+   "speaker": null,
+   "text": "of tail risk hedging type strategy where you're paying carry, um, for some long ball exposure"
+  },
+  {
+   "start": 887.09,
+   "end": 890.91,
+   "speaker": null,
+   "text": "that, you know, takes a long time to hit right."
+  },
+  {
+   "start": 890.95,
+   "end": 893.11,
+   "speaker": null,
+   "text": "And which we saw during quantitative easing."
+  },
+  {
+   "start": 894.01,
+   "end": 900.27,
+   "speaker": null,
+   "text": "Um, so, so from my perspective, I look at strategies, my, my, what spurs my research"
+  },
+  {
+   "start": 900.27,
+   "end": 904.75,
+   "speaker": null,
+   "text": "and development is really starting from a portfolio construction perspective and saying"
+  },
+  {
+   "start": 904.75,
+   "end": 911.13,
+   "speaker": null,
+   "text": "what types of exposures do i want uh because each strategy has has different risk return structures"
+  },
+  {
+   "start": 911.13,
+   "end": 919.71,
+   "speaker": null,
+   "text": "okay so let's go with uh this idea of intraday momentum so we've got you know someone who"
+  },
+  {
+   "start": 919.71,
+   "end": 926.73,
+   "speaker": null,
+   "text": "doesn't have your experience and come from the background of which you do someone who's maybe"
+  },
+  {
+   "start": 926.73,
+   "end": 936.05,
+   "speaker": null,
+   "text": "just a self-backed trader at home who's you know fairly new to this again they have they know how"
+  },
+  {
+   "start": 936.05,
+   "end": 941.43,
+   "speaker": null,
+   "text": "to write some code they have a pretty good understanding of some of the the good practices"
+  },
+  {
+   "start": 941.43,
+   "end": 949.99,
+   "speaker": null,
+   "text": "of testing they now say i have i want to go with an intraday momentum strategy"
+  },
+  {
+   "start": 949.99,
+   "end": 957.43,
+   "speaker": null,
+   "text": "like how would they actually think about what what the signals for that would be"
+  },
+  {
+   "start": 957.43,
+   "end": 963.37,
+   "speaker": null,
+   "text": "can you give an example of something that you would consider to be a quality"
+  },
+  {
+   "start": 963.37,
+   "end": 973.39,
+   "speaker": null,
+   "text": "intraday momentum signal yeah i think there look there's tons of i've read tons of different books"
+  },
+  {
+   "start": 973.39,
+   "end": 981.05,
+   "speaker": null,
+   "text": "there's an incredible amount of information on the internet right so doing your own research and"
+  },
+  {
+   "start": 981.05,
+   "end": 986.77,
+   "speaker": null,
+   "text": "kind of just through trial and error trying to figure that out is is really you just got to do"
+  },
+  {
+   "start": 986.77,
+   "end": 994.53,
+   "speaker": null,
+   "text": "the work right so from my perspective you know some popular intraday momentum strategies like"
+  },
+  {
+   "start": 994.53,
+   "end": 1001.25,
+   "speaker": null,
+   "text": "okay if the market gaps open a certain size is it likely to continue throughout the day"
+  },
+  {
+   "start": 1001.25,
+   "end": 1008.19,
+   "speaker": null,
+   "text": "Or another popular trading strategy for intraday momentum is called the opening range breakout."
+  },
+  {
+   "start": 1008.33,
+   "end": 1013.43,
+   "speaker": null,
+   "text": "So you define a range, say the first 30 minutes or the first hour of the day."
+  },
+  {
+   "start": 1014.17,
+   "end": 1023.35,
+   "speaker": null,
+   "text": "And if there's a very strong movement, either up or down, you're making a bet that that will continue."
+  },
+  {
+   "start": 1023.69,
+   "end": 1027.83,
+   "speaker": null,
+   "text": "So one of the largest CTAs in the world is Crable Capital Management."
+  },
+  {
+   "start": 1027.83,
+   "end": 1031.29,
+   "speaker": null,
+   "text": "and Toby Crable used to work for Niederhofer back in the day."
+  },
+  {
+   "start": 1032.43,
+   "end": 1034.69,
+   "speaker": null,
+   "text": "And I think he started out as a cotton trader,"
+  },
+  {
+   "start": 1034.77,
+   "end": 1039.97,
+   "speaker": null,
+   "text": "but he eventually wrote a book called Short-Term Price Patterns"
+  },
+  {
+   "start": 1039.97,
+   "end": 1041.37,
+   "speaker": null,
+   "text": "for Trading in the Market or something."
+  },
+  {
+   "start": 1041.51,
+   "end": 1046.19,
+   "speaker": null,
+   "text": "And then after he released it, he bought back all the books"
+  },
+  {
+   "start": 1046.19,
+   "end": 1048.29,
+   "speaker": null,
+   "text": "because he realized he gave away his strategy."
+  },
+  {
+   "start": 1049.29,
+   "end": 1054.53,
+   "speaker": null,
+   "text": "Now, if you search hard enough, you can find that book or a PDF version, right?"
+  },
+  {
+   "start": 1054.53,
+   "end": 1060.75,
+   "speaker": null,
+   "text": "And in it, he talks about the opening range breakout for different commodity markets and different measurement periods, right?"
+  },
+  {
+   "start": 1060.85,
+   "end": 1069.49,
+   "speaker": null,
+   "text": "So those are kind of two widely known examples of initial signals for intraday momentum strategies."
+  },
+  {
+   "start": 1070.25,
+   "end": 1081.07,
+   "speaker": null,
+   "text": "And then once you have that kind of main signal, you also probably want a confirmation signal to know that the market's not going to reverse or to trade at a specific time."
+  },
+  {
+   "start": 1081.07,
+   "end": 1088.25,
+   "speaker": null,
+   "text": "you got to kind of continue to do research to figure out you know additional additional filters"
+  },
+  {
+   "start": 1088.25,
+   "end": 1096.39,
+   "speaker": null,
+   "text": "or times of day to trade that that make your strategy um have higher win rates uh and more"
+  },
+  {
+   "start": 1096.39,
+   "end": 1103.23,
+   "speaker": null,
+   "text": "attractive from a risk return structure perspective okay what about the signals that are output from"
+  },
+  {
+   "start": 1103.23,
+   "end": 1109.17,
+   "speaker": null,
+   "text": "your strategies like are they as simplistic as you know i want to buy the open range breakout"
+  },
+  {
+   "start": 1109.17,
+   "end": 1115.23,
+   "speaker": null,
+   "text": "in the first 30 minutes of the day or is there a little bit more complexity to it than that"
+  },
+  {
+   "start": 1115.23,
+   "end": 1119.87,
+   "speaker": null,
+   "text": "i know you said just then that you want to have maybe some additional filters to"
+  },
+  {
+   "start": 1119.87,
+   "end": 1128.23,
+   "speaker": null,
+   "text": "try and reduce the possibility of buying false breaks etc but i mean are these the sorts of"
+  },
+  {
+   "start": 1128.23,
+   "end": 1133.47,
+   "speaker": null,
+   "text": "things you're looking at these open range breakouts or is there something a little bit"
+  },
+  {
+   "start": 1133.47,
+   "end": 1141.17,
+   "speaker": null,
+   "text": "more sophisticated going on to be honest i think it is as simple as that for the core signal but"
+  },
+  {
+   "start": 1141.17,
+   "end": 1147.29,
+   "speaker": null,
+   "text": "the secret sauce is really in those additional filters um and doing the additional research"
+  },
+  {
+   "start": 1147.29,
+   "end": 1153.43,
+   "speaker": null,
+   "text": "like i said whether that's a filter that's like a confirmation signal um whether you're filtering"
+  },
+  {
+   "start": 1153.43,
+   "end": 1159.09,
+   "speaker": null,
+   "text": "based on volatility whether you're filtering on trading at a specific time of the day"
+  },
+  {
+   "start": 1159.09,
+   "end": 1164.69,
+   "speaker": null,
+   "text": "there's there's a lot of other uh concepts that go into it but the core strategy is is really"
+  },
+  {
+   "start": 1164.69,
+   "end": 1170.17,
+   "speaker": null,
+   "text": "built around either an opening range breakout or a gap breakout or a combination of the two"
+  },
+  {
+   "start": 1170.17,
+   "end": 1175.83,
+   "speaker": null,
+   "text": "and what i've found is that um as i'm starting to do research in the commodity markets opening"
+  },
+  {
+   "start": 1175.83,
+   "end": 1180.75,
+   "speaker": null,
+   "text": "range breakouts work out work better in commodity markets than in equity index markets equity index"
+  },
+  {
+   "start": 1180.75,
+   "end": 1188.35,
+   "speaker": null,
+   "text": "futures but gap momentum strategies work well in equity index futures i've found so you know the"
+  },
+  {
+   "start": 1188.35,
+   "end": 1196.07,
+   "speaker": null,
+   "text": "core tenet of the strategy is really just that but it requires a lot of work to refine it and"
+  },
+  {
+   "start": 1196.07,
+   "end": 1203.11,
+   "speaker": null,
+   "text": "take that strategy to a very uh tradable risk return structure that you want to create through"
+  },
+  {
+   "start": 1203.11,
+   "end": 1211.09,
+   "speaker": null,
+   "text": "different filters and additional research what data do you use to test and generate these signals"
+  },
+  {
+   "start": 1211.09,
+   "end": 1221.19,
+   "speaker": null,
+   "text": "is it purely just price data? Yeah, so I'm a price action trader. So I am purely using"
+  },
+  {
+   "start": 1221.19,
+   "end": 1228.31,
+   "speaker": null,
+   "text": "historical price data. I'm not using any fundamental data. I'm not even using any"
+  },
+  {
+   "start": 1228.31,
+   "end": 1234.25,
+   "speaker": null,
+   "text": "volume-based data. A lot of people like to pair the volume with price data. I'm purely"
+  },
+  {
+   "start": 1234.25,
+   "end": 1241.53,
+   "speaker": null,
+   "text": "trading price action. And so I use, I'm sure a lot of different traders use TradeStation,"
+  },
+  {
+   "start": 1241.65,
+   "end": 1249.91,
+   "speaker": null,
+   "text": "but that's a platform I use. And it's, you know, I started backtesting in R and Python"
+  },
+  {
+   "start": 1249.91,
+   "end": 1256.73,
+   "speaker": null,
+   "text": "and was going to build out a complete trading system in Python, which, you know, I started"
+  },
+  {
+   "start": 1256.73,
+   "end": 1262.67,
+   "speaker": null,
+   "text": "tinkering with TradeStation and said, okay, for kind of Pareto principle 80-20, this works great"
+  },
+  {
+   "start": 1262.67,
+   "end": 1266.75,
+   "speaker": null,
+   "text": "with very little additional need to program a whole trading system, right?"
+  },
+  {
+   "start": 1267.81,
+   "end": 1269.89,
+   "speaker": null,
+   "text": "You could do your walk-forward analysis in there."
+  },
+  {
+   "start": 1269.97,
+   "end": 1270.99,
+   "speaker": null,
+   "text": "You can do optimizations."
+  },
+  {
+   "start": 1271.33,
+   "end": 1272.79,
+   "speaker": null,
+   "text": "You can automate your trading in there."
+  },
+  {
+   "start": 1272.79,
+   "end": 1280.25,
+   "speaker": null,
+   "text": "So that platform has been great for testing ideas, backtesting, optimization,"
+  },
+  {
+   "start": 1280.75,
+   "end": 1282.59,
+   "speaker": null,
+   "text": "and then even trading algorithmically."
+  },
+  {
+   "start": 1283.91,
+   "end": 1285.69,
+   "speaker": null,
+   "text": "Let's go into this a little more, actually,"
+  },
+  {
+   "start": 1285.75,
+   "end": 1287.55,
+   "speaker": null,
+   "text": "because it's an interesting point you bring up."
+  },
+  {
+   "start": 1287.55,
+   "end": 1293.55,
+   "speaker": null,
+   "text": "this is something which um i presume again uh some people get a little bit caught up on is like"
+  },
+  {
+   "start": 1293.55,
+   "end": 1300.21,
+   "speaker": null,
+   "text": "all right i'm going to spend a significant amount of time here in developing my strategies and um"
+  },
+  {
+   "start": 1300.21,
+   "end": 1307.11,
+   "speaker": null,
+   "text": "you know testing optimization and everything that goes along with it you know i want to kind of get"
+  },
+  {
+   "start": 1307.11,
+   "end": 1312.79,
+   "speaker": null,
+   "text": "this bit right like do i go down the path of using a programming language like python and r"
+  },
+  {
+   "start": 1312.79,
+   "end": 1318.35,
+   "speaker": null,
+   "text": "or do I use a platform, you know, like TradeStation"
+  },
+  {
+   "start": 1318.35,
+   "end": 1321.73,
+   "speaker": null,
+   "text": "where, you know, they have the easy language,"
+  },
+  {
+   "start": 1321.89,
+   "end": 1325.39,
+   "speaker": null,
+   "text": "it's a little bit less sophisticated and easier to pick up"
+  },
+  {
+   "start": 1325.39,
+   "end": 1327.21,
+   "speaker": null,
+   "text": "than something like Python."
+  },
+  {
+   "start": 1327.21,
+   "end": 1330.71,
+   "speaker": null,
+   "text": "But there's also some things you can't do"
+  },
+  {
+   "start": 1330.71,
+   "end": 1334.41,
+   "speaker": null,
+   "text": "in something like TradeStation, which you can do in Python"
+  },
+  {
+   "start": 1334.41,
+   "end": 1336.77,
+   "speaker": null,
+   "text": "because it's an open source programming language"
+  },
+  {
+   "start": 1336.77,
+   "end": 1338.83,
+   "speaker": null,
+   "text": "and, you know, sky's the limit really."
+  },
+  {
+   "start": 1338.83,
+   "end": 1347.37,
+   "speaker": null,
+   "text": "um what are some of the the pros and cons you see of each uh of those two options like"
+  },
+  {
+   "start": 1347.37,
+   "end": 1353.43,
+   "speaker": null,
+   "text": "you know are there certain drawbacks or um yeah can you go into that a little more"
+  },
+  {
+   "start": 1353.43,
+   "end": 1362.01,
+   "speaker": null,
+   "text": "sure so and i should caveat i'm not a programmer by background so i think that's a main consideration"
+  },
+  {
+   "start": 1362.01,
+   "end": 1368.61,
+   "speaker": null,
+   "text": "if you have if you're an engineer you're very adept in programming you might want to opt for"
+  },
+  {
+   "start": 1368.61,
+   "end": 1373.63,
+   "speaker": null,
+   "text": "building your own system. The biggest drawback from my perspective is just the amount of time"
+  },
+  {
+   "start": 1373.63,
+   "end": 1378.61,
+   "speaker": null,
+   "text": "and effort it takes to run that system and the complexity, right? Because if you have a system"
+  },
+  {
+   "start": 1378.61,
+   "end": 1384.19,
+   "speaker": null,
+   "text": "like TradeStation, everything's fully integrated. The data feeds are already in there. The back"
+  },
+  {
+   "start": 1384.19,
+   "end": 1389.15,
+   "speaker": null,
+   "text": "testing engine is in there. The algorithmic trading execution's in there. And they're a"
+  },
+  {
+   "start": 1389.15,
+   "end": 1394.37,
+   "speaker": null,
+   "text": "broker, right? So you don't need to pair a broker with it. It's a fully integrated system."
+  },
+  {
+   "start": 1394.37,
+   "end": 1413.39,
+   "speaker": null,
+   "text": "So, given the fact that I'm not a programmer by background, I could backtest an R in Python, it would be an overwhelming project for me to develop a fully algorithmically executed system through fixed protocol directly to the exchanges."
+  },
+  {
+   "start": 1413.39,
+   "end": 1419.07,
+   "speaker": null,
+   "text": "and then you know it creates all these complexities which just creates risk for your"
+  },
+  {
+   "start": 1419.07,
+   "end": 1426.37,
+   "speaker": null,
+   "text": "business or your trading right when you have um things that can go wrong constantly and trade"
+  },
+  {
+   "start": 1426.37,
+   "end": 1431.91,
+   "speaker": null,
+   "text": "station has its bugs of course but like anything i think having a fully integrated system saves a"
+  },
+  {
+   "start": 1431.91,
+   "end": 1437.43,
+   "speaker": null,
+   "text": "lot of time and effort and once you get used to it you know what the what the drawbacks are"
+  },
+  {
+   "start": 1437.43,
+   "end": 1441.87,
+   "speaker": null,
+   "text": "where it goes wrong and and and it's a lot more manageable than building out"
+  },
+  {
+   "start": 1441.87,
+   "end": 1448.53,
+   "speaker": null,
+   "text": "a full a full trading system in my opinion okay and i should just uh point out that as"
+  },
+  {
+   "start": 1448.53,
+   "end": 1454.31,
+   "speaker": null,
+   "text": "trade station or a frequent sponsor of this podcast this is uh this isn't supposed or"
+  },
+  {
+   "start": 1454.31,
+   "end": 1462.37,
+   "speaker": null,
+   "text": "intended to be a plug for them yeah i i yeah that's good to mention um i'm i'm i'm bullish"
+  },
+  {
+   "start": 1462.37,
+   "end": 1466.95,
+   "speaker": null,
+   "text": "on TradeStation, but yeah, I'm not giving them a plug."
+  },
+  {
+   "start": 1467.27,
+   "end": 1470.33,
+   "speaker": null,
+   "text": "Yeah, I was more mentioning it from my point of view."
+  },
+  {
+   "start": 1472.41,
+   "end": 1476.17,
+   "speaker": null,
+   "text": "Actually, I do have one more question just before we move away"
+  },
+  {
+   "start": 1476.17,
+   "end": 1480.37,
+   "speaker": null,
+   "text": "from signal generation and more into the methods of backtesting."
+  },
+  {
+   "start": 1481.71,
+   "end": 1484.49,
+   "speaker": null,
+   "text": "You trade both long and short."
+  },
+  {
+   "start": 1485.47,
+   "end": 1489.67,
+   "speaker": null,
+   "text": "Do your signals for long trades and short trades differ"
+  },
+  {
+   "start": 1489.67,
+   "end": 1492.31,
+   "speaker": null,
+   "text": "or are they simply the same but reversed?"
+  },
+  {
+   "start": 1492.37,
+   "end": 1502.37,
+   "speaker": null,
+   "text": "they are the same and although i'm going to be researching um whether they should be different"
+  },
+  {
+   "start": 1502.37,
+   "end": 1510.25,
+   "speaker": null,
+   "text": "because like i said there's this kind of kind of this trade-off is that if you look at specifying"
+  },
+  {
+   "start": 1510.25,
+   "end": 1516.49,
+   "speaker": null,
+   "text": "the parameters to a long trade versus a short trade you might enhance the back test but it"
+  },
+  {
+   "start": 1516.49,
+   "end": 1521.57,
+   "speaker": null,
+   "text": "also increases the risk of overfitting because now you're creating the double the amount of"
+  },
+  {
+   "start": 1521.57,
+   "end": 1527.45,
+   "speaker": null,
+   "text": "parameters that you're optimizing with. So whenever I'm backtesting or thinking about"
+  },
+  {
+   "start": 1527.45,
+   "end": 1534.65,
+   "speaker": null,
+   "text": "enhancing a strategy, that's a main consideration. And it's, you know, backtesting, although it seems"
+  },
+  {
+   "start": 1534.65,
+   "end": 1540.51,
+   "speaker": null,
+   "text": "like 100% science, there's a little bit of art to the judgment of how many parameters to use"
+  },
+  {
+   "start": 1540.51,
+   "end": 1545.83,
+   "speaker": null,
+   "text": "and whether something is really overfit. And using walk-forward analysis is obviously one way"
+  },
+  {
+   "start": 1545.83,
+   "end": 1549.89,
+   "speaker": null,
+   "text": "to test the robustness of your trading system."
+  },
+  {
+   "start": 1550.25,
+   "end": 1551.79,
+   "speaker": null,
+   "text": "There also just needs to be judgment."
+  },
+  {
+   "start": 1553.41,
+   "end": 1556.63,
+   "speaker": null,
+   "text": "For example, if you're creating a trading system"
+  },
+  {
+   "start": 1556.63,
+   "end": 1561.57,
+   "speaker": null,
+   "text": "and it has a bunch of parameters you're backtesting on"
+  },
+  {
+   "start": 1561.57,
+   "end": 1563.55,
+   "speaker": null,
+   "text": "and you get a great result,"
+  },
+  {
+   "start": 1564.15,
+   "end": 1565.95,
+   "speaker": null,
+   "text": "what if you tweak those parameters slightly?"
+  },
+  {
+   "start": 1566.07,
+   "end": 1567.91,
+   "speaker": null,
+   "text": "Is the backtest changing significantly?"
+  },
+  {
+   "start": 1568.55,
+   "end": 1570.95,
+   "speaker": null,
+   "text": "That's a sign that you're overfitting your models."
+  },
+  {
+   "start": 1570.95,
+   "end": 1577.21,
+   "speaker": null,
+   "text": "or you know is it relatively similar to your optimized back test and that would be a sign that"
+  },
+  {
+   "start": 1577.21,
+   "end": 1584.57,
+   "speaker": null,
+   "text": "the system's pretty robust uh and the back test is pretty robust do you have a rule of thumb for"
+  },
+  {
+   "start": 1584.57,
+   "end": 1594.23,
+   "speaker": null,
+   "text": "what is a reasonable number of parameters to use in a strategy well i like to use the least amount"
+  },
+  {
+   "start": 1594.23,
+   "end": 1604.73,
+   "speaker": null,
+   "text": "possible. And it could be two to four parameters, in my opinion, that you're optimizing on. You"
+  },
+  {
+   "start": 1604.73,
+   "end": 1614.89,
+   "speaker": null,
+   "text": "might have other set parameters, like only trade at this specific time of day, or this is the take"
+  },
+  {
+   "start": 1614.89,
+   "end": 1623.19,
+   "speaker": null,
+   "text": "profit and stop loss. But I wouldn't use more than five parameters fully optimized. And"
+  },
+  {
+   "start": 1623.19,
+   "end": 1629.61,
+   "speaker": null,
+   "text": "And the reason for that is that it just increases the risk of overfitting."
+  },
+  {
+   "start": 1629.97,
+   "end": 1634.77,
+   "speaker": null,
+   "text": "So really a lot of my strategies use two to four parameters that are optimized."
+  },
+  {
+   "start": 1635.31,
+   "end": 1640.55,
+   "speaker": null,
+   "text": "They might have other parameters that are unoptimized but that create some structure to the trade."
+  },
+  {
+   "start": 1641.47,
+   "end": 1645.57,
+   "speaker": null,
+   "text": "But the less is more in that perspective."
+  },
+  {
+   "start": 1647.25,
+   "end": 1649.51,
+   "speaker": null,
+   "text": "This episode is brought to you by Google Chrome."
+  },
+  {
+   "start": 1649.75,
+   "end": 1652.73,
+   "speaker": null,
+   "text": "You think you know a browser, but Gemini and Chrome, that's new."
+  },
+  {
+   "start": 1652.73,
+   "end": 1661.71,
+   "speaker": null,
+   "text": "It can help you with practically anything on the web, like restoring a vintage motorcycle from a 50-page restoration block, or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 1662.13,
+   "end": 1663.49,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 1663.77,
+   "end": 1665.51,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 1665.87,
+   "end": 1667.19,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 1667.51,
+   "end": 1670.81,
+   "speaker": null,
+   "text": "Check responses set up required, compatibility, and availability varies 18+."
+  },
+  {
+   "start": 1670.81,
+   "end": 1674.71,
+   "speaker": null,
+   "text": "This episode is brought to you by Indeed."
+  },
+  {
+   "start": 1675.07,
+   "end": 1680.97,
+   "speaker": null,
+   "text": "You're ready to level up your business, but the pressure to find the right person to make that happen is intense."
+  },
+  {
+   "start": 1681.43,
+   "end": 1683.65,
+   "speaker": null,
+   "text": "Indeed-sponsored jobs can help carry the load."
+  },
+  {
+   "start": 1683.65,
+   "end": 1687.25,
+   "speaker": null,
+   "text": "It boosts your job post to help it reach quality talent fast."
+  },
+  {
+   "start": 1687.73,
+   "end": 1689.93,
+   "speaker": null,
+   "text": "Cut through the chaos with Indeed Sponsored Jobs."
+  },
+  {
+   "start": 1690.31,
+   "end": 1694.41,
+   "speaker": null,
+   "text": "Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 1694.85,
+   "end": 1695.93,
+   "speaker": null,
+   "text": "Terms and conditions apply."
+  },
+  {
+   "start": 1696.57,
+   "end": 1697.17,
+   "speaker": null,
+   "text": "Hiring now?"
+  },
+  {
+   "start": 1697.45,
+   "end": 1699.77,
+   "speaker": null,
+   "text": "Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 1700.31,
+   "end": 1708.74,
+   "speaker": null,
+   "text": "How do you segment data in the backtesting process, like in sample, out of sample, etc.?"
+  },
+  {
+   "start": 1708.74,
+   "end": 1711.44,
+   "speaker": null,
+   "text": "Because I know everyone kind of does this a little bit differently."
+  },
+  {
+   "start": 1712.22,
+   "end": 1713.34,
+   "speaker": null,
+   "text": "How do you go about it?"
+  },
+  {
+   "start": 1713.34,
+   "end": 1729.46,
+   "speaker": null,
+   "text": "Well, I do like to backtest over a variety of different periods. So I like to run very long backtests. Sometimes in the trading system, I think a lot of data goes back to 1997 for equity index futures."
+  },
+  {
+   "start": 1729.46,
+   "end": 1736.02,
+   "speaker": null,
+   "text": "just because I use the Bectus more to try to understand how the strategies behave during"
+  },
+  {
+   "start": 1736.02,
+   "end": 1741.42,
+   "speaker": null,
+   "text": "different volatility environments and events. You know, like the markets that we're in currently,"
+  },
+  {
+   "start": 1741.42,
+   "end": 1747.0,
+   "speaker": null,
+   "text": "we're talking about how they seem very driven by retail order flow. It's been very choppy"
+  },
+  {
+   "start": 1747.0,
+   "end": 1752.6,
+   "speaker": null,
+   "text": "intraday. Coming off of 2020, which was very momentous movements in the market,"
+  },
+  {
+   "start": 1753.3,
+   "end": 1759.12,
+   "speaker": null,
+   "text": "the market changes, the microstructure changes of the market over time. And also every"
+  },
+  {
+   "start": 1759.12,
+   "end": 1763.64,
+   "speaker": null,
+   "text": "I'm always looking at the volatility events to understand how the strategies behave during"
+  },
+  {
+   "start": 1763.64,
+   "end": 1770.46,
+   "speaker": null,
+   "text": "periods of market crisis. Every volatility event is different, right? So 2008 financial crisis is"
+  },
+  {
+   "start": 1770.46,
+   "end": 1776.18,
+   "speaker": null,
+   "text": "completely different than a one day, you know, May 2010 flash crash, which is different than"
+  },
+  {
+   "start": 1776.18,
+   "end": 1784.64,
+   "speaker": null,
+   "text": "COVID in March and April of, or in February, March and April of 2020, which was like a very"
+  },
+  {
+   "start": 1784.64,
+   "end": 1791.34,
+   "speaker": null,
+   "text": "quick and rapid bear market and very quick and rapid recovery. Versus 2008 financial crisis"
+  },
+  {
+   "start": 1791.34,
+   "end": 1800.08,
+   "speaker": null,
+   "text": "was a prolonged, deep crisis. And so using longer back tests just allows you to examine"
+  },
+  {
+   "start": 1800.08,
+   "end": 1806.54,
+   "speaker": null,
+   "text": "more volatility events to understand the strategies. But then from an in-sample,"
+  },
+  {
+   "start": 1806.6,
+   "end": 1811.92,
+   "speaker": null,
+   "text": "out-of-sample perspective, I use a cluster walk-forward analysis test so that the"
+  },
+  {
+   "start": 1811.92,
+   "end": 1819.76,
+   "speaker": null,
+   "text": "in sample and out of sample periods are varied over the over the walk forward right because"
+  },
+  {
+   "start": 1819.76,
+   "end": 1826.48,
+   "speaker": null,
+   "text": "once again if you're just using 80 in sample 20 out of sample well you could still be overfitting"
+  },
+  {
+   "start": 1826.48,
+   "end": 1833.04,
+   "speaker": null,
+   "text": "um so you know the more diversification you can get from a cluster walk forward analysis"
+  },
+  {
+   "start": 1833.04,
+   "end": 1841.26,
+   "speaker": null,
+   "text": "i think is better okay um can you just maybe share a few more details around what that means to do"
+  },
+  {
+   "start": 1841.26,
+   "end": 1848.8,
+   "speaker": null,
+   "text": "a cluster walk forward analysis what exactly is going on there yeah so a club a walk forward"
+  },
+  {
+   "start": 1848.8,
+   "end": 1857.18,
+   "speaker": null,
+   "text": "analysis is using different um in sample and out of sample periods over time and then"
+  },
+  {
+   "start": 1857.18,
+   "end": 1865.8,
+   "speaker": null,
+   "text": "you might only use 80 percent in sample and 20 percent out of sample so it's a fixed in sample"
+  },
+  {
+   "start": 1865.8,
+   "end": 1870.22,
+   "speaker": null,
+   "text": "and out of sample period and then but you're running it over a couple different time periods"
+  },
+  {
+   "start": 1870.22,
+   "end": 1882.76,
+   "speaker": null,
+   "text": "say five years, say it's a three-year in-sample, two-year out-of-sample, you're running over"
+  },
+  {
+   "start": 1882.76,
+   "end": 1884.68,
+   "speaker": null,
+   "text": "multiple five-year periods."
+  },
+  {
+   "start": 1885.02,
+   "end": 1890.34,
+   "speaker": null,
+   "text": "What a cluster walk-forward analysis does, it says, okay, not only are we going to use"
+  },
+  {
+   "start": 1890.34,
+   "end": 1896.2,
+   "speaker": null,
+   "text": "in-sample and out-of-sample period over different five-year periods, but we're also going to"
+  },
+  {
+   "start": 1896.2,
+   "end": 1903.3,
+   "speaker": null,
+   "text": "vary the percentage in sample and out of sample. So you might use a 70% in sample, 30% out of"
+  },
+  {
+   "start": 1903.3,
+   "end": 1911.0,
+   "speaker": null,
+   "text": "sample. Also use a 80% in sample, 20% out of sample, right? So it varies the percentages for"
+  },
+  {
+   "start": 1911.0,
+   "end": 1918.28,
+   "speaker": null,
+   "text": "in sample and out of sample in the back test. All it's really doing is it's just creating more"
+  },
+  {
+   "start": 1918.28,
+   "end": 1925.44,
+   "speaker": null,
+   "text": "variation to test robustness, right? So like I said, if you're just using 80% in sample and"
+  },
+  {
+   "start": 1925.44,
+   "end": 1932.9,
+   "speaker": null,
+   "text": "20% out of sample for the, for the different periods, you could still be overfitting to that"
+  },
+  {
+   "start": 1932.9,
+   "end": 1940.98,
+   "speaker": null,
+   "text": "80% in sample period. So more variability, um, is kind of battle testing your, your back test a"
+  },
+  {
+   "start": 1940.98,
+   "end": 1951.26,
+   "speaker": null,
+   "text": "little bit more. Now, when you run a back test, it obviously spits out a huge number of different"
+  },
+  {
+   "start": 1951.26,
+   "end": 1957.74,
+   "speaker": null,
+   "text": "metrics what are some of the most important metrics to you like which ones do you give"
+  },
+  {
+   "start": 1957.74,
+   "end": 1966.2,
+   "speaker": null,
+   "text": "the most weight to so what's interesting is that in the futures markets um and in managed futures"
+  },
+  {
+   "start": 1966.2,
+   "end": 1974.4,
+   "speaker": null,
+   "text": "specifically return to max drawdown calmar ratio is is one of the most important metrics to use"
+  },
+  {
+   "start": 1974.4,
+   "end": 1983.22,
+   "speaker": null,
+   "text": "because most traders and clients are notionally funded or using some amount of leverage, right?"
+  },
+  {
+   "start": 1983.34,
+   "end": 1989.12,
+   "speaker": null,
+   "text": "So the whole goal is to maximize return without getting a capital call, right?"
+  },
+  {
+   "start": 1989.12,
+   "end": 1992.0,
+   "speaker": null,
+   "text": "So that you're utilizing an efficient amount of leverage."
+  },
+  {
+   "start": 1993.88,
+   "end": 2001.86,
+   "speaker": null,
+   "text": "And the interesting part is I don't think TradeStation has a fitness function for Cal-MAR ratio."
+  },
+  {
+   "start": 2001.94,
+   "end": 2003.92,
+   "speaker": null,
+   "text": "So you can't optimize the Cal-MAR ratio."
+  },
+  {
+   "start": 2004.4,
+   "end": 2011.62,
+   "speaker": null,
+   "text": "which is odd. I think there's something called the Trade Station Index that incorporates"
+  },
+  {
+   "start": 2011.62,
+   "end": 2017.66,
+   "speaker": null,
+   "text": "return and max drawdown, but also some other metrics. But from what I've found,"
+  },
+  {
+   "start": 2018.7,
+   "end": 2026.5,
+   "speaker": null,
+   "text": "optimizing to return on account actually is an indirect way of optimizing to return and max"
+  },
+  {
+   "start": 2026.5,
+   "end": 2034.14,
+   "speaker": null,
+   "text": "drawdown because obviously if you have significant drawdowns, if you're down 50%, it takes 100%"
+  },
+  {
+   "start": 2034.14,
+   "end": 2042.52,
+   "speaker": null,
+   "text": "just to get back to break even, right? So the return on account optimization is what I typically"
+  },
+  {
+   "start": 2042.52,
+   "end": 2049.96,
+   "speaker": null,
+   "text": "use, but I'm also looking at trade station index. I'm looking at, and then I also want to understand"
+  },
+  {
+   "start": 2049.96,
+   "end": 2059.74,
+   "speaker": null,
+   "text": "the win loss percentages, where the take profits and stop losses are. In the report, I look at"
+  },
+  {
+   "start": 2059.74,
+   "end": 2066.82,
+   "speaker": null,
+   "text": "max drawdown, max trade to trade drawdown, just a variety of different risk return metrics to get"
+  },
+  {
+   "start": 2066.82,
+   "end": 2074.2,
+   "speaker": null,
+   "text": "a holistic picture of what the risk and return are. And then I'm also going into each drawdown"
+  },
+  {
+   "start": 2074.2,
+   "end": 2081.66,
+   "speaker": null,
+   "text": "to understand how the strategy performed during each drawdown and why. And I think that's key"
+  },
+  {
+   "start": 2081.66,
+   "end": 2087.32,
+   "speaker": null,
+   "text": "because it just helps you gain confidence in your strategy, right? When your strategies aren't"
+  },
+  {
+   "start": 2087.32,
+   "end": 2093.76,
+   "speaker": null,
+   "text": "working well it makes you question them and if you really truly understand when your strategies"
+  },
+  {
+   "start": 2093.76,
+   "end": 2099.42,
+   "speaker": null,
+   "text": "should be performing and when they when they underperform then you can gain stronger confidence"
+  },
+  {
+   "start": 2099.42,
+   "end": 2106.74,
+   "speaker": null,
+   "text": "in your strategies and you question them less okay what was that first metric you spoke about"
+  },
+  {
+   "start": 2106.74,
+   "end": 2113.42,
+   "speaker": null,
+   "text": "what was that called calmar ratio okay so if we just pick on a few of these so calmar you've got"
+  },
+  {
+   "start": 2113.42,
+   "end": 2116.44,
+   "speaker": null,
+   "text": "your win-loss percentage, you've got max drawdown."
+  },
+  {
+   "start": 2116.66,
+   "end": 2117.38,
+   "speaker": null,
+   "text": "These are just a few."
+  },
+  {
+   "start": 2118.88,
+   "end": 2123.82,
+   "speaker": null,
+   "text": "What sort of values would you say are good"
+  },
+  {
+   "start": 2123.82,
+   "end": 2126.32,
+   "speaker": null,
+   "text": "or acceptable for each of those?"
+  },
+  {
+   "start": 2128.24,
+   "end": 2133.74,
+   "speaker": null,
+   "text": "Well, I don't know if there's, for example, win-loss."
+  },
+  {
+   "start": 2133.9,
+   "end": 2136.52,
+   "speaker": null,
+   "text": "Well, let's talk about win-loss ratio, right?"
+  },
+  {
+   "start": 2136.62,
+   "end": 2139.64,
+   "speaker": null,
+   "text": "And let's talk about average trade profit."
+  },
+  {
+   "start": 2139.64,
+   "end": 2155.34,
+   "speaker": null,
+   "text": "So you might have a trend following strategy that has a very low win rate, but when it wins, it wins big. You let the trend run, and when you get stopped out, you keep tight stops."
+  },
+  {
+   "start": 2155.34,
+   "end": 2177.78,
+   "speaker": null,
+   "text": "That is just one example of a trade structure. It doesn't mean it's good or bad, but it is one example. And then it's good to understand that because I want to pair those types of strategies with other higher hit rate strategies that might have a tight take profit, but have a little bit more room on the stop loss."
+  },
+  {
+   "start": 2177.78,
+   "end": 2185.22,
+   "speaker": null,
+   "text": "right so i don't think that one is better than the other but i like to understand which trade"
+  },
+  {
+   "start": 2185.22,
+   "end": 2190.74,
+   "speaker": null,
+   "text": "structure i'm trading and then also diversify by that trade structure if that makes sense"
+  },
+  {
+   "start": 2190.74,
+   "end": 2198.64,
+   "speaker": null,
+   "text": "it does yeah okay actually that makes me think of uh another question i had for you"
+  },
+  {
+   "start": 2198.64,
+   "end": 2205.9,
+   "speaker": null,
+   "text": "as this is something you've spoken about a bit here is combining multiple strategies for"
+  },
+  {
+   "start": 2205.9,
+   "end": 2213.08,
+   "speaker": null,
+   "text": "added diversification and presumably smoother returns how do you think about this like how do"
+  },
+  {
+   "start": 2213.08,
+   "end": 2221.18,
+   "speaker": null,
+   "text": "you think about what types of strategies uh nicely complement one another like is there something a"
+  },
+  {
+   "start": 2221.18,
+   "end": 2226.82,
+   "speaker": null,
+   "text": "bit more methodical to it than going you know this strategy is good this strategy looks good on its"
+  },
+  {
+   "start": 2226.82,
+   "end": 2234.02,
+   "speaker": null,
+   "text": "own as well if i combine them um you know that's great or is there something like yeah a little bit"
+  },
+  {
+   "start": 2234.02,
+   "end": 2242.92,
+   "speaker": null,
+   "text": "more methodical to the the thought process of how you combine multiple strategies i think it is a"
+  },
+  {
+   "start": 2242.92,
+   "end": 2249.78,
+   "speaker": null,
+   "text": "combination of an art and a science right because correlation is very quantitative metric um"
+  },
+  {
+   "start": 2249.78,
+   "end": 2256.08,
+   "speaker": null,
+   "text": "but in reality like i said if when i'm creating a portfolio i want to diversify by"
+  },
+  {
+   "start": 2256.08,
+   "end": 2265.36,
+   "speaker": null,
+   "text": "not only investment style. So for example, pairing mean reversion strategies with momentum"
+  },
+  {
+   "start": 2265.36,
+   "end": 2272.08,
+   "speaker": null,
+   "text": "strategies. I also want to pair trades that are intraday and then also swing focused,"
+  },
+  {
+   "start": 2272.4,
+   "end": 2281.08,
+   "speaker": null,
+   "text": "or like I mentioned, trade structure. So high hit rate strategies or low hit rate strategies with"
+  },
+  {
+   "start": 2281.08,
+   "end": 2288.76,
+   "speaker": null,
+   "text": "long or far away take profits that win big, right? So I think about diversification"
+  },
+  {
+   "start": 2288.76,
+   "end": 2294.52,
+   "speaker": null,
+   "text": "conceptually from those perspectives, but then also the portfolio construction is obviously"
+  },
+  {
+   "start": 2294.52,
+   "end": 2302.08,
+   "speaker": null,
+   "text": "very quantitative as well, right? So putting all the strategies in a portfolio, I'm trying"
+  },
+  {
+   "start": 2302.08,
+   "end": 2310.42,
+   "speaker": null,
+   "text": "to understand how is the standard deviation affected? How is the return affected? Mostly"
+  },
+  {
+   "start": 2310.42,
+   "end": 2317.46,
+   "speaker": null,
+   "text": "I want to see how do the strategies perform during volatility events together? Because"
+  },
+  {
+   "start": 2317.46,
+   "end": 2325.54,
+   "speaker": null,
+   "text": "correlation, if you look at two strategies that have a zero correlation over a 10-year period,"
+  },
+  {
+   "start": 2326.36,
+   "end": 2332.62,
+   "speaker": null,
+   "text": "that's a very static number for a very dynamic actual metric, right? Because that correlation"
+  },
+  {
+   "start": 2332.62,
+   "end": 2338.78,
+   "speaker": null,
+   "text": "could be one during 2008, and then it could be negative one in other periods. But when you look"
+  },
+  {
+   "start": 2338.78,
+   "end": 2344.8,
+   "speaker": null,
+   "text": "at the average over a 10-year period, it looks like it's zero, right? So you're not really getting"
+  },
+  {
+   "start": 2344.8,
+   "end": 2349.16,
+   "speaker": null,
+   "text": "the right information from that. And the real information is that during periods of market"
+  },
+  {
+   "start": 2349.16,
+   "end": 2355.38,
+   "speaker": null,
+   "text": "crisis events, they're highly correlated, which you don't want, right? So I think it's a little"
+  },
+  {
+   "start": 2355.38,
+   "end": 2359.46,
+   "speaker": null,
+   "text": "bit more nuanced than just looking at correlations over long periods of time. It's looking at how"
+  },
+  {
+   "start": 2359.46,
+   "end": 2365.2,
+   "speaker": null,
+   "text": "the strategies actually perform during different volatility environments and events. And do you get"
+  },
+  {
+   "start": 2365.2,
+   "end": 2375.14,
+   "speaker": null,
+   "text": "the benefit from that diversification during those vol events. So once again, it's looking at"
+  },
+  {
+   "start": 2375.14,
+   "end": 2381.28,
+   "speaker": null,
+   "text": "metrics over different time periods, zooming in, and also stepping back at the total portfolio"
+  },
+  {
+   "start": 2381.28,
+   "end": 2388.12,
+   "speaker": null,
+   "text": "level. Because using numbers, you can fool yourself into thinking something is lower risk"
+  },
+  {
+   "start": 2388.12,
+   "end": 2394.44,
+   "speaker": null,
+   "text": "than it actually is if your strategies turn out to be highly correlated during a market crisis event."
+  },
+  {
+   "start": 2395.2,
+   "end": 2406.14,
+   "speaker": null,
+   "text": "Okay. Just on this point about volatility, do your strategies adjust in some sort of dynamic way"
+  },
+  {
+   "start": 2406.14,
+   "end": 2412.16,
+   "speaker": null,
+   "text": "based on, you know, the current regime that we're in or the current levels of volatility?"
+  },
+  {
+   "start": 2412.66,
+   "end": 2417.66,
+   "speaker": null,
+   "text": "Like, you know, do your stops widen in highly volatile periods?"
+  },
+  {
+   "start": 2418.3,
+   "end": 2423.92,
+   "speaker": null,
+   "text": "Is there anything you do to kind of reduce the likelihood of getting chopped up?"
+  },
+  {
+   "start": 2425.2,
+   "end": 2447.64,
+   "speaker": null,
+   "text": "Yeah, that's a good question. I mean, the dynamic position sizing or dynamic stop loss and take profit, I think is interesting, but I don't really use that. A couple of my strategies, I just have a volatility filter that says, okay, is VAL, say, above or below 40, right?"
+  },
+  {
+   "start": 2447.64,
+   "end": 2467.26,
+   "speaker": null,
+   "text": "And then the take profit and stop loss is adjusted as a result of that. And that's just kind of based on my back testing. I found that this trading strategy behaved very differently during extremely high volatility markets and very low volatility markets."
+  },
+  {
+   "start": 2467.26,
+   "end": 2478.04,
+   "speaker": null,
+   "text": "But I don't really use any very dynamic position sizing from that perspective or use like average true range based stops and take profits."
+  },
+  {
+   "start": 2478.16,
+   "end": 2481.02,
+   "speaker": null,
+   "text": "To be honest, I don't even use trailing stops."
+  },
+  {
+   "start": 2481.14,
+   "end": 2484.6,
+   "speaker": null,
+   "text": "I'm using fixed take profits and stop losses."
+  },
+  {
+   "start": 2485.7,
+   "end": 2497.2,
+   "speaker": null,
+   "text": "The trailing stops, at least also within TradeStation, tend to inflate some of the performance, I think."
+  },
+  {
+   "start": 2497.26,
+   "end": 2513.28,
+   "speaker": null,
+   "text": "Especially if you're using daily bars because some of the nuances within TradeStation, you have to use look inside the bar backtesting to understand the path dependency of that bar and whether your take profits and stop losses are hit."
+  },
+  {
+   "start": 2513.28,
+   "end": 2530.32,
+   "speaker": null,
+   "text": "So there's, like I said, when you're developing strategies on TradeStation or whatever system, you have to understand the drawbacks of using that system and where you can go wrong, right?"
+  },
+  {
+   "start": 2530.32,
+   "end": 2542.86,
+   "speaker": null,
+   "text": "Because everyone just wants to create. When you're first starting out, you find incredible back test, but you really have to spend the time with it to make sure that it's robust and that you're not missing anything."
+  },
+  {
+   "start": 2543.28,
+   "end": 2561.58,
+   "speaker": null,
+   "text": "I guess the way that you are combining, you know, various sorts of strategies, you've got, you know, intraday swing or medium frequency, and then within each of those, you've got momentum and mean reversion."
+  },
+  {
+   "start": 2561.58,
+   "end": 2571.66,
+   "speaker": null,
+   "text": "I guess that in some way, the combination of all those kind of accounts for changes in volatility, right?"
+  },
+  {
+   "start": 2571.66,
+   "end": 2586.88,
+   "speaker": null,
+   "text": "Yeah, exactly. Because I'll tell you what, my intraday momentum strategies, they trade significantly during high volatility and less during low volatility, right?"
+  },
+  {
+   "start": 2586.88,
+   "end": 2606.62,
+   "speaker": null,
+   "text": "So the way those strategies are developed and the signal for those strategies is already volatility filtering and has that natural different market volatility regimes will either cause more trading or less trading."
+  },
+  {
+   "start": 2606.62,
+   "end": 2616.6,
+   "speaker": null,
+   "text": "So it's kind of inherently built into that. So I kind of let the strategies organically filter the volatility based on the signal I'm using."
+  },
+  {
+   "start": 2616.88,
+   "end": 2642.9,
+   "speaker": null,
+   "text": "Right. Yeah. Yeah. I want to pick up on optimization. It's something you've mentioned a few times. How do you go about optimization as we know that, you know, curve fitting is a big danger in creating systematic strategies? How do you go about optimization without sort of running into those issues?"
+  },
+  {
+   "start": 2642.9,
+   "end": 2651.8,
+   "speaker": null,
+   "text": "as i've alluded to previously there's a couple different ways to avoid overfitting i talked"
+  },
+  {
+   "start": 2651.8,
+   "end": 2660.02,
+   "speaker": null,
+   "text": "about not using too many parameters um i also talked about using walk-forward analysis to"
+  },
+  {
+   "start": 2660.02,
+   "end": 2665.12,
+   "speaker": null,
+   "text": "change and cluster walk-forward analysis is even better to change the in-sample and out-of-sample"
+  },
+  {
+   "start": 2665.12,
+   "end": 2675.76,
+   "speaker": null,
+   "text": "periods and time periods you're looking at. And then the third way is to look at small changes"
+  },
+  {
+   "start": 2675.76,
+   "end": 2682.12,
+   "speaker": null,
+   "text": "in your parameters. And if that significantly changes your back test, it's likely overfit."
+  },
+  {
+   "start": 2682.74,
+   "end": 2691.94,
+   "speaker": null,
+   "text": "If it doesn't, then that's kind of a simple conceptual way to show whether your strategy"
+  },
+  {
+   "start": 2691.94,
+   "end": 2701.34,
+   "speaker": null,
+   "text": "is overfit or not so i use a couple of those different tools um and then i look i i do like"
+  },
+  {
+   "start": 2701.34,
+   "end": 2709.74,
+   "speaker": null,
+   "text": "i said look at very long back tests kind of like as long as it can go um to to understand each"
+  },
+  {
+   "start": 2709.74,
+   "end": 2717.22,
+   "speaker": null,
+   "text": "volatility in environment and an event but i also optimize over shorter term periods as well"
+  },
+  {
+   "start": 2717.22,
+   "end": 2724.08,
+   "speaker": null,
+   "text": "right so those few things you've mentioned there i mean pretty much describe how you reduce the"
+  },
+  {
+   "start": 2724.08,
+   "end": 2730.46,
+   "speaker": null,
+   "text": "likelihood of curve fitting um yeah but what do you actually do in terms of optimization so say"
+  },
+  {
+   "start": 2730.46,
+   "end": 2736.88,
+   "speaker": null,
+   "text": "you run a back test it spits out a bunch of results um you know what sort of things are"
+  },
+  {
+   "start": 2736.88,
+   "end": 2742.52,
+   "speaker": null,
+   "text": "you looking at to try and improve that like to optimize it further like what are some of the"
+  },
+  {
+   "start": 2742.52,
+   "end": 2748.42,
+   "speaker": null,
+   "text": "things you might tweak and how do you go about that part no that's that that's a good question"
+  },
+  {
+   "start": 2748.42,
+   "end": 2754.48,
+   "speaker": null,
+   "text": "um so when i look at the back test i might notice i'm looking at the long trades and the short"
+  },
+  {
+   "start": 2754.48,
+   "end": 2761.42,
+   "speaker": null,
+   "text": "trades you know i think one one natural thing you might look at is okay is all the alpha coming from"
+  },
+  {
+   "start": 2761.42,
+   "end": 2765.32,
+   "speaker": null,
+   "text": "the long trades or is all the alpha coming from the short trades or is it diversified"
+  },
+  {
+   "start": 2765.32,
+   "end": 2784.38,
+   "speaker": null,
+   "text": "Another thing you might look at is, did this strategy only perform well during volatility events, or does it perform well during a year like 2013 or 2017 when you had the S&P 500 up 20% to 30% with very low volatility?"
+  },
+  {
+   "start": 2784.38,
+   "end": 2791.98,
+   "speaker": null,
+   "text": "so it's kind of those like I run a first a very long optimization just to kind of understand the"
+  },
+  {
+   "start": 2791.98,
+   "end": 2799.44,
+   "speaker": null,
+   "text": "strategy and then I'll dial into some of those nuances so for example if it performs very well"
+  },
+  {
+   "start": 2799.44,
+   "end": 2804.26,
+   "speaker": null,
+   "text": "during high volatility only and doesn't perform well during low volatility I might use a VIX"
+  },
+  {
+   "start": 2804.26,
+   "end": 2813.46,
+   "speaker": null,
+   "text": "filter if if only the short strategies work maybe I'm just looking at creating a short"
+  },
+  {
+   "start": 2813.46,
+   "end": 2818.62,
+   "speaker": null,
+   "text": "a short market trading strategy or vice versa for the long side, right? So there's a couple"
+  },
+  {
+   "start": 2818.62,
+   "end": 2825.12,
+   "speaker": null,
+   "text": "nuances when I'm looking at the performance report that will cause me to maybe filter the"
+  },
+  {
+   "start": 2825.12,
+   "end": 2831.58,
+   "speaker": null,
+   "text": "strategy, add some filters, look at different time periods. I'm also looking into each trade."
+  },
+  {
+   "start": 2832.28,
+   "end": 2837.28,
+   "speaker": null,
+   "text": "Did the trades earlier in the day perform better or the trades later in the day perform better?"
+  },
+  {
+   "start": 2837.28,
+   "end": 2844.34,
+   "speaker": null,
+   "text": "sometimes the for intraday trading strategies the time of day is is very important right so"
+  },
+  {
+   "start": 2844.34,
+   "end": 2849.24,
+   "speaker": null,
+   "text": "if you can draw some inferences from that as well then you can further refine your back test"
+  },
+  {
+   "start": 2849.24,
+   "end": 2857.2,
+   "speaker": null,
+   "text": "how do you expect live trading performance to compare to back test results so you've"
+  },
+  {
+   "start": 2857.2,
+   "end": 2865.06,
+   "speaker": null,
+   "text": "developed a strategy here you've sort of gained confidence that committing real money to it is a"
+  },
+  {
+   "start": 2865.06,
+   "end": 2873.94,
+   "speaker": null,
+   "text": "good idea. Once it actually starts running, how closely do you expect the real results"
+  },
+  {
+   "start": 2873.94,
+   "end": 2883.24,
+   "speaker": null,
+   "text": "to compare to a historical backtest? So I think it depends on the strategy. I think"
+  },
+  {
+   "start": 2883.24,
+   "end": 2889.84,
+   "speaker": null,
+   "text": "really what I'm looking for is if I develop an intraday momentum strategy, for example,"
+  },
+  {
+   "start": 2889.84,
+   "end": 2896.38,
+   "speaker": null,
+   "text": "that strategy should outperform in higher volatility when the markets are momentous right so"
+  },
+  {
+   "start": 2896.38,
+   "end": 2902.4,
+   "speaker": null,
+   "text": "if it's not doing that then i start then i would question the strategy and whether you should be"
+  },
+  {
+   "start": 2902.4,
+   "end": 2909.24,
+   "speaker": null,
+   "text": "trading it right um i think it's more about you know does it have the same risk return structure"
+  },
+  {
+   "start": 2909.24,
+   "end": 2915.46,
+   "speaker": null,
+   "text": "as your back test it might not have the the same exact performance results um but then i'm also"
+  },
+  {
+   "start": 2915.46,
+   "end": 2923.46,
+   "speaker": null,
+   "text": "looking at how they perform together as well. So I'm not as focused on each specific strategy"
+  },
+  {
+   "start": 2923.46,
+   "end": 2928.98,
+   "speaker": null,
+   "text": "matching their back-tested result as long as the portfolio is doing well. And that's one thing you"
+  },
+  {
+   "start": 2928.98,
+   "end": 2937.16,
+   "speaker": null,
+   "text": "also get from trading a diversified portfolio of strategies. The tough part is your trading"
+  },
+  {
+   "start": 2937.16,
+   "end": 2943.64,
+   "speaker": null,
+   "text": "strategy or the market environment might not be conducive towards your trading strategy during"
+  },
+  {
+   "start": 2943.64,
+   "end": 2949.8,
+   "speaker": null,
+   "text": "the period you're trading it. And that's why you really need to focus on the robustness of your"
+  },
+  {
+   "start": 2949.8,
+   "end": 2954.18,
+   "speaker": null,
+   "text": "strategies. Because if your strategies aren't robust and you're in a market environment where"
+  },
+  {
+   "start": 2954.18,
+   "end": 2958.96,
+   "speaker": null,
+   "text": "your trading strategies aren't doing well, you're just going to question your strategies. You're"
+  },
+  {
+   "start": 2958.96,
+   "end": 2965.52,
+   "speaker": null,
+   "text": "not going to want to trade it because they're not performing well. But it could just be the"
+  },
+  {
+   "start": 2965.52,
+   "end": 2972.28,
+   "speaker": null,
+   "text": "market environment. So reducing that uncertainty, understanding when the strategies should perform"
+  },
+  {
+   "start": 2972.28,
+   "end": 2978.96,
+   "speaker": null,
+   "text": "and when they shouldn't is is important but it's it's look it's always tough if you develop a new"
+  },
+  {
+   "start": 2978.96,
+   "end": 2984.84,
+   "speaker": null,
+   "text": "strategy and then it's not trading how it has in the back test just because the market environment"
+  },
+  {
+   "start": 2984.84,
+   "end": 2990.54,
+   "speaker": null,
+   "text": "is different but once again that's that's why i try to back test over long periods of time"
+  },
+  {
+   "start": 2990.54,
+   "end": 2997.04,
+   "speaker": null,
+   "text": "to see as many different market environments and to try to create consistency in the in the"
+  },
+  {
+   "start": 2997.04,
+   "end": 3005.04,
+   "speaker": null,
+   "text": "performance. When you are live trading these systems, are there ever times when you allow"
+  },
+  {
+   "start": 3005.04,
+   "end": 3012.34,
+   "speaker": null,
+   "text": "yourself to intervene? So the only times I intervene is if I want to take risk off the"
+  },
+  {
+   "start": 3012.34,
+   "end": 3019.5,
+   "speaker": null,
+   "text": "table. So I don't really intervene saying, I think the market's going to do, well, I should step back."
+  },
+  {
+   "start": 3019.56,
+   "end": 3023.38,
+   "speaker": null,
+   "text": "It's like, I don't think anyone can consistently predict what the market's going to do over time."
+  },
+  {
+   "start": 3023.38,
+   "end": 3030.72,
+   "speaker": null,
+   "text": "the talking heads try to do that. But I think that's more of a media aspect of running a large"
+  },
+  {
+   "start": 3030.72,
+   "end": 3036.58,
+   "speaker": null,
+   "text": "asset management firm. And they might be right and tout their calls that are right and then ignore"
+  },
+  {
+   "start": 3036.58,
+   "end": 3044.52,
+   "speaker": null,
+   "text": "their calls that are wrong. So it's really difficult for someone watching some of these"
+  },
+  {
+   "start": 3044.52,
+   "end": 3049.8,
+   "speaker": null,
+   "text": "larger asset management firms or talking heads in the industry to assess whether they're really"
+  },
+  {
+   "start": 3049.8,
+   "end": 3056.28,
+   "speaker": null,
+   "text": "good at predicting the markets. And I think what you'll find is some people can do that,"
+  },
+  {
+   "start": 3056.28,
+   "end": 3062.4,
+   "speaker": null,
+   "text": "but not with consistency over long periods of time. So with that said, I'm not trying to ever"
+  },
+  {
+   "start": 3062.4,
+   "end": 3067.66,
+   "speaker": null,
+   "text": "predict what the market's going to do. And most of the time, when I do think the market's going"
+  },
+  {
+   "start": 3067.66,
+   "end": 3073.54,
+   "speaker": null,
+   "text": "to do something, a lot of times it's wrong, right? So I try to intervene as little as possible and"
+  },
+  {
+   "start": 3073.54,
+   "end": 3079.68,
+   "speaker": null,
+   "text": "and let the strategies and portfolio stand on itself the only time i will intervene is if i"
+  },
+  {
+   "start": 3079.68,
+   "end": 3085.96,
+   "speaker": null,
+   "text": "just have too many positions on at one time and i feel like okay i want to take an early take profit"
+  },
+  {
+   "start": 3085.96,
+   "end": 3090.98,
+   "speaker": null,
+   "text": "or stop loss just to take some risk off the table that's that's really the only time i'll intervene"
+  },
+  {
+   "start": 3090.98,
+   "end": 3099.26,
+   "speaker": null,
+   "text": "just to reduce exposure because at the end of the day if if um you feel like you have too much risk"
+  },
+  {
+   "start": 3099.26,
+   "end": 3108.88,
+   "speaker": null,
+   "text": "on, that's going to affect your trading psychology. So, you know, I think if you are going to trade"
+  },
+  {
+   "start": 3108.88,
+   "end": 3114.16,
+   "speaker": null,
+   "text": "systematically, you have to rely on your algorithms and have confidence in the systems and portfolio"
+  },
+  {
+   "start": 3114.16,
+   "end": 3121.9,
+   "speaker": null,
+   "text": "that you're trading. But there's also kind of a psychological aspect of, you know, okay,"
+  },
+  {
+   "start": 3121.9,
+   "end": 3126.36,
+   "speaker": null,
+   "text": "if you have too much risk on, are you not sleeping at night? Are you worried about the market? Are"
+  },
+  {
+   "start": 3126.36,
+   "end": 3132.42,
+   "speaker": null,
+   "text": "you anxious you know you want to trade so that you can really rely on your your strategies and"
+  },
+  {
+   "start": 3132.42,
+   "end": 3140.42,
+   "speaker": null,
+   "text": "algorithms without having to worry about them last thing here and this is a i think this is a"
+  },
+  {
+   "start": 3140.42,
+   "end": 3148.08,
+   "speaker": null,
+   "text": "something worthwhile addressing so what you're doing here uh as we've just been discussing for"
+  },
+  {
+   "start": 3148.08,
+   "end": 3155.46,
+   "speaker": null,
+   "text": "the last 50 minutes or so you know you're running systematic strategies across multiple futures"
+  },
+  {
+   "start": 3155.46,
+   "end": 3165.0,
+   "speaker": null,
+   "text": "products do you feel as though there is a minimum required capital base to do what you do like to"
+  },
+  {
+   "start": 3165.0,
+   "end": 3171.52,
+   "speaker": null,
+   "text": "do what you do effectively like if there's someone at home who's you know likes this approach"
+  },
+  {
+   "start": 3171.52,
+   "end": 3179.62,
+   "speaker": null,
+   "text": "and kind of wants to replicate it to some extent do you feel like there's a minimum amount of"
+  },
+  {
+   "start": 3179.62,
+   "end": 3186.08,
+   "speaker": null,
+   "text": "capital they need behind them to be able to you know properly pull this off because you've gone"
+  },
+  {
+   "start": 3186.08,
+   "end": 3192.74,
+   "speaker": null,
+   "text": "down the path of being a cta you've raised funds from investors um you have an aum of i think it's"
+  },
+  {
+   "start": 3192.74,
+   "end": 3197.6,
+   "speaker": null,
+   "text": "around five million dollars currently um if i'm not allowed to say that i can edit that out"
+  },
+  {
+   "start": 3197.6,
+   "end": 3204.6,
+   "speaker": null,
+   "text": "but yeah i mean what are your thoughts on this that's a good question because for the individual"
+  },
+  {
+   "start": 3204.6,
+   "end": 3210.5,
+   "speaker": null,
+   "text": "trader. So yes, you do need a certain amount of capital, right? Because if you're putting on"
+  },
+  {
+   "start": 3210.5,
+   "end": 3217.34,
+   "speaker": null,
+   "text": "a diversified portfolio of trades, you have to have enough to cover the margin of multiple"
+  },
+  {
+   "start": 3217.34,
+   "end": 3223.78,
+   "speaker": null,
+   "text": "trades going on and getting the benefit of that diversification. However, with the e-micros that"
+  },
+  {
+   "start": 3223.78,
+   "end": 3232.22,
+   "speaker": null,
+   "text": "the CME is running, I think you can do it with a relatively low capital base and still gain that"
+  },
+  {
+   "start": 3232.22,
+   "end": 3238.7,
+   "speaker": null,
+   "text": "diversification, right? So that's one of the benefits of the e-micros that the CME has"
+  },
+  {
+   "start": 3238.7,
+   "end": 3244.74,
+   "speaker": null,
+   "text": "launched. And so you don't need as much capital as you would need if you're trading the e-minis"
+  },
+  {
+   "start": 3244.74,
+   "end": 3253.56,
+   "speaker": null,
+   "text": "like I am, for example. So if I have a 100K account minimum in the micros, say I'm trading"
+  },
+  {
+   "start": 3253.56,
+   "end": 3264.74,
+   "speaker": null,
+   "text": "100k in the minis you could be trading with 10k in the micros right so the advent of those creating"
+  },
+  {
+   "start": 3264.74,
+   "end": 3270.94,
+   "speaker": null,
+   "text": "those contracts has helped the small trader significantly are those micros are they only"
+  },
+  {
+   "start": 3270.94,
+   "end": 3277.4,
+   "speaker": null,
+   "text": "on the e-mini or are they on other futures products as well like crude for example i believe"
+  },
+  {
+   "start": 3277.4,
+   "end": 3284.28,
+   "speaker": null,
+   "text": "they have recently launched a variety of different micro contracts because the e-micro"
+  },
+  {
+   "start": 3284.28,
+   "end": 3290.04,
+   "speaker": null,
+   "text": "on the S&P 500 has been so successful. I do believe they have them on other equity index"
+  },
+  {
+   "start": 3290.04,
+   "end": 3297.96,
+   "speaker": null,
+   "text": "futures. Crude, I am not sure since I don't trade commodities as much, but I know they've"
+  },
+  {
+   "start": 3297.96,
+   "end": 3302.46,
+   "speaker": null,
+   "text": "rolled them out to different equity index futures. And I imagine they're going to roll them out"
+  },
+  {
+   "start": 3302.46,
+   "end": 3310.46,
+   "speaker": null,
+   "text": "to different commodity futures as well. I know they created a smaller Bitcoin contract as well."
+  },
+  {
+   "start": 3310.46,
+   "end": 3316.92,
+   "speaker": null,
+   "text": "So these contracts have been successful because the small trader can utilize them"
+  },
+  {
+   "start": 3316.92,
+   "end": 3321.52,
+   "speaker": null,
+   "text": "more efficiently to trade smaller capital accounts."
+  },
+  {
+   "start": 3322.1,
+   "end": 3328.0,
+   "speaker": null,
+   "text": "So that figure you mentioned before, 100K, do you think that's probably a good starting point?"
+  },
+  {
+   "start": 3328.0,
+   "end": 3347.46,
+   "speaker": null,
+   "text": "It depends on each investor's risk return perspective. So a lot of times, for example, my clients can trade notionally funded. So they can trade 100K account size with 50K."
+  },
+  {
+   "start": 3347.46,
+   "end": 3361.18,
+   "speaker": null,
+   "text": "And that increases and magnifies the returns and the drawdowns, essentially 2x based on the performance figures shown for a 100k portfolio."
+  },
+  {
+   "start": 3361.66,
+   "end": 3364.54,
+   "speaker": null,
+   "text": "But it's up to each individual investor."
+  },
+  {
+   "start": 3364.72,
+   "end": 3373.28,
+   "speaker": null,
+   "text": "I think you need to think about what level of drawdown you're comfortable with and what standard deviation of returns you're comfortable with."
+  },
+  {
+   "start": 3373.28,
+   "end": 3390.94,
+   "speaker": null,
+   "text": "And sometimes, you know, just looking at numbers doesn't really give you a feel for that. You know, you just got to be, you have to kind of be trading in order to understand how you're reacting to different drawdowns and standard deviations of returns."
+  },
+  {
+   "start": 3390.94,
+   "end": 3395.6,
+   "speaker": null,
+   "text": "And that's kind of, you know, like I said, it's a bit of an art and a science."
+  },
+  {
+   "start": 3395.82,
+   "end": 3401.82,
+   "speaker": null,
+   "text": "And, you know, the science is looking at the numbers and saying, oh, yeah, I think I feel good with a 15% max drawdown."
+  },
+  {
+   "start": 3402.06,
+   "end": 3404.92,
+   "speaker": null,
+   "text": "But when that occurs, you know, are you getting uncomfortable?"
+  },
+  {
+   "start": 3405.3,
+   "end": 3407.64,
+   "speaker": null,
+   "text": "And that's a bit of the art and feel of it."
+  },
+  {
+   "start": 3408.54,
+   "end": 3413.96,
+   "speaker": null,
+   "text": "So just to further put a little bit of context around this, like what annual returns are you targeting?"
+  },
+  {
+   "start": 3414.36,
+   "end": 3416.48,
+   "speaker": null,
+   "text": "Like what would you categorize as a good year?"
+  },
+  {
+   "start": 3416.48,
+   "end": 3441.2,
+   "speaker": null,
+   "text": "So I don't think I can discuss that from a CTA perspective, but I would say that generally if you're trading and you're north of, call it a 2 Calmar ratio, then the beautiful part about futures is you're only really concerned about certain risk return statistics, whether that's Sharpe ratio, Certino ratio, or Calmar ratio."
+  },
+  {
+   "start": 3441.2,
+   "end": 3449.52,
+   "speaker": null,
+   "text": "Sharpe ratio is essentially return to standard deviation. Sortino ratio is return to downside"
+  },
+  {
+   "start": 3449.52,
+   "end": 3456.0,
+   "speaker": null,
+   "text": "deviation, so you're not penalized for upside deviation that Sharpe ratio does. And then"
+  },
+  {
+   "start": 3456.0,
+   "end": 3462.62,
+   "speaker": null,
+   "text": "Calmar, as we discussed, is return to max drawdown. So say you can develop a portfolio with a two"
+  },
+  {
+   "start": 3462.62,
+   "end": 3469.72,
+   "speaker": null,
+   "text": "Calmar, that means, okay, maybe you're doing 30% annualized returns with a 15% drawdown."
+  },
+  {
+   "start": 3469.72,
+   "end": 3484.22,
+   "speaker": null,
+   "text": "If you're comfortable with more drawdown, okay, then you can change your capital base as long as you're covering the margin to get to a 60% return with a 30% drawdown, right?"
+  },
+  {
+   "start": 3484.22,
+   "end": 3498.4,
+   "speaker": null,
+   "text": "So the reason that managed futures and just trading futures in general can be very attractive is because you can create whatever return and risk threshold you want."
+  },
+  {
+   "start": 3498.4,
+   "end": 3509.48,
+   "speaker": null,
+   "text": "It's really just about finding the right strategies that have those metrics that reach your threshold, right?"
+  },
+  {
+   "start": 3509.48,
+   "end": 3515.54,
+   "speaker": null,
+   "text": "So like a two or three Calmar is very strong."
+  },
+  {
+   "start": 3516.98,
+   "end": 3527.72,
+   "speaker": null,
+   "text": "And then you can create the return and drawdown that you want to target based on the equity"
+  },
+  {
+   "start": 3527.72,
+   "end": 3530.06,
+   "speaker": null,
+   "text": "capital or the capital base that you're using."
+  },
+  {
+   "start": 3530.56,
+   "end": 3531.36,
+   "speaker": null,
+   "text": "Does that make sense?"
+  },
+  {
+   "start": 3531.54,
+   "end": 3532.36,
+   "speaker": null,
+   "text": "It does make sense."
+  },
+  {
+   "start": 3532.46,
+   "end": 3534.52,
+   "speaker": null,
+   "text": "Yeah, I think that's quite helpful."
+  },
+  {
+   "start": 3536.93,
+   "end": 3540.57,
+   "speaker": null,
+   "text": "To close this out here, Kyle, and just maybe put you on the spot a little bit."
+  },
+  {
+   "start": 3541.17,
+   "end": 3553.71,
+   "speaker": null,
+   "text": "Are there any final tips you would like to leave with aspiring system traders? Maybe some tips you might have told yourself, told your younger self if you had to go back?"
+  },
+  {
+   "start": 3553.71,
+   "end": 3576.65,
+   "speaker": null,
+   "text": "Yeah, I think I would say when you take a very long-term view of trading, that's going to help you ride out the drawdowns, and it's going to help you continually evolve your research and portfolio."
+  },
+  {
+   "start": 3576.65,
+   "end": 3594.27,
+   "speaker": null,
+   "text": "So to new and aspiring traders, I would just say, take a long-term view because every drawdown you have, or if your portfolio is not doing well, your strategy is not doing well, those drawdowns are just learning experiences to continually improve your strategies."
+  },
+  {
+   "start": 3594.27,
+   "end": 3609.61,
+   "speaker": null,
+   "text": "And if you take a long-term view and have a very long-term goal, you're not going to get so caught up in those drawdowns, those tough periods, as you would if you're just so short-term focused on the market."
+  },
+  {
+   "start": 3609.87,
+   "end": 3617.29,
+   "speaker": null,
+   "text": "So try to step back, take a long-term view, and continually research and develop because there are strategies out there that can perform very well."
+  },
+  {
+   "start": 3617.47,
+   "end": 3622.69,
+   "speaker": null,
+   "text": "And if you put in the work and the time, you'll create a great portfolio there."
+  },
+  {
+   "start": 3622.69,
+   "end": 3629.49,
+   "speaker": null,
+   "text": "very good very good okay uh kyle where should someone go if they want to find out more about"
+  },
+  {
+   "start": 3629.49,
+   "end": 3637.51,
+   "speaker": null,
+   "text": "you um do you have much of a presence online yeah so they can go to my my cta's name is"
+  },
+  {
+   "start": 3637.51,
+   "end": 3645.19,
+   "speaker": null,
+   "text": "ravinia investment management so you can check out the website www.ravinia-im.com"
+  },
+  {
+   "start": 3645.19,
+   "end": 3652.25,
+   "speaker": null,
+   "text": "and then also i i i run a what's called a third-party system development business"
+  },
+  {
+   "start": 3652.25,
+   "end": 3654.89,
+   "speaker": null,
+   "text": "where it's letter of direction business."
+  },
+  {
+   "start": 3655.05,
+   "end": 3657.85,
+   "speaker": null,
+   "text": "I'm not directly managing your account,"
+  },
+  {
+   "start": 3658.05,
+   "end": 3661.31,
+   "speaker": null,
+   "text": "but you're essentially licensing some of my trading strategies"
+  },
+  {
+   "start": 3661.31,
+   "end": 3662.29,
+   "speaker": null,
+   "text": "through TradeStation."
+  },
+  {
+   "start": 3662.49,
+   "end": 3668.87,
+   "speaker": null,
+   "text": "And so that website is www.algorithmic-futures.com."
+  },
+  {
+   "start": 3669.79,
+   "end": 3670.03,
+   "speaker": null,
+   "text": "All right."
+  },
+  {
+   "start": 3670.15,
+   "end": 3673.75,
+   "speaker": null,
+   "text": "And it might just be helpful if you can spell Ravinia."
+  },
+  {
+   "start": 3674.57,
+   "end": 3678.03,
+   "speaker": null,
+   "text": "Yes, it's R-A-V-I-N-I-A."
+  },
+  {
+   "start": 3678.71,
+   "end": 3680.17,
+   "speaker": null,
+   "text": "Okay, got it."
+  },
+  {
+   "start": 3680.17,
+   "end": 3681.11,
+   "speaker": null,
+   "text": "All right, Kyle."
+  },
+  {
+   "start": 3681.11,
+   "end": 3686.27,
+   "speaker": null,
+   "text": "well thank you very much for doing the podcast it's been uh very interesting and um i've enjoyed"
+  },
+  {
+   "start": 3686.27,
+   "end": 3691.47,
+   "speaker": null,
+   "text": "speaking with you so thanks a lot thanks so much for having me i had a lot of fun and and i i"
+  },
+  {
+   "start": 3691.47,
+   "end": 3695.87,
+   "speaker": null,
+   "text": "hopefully uh people can check out the websites and feel free to reach out to me my contact"
+  },
+  {
+   "start": 3695.87,
+   "end": 3703.58,
+   "speaker": null,
+   "text": "information is is on those websites for sure thank you take care you've reached the end of this"
+  },
+  {
+   "start": 3703.58,
+   "end": 3709.5,
+   "speaker": null,
+   "text": "episode of chat with traders but rest assured there are more episodes loaded with real market"
+  },
+  {
+   "start": 3709.5,
+   "end": 3716.32,
+   "speaker": null,
+   "text": "insight and zero hype on the way soon so to stay updated with each great new release subscribe to"
+  },
+  {
+   "start": 3716.32,
+   "end": 3721.48,
+   "speaker": null,
+   "text": "the podcast and itunes and we'd love it if you'd leave a rating and review we'll catch you next"
+  },
+  {
+   "start": 3721.48,
+   "end": 3764.76,
+   "speaker": null,
+   "text": "time on chat with traders sam's club is the club for every holiday club guess who's joining the"
+  },
+  {
+   "start": 3764.76,
+   "end": 3770.72,
+   "speaker": null,
+   "text": "club this season walmart plus yep sam's club plus membership now comes with walmart plus at no extra"
+  },
+  {
+   "start": 3770.72,
+   "end": 3776.44,
+   "speaker": null,
+   "text": "cost two memberships one great price just 120 bucks a year can save you time and over 700"
+  },
+  {
+   "start": 3776.44,
+   "end": 3781.32,
+   "speaker": null,
+   "text": "want to get in on the membership duo of the century visit sam's club.com come join us"
+  },
+  {
+   "start": 3781.32,
+   "end": 3785.12,
+   "speaker": null,
+   "text": "sam's club annual plan only auto renews tnc apply estimate based on average combined walmart plus"
+  },
+  {
+   "start": 3785.12,
+   "end": 3787.88,
+   "speaker": null,
+   "text": "and sam's club plus savings among members of both for one plus year versus non-member or club member"
+  },
+  {
+   "start": 3787.88,
+   "end": 3791.24,
+   "speaker": null,
+   "text": "pricing slash fees excludes membership fee see walmart plus terms and sam's club terms for more info"
+  }
+ ]
+}

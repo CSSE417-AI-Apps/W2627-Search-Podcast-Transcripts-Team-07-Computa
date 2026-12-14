@@ -1,0 +1,3876 @@
+{
+ "filename": "f03a0662af92f094",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: 207: Rishi Narang – Evolving Trends—How Quants Are Earning Alpha"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: Rishi Narang’s the founding principal of T2AM, a fund-of-funds investment manager with a sole focus of allocating to quantitative strategies."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "He’s also the author of Inside the Black Box, an advisor to DARPA’s Financial Markets Vulnerabilities Project, and previously appeared on Chat With Traders in 2016."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Given Rishi’s close contact with many quantitative managers—and being well-versed in the space after 20+ years of seeking alpha—I figured it’d be interesting to catch up and discuss evolving trends… Learn more about your ad choices. Visit megaphone.fm/adchoices"
+  },
+  {
+   "start": 0.98,
+   "end": 3.26,
+   "speaker": null,
+   "text": "This episode is brought to you by Google Chrome."
+  },
+  {
+   "start": 3.5,
+   "end": 6.48,
+   "speaker": null,
+   "text": "You think you know a browser, but Gemini and Chrome, that's new."
+  },
+  {
+   "start": 6.76,
+   "end": 8.7,
+   "speaker": null,
+   "text": "It can help you with practically anything on the web,"
+  },
+  {
+   "start": 8.9,
+   "end": 12.38,
+   "speaker": null,
+   "text": "like restoring a vintage motorcycle from a 50-page restoration block,"
+  },
+  {
+   "start": 12.48,
+   "end": 15.44,
+   "speaker": null,
+   "text": "or finally break down that long article you've had open for weeks."
+  },
+  {
+   "start": 15.88,
+   "end": 17.22,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 17.5,
+   "end": 19.26,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 19.62,
+   "end": 20.92,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 21.24,
+   "end": 24.56,
+   "speaker": null,
+   "text": "Check responses set up required, compatibility and availability varies 18+."
+  },
+  {
+   "start": 24.56,
+   "end": 31.29,
+   "speaker": null,
+   "text": "I was an Avenger, but I'm not a hero anymore."
+  },
+  {
+   "start": 31.29,
+   "end": 39.53,
+   "speaker": null,
+   "text": "the vision returns for the final chapter of the groundbreaking trilogy that family wasn't real"
+  },
+  {
+   "start": 39.53,
+   "end": 43.23,
+   "speaker": null,
+   "text": "you sure about that i had a father called vision how is this possible"
+  },
+  {
+   "start": 43.23,
+   "end": 48.73,
+   "speaker": null,
+   "text": "don't miss the two-episode premiere of marvel television's vision quest"
+  },
+  {
+   "start": 48.73,
+   "end": 55.01,
+   "speaker": null,
+   "text": "nothing bonds a family together quite like mortal jeopardy now streaming on disney plus"
+  },
+  {
+   "start": 55.01,
+   "end": 74.7,
+   "speaker": null,
+   "text": "Hey traders, welcome. Thank you for joining me on episode 207. This week I had the pleasure"
+  },
+  {
+   "start": 74.7,
+   "end": 80.88,
+   "speaker": null,
+   "text": "of catching up with Rishi Narang. Long-time listeners of the show may recall I interviewed"
+  },
+  {
+   "start": 80.88,
+   "end": 90.56,
+   "speaker": null,
+   "text": "Rishi back in 2016 on episode 54. Either way, Rishi is the founding principal of T2AM,"
+  },
+  {
+   "start": 91.26,
+   "end": 96.92,
+   "speaker": null,
+   "text": "a fund of funds investment manager with the sole focus of allocating to quantitative trading"
+  },
+  {
+   "start": 96.92,
+   "end": 105.02,
+   "speaker": null,
+   "text": "strategies. The fund was formed in 2005, though Rishi's time in markets extends more than 20 years"
+  },
+  {
+   "start": 105.02,
+   "end": 114.16,
+   "speaker": null,
+   "text": "as he co-founded Distinguished Quant Shop Tradeworks in 99. Rishi is also the author of an"
+  },
+  {
+   "start": 114.16,
+   "end": 121.58,
+   "speaker": null,
+   "text": "excellent book, Inside the Black Box, and an advisor to DARPA's Financial Markets Vulnerabilities"
+  },
+  {
+   "start": 121.58,
+   "end": 128.48,
+   "speaker": null,
+   "text": "Project. Yes, that is DARPA as in the government agency responsible for the robot dogs you've"
+  },
+  {
+   "start": 128.48,
+   "end": 136.88,
+   "speaker": null,
+   "text": "probably seen in those somewhat terrifying videos. So the purpose of our catch-up was mostly"
+  },
+  {
+   "start": 136.88,
+   "end": 143.16,
+   "speaker": null,
+   "text": "to go over prominent trends he's seen develop in recent times, specific to quant trading and"
+  },
+  {
+   "start": 143.16,
+   "end": 150.3,
+   "speaker": null,
+   "text": "investing. Without giving away too much, it involves talk of stat arb and index rebound"
+  },
+  {
+   "start": 150.3,
+   "end": 158.4,
+   "speaker": null,
+   "text": "strategies, an attraction to China's market, narrower trading models, use cases of alt data,"
+  },
+  {
+   "start": 158.48,
+   "end": 166.56,
+   "speaker": null,
+   "text": "and we wrap up discussing the rise of retail or DIY quants. I can appreciate these topics won't"
+  },
+  {
+   "start": 166.56,
+   "end": 171.78,
+   "speaker": null,
+   "text": "be of interest to everyone, but as I've said before, I think it is highly beneficial to have"
+  },
+  {
+   "start": 171.78,
+   "end": 178.02,
+   "speaker": null,
+   "text": "some insight on how the larger players are moving in markets and how they are earning alpha."
+  },
+  {
+   "start": 178.82,
+   "end": 185.16,
+   "speaker": null,
+   "text": "Finally, please excuse the odd bird sound. I believe Rishi was wandering outside his home"
+  },
+  {
+   "start": 185.16,
+   "end": 189.98,
+   "speaker": null,
+   "text": "as we were talking. And after this first question, you actually won't hear from me for about"
+  },
+  {
+   "start": 189.98,
+   "end": 196.8,
+   "speaker": null,
+   "text": "20 minutes or so. My suggestion, think of this first part as more of a talk or an interesting"
+  },
+  {
+   "start": 196.8,
+   "end": 204.38,
+   "speaker": null,
+   "text": "presentation from Rishi, and then an interview follows. Please enjoy. I present to you from"
+  },
+  {
+   "start": 204.38,
+   "end": 214.4,
+   "speaker": null,
+   "text": "Los Angeles, California, Rishi Narang. You know, speaking here with regard to research and strategy,"
+  },
+  {
+   "start": 214.4,
+   "end": 220.26,
+   "speaker": null,
+   "text": "what has stood out to you as notable trends in the field of quantitative trading and investing"
+  },
+  {
+   "start": 220.26,
+   "end": 226.6,
+   "speaker": null,
+   "text": "sure yeah so there's there's a couple of few things to highlight one one is the"
+  },
+  {
+   "start": 226.6,
+   "end": 233.2,
+   "speaker": null,
+   "text": "oh man there's a few things actually so one is that as the landscape has shifted meaning"
+  },
+  {
+   "start": 233.2,
+   "end": 238.68,
+   "speaker": null,
+   "text": "you try to earn alpha in a context it's not something that happens in a vacuum"
+  },
+  {
+   "start": 238.68,
+   "end": 259.64,
+   "speaker": null,
+   "text": "And that context is sort of maybe best described as follows. Alpha comes from inefficiencies in asset prices that are themselves caused by either inefficiencies or relative indifferences on the part of various market participants."
+  },
+  {
+   "start": 259.64,
+   "end": 266.48,
+   "speaker": null,
+   "text": "so an old example would be that institutional traders institutional investors were pretty"
+  },
+  {
+   "start": 266.48,
+   "end": 273.3,
+   "speaker": null,
+   "text": "sloppy in their handling of trading of single stocks and so they would do these large lumpy"
+  },
+  {
+   "start": 273.3,
+   "end": 281.18,
+   "speaker": null,
+   "text": "orders and and ignore market impact and that basically created a whole game called stat arb"
+  },
+  {
+   "start": 281.18,
+   "end": 287.82,
+   "speaker": null,
+   "text": "statistical arbitrage and what would happen is there would be a price dislocation in some name"
+  },
+  {
+   "start": 287.82,
+   "end": 296.02,
+   "speaker": null,
+   "text": "you would see that but it's hard to know from the outside whether that came for good reason or not"
+  },
+  {
+   "start": 296.02,
+   "end": 302.42,
+   "speaker": null,
+   "text": "and so rather than just buy a name that that fell or short a name that went up a bunch"
+  },
+  {
+   "start": 302.42,
+   "end": 310.14,
+   "speaker": null,
+   "text": "you would find something that reduces your risk um and so you put on a hedge so you could imagine"
+  },
+  {
+   "start": 310.14,
+   "end": 315.8,
+   "speaker": null,
+   "text": "hedging with the index uh but the problem with hedging with the index is there's a lot of basis"
+  },
+  {
+   "start": 315.8,
+   "end": 322.3,
+   "speaker": null,
+   "text": "risk. You know, if you're buying Tesla and shorting the S&P 500, there's a lot of idiosyncratic risk"
+  },
+  {
+   "start": 322.3,
+   "end": 327.92,
+   "speaker": null,
+   "text": "in Tesla. Well, I maybe picked a really crappy example because I don't know who a good peer for"
+  },
+  {
+   "start": 327.92,
+   "end": 333.02,
+   "speaker": null,
+   "text": "Tesla is that's publicly listed today. But the point is that you would try to find something"
+  },
+  {
+   "start": 333.02,
+   "end": 338.04,
+   "speaker": null,
+   "text": "that reduces your risk. So at least an automaker reduces your risk, right? So maybe Ford or General"
+  },
+  {
+   "start": 338.04,
+   "end": 350.56,
+   "speaker": null,
+   "text": "Motors is a better hedge for Tesla than the S&P 500 index. So that game of finding related things"
+  },
+  {
+   "start": 350.56,
+   "end": 355.46,
+   "speaker": null,
+   "text": "and shorting the outperformer and buying the underperformer, which is also known as"
+  },
+  {
+   "start": 355.46,
+   "end": 362.58,
+   "speaker": null,
+   "text": "statistical arbitrage or relative mean reversion, existed in the 80s, 90s, early 2000s because of"
+  },
+  {
+   "start": 362.58,
+   "end": 369.9,
+   "speaker": null,
+   "text": "the sloppiness of a certain class of investors, mostly for that reason. Well, as those folks"
+  },
+  {
+   "start": 369.9,
+   "end": 376.22,
+   "speaker": null,
+   "text": "evolved, that inefficiency kind of went away and it changed. So relative mean reversion still"
+  },
+  {
+   "start": 376.22,
+   "end": 381.46,
+   "speaker": null,
+   "text": "exists, but it exists for a very different reason. And that reason also causes it to manifest in a"
+  },
+  {
+   "start": 381.46,
+   "end": 386.3,
+   "speaker": null,
+   "text": "different way, which means if you're pursuing statistical arbitrage today, your model better"
+  },
+  {
+   "start": 386.3,
+   "end": 393.58,
+   "speaker": null,
+   "text": "not look just like it did in, say, 1997, because otherwise you're not going to make any money and"
+  },
+  {
+   "start": 393.58,
+   "end": 397.74,
+   "speaker": null,
+   "text": "probably just lose money. There are a number of ways in which the landscape has shifted, really"
+  },
+  {
+   "start": 397.74,
+   "end": 401.7,
+   "speaker": null,
+   "text": "more than we have time to get into now, but you can just think about it for yourself, how much"
+  },
+  {
+   "start": 401.7,
+   "end": 407.56,
+   "speaker": null,
+   "text": "the world has changed, say, in the last 15, 20 years. There's been a gigantic move from passive"
+  },
+  {
+   "start": 407.56,
+   "end": 423.08,
+   "speaker": null,
+   "text": "to passive, and a gigantic move from discretionary trading interaction with the markets to algorithmic"
+  },
+  {
+   "start": 423.08,
+   "end": 428.78,
+   "speaker": null,
+   "text": "interaction with the markets. At least within US equities, for example, almost all the volume"
+  },
+  {
+   "start": 428.78,
+   "end": 436.44,
+   "speaker": null,
+   "text": "is, not almost all, a giant portion of the volume is now done market on close as opposed to"
+  },
+  {
+   "start": 436.44,
+   "end": 443.3,
+   "speaker": null,
+   "text": "throughout the day. And so there's a bunch of these dynamics that are all intersecting with"
+  },
+  {
+   "start": 443.3,
+   "end": 452.92,
+   "speaker": null,
+   "text": "one another and changing the approach to making alpha. So that's one thing that we've seen that's"
+  },
+  {
+   "start": 452.92,
+   "end": 462.76,
+   "speaker": null,
+   "text": "changing the game around us and forcing us to adapt and evolve. So one example is the"
+  },
+  {
+   "start": 462.76,
+   "end": 469.2,
+   "speaker": null,
+   "text": "relative increase in prominence of index rebalance strategies. So these are strategies that"
+  },
+  {
+   "start": 469.2,
+   "end": 473.4,
+   "speaker": null,
+   "text": "try to anticipate what names are going to be added to various indices."
+  },
+  {
+   "start": 474.4,
+   "end": 480.42,
+   "speaker": null,
+   "text": "Why are we doing that? Well, or added and deleted, by the way. Why are we doing that? Well,"
+  },
+  {
+   "start": 480.58,
+   "end": 486.78,
+   "speaker": null,
+   "text": "we're doing that because there's a ton of money that gets invested on the back of what, say,"
+  },
+  {
+   "start": 486.78,
+   "end": 493.1,
+   "speaker": null,
+   "text": "Standard & Poor's puts in the S&P 500. And that's true for MSCI indices and all kinds of other"
+  },
+  {
+   "start": 493.1,
+   "end": 500.68,
+   "speaker": null,
+   "text": "indices as well. So all this passive money isn't exactly passive. It's just sort of sheep-like"
+  },
+  {
+   "start": 500.68,
+   "end": 511.5,
+   "speaker": null,
+   "text": "following the dictums, I guess that would be dicta, of various index construction companies."
+  },
+  {
+   "start": 511.5,
+   "end": 520.98,
+   "speaker": null,
+   "text": "And so those index construction companies say, OK, we're including company X in the S&P 500."
+  },
+  {
+   "start": 521.66,
+   "end": 537.08,
+   "speaker": null,
+   "text": "And that announcement means that now all of the vanguards and fidelities and all of the other index managers and the folks who administer the SPY ETF and so on, they all have to go out and buy company X in the right proportion."
+  },
+  {
+   "start": 537.08,
+   "end": 546.18,
+   "speaker": null,
+   "text": "And, of course, with a fixed number of names type of index, like the S&P 500, if a name is in, then a name is also out."
+  },
+  {
+   "start": 546.48,
+   "end": 549.74,
+   "speaker": null,
+   "text": "And so those folks then also have to sell that other name."
+  },
+  {
+   "start": 550.36,
+   "end": 552.18,
+   "speaker": null,
+   "text": "So that's interesting, too, right?"
+  },
+  {
+   "start": 552.24,
+   "end": 555.78,
+   "speaker": null,
+   "text": "So you have something where there's going to be enormous buying pressure and enormous selling pressure."
+  },
+  {
+   "start": 556.76,
+   "end": 559.32,
+   "speaker": null,
+   "text": "Pretty useful to know about that in advance if you could."
+  },
+  {
+   "start": 559.32,
+   "end": 572.52,
+   "speaker": null,
+   "text": "You kind of can, because a lot of them publish indicators of our guidebooks or guidelines for how they think about adding and removing names for inclusion."
+  },
+  {
+   "start": 573.84,
+   "end": 580.3,
+   "speaker": null,
+   "text": "So that game really exists because of inefficiencies in the way passive folks invest."
+  },
+  {
+   "start": 580.74,
+   "end": 581.82,
+   "speaker": null,
+   "text": "There's an indifference there."
+  },
+  {
+   "start": 583.24,
+   "end": 588.18,
+   "speaker": null,
+   "text": "You know, if you're the S&P 500, you only care a little bit about the performance of the S&P 500."
+  },
+  {
+   "start": 588.18,
+   "end": 599.02,
+   "speaker": null,
+   "text": "You know, certainly for an ETF manager, you don't really care because by definition, you get those stocks in those proportions and you just sit and hold them."
+  },
+  {
+   "start": 600.16,
+   "end": 601.6,
+   "speaker": null,
+   "text": "Guess what return you're going to get?"
+  },
+  {
+   "start": 601.68,
+   "end": 603.3,
+   "speaker": null,
+   "text": "You're going to get the S&P 500 return."
+  },
+  {
+   "start": 603.76,
+   "end": 608.36,
+   "speaker": null,
+   "text": "If you have adverse market impact, it doesn't really matter."
+  },
+  {
+   "start": 608.48,
+   "end": 609.98,
+   "speaker": null,
+   "text": "I mean, it goes into the price and whatever."
+  },
+  {
+   "start": 610.52,
+   "end": 616.86,
+   "speaker": null,
+   "text": "So there's not that much incentive to be that clever about managing market impact."
+  },
+  {
+   "start": 616.86,
+   "end": 633.6,
+   "speaker": null,
+   "text": "I mean, there is to some extent, but it's limited. And so there are a whole bunch of strategies that exist. Not a whole bunch, but there's a whole bunch of money being managed around this strategy of index rebalancing. And it's not just the S&P, of course, it's all these indices globally."
+  },
+  {
+   "start": 633.6,
+   "end": 638.84,
+   "speaker": null,
+   "text": "So that's one big example of how the world has changed is this active to passive thing."
+  },
+  {
+   "start": 639.16,
+   "end": 647.46,
+   "speaker": null,
+   "text": "And by the way, even if you're a stat arb manager, you now kind of need to start accounting for index rebals in your price action."
+  },
+  {
+   "start": 647.46,
+   "end": 671.92,
+   "speaker": null,
+   "text": "So as an example, if your model is ignorant of the fact that company X has just been added and company Y has just been deleted from the index and you're just watching price action relative to peers, then suddenly company X is soaring and company Y is reeling and you may get in front of that mountain of flow that's coming your way."
+  },
+  {
+   "start": 671.92,
+   "end": 683.34,
+   "speaker": null,
+   "text": "So you kind of have to start to have almost a risk factor or an adverse selection avoidance technique for index rebowl."
+  },
+  {
+   "start": 683.68,
+   "end": 693.62,
+   "speaker": null,
+   "text": "So even if you're not trading it as an alpha, which you would do if you're doing index rebowl, you still have to have index rebowl if you're going to try to be good at the game."
+  },
+  {
+   "start": 694.32,
+   "end": 695.12,
+   "speaker": null,
+   "text": "So that's one thing."
+  },
+  {
+   "start": 695.12,
+   "end": 706.48,
+   "speaker": null,
+   "text": "Another thing is like a big dispersion or diaspora of the places and markets that quant strategies are applied in."
+  },
+  {
+   "start": 706.72,
+   "end": 711.76,
+   "speaker": null,
+   "text": "So, you know, Indian Stadarb and emerging markets Stadarb and China Stadarb."
+  },
+  {
+   "start": 711.82,
+   "end": 714.14,
+   "speaker": null,
+   "text": "China Stadarb is like a huge business right now."
+  },
+  {
+   "start": 714.9,
+   "end": 722.28,
+   "speaker": null,
+   "text": "I don't even know the numbers offhand, but the amount of money going into both onshore money and offshore money"
+  },
+  {
+   "start": 722.28,
+   "end": 728.86,
+   "speaker": null,
+   "text": "going into quantitative equities and futures trading of mainland Chinese assets is just"
+  },
+  {
+   "start": 728.86,
+   "end": 735.0,
+   "speaker": null,
+   "text": "stupendous. Billions and billions and billions of dollars. It's a huge number. And the number"
+  },
+  {
+   "start": 735.0,
+   "end": 741.14,
+   "speaker": null,
+   "text": "of firms is also pretty big. You know, there are a lot of folks who, for example, worked at U.S."
+  },
+  {
+   "start": 741.2,
+   "end": 747.66,
+   "speaker": null,
+   "text": "firms and then realized, well, there's this more or less frontier market where there's a lot more"
+  },
+  {
+   "start": 747.66,
+   "end": 754.28,
+   "speaker": null,
+   "text": "alpha, a lot more retail participation, and a lot more inefficiencies in China. It's also harder"
+  },
+  {
+   "start": 754.28,
+   "end": 759.98,
+   "speaker": null,
+   "text": "in a bunch of ways to trade offshore, or if you're an offshore entity, especially up until"
+  },
+  {
+   "start": 759.98,
+   "end": 769.72,
+   "speaker": null,
+   "text": "quite recently. And so maybe if you were someone who was here on H-1B visa in the U.S. and worked"
+  },
+  {
+   "start": 769.72,
+   "end": 777.56,
+   "speaker": null,
+   "text": "for Two Sigma or DeXa or whatever quant firm, maybe just go home and set up a shop there"
+  },
+  {
+   "start": 777.56,
+   "end": 785.44,
+   "speaker": null,
+   "text": "in China and have a bunch of local advantages over the US and UK firms that are trying to play that"
+  },
+  {
+   "start": 785.44,
+   "end": 791.36,
+   "speaker": null,
+   "text": "game. So that's definitely been happening. Oh, and the application of quant techniques into all"
+  },
+  {
+   "start": 791.36,
+   "end": 798.84,
+   "speaker": null,
+   "text": "kinds of other areas, by the way, venture capital, crypto, credit, peer-to-peer lending,"
+  },
+  {
+   "start": 799.9,
+   "end": 805.54,
+   "speaker": null,
+   "text": "municipal bond market making. I mean, all kinds. I've seen so many interesting things that are not"
+  },
+  {
+   "start": 805.54,
+   "end": 811.62,
+   "speaker": null,
+   "text": "just basic equity stat arb in the developed markets or basic futures strategies in the"
+  },
+  {
+   "start": 811.62,
+   "end": 823.32,
+   "speaker": null,
+   "text": "markets. And I guess the third big trend is maybe the most interesting, which is there's been a"
+  },
+  {
+   "start": 823.32,
+   "end": 830.52,
+   "speaker": null,
+   "text": "shift in the balance between taking overfitting risk and underfitting risk. And just philosophically,"
+  },
+  {
+   "start": 830.58,
+   "end": 837.7,
+   "speaker": null,
+   "text": "I think it's really interesting. In the old days, a pretty dirty insult for quant was that they've"
+  },
+  {
+   "start": 837.7,
+   "end": 846.84,
+   "speaker": null,
+   "text": "overfit. But now we're seeing folks do a variety of things that their actions are telling you"
+  },
+  {
+   "start": 846.84,
+   "end": 852.3,
+   "speaker": null,
+   "text": "that they're at least as afraid of underfitting as of overfitting. That looks like a couple"
+  },
+  {
+   "start": 852.3,
+   "end": 857.88,
+   "speaker": null,
+   "text": "different things. So first of all, in the old days, for the purposes of largely cross-validation"
+  },
+  {
+   "start": 857.88,
+   "end": 864.3,
+   "speaker": null,
+   "text": "and statistical significance, models were typically universal, meaning for some universe"
+  },
+  {
+   "start": 864.3,
+   "end": 872.44,
+   "speaker": null,
+   "text": "of many securities, basically without exclusion, this model applies to all of them. So if there"
+  },
+  {
+   "start": 872.44,
+   "end": 878.58,
+   "speaker": null,
+   "text": "are all U.S. stocks, but then realistically you can only trade the top, say, 3,000 of them,"
+  },
+  {
+   "start": 878.68,
+   "end": 883.56,
+   "speaker": null,
+   "text": "if that's what you determine from a liquidity standpoint, then you have one model with one"
+  },
+  {
+   "start": 883.56,
+   "end": 891.34,
+   "speaker": null,
+   "text": "set of parameters, one set of factors, and one set of weights for all 3,000 stocks, meaning"
+  },
+  {
+   "start": 891.34,
+   "end": 898.76,
+   "speaker": null,
+   "text": "the drivers of your forecast for Walmart are the same as for Pfizer, are the same as for Amazon,"
+  },
+  {
+   "start": 899.54,
+   "end": 905.96,
+   "speaker": null,
+   "text": "are the same as for Google and Facebook and Tesla. All those companies are forecasted with"
+  },
+  {
+   "start": 905.96,
+   "end": 909.42,
+   "speaker": null,
+   "text": "the exact same set of factors, the same weights, the same parameters."
+  },
+  {
+   "start": 911.84,
+   "end": 917.32,
+   "speaker": null,
+   "text": "We're now seeing industry-specific and even company-specific models, or if you're talking"
+  },
+  {
+   "start": 917.32,
+   "end": 926.64,
+   "speaker": null,
+   "text": "up futures, individual market models. And what you're seeing with those is a decision that your"
+  },
+  {
+   "start": 926.64,
+   "end": 936.44,
+   "speaker": null,
+   "text": "prior might be a lot stronger on a single company forecasting model. I can know what the KPIs are"
+  },
+  {
+   "start": 936.44,
+   "end": 946.18,
+   "speaker": null,
+   "text": "for some specific company, but I might not have a lot of data history to prove that out in a back"
+  },
+  {
+   "start": 946.18,
+   "end": 952.52,
+   "speaker": null,
+   "text": "test, but I'm willing to trust my prior more and not worry as much about having statistical"
+  },
+  {
+   "start": 952.52,
+   "end": 959.22,
+   "speaker": null,
+   "text": "significance. Another easy example would be something like inventory data. So, you know,"
+  },
+  {
+   "start": 959.22,
+   "end": 964.92,
+   "speaker": null,
+   "text": "on U.S. companies' quarterly reports, there's a standard line item for inventory. Well,"
+  },
+  {
+   "start": 965.52,
+   "end": 975.4,
+   "speaker": null,
+   "text": "if you're a bank, what is inventory? If you're an audit and consulting firm like Pricewaterhouse"
+  },
+  {
+   "start": 975.4,
+   "end": 983.08,
+   "speaker": null,
+   "text": "coopers or ernst and young or whatever what what is that you know uh what is inventory but if you're"
+  },
+  {
+   "start": 983.08,
+   "end": 989.96,
+   "speaker": null,
+   "text": "a a manufacturer of television sets well now we know what inventory is right so but that is"
+  },
+  {
+   "start": 989.96,
+   "end": 994.7,
+   "speaker": null,
+   "text": "important interest information for the latter kind of company and not for the former and so"
+  },
+  {
+   "start": 994.7,
+   "end": 1001.3,
+   "speaker": null,
+   "text": "you don't want to throw out that data potentially uh but that does mean you have a different model"
+  },
+  {
+   "start": 1001.3,
+   "end": 1008.16,
+   "speaker": null,
+   "text": "for those industries where inventory is a thing and a different model for those sectors and"
+  },
+  {
+   "start": 1008.16,
+   "end": 1014.66,
+   "speaker": null,
+   "text": "industries where it's not. So that's one expression of this shift in the balance between over and"
+  },
+  {
+   "start": 1014.66,
+   "end": 1024.24,
+   "speaker": null,
+   "text": "underfitting risk. The second is the increased use of alternative data sources. And this is related"
+  },
+  {
+   "start": 1024.24,
+   "end": 1031.64,
+   "speaker": null,
+   "text": "to the first thing, which we'll call narrower models as opposed to more broad models. Models"
+  },
+  {
+   "start": 1031.64,
+   "end": 1040.46,
+   "speaker": null,
+   "text": "are applied on a more narrow set of securities. For the second thing, this is now models that are"
+  },
+  {
+   "start": 1040.46,
+   "end": 1045.1,
+   "speaker": null,
+   "text": "driven by data that are only available for certain kinds of companies. So a great example"
+  },
+  {
+   "start": 1045.1,
+   "end": 1053.22,
+   "speaker": null,
+   "text": "is credit card data. So I'm guessing that your listeners will know that their credit card"
+  },
+  {
+   "start": 1053.22,
+   "end": 1061.96,
+   "speaker": null,
+   "text": "spending is being tracked by various companies and whether individualized or aggregated that"
+  },
+  {
+   "start": 1061.96,
+   "end": 1071.66,
+   "speaker": null,
+   "text": "data is being sold to hedge funds who use it mostly quantitatively but not always to make"
+  },
+  {
+   "start": 1071.66,
+   "end": 1079.14,
+   "speaker": null,
+   "text": "decisions about what to buy and sell and basically what they're doing is looking for a faster or more"
+  },
+  {
+   "start": 1079.14,
+   "end": 1086.24,
+   "speaker": null,
+   "text": "accurate estimation of, say, revenues for certain kinds of companies. Well, if it's credit card"
+  },
+  {
+   "start": 1086.24,
+   "end": 1091.26,
+   "speaker": null,
+   "text": "data, it's interesting because you can't buy everything and you don't buy everything on credit"
+  },
+  {
+   "start": 1091.26,
+   "end": 1102.36,
+   "speaker": null,
+   "text": "cards. And in any case, there's only a subset of things that go into the category of things that"
+  },
+  {
+   "start": 1102.36,
+   "end": 1106.82,
+   "speaker": null,
+   "text": "humans, like regular people, buy. So as an example, it doesn't tell you anything about"
+  },
+  {
+   "start": 1106.82,
+   "end": 1110.42,
+   "speaker": null,
+   "text": "how Boeing is doing on its aerospace sales."
+  },
+  {
+   "start": 1110.84,
+   "end": 1112.8,
+   "speaker": null,
+   "text": "Like credit card data does not apply to Boeing."
+  },
+  {
+   "start": 1113.86,
+   "end": 1117.0,
+   "speaker": null,
+   "text": "Probably doesn't apply much to auto manufacturers either"
+  },
+  {
+   "start": 1117.0,
+   "end": 1119.9,
+   "speaker": null,
+   "text": "because most people are not buying cars on their credit card."
+  },
+  {
+   "start": 1120.52,
+   "end": 1122.9,
+   "speaker": null,
+   "text": "They're either sending a wire or writing a check"
+  },
+  {
+   "start": 1122.9,
+   "end": 1125.7,
+   "speaker": null,
+   "text": "or writing a check and then having a financing line."
+  },
+  {
+   "start": 1126.38,
+   "end": 1127.52,
+   "speaker": null,
+   "text": "And that's a different thing."
+  },
+  {
+   "start": 1128.44,
+   "end": 1131.68,
+   "speaker": null,
+   "text": "It tells you a lot about what they're doing with Amazon"
+  },
+  {
+   "start": 1131.68,
+   "end": 1136.38,
+   "speaker": null,
+   "text": "and what they're doing with Macy's and whatever else."
+  },
+  {
+   "start": 1136.38,
+   "end": 1143.86,
+   "speaker": null,
+   "text": "So it's really useful for retail and consumer and hospitality type companies and a few other categories."
+  },
+  {
+   "start": 1144.2,
+   "end": 1157.26,
+   "speaker": null,
+   "text": "But, you know, credit card data is really interesting for a few hundred companies in the U.S., not very interesting for the other two and a half, three and a half thousand easily tradable companies."
+  },
+  {
+   "start": 1157.26,
+   "end": 1168.0,
+   "speaker": null,
+   "text": "So that's the second thing, is this sort of trend towards alternative data, which is very much hand-in-hand with the trend towards narrower models."
+  },
+  {
+   "start": 1169.22,
+   "end": 1178.36,
+   "speaker": null,
+   "text": "The third thing is the increased use of machine learning or artificial intelligence strategies."
+  },
+  {
+   "start": 1178.62,
+   "end": 1181.74,
+   "speaker": null,
+   "text": "So that's the other really big piece in all of this."
+  },
+  {
+   "start": 1182.58,
+   "end": 1194.54,
+   "speaker": null,
+   "text": "So, you know, these things by definition are looking at data to tell you what the forecasting variables should be and how much they should matter."
+  },
+  {
+   "start": 1195.56,
+   "end": 1199.32,
+   "speaker": null,
+   "text": "And we can talk about the different use cases of ML and AI if you want."
+  },
+  {
+   "start": 1199.32,
+   "end": 1212.46,
+   "speaker": null,
+   "text": "But there are some firms that claim to be making forecasts without priors, without saying, oh, I have this economic model of how companies' asset prices work, what drives a stock to go up, what drives a stock to go down."
+  },
+  {
+   "start": 1213.16,
+   "end": 1214.84,
+   "speaker": null,
+   "text": "I'm just going to let the machine figure it out."
+  },
+  {
+   "start": 1215.76,
+   "end": 1220.3,
+   "speaker": null,
+   "text": "And that's inherently a more fitting kind of an exercise."
+  },
+  {
+   "start": 1229.32,
+   "end": 1231.66,
+   "speaker": null,
+   "text": "on the web, like restoring a vintage motorcycle"
+  },
+  {
+   "start": 1231.66,
+   "end": 1233.6,
+   "speaker": null,
+   "text": "from a 50-page restoration block,"
+  },
+  {
+   "start": 1233.76,
+   "end": 1235.52,
+   "speaker": null,
+   "text": "or finally break down that long article"
+  },
+  {
+   "start": 1235.52,
+   "end": 1236.64,
+   "speaker": null,
+   "text": "you've had open for weeks."
+  },
+  {
+   "start": 1237.06,
+   "end": 1238.42,
+   "speaker": null,
+   "text": "Gemini and Chrome is here for it."
+  },
+  {
+   "start": 1238.7,
+   "end": 1240.46,
+   "speaker": null,
+   "text": "Ready to make anything online make sense?"
+  },
+  {
+   "start": 1240.82,
+   "end": 1242.12,
+   "speaker": null,
+   "text": "There's no place like Chrome."
+  },
+  {
+   "start": 1242.44,
+   "end": 1243.64,
+   "speaker": null,
+   "text": "Check responses set up required."
+  },
+  {
+   "start": 1243.8,
+   "end": 1245.78,
+   "speaker": null,
+   "text": "Compatibility and availability varies 18+."
+  },
+  {
+   "start": 1245.78,
+   "end": 1249.96,
+   "speaker": null,
+   "text": "Star Wars The Mandalorian and Grogu"
+  },
+  {
+   "start": 1249.96,
+   "end": 1251.8,
+   "speaker": null,
+   "text": "is now streaming on Disney+."
+  },
+  {
+   "start": 1251.8,
+   "end": 1254.76,
+   "speaker": null,
+   "text": "What are you waiting for? Hop on."
+  },
+  {
+   "start": 1255.32,
+   "end": 1257.82,
+   "speaker": null,
+   "text": "The must-see galactic adventure comes home"
+  },
+  {
+   "start": 1257.82,
+   "end": 1259.14,
+   "speaker": null,
+   "text": "on Disney+."
+  },
+  {
+   "start": 1259.14,
+   "end": 1267.72,
+   "speaker": null,
+   "text": "this is the way our only chance is to work together i like this kid always wear your seat belt"
+  },
+  {
+   "start": 1267.72,
+   "end": 1278.42,
+   "speaker": null,
+   "text": "star wars the mandalorian and grogu now streaming on disney plus read pg-13 so here you've"
+  },
+  {
+   "start": 1278.42,
+   "end": 1286.98,
+   "speaker": null,
+   "text": "obviously outlined three different trends that you've that you've noticed uh in space of quant"
+  },
+  {
+   "start": 1286.98,
+   "end": 1292.18,
+   "speaker": null,
+   "text": "trading and investing going right back to the start and i just have a few questions about each"
+  },
+  {
+   "start": 1292.18,
+   "end": 1302.22,
+   "speaker": null,
+   "text": "of these you spoke about knowing in advance when a symbol may be added to an index can you maybe"
+  },
+  {
+   "start": 1302.22,
+   "end": 1309.64,
+   "speaker": null,
+   "text": "go into that a little bit more about how you may know in advance sure yeah so in many cases and"
+  },
+  {
+   "start": 1309.64,
+   "end": 1315.84,
+   "speaker": null,
+   "text": "this will just be one example for the sake of time in many cases most of the determination is simply"
+  },
+  {
+   "start": 1315.84,
+   "end": 1324.56,
+   "speaker": null,
+   "text": "a market capitalization based cutoff. So we're going to take like the Russell 2000. There's a"
+  },
+  {
+   "start": 1324.56,
+   "end": 1335.98,
+   "speaker": null,
+   "text": "certain ranking of market caps that happens. And if it's company 1001 through 3000 in terms of the"
+  },
+  {
+   "start": 1335.98,
+   "end": 1346.16,
+   "speaker": null,
+   "text": "ranking by market cap. Presumably, that company is supposed to be in the Russell 2000. They have"
+  },
+  {
+   "start": 1346.16,
+   "end": 1352.5,
+   "speaker": null,
+   "text": "certain dates that they announce these inclusions and exclusions. They announce the new composition"
+  },
+  {
+   "start": 1352.5,
+   "end": 1358.74,
+   "speaker": null,
+   "text": "of the index and then dates at which those changes are made effective. There's some time"
+  },
+  {
+   "start": 1358.74,
+   "end": 1363.92,
+   "speaker": null,
+   "text": "in between there. There's a range of strategies that you can do. Similar to the way that people"
+  },
+  {
+   "start": 1363.92,
+   "end": 1370.76,
+   "speaker": null,
+   "text": "treat merger are you can look at like the history of all mergers and say well what kinds of companies"
+  },
+  {
+   "start": 1370.76,
+   "end": 1376.08,
+   "speaker": null,
+   "text": "get bought and then i'm going to go out and screen the world for those kinds of companies"
+  },
+  {
+   "start": 1376.08,
+   "end": 1384.94,
+   "speaker": null,
+   "text": "and maybe buy some or all of them and then some of them are going to be targets for for takeovers"
+  },
+  {
+   "start": 1384.94,
+   "end": 1392.44,
+   "speaker": null,
+   "text": "so there you're trying to get ahead of the uh the acquirer here you're trying to get ahead of"
+  },
+  {
+   "start": 1392.44,
+   "end": 1401.56,
+   "speaker": null,
+   "text": "the market cap based index solution or index provider and then all the people and firms that"
+  },
+  {
+   "start": 1401.56,
+   "end": 1407.86,
+   "speaker": null,
+   "text": "have to follow suit and either bring in the new names or get rid of the old ones. It's not exactly"
+  },
+  {
+   "start": 1407.86,
+   "end": 1412.48,
+   "speaker": null,
+   "text": "front running, but all alpha is in a sense probabilistic front running. You're trying to know"
+  },
+  {
+   "start": 1412.48,
+   "end": 1418.96,
+   "speaker": null,
+   "text": "before it happens that other people are going to buy this stock in aggregate or sell this stock or"
+  },
+  {
+   "start": 1418.96,
+   "end": 1425.84,
+   "speaker": null,
+   "text": "this asset in in advance um and you're doing that with a bunch of hard work and not with any kind of"
+  },
+  {
+   "start": 1425.84,
+   "end": 1431.82,
+   "speaker": null,
+   "text": "actual knowledge of their trades but you do have to get there before they do otherwise it's not"
+  },
+  {
+   "start": 1431.82,
+   "end": 1437.9,
+   "speaker": null,
+   "text": "alpha then it's you know something else that doesn't work you know i wonder what the name"
+  },
+  {
+   "start": 1437.9,
+   "end": 1444.16,
+   "speaker": null,
+   "text": "for that is doing uh doing all the right trades but doing them after the fact i mean i guess that's"
+  },
+  {
+   "start": 1444.16,
+   "end": 1451.84,
+   "speaker": null,
+   "text": "trend following but this information i mean is that publicly available to everybody yeah the"
+  },
+  {
+   "start": 1451.84,
+   "end": 1457.28,
+   "speaker": null,
+   "text": "information about what's going to be included into an index some of it is so as an example"
+  },
+  {
+   "start": 1457.28,
+   "end": 1463.56,
+   "speaker": null,
+   "text": "the index providers have gotten smart about as as all capitalist companies generally are"
+  },
+  {
+   "start": 1463.56,
+   "end": 1469.88,
+   "speaker": null,
+   "text": "but how to extract money for everything so just as exchanges are now charging a huge amount for data"
+  },
+  {
+   "start": 1469.88,
+   "end": 1476.64,
+   "speaker": null,
+   "text": "that, you know, is a major part of their revenue streams, even though they're really not in the"
+  },
+  {
+   "start": 1476.64,
+   "end": 1482.54,
+   "speaker": null,
+   "text": "business of selling data, they're in the business of processing transactions of securities and"
+  },
+  {
+   "start": 1482.54,
+   "end": 1486.96,
+   "speaker": null,
+   "text": "providing a safe environment for the transaction of securities. And so they charge fees for that"
+  },
+  {
+   "start": 1486.96,
+   "end": 1492.28,
+   "speaker": null,
+   "text": "too. But then they know you have to have that data. If you're like a high frequency trader,"
+  },
+  {
+   "start": 1492.28,
+   "end": 1497.52,
+   "speaker": null,
+   "text": "you have to have the data of every single exchange for various reasons in the US."
+  },
+  {
+   "start": 1497.52,
+   "end": 1504.12,
+   "speaker": null,
+   "text": "And so those exchanges extract a toll for that data."
+  },
+  {
+   "start": 1504.22,
+   "end": 1509.52,
+   "speaker": null,
+   "text": "Well, just so the index providers are charging for index composition data."
+  },
+  {
+   "start": 1510.64,
+   "end": 1513.6,
+   "speaker": null,
+   "text": "And some of it's not cheap."
+  },
+  {
+   "start": 1514.06,
+   "end": 1523.28,
+   "speaker": null,
+   "text": "I mean, to get like Russell, S&P, MSCI, that is some hundreds of thousands of dollars a year just for those three."
+  },
+  {
+   "start": 1523.56,
+   "end": 1524.98,
+   "speaker": null,
+   "text": "And not even for all regions."
+  },
+  {
+   "start": 1527.08,
+   "end": 1528.48,
+   "speaker": null,
+   "text": "Wow. Really?"
+  },
+  {
+   "start": 1529.06,
+   "end": 1533.18,
+   "speaker": null,
+   "text": "that much but anyone like it's not like you have to know somebody who knows somebody to get the"
+  },
+  {
+   "start": 1533.18,
+   "end": 1537.98,
+   "speaker": null,
+   "text": "data but you do have to have hundreds of thousands of dollars of data of budget for the data yeah"
+  },
+  {
+   "start": 1537.98,
+   "end": 1544.0,
+   "speaker": null,
+   "text": "that's true for a lot of stuff man and this you're talking about the data around index rebalancing"
+  },
+  {
+   "start": 1544.0,
+   "end": 1550.34,
+   "speaker": null,
+   "text": "specifically that yes and all the no no just to be clear this is not index rebound data this is"
+  },
+  {
+   "start": 1550.34,
+   "end": 1556.78,
+   "speaker": null,
+   "text": "index composition data this is to tell you just what is in the s&p 500 right now what ticker is"
+  },
+  {
+   "start": 1556.78,
+   "end": 1560.22,
+   "speaker": null,
+   "text": "at what weights that's it that's all that hundreds of thousands of dollars gets you"
+  },
+  {
+   "start": 1560.22,
+   "end": 1565.46,
+   "speaker": null,
+   "text": "but you can imagine if you're doing index rebound it's kind of an important ingredient in"
+  },
+  {
+   "start": 1565.46,
+   "end": 1574.22,
+   "speaker": null,
+   "text": "in doing the trade right so what what are some of the trades you see around this like is it"
+  },
+  {
+   "start": 1574.22,
+   "end": 1577.92,
+   "speaker": null,
+   "text": "i mean i presume that they're probably a little bit more sophisticated than just buying"
+  },
+  {
+   "start": 1577.92,
+   "end": 1582.52,
+   "speaker": null,
+   "text": "a symbol which you think is going to be uh added into an index"
+  },
+  {
+   "start": 1582.52,
+   "end": 1590.84,
+   "speaker": null,
+   "text": "why why would you presume that it's that's it that's the trade now the sophistication may be in"
+  },
+  {
+   "start": 1590.84,
+   "end": 1596.82,
+   "speaker": null,
+   "text": "why do you think that it's going to be added but um and there are a range of strategies around that"
+  },
+  {
+   "start": 1596.82,
+   "end": 1603.64,
+   "speaker": null,
+   "text": "so there are folks who traffic in like the lower probability names in index rebound versus those"
+  },
+  {
+   "start": 1603.64,
+   "end": 1608.46,
+   "speaker": null,
+   "text": "that traffic in the names that have already been announced but it hasn't completely been"
+  },
+  {
+   "start": 1608.46,
+   "end": 1616.06,
+   "speaker": null,
+   "text": "implemented yet. So there's a range of certainty about whether or not this name is going to be"
+  },
+  {
+   "start": 1616.06,
+   "end": 1621.04,
+   "speaker": null,
+   "text": "included. And as a result of that range of certainty, there are different players with"
+  },
+  {
+   "start": 1621.04,
+   "end": 1626.72,
+   "speaker": null,
+   "text": "different risk appetites and different models. So let's say, for example, that you're talking"
+  },
+  {
+   "start": 1626.72,
+   "end": 1633.08,
+   "speaker": null,
+   "text": "about the Russell 1000, which if memory serves and if my knowledge is correct, is simply the"
+  },
+  {
+   "start": 1633.08,
+   "end": 1640.56,
+   "speaker": null,
+   "text": "1,000 largest market caps in the U.S. equity market. So now let's say that there's a rebound"
+  },
+  {
+   "start": 1640.56,
+   "end": 1645.94,
+   "speaker": null,
+   "text": "coming up, an announcement coming up about the rebound. And when I say coming up, like how far"
+  },
+  {
+   "start": 1645.94,
+   "end": 1651.7,
+   "speaker": null,
+   "text": "in advance you trade is an open question here. So but let's just pretend that the answer is three"
+  },
+  {
+   "start": 1651.7,
+   "end": 1657.56,
+   "speaker": null,
+   "text": "months before the rebound. I'm going to start putting on positions. OK, so it's I think their"
+  },
+  {
+   "start": 1657.56,
+   "end": 1661.62,
+   "speaker": null,
+   "text": "rebounds are announced in March, but I don't remember. It could be November. I have no idea."
+  },
+  {
+   "start": 1661.62,
+   "end": 1665.66,
+   "speaker": null,
+   "text": "whatever. And I don't remember the frequency, but let's say it's March. So I'm going to start"
+  },
+  {
+   "start": 1665.66,
+   "end": 1671.56,
+   "speaker": null,
+   "text": "putting on my positions in December, January. At that time, there's a bunch of companies"
+  },
+  {
+   "start": 1671.56,
+   "end": 1683.4,
+   "speaker": null,
+   "text": "that are, say, ranked from 900 or 800 to 1200 in market cap, which over the course of three months"
+  },
+  {
+   "start": 1683.4,
+   "end": 1690.24,
+   "speaker": null,
+   "text": "might move up or down enough in market cap to either get them excluded from the top thousand"
+  },
+  {
+   "start": 1690.24,
+   "end": 1691.7,
+   "speaker": null,
+   "text": "or included in the top 1,000."
+  },
+  {
+   "start": 1691.98,
+   "end": 1693.8,
+   "speaker": null,
+   "text": "So this is interesting because this isn't just about,"
+  },
+  {
+   "start": 1693.94,
+   "end": 1695.18,
+   "speaker": null,
+   "text": "is this company going to be good?"
+  },
+  {
+   "start": 1696.02,
+   "end": 1701.18,
+   "speaker": null,
+   "text": "Is it going to be better or worse than the companies around it"
+  },
+  {
+   "start": 1701.18,
+   "end": 1703.46,
+   "speaker": null,
+   "text": "in this specific weird peer group of companies"
+  },
+  {
+   "start": 1703.46,
+   "end": 1705.2,
+   "speaker": null,
+   "text": "that may have nothing to do with each other otherwise,"
+  },
+  {
+   "start": 1706.26,
+   "end": 1707.98,
+   "speaker": null,
+   "text": "but they're all not really competing,"
+  },
+  {
+   "start": 1708.08,
+   "end": 1710.94,
+   "speaker": null,
+   "text": "but you can think of them as competing, like horse racing,"
+  },
+  {
+   "start": 1711.24,
+   "end": 1713.82,
+   "speaker": null,
+   "text": "to be in that top 1,000 so that they get included."
+  },
+  {
+   "start": 1713.94,
+   "end": 1715.74,
+   "speaker": null,
+   "text": "Now, again, maybe the companies don't care"
+  },
+  {
+   "start": 1715.74,
+   "end": 1717.72,
+   "speaker": null,
+   "text": "if they're included in the Russell 1,000 or not,"
+  },
+  {
+   "start": 1717.96,
+   "end": 1719.22,
+   "speaker": null,
+   "text": "but their stock prices care."
+  },
+  {
+   "start": 1720.24,
+   "end": 1724.64,
+   "speaker": null,
+   "text": "Now, let's say that I'm really good at forecasting three-month price outcomes for companies."
+  },
+  {
+   "start": 1725.24,
+   "end": 1726.66,
+   "speaker": null,
+   "text": "Well, I better use that information."
+  },
+  {
+   "start": 1727.32,
+   "end": 1738.58,
+   "speaker": null,
+   "text": "And then I'll have a little bit more conviction to buy bigger those names that I'm going to hold for three months-ish and are likely to be included."
+  },
+  {
+   "start": 1738.58,
+   "end": 1740.46,
+   "speaker": null,
+   "text": "Because then when that announcement comes, there's a big pop."
+  },
+  {
+   "start": 1741.5,
+   "end": 1744.64,
+   "speaker": null,
+   "text": "And as the certainty builds, there's a big pop."
+  },
+  {
+   "start": 1744.64,
+   "end": 1764.34,
+   "speaker": null,
+   "text": "So there's this kind of weird short-term momentum thing that happens in that category of names that has nothing to do with, say, the top 10 companies in the Russell 1000, because there's almost zero probability that in three months, those companies are going to drop out of the index, right?"
+  },
+  {
+   "start": 1764.34,
+   "end": 1785.32,
+   "speaker": null,
+   "text": "So it's a little bit like options theory. If you're the number one ranked market cap in the US or in any market, and you're far and away the biggest, which happens, it would be like, what is the value of a deep out of the money put on that company with a three-month expiry?"
+  },
+  {
+   "start": 1785.32,
+   "end": 1787.18,
+   "speaker": null,
+   "text": "And the value of that's like very close to zero."
+  },
+  {
+   "start": 1787.7,
+   "end": 1789.02,
+   "speaker": null,
+   "text": "It's basically zero."
+  },
+  {
+   "start": 1791.08,
+   "end": 1796.56,
+   "speaker": null,
+   "text": "If you're talking about something where it's a three-month expiry for very near the money"
+  },
+  {
+   "start": 1796.56,
+   "end": 1799.28,
+   "speaker": null,
+   "text": "options, well, now that's fun, right?"
+  },
+  {
+   "start": 1799.68,
+   "end": 1804.04,
+   "speaker": null,
+   "text": "And if you have information that gives you a clue, then you should use that information."
+  },
+  {
+   "start": 1804.56,
+   "end": 1806.88,
+   "speaker": null,
+   "text": "Does that make sense?"
+  },
+  {
+   "start": 1808.08,
+   "end": 1808.86,
+   "speaker": null,
+   "text": "It does make sense."
+  },
+  {
+   "start": 1808.94,
+   "end": 1809.14,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 1810.14,
+   "end": 1814.62,
+   "speaker": null,
+   "text": "And what's more, there's an asymmetry here."
+  },
+  {
+   "start": 1814.62,
+   "end": 1833.12,
+   "speaker": null,
+   "text": "If you're company number 999, the last time, or 1,000, the last time the Russell 1,000 was constituted, and you're still kind of 999, 1,000, there's a chance you get excluded, which means there's a whole ton of money that has to come out of you."
+  },
+  {
+   "start": 1833.12,
+   "end": 1842.22,
+   "speaker": null,
+   "text": "if you're company 1001 and you remain company 1001 there's not a lot of downside for that price"
+  },
+  {
+   "start": 1842.22,
+   "end": 1848.5,
+   "speaker": null,
+   "text": "because it's already excluded and it's still excluded so for those companies that are outside"
+  },
+  {
+   "start": 1848.5,
+   "end": 1854.3,
+   "speaker": null,
+   "text": "the index looking in there is more upside than downside and for those companies that are barely"
+  },
+  {
+   "start": 1854.3,
+   "end": 1858.66,
+   "speaker": null,
+   "text": "in the index there's more downside than upside so it's just very interesting that dynamic"
+  },
+  {
+   "start": 1858.66,
+   "end": 1867.18,
+   "speaker": null,
+   "text": "and what it means when you're building a model so ultimately you're trying to buy early enough"
+  },
+  {
+   "start": 1867.18,
+   "end": 1874.58,
+   "speaker": null,
+   "text": "predicting that a company may be added to an index in order to essentially front run all the flow"
+  },
+  {
+   "start": 1874.58,
+   "end": 1880.08,
+   "speaker": null,
+   "text": "which is going to be coming into that stock over the coming weeks and months yeah and again this"
+  },
+  {
+   "start": 1880.08,
+   "end": 1885.36,
+   "speaker": null,
+   "text": "word front run has like actual legal meaning and we don't mean it that way but yes of course i call"
+  },
+  {
+   "start": 1885.36,
+   "end": 1890.3,
+   "speaker": null,
+   "text": "it that you want to get in front of it which is a lot like front running but but the legal"
+  },
+  {
+   "start": 1890.3,
+   "end": 1893.86,
+   "speaker": null,
+   "text": "definition of front running is about you know having knowledge of someone like actual knowledge"
+  },
+  {
+   "start": 1893.86,
+   "end": 1897.72,
+   "speaker": null,
+   "text": "of someone's order and then going in front of it like if you call your broker and say i want to buy"
+  },
+  {
+   "start": 1897.72,
+   "end": 1904.88,
+   "speaker": null,
+   "text": "a billion shares of ibm and then your broker's like cool let me go buy a million shares of ibm"
+  },
+  {
+   "start": 1904.88,
+   "end": 1909.78,
+   "speaker": null,
+   "text": "right before that and then i'll do your order because that way i'll profit from all your market"
+  },
+  {
+   "start": 1909.78,
+   "end": 1916.18,
+   "speaker": null,
+   "text": "impact. Let's just say you're trying to be the first to act. Or, yeah, certainly not the last."
+  },
+  {
+   "start": 1916.36,
+   "end": 1923.16,
+   "speaker": null,
+   "text": "You're trying to be early to act. Early, yeah. Yeah. The second point you made was about China,"
+  },
+  {
+   "start": 1923.22,
+   "end": 1927.88,
+   "speaker": null,
+   "text": "which I thought was quite interesting. You said there's a lot of stat-arb opportunities there"
+  },
+  {
+   "start": 1927.88,
+   "end": 1935.78,
+   "speaker": null,
+   "text": "right now. How come that is the case? It's a combination of factors. So, there's onshore"
+  },
+  {
+   "start": 1935.78,
+   "end": 1943.4,
+   "speaker": null,
+   "text": "money and offshore money. There's onshore firms and offshore firms. You can't have onshore money"
+  },
+  {
+   "start": 1943.4,
+   "end": 1951.64,
+   "speaker": null,
+   "text": "if you're an offshore firm. That's not a thing. You can have offshore money if you're an onshore"
+  },
+  {
+   "start": 1951.64,
+   "end": 1957.3,
+   "speaker": null,
+   "text": "firm. So there's a supply thing and a demand thing that's happening. From the supply side,"
+  },
+  {
+   "start": 1957.3,
+   "end": 1967.04,
+   "speaker": null,
+   "text": "the ability to trade China as an offshore investor that's been made a little bit easier recently."
+  },
+  {
+   "start": 1967.96,
+   "end": 1975.3,
+   "speaker": null,
+   "text": "And so that's one thing, right? So if you're like Two Sigma or PDT or some other US or whatever"
+  },
+  {
+   "start": 1975.3,
+   "end": 1981.92,
+   "speaker": null,
+   "text": "non-Chinese firm, you can now access China relatively easily, actually. There's a bunch of"
+  },
+  {
+   "start": 1981.92,
+   "end": 1987.76,
+   "speaker": null,
+   "text": "like international brokers like Morgan Stanley and UBS and so on that can give you access to"
+  },
+  {
+   "start": 1987.76,
+   "end": 1994.0,
+   "speaker": null,
+   "text": "that market simply, very simply. And there are rules around shorting and shorting individual"
+  },
+  {
+   "start": 1994.0,
+   "end": 1998.64,
+   "speaker": null,
+   "text": "names and shorting the index and so on. So you can even be market neutral."
+  },
+  {
+   "start": 2000.06,
+   "end": 2005.26,
+   "speaker": null,
+   "text": "If I understand correctly, and I haven't studied this too, too much, but if I understand correctly,"
+  },
+  {
+   "start": 2005.26,
+   "end": 2014.14,
+   "speaker": null,
+   "text": "If you're an onshore firm managing onshore money, you cannot short individual names."
+  },
+  {
+   "start": 2015.14,
+   "end": 2017.94,
+   "speaker": null,
+   "text": "I'm not even sure if you can short the index, but maybe you can."
+  },
+  {
+   "start": 2018.58,
+   "end": 2019.94,
+   "speaker": null,
+   "text": "But that's now Chinese money."
+  },
+  {
+   "start": 2021.1,
+   "end": 2030.94,
+   "speaker": null,
+   "text": "That's been going on a little bit of time, but there's also a different supply dynamic there, which is that you, as I said,"
+  },
+  {
+   "start": 2030.94,
+   "end": 2039.52,
+   "speaker": null,
+   "text": "They have a lot of new supply of quants who used to work at non-Chinese firms and have"
+  },
+  {
+   "start": 2039.52,
+   "end": 2043.7,
+   "speaker": null,
+   "text": "decided, let's set up shop in China where we live, where there's a less efficient market."
+  },
+  {
+   "start": 2044.2,
+   "end": 2050.22,
+   "speaker": null,
+   "text": "That second thing, where there's a less efficient market, that statement is what's driving the"
+  },
+  {
+   "start": 2050.22,
+   "end": 2057.12,
+   "speaker": null,
+   "text": "demand side of this, which is to say, again, as some of the more obvious and straightforward"
+  },
+  {
+   "start": 2057.12,
+   "end": 2062.3,
+   "speaker": null,
+   "text": "markets to access, and bigger markets have filled up. If you look at China, it's a really big"
+  },
+  {
+   "start": 2062.3,
+   "end": 2070.28,
+   "speaker": null,
+   "text": "market. It's a really big economy, only set to get bigger. And there's a rush to get in there"
+  },
+  {
+   "start": 2070.28,
+   "end": 2076.3,
+   "speaker": null,
+   "text": "before it gets too crowded and be early and gather data and all those things that give you an early"
+  },
+  {
+   "start": 2076.3,
+   "end": 2083.18,
+   "speaker": null,
+   "text": "mover advantage. Access to talent, access to data, storing your own data is super valuable,"
+  },
+  {
+   "start": 2083.18,
+   "end": 2088.36,
+   "speaker": null,
+   "text": "but this you know you can't do that until you start doing it so like go start doing it so that"
+  },
+  {
+   "start": 2088.36,
+   "end": 2095.84,
+   "speaker": null,
+   "text": "there's been like a lot of that have you allocated to any managers who are trading chinese markets"
+  },
+  {
+   "start": 2095.84,
+   "end": 2103.4,
+   "speaker": null,
+   "text": "like in order for your fund to have exposure there yep we have offshore two offshore chinese well"
+  },
+  {
+   "start": 2103.4,
+   "end": 2108.82,
+   "speaker": null,
+   "text": "money with two firms that are both based in mainland china but are offering offshore"
+  },
+  {
+   "start": 2108.82,
+   "end": 2114.58,
+   "speaker": null,
+   "text": "strategies to offshore investors and yeah we've we've picked a couple of them when we've looked"
+  },
+  {
+   "start": 2114.58,
+   "end": 2124.4,
+   "speaker": null,
+   "text": "at dozens okay is that just a recent thing pretty recent um both this year uh right i want to say"
+  },
+  {
+   "start": 2124.4,
+   "end": 2128.64,
+   "speaker": null,
+   "text": "the first one went live mid-year but we probably know that means we've been talking to them for a"
+  },
+  {
+   "start": 2128.64,
+   "end": 2135.74,
+   "speaker": null,
+   "text": "little while yeah okay you also brought up the point about i might get this slightly wrong but"
+  },
+  {
+   "start": 2135.74,
+   "end": 2143.78,
+   "speaker": null,
+   "text": "it was something to the extent of things which are used in quant being applied to other areas"
+  },
+  {
+   "start": 2143.78,
+   "end": 2148.1,
+   "speaker": null,
+   "text": "outside of financial markets i know you mentioned venture capital and there were a couple other"
+  },
+  {
+   "start": 2148.1,
+   "end": 2154.1,
+   "speaker": null,
+   "text": "things as well could you speak to that a little bit more yeah and it's again the same drive for"
+  },
+  {
+   "start": 2154.1,
+   "end": 2161.22,
+   "speaker": null,
+   "text": "diversification and access to markets that are a little weirder and more complicated to to so"
+  },
+  {
+   "start": 2161.22,
+   "end": 2165.06,
+   "speaker": null,
+   "text": "there are some more barriers to entry and if you think about this like just from a basic economic"
+  },
+  {
+   "start": 2165.06,
+   "end": 2168.72,
+   "speaker": null,
+   "text": "principle standpoint, it's the same thing as saying, well, there are barriers to entry to"
+  },
+  {
+   "start": 2168.72,
+   "end": 2173.48,
+   "speaker": null,
+   "text": "making this kind of widget. But if I happen to have some edge at making that widget, then I"
+  },
+  {
+   "start": 2173.48,
+   "end": 2177.6,
+   "speaker": null,
+   "text": "should probably go do that because I'm going to enjoy a competitive advantage for a while."
+  },
+  {
+   "start": 2178.68,
+   "end": 2182.6,
+   "speaker": null,
+   "text": "So, and being early is its own competitive advantage because that means I have a head"
+  },
+  {
+   "start": 2182.6,
+   "end": 2186.78,
+   "speaker": null,
+   "text": "start on others. But, you know, there's something you have to risk. You have to put up a bunch of"
+  },
+  {
+   "start": 2186.78,
+   "end": 2193.22,
+   "speaker": null,
+   "text": "upfront costs to get there. So credit, you know, this is like debt issued by companies that,"
+  },
+  {
+   "start": 2193.22,
+   "end": 2212.12,
+   "speaker": null,
+   "text": "So it's not government debt. It's usually debt from private companies. That debt trades. So it's not just that the company issues debt and you decide, I will lend to this company. You can buy and sell that debt. And there is a market for it."
+  },
+  {
+   "start": 2212.12,
+   "end": 2219.42,
+   "speaker": null,
+   "text": "So it's in the U.S. corporate credit market, not fully exchange traded."
+  },
+  {
+   "start": 2219.56,
+   "end": 2220.82,
+   "speaker": null,
+   "text": "And in fact, it's mostly not."
+  },
+  {
+   "start": 2222.04,
+   "end": 2226.58,
+   "speaker": null,
+   "text": "But, you know, some of the credit default swaps are exchange traded and it's a changing market."
+  },
+  {
+   "start": 2226.76,
+   "end": 2227.64,
+   "speaker": null,
+   "text": "It's an evolving marketplace."
+  },
+  {
+   "start": 2229.54,
+   "end": 2231.42,
+   "speaker": null,
+   "text": "It has very different challenges."
+  },
+  {
+   "start": 2231.56,
+   "end": 2233.66,
+   "speaker": null,
+   "text": "And one of the most obvious is data."
+  },
+  {
+   "start": 2234.56,
+   "end": 2242.1,
+   "speaker": null,
+   "text": "Like it's not that complicated to think about what would cause a bond to be more attractive relatively and what would cause it to be less attractive."
+  },
+  {
+   "start": 2242.12,
+   "end": 2251.02,
+   "speaker": null,
+   "text": "what's complicated is asking like how do i even track the history of bonds so unlike stocks bonds"
+  },
+  {
+   "start": 2251.02,
+   "end": 2256.9,
+   "speaker": null,
+   "text": "expire and on top of that they're issued at various coupons at various times and various"
+  },
+  {
+   "start": 2256.9,
+   "end": 2263.96,
+   "speaker": null,
+   "text": "durations and so managing that data set it's like it's just a different problem from managing"
+  },
+  {
+   "start": 2263.96,
+   "end": 2269.52,
+   "speaker": null,
+   "text": "normal equity data set or even futures data set you know futures expire too but there's far fewer"
+  },
+  {
+   "start": 2269.52,
+   "end": 2275.92,
+   "speaker": null,
+   "text": "of them than there are companies and credits. So yeah, there's like this crazy data wrangling"
+  },
+  {
+   "start": 2275.92,
+   "end": 2282.64,
+   "speaker": null,
+   "text": "problem. There's systematic strategies in peer-to-peer lending. So this is like Lending"
+  },
+  {
+   "start": 2282.64,
+   "end": 2288.34,
+   "speaker": null,
+   "text": "Club and LendingTree where if you're just some random person and you want to borrow $5,000"
+  },
+  {
+   "start": 2288.34,
+   "end": 2296.3,
+   "speaker": null,
+   "text": "for whatever random reason, you can apply for a loan and other random people who have $5,000"
+  },
+  {
+   "start": 2296.3,
+   "end": 2301.74,
+   "speaker": null,
+   "text": "extra dollars sitting around can lend that to you and earn on it at like their local savings account."
+  },
+  {
+   "start": 2301.74,
+   "end": 2308.62,
+   "speaker": null,
+   "text": "But then they're taking credit risk on you as an individual, the random borrower. And so there are"
+  },
+  {
+   "start": 2308.62,
+   "end": 2315.12,
+   "speaker": null,
+   "text": "now quant strategies out there that are pouring over credit data and pouring over characteristics"
+  },
+  {
+   "start": 2315.12,
+   "end": 2321.1,
+   "speaker": null,
+   "text": "of borrowers and saying, well, this borrower might not have the greatest credit score. I don't know"
+  },
+  {
+   "start": 2321.1,
+   "end": 2326.12,
+   "speaker": null,
+   "text": "if you guys have the equivalent in Australia or elsewhere, wherever listeners may be, but in the"
+  },
+  {
+   "start": 2326.12,
+   "end": 2332.48,
+   "speaker": null,
+   "text": "U.S., you know, you have a credit score that a credit agency has a list of factors that"
+  },
+  {
+   "start": 2332.48,
+   "end": 2338.98,
+   "speaker": null,
+   "text": "describe your credit worthiness. And, you know, like in a very popular such scheme,"
+  },
+  {
+   "start": 2339.4,
+   "end": 2345.04,
+   "speaker": null,
+   "text": "a really high credit score, I think the maximum is 850, 850. I don't know why it's not a thousand"
+  },
+  {
+   "start": 2345.04,
+   "end": 2351.02,
+   "speaker": null,
+   "text": "or why it's not a hundred, but it's 800 and goddamn 50. So that's what it is. And, you know,"
+  },
+  {
+   "start": 2351.08,
+   "end": 2355.82,
+   "speaker": null,
+   "text": "you're considered as having good credit. I think if your credit's above 750, let's call it."
+  },
+  {
+   "start": 2356.12,
+   "end": 2361.62,
+   "speaker": null,
+   "text": "And so, you know, if you're an 820 credit score person, it's very easy to get money"
+  },
+  {
+   "start": 2361.62,
+   "end": 2362.56,
+   "speaker": null,
+   "text": "fairly cheaply."
+  },
+  {
+   "start": 2362.62,
+   "end": 2367.56,
+   "speaker": null,
+   "text": "If you're a 600 credit score person, it's a lot less easy, but it might be that that's"
+  },
+  {
+   "start": 2367.56,
+   "end": 2372.28,
+   "speaker": null,
+   "text": "just because of something stupid because these credit, these credit ratings are not like"
+  },
+  {
+   "start": 2372.28,
+   "end": 2376.18,
+   "speaker": null,
+   "text": "God telling you this is a good lender or good borrower."
+  },
+  {
+   "start": 2376.3,
+   "end": 2381.14,
+   "speaker": null,
+   "text": "I mean, this is like a flawed universally applied model telling you that maybe some"
+  },
+  {
+   "start": 2381.14,
+   "end": 2386.04,
+   "speaker": null,
+   "text": "random circumstance that happened three years ago beat up your credit score, but it turns"
+  },
+  {
+   "start": 2386.04,
+   "end": 2390.26,
+   "speaker": null,
+   "text": "out you're actually a really good borrower who pays everything back so they look for those kinds"
+  },
+  {
+   "start": 2390.26,
+   "end": 2398.78,
+   "speaker": null,
+   "text": "of people to try to find the ones that are better borrowers and but because their credit score sucks"
+  },
+  {
+   "start": 2398.78,
+   "end": 2403.98,
+   "speaker": null,
+   "text": "they know they're going to have a higher interest rate does that make sense so you try to find like"
+  },
+  {
+   "start": 2403.98,
+   "end": 2410.62,
+   "speaker": null,
+   "text": "these good value loans to make where you get a high yield but the risk isn't that bad it's not"
+  },
+  {
+   "start": 2410.62,
+   "end": 2415.92,
+   "speaker": null,
+   "text": "not in how high the yield is um so yeah there are systematic strategies for that and you can tell"
+  },
+  {
+   "start": 2415.92,
+   "end": 2419.74,
+   "speaker": null,
+   "text": "there's a whole different set of data there and a whole different kind of problem there"
+  },
+  {
+   "start": 2419.74,
+   "end": 2423.32,
+   "speaker": null,
+   "text": "than there is when you're trying to forecast the price of IBM."
+  },
+  {
+   "start": 2425.46,
+   "end": 2427.92,
+   "speaker": null,
+   "text": "Gotcha. That's really quite fascinating."
+  },
+  {
+   "start": 2429.54,
+   "end": 2433.2,
+   "speaker": null,
+   "text": "And some of this stuff isn't new. Some of it's been going on for a while."
+  },
+  {
+   "start": 2434.58,
+   "end": 2440.72,
+   "speaker": null,
+   "text": "Systematic credit trading has been going on 10, 15 years now. But at the same time,"
+  },
+  {
+   "start": 2440.72,
+   "end": 2447.84,
+   "speaker": null,
+   "text": "the prominence of it is much higher like there's at least two standalone quant funds that are doing"
+  },
+  {
+   "start": 2447.84,
+   "end": 2454.38,
+   "speaker": null,
+   "text": "just that and then the magnitude of that activity within some of the larger multi-strats is much"
+  },
+  {
+   "start": 2454.38,
+   "end": 2458.68,
+   "speaker": null,
+   "text": "larger than it used to be and it's the same for quant trading in china like that's been happening"
+  },
+  {
+   "start": 2458.68,
+   "end": 2467.24,
+   "speaker": null,
+   "text": "for a minute but it's just it's now like on the map you know so the third point uh i wanted to"
+  },
+  {
+   "start": 2467.24,
+   "end": 2473.54,
+   "speaker": null,
+   "text": "ask you a question on that uh with regard to underfitting and overfitting the model do you"
+  },
+  {
+   "start": 2473.54,
+   "end": 2481.12,
+   "speaker": null,
+   "text": "have any tips for how to get the balance right that's actually like legitimately really hard"
+  },
+  {
+   "start": 2481.12,
+   "end": 2489.32,
+   "speaker": null,
+   "text": "i mean there's so many factors and the reason that this change is happening is once again both"
+  },
+  {
+   "start": 2489.32,
+   "end": 2495.02,
+   "speaker": null,
+   "text": "from a supply perspective and from a demand perspective and i know i'm mapping things to"
+  },
+  {
+   "start": 2495.02,
+   "end": 2499.76,
+   "speaker": null,
+   "text": "supply and demand. This isn't like a clean mapping, but I'll explain what I mean. So on the supply"
+  },
+  {
+   "start": 2499.76,
+   "end": 2508.26,
+   "speaker": null,
+   "text": "side, we have an increasing number of people who are in jobs in quant firms that have training in"
+  },
+  {
+   "start": 2508.26,
+   "end": 2513.48,
+   "speaker": null,
+   "text": "machine learning and artificial intelligence. And some of those folks used to work at places like"
+  },
+  {
+   "start": 2513.48,
+   "end": 2518.66,
+   "speaker": null,
+   "text": "Facebook, and they're just sick of selling advertisements to people, right? Like they"
+  },
+  {
+   "start": 2518.66,
+   "end": 2523.98,
+   "speaker": null,
+   "text": "thought, oh, cool, I get to work for this really cool company. It's a tech company. I'm not selling"
+  },
+  {
+   "start": 2523.98,
+   "end": 2529.02,
+   "speaker": null,
+   "text": "my soul. Look at social media. I'm connecting families and friends and former colleagues and"
+  },
+  {
+   "start": 2529.02,
+   "end": 2533.88,
+   "speaker": null,
+   "text": "alumni. But then it turns out what I'm really doing is I'm selling people ads. And that gets"
+  },
+  {
+   "start": 2533.88,
+   "end": 2538.6,
+   "speaker": null,
+   "text": "at some point maybe grading on your soul. And so you quit that job and you go work for a different"
+  },
+  {
+   "start": 2538.6,
+   "end": 2545.86,
+   "speaker": null,
+   "text": "soul-crushing place that's just trying to make rich people richer. Cool. Nonetheless, that is one"
+  },
+  {
+   "start": 2545.86,
+   "end": 2552.3,
+   "speaker": null,
+   "text": "source of increased supply. The other is the field itself has advanced. I mean, the problem of"
+  },
+  {
+   "start": 2552.3,
+   "end": 2560.16,
+   "speaker": null,
+   "text": "forecasting asset prices is a really hard problem. These are incredibly noisy processes,"
+  },
+  {
+   "start": 2561.44,
+   "end": 2567.36,
+   "speaker": null,
+   "text": "very close to random walks. You're out of sample R-squareds, for those of you who know what that"
+  },
+  {
+   "start": 2567.36,
+   "end": 2575.8,
+   "speaker": null,
+   "text": "is, are like low single digits. So like 0.03 is a successful R-squared. And, you know, anyone in"
+  },
+  {
+   "start": 2575.8,
+   "end": 2580.8,
+   "speaker": null,
+   "text": "any other science, most other scientific fields would look at that as a forecast out of sample"
+  },
+  {
+   "start": 2580.8,
+   "end": 2587.26,
+   "speaker": null,
+   "text": "r squared and go you're basically noise like you don't have anything better than a coin toss here"
+  },
+  {
+   "start": 2587.26,
+   "end": 2593.8,
+   "speaker": null,
+   "text": "so why are we doing this but that's just that's a successful that's a successful outcome in my"
+  },
+  {
+   "start": 2593.8,
+   "end": 2601.8,
+   "speaker": null,
+   "text": "world right so when you have that noisy of a process the techniques to and by the way very"
+  },
+  {
+   "start": 2601.8,
+   "end": 2606.72,
+   "speaker": null,
+   "text": "limited data um you know if you're doing self-driving cars you can basically generate"
+  },
+  {
+   "start": 2606.72,
+   "end": 2612.8,
+   "speaker": null,
+   "text": "more data just by so like let's say they have a self-driving car and you know you find that it's"
+  },
+  {
+   "start": 2612.8,
+   "end": 2619.26,
+   "speaker": null,
+   "text": "not performing well in rain well let's go to portland and seattle for a while and train more"
+  },
+  {
+   "start": 2619.26,
+   "end": 2624.68,
+   "speaker": null,
+   "text": "cars there like you could just get more data for the capital markets you can't get more data the"
+  },
+  {
+   "start": 2624.68,
+   "end": 2630.18,
+   "speaker": null,
+   "text": "data are non-stationary and there just isn't that much of it you know if you compare like the number"
+  },
+  {
+   "start": 2630.18,
+   "end": 2636.36,
+   "speaker": null,
+   "text": "of facebook posts and number of facebook users to like the total amount of data about u.s equities"
+  },
+  {
+   "start": 2636.36,
+   "end": 2642.86,
+   "speaker": null,
+   "text": "and i mean like the daily data in the one versus the total cumulative data in the other"
+  },
+  {
+   "start": 2642.86,
+   "end": 2648.76,
+   "speaker": null,
+   "text": "it one like they're just orders of magnitude different you know uh we're talking about"
+  },
+  {
+   "start": 2648.76,
+   "end": 2656.36,
+   "speaker": null,
+   "text": "billions of data points per day if not more and on in the kind of social media world and"
+  },
+  {
+   "start": 2656.36,
+   "end": 2661.9,
+   "speaker": null,
+   "text": "we're talking about maybe billions of data points in the whole cumulative history of everything in"
+  },
+  {
+   "start": 2661.9,
+   "end": 2670.18,
+   "speaker": null,
+   "text": "U.S. equities. And so you can see that those are just different problems. There are other"
+  },
+  {
+   "start": 2670.18,
+   "end": 2673.72,
+   "speaker": null,
+   "text": "differences too, but just for the sake of time, let's just acknowledge that these are very"
+  },
+  {
+   "start": 2673.72,
+   "end": 2679.14,
+   "speaker": null,
+   "text": "different problems. You may need different and better techniques and more powerful computing"
+  },
+  {
+   "start": 2679.14,
+   "end": 2685.82,
+   "speaker": null,
+   "text": "clusters to be able to tackle these differing challenges. And so that's the other aspect of"
+  },
+  {
+   "start": 2685.82,
+   "end": 2694.12,
+   "speaker": null,
+   "text": "the supply side. But again, the demand side is there. So as conventional old school techniques"
+  },
+  {
+   "start": 2694.12,
+   "end": 2701.58,
+   "speaker": null,
+   "text": "have become more heavily competed, as the philosophies and concepts and ideas and theories"
+  },
+  {
+   "start": 2701.58,
+   "end": 2708.48,
+   "speaker": null,
+   "text": "that underpin those strategies have proliferated and been leaked out into competitive firms by"
+  },
+  {
+   "start": 2708.48,
+   "end": 2714.5,
+   "speaker": null,
+   "text": "virtue of employees changing jobs, or leaked out into the academic journals and textbooks and so"
+  },
+  {
+   "start": 2714.5,
+   "end": 2720.76,
+   "speaker": null,
+   "text": "on you know those old ideas are harder and harder to make money on and so just as some people are"
+  },
+  {
+   "start": 2720.76,
+   "end": 2726.42,
+   "speaker": null,
+   "text": "deciding okay well the hell with it i'm going to go venture far afield in and trade china even"
+  },
+  {
+   "start": 2726.42,
+   "end": 2732.48,
+   "speaker": null,
+   "text": "though it's a pain in the neck uh maybe uh some of them are saying well i'm going to venture further"
+  },
+  {
+   "start": 2732.48,
+   "end": 2737.82,
+   "speaker": null,
+   "text": "afield in my techniques i happen to be really good at this machine learning thing and so i'm"
+  },
+  {
+   "start": 2737.82,
+   "end": 2743.96,
+   "speaker": null,
+   "text": "going to do that where it's harder to compete with me so there's that happening too that there's a"
+  },
+  {
+   "start": 2743.96,
+   "end": 2750.54,
+   "speaker": null,
+   "text": "desire to take more fitting risk because the lower hanging fruit which doesn't have fitting risk"
+  },
+  {
+   "start": 2750.54,
+   "end": 2756.22,
+   "speaker": null,
+   "text": "you know it's not easy making money that way anymore i feel as though a lot of what we've"
+  },
+  {
+   "start": 2756.22,
+   "end": 2762.78,
+   "speaker": null,
+   "text": "been talking about here is very much applicable to you know the large quant funds and very much"
+  },
+  {
+   "start": 2762.78,
+   "end": 2771.82,
+   "speaker": null,
+   "text": "the professional space i'd like to ask you what have you seen in the trend among diy quants so"
+  },
+  {
+   "start": 2771.82,
+   "end": 2778.12,
+   "speaker": null,
+   "text": "the at-home retailer who has, you know, might have some machine learning skills, you know,"
+  },
+  {
+   "start": 2778.16,
+   "end": 2783.36,
+   "speaker": null,
+   "text": "has learned how to program, has wrote some sort of systematic strategies. Because I think when"
+  },
+  {
+   "start": 2783.36,
+   "end": 2790.98,
+   "speaker": null,
+   "text": "we last spoke in 2016, you know, the past four years, there's been a big rise in this space."
+  },
+  {
+   "start": 2791.82,
+   "end": 2794.94,
+   "speaker": null,
+   "text": "Is there anything you've been seeing here which is particularly interesting?"
+  },
+  {
+   "start": 2797.63,
+   "end": 2801.61,
+   "speaker": null,
+   "text": "Yeah, for sure. So, there's a few dynamics there. It's a good question."
+  },
+  {
+   "start": 2801.61,
+   "end": 2816.87,
+   "speaker": null,
+   "text": "In my perspective on retail is mostly U.S. and then like random smatterings, Asia. I don't actually weirdly have any impression at all of Australia or Europe as far as retail investing, but maybe you can tell me and we can reflect on it a little bit."
+  },
+  {
+   "start": 2816.87,
+   "end": 2828.15,
+   "speaker": null,
+   "text": "But as far as the U.S. goes, retail investors were a steady kind of part of that market for a very long time."
+  },
+  {
+   "start": 2828.29,
+   "end": 2839.79,
+   "speaker": null,
+   "text": "I can tell you, like when I was a child, I distinctly remember my dad going through the newspaper, like the physical print newspaper, and going through like which stocks he owned and how they did yesterday."
+  },
+  {
+   "start": 2839.79,
+   "end": 2843.03,
+   "speaker": null,
+   "text": "And this is like the next morning, finding out how each stock he did."
+  },
+  {
+   "start": 2843.39,
+   "end": 2848.07,
+   "speaker": null,
+   "text": "No clue how his portfolio was like, because he didn't have to sit there and do that math."
+  },
+  {
+   "start": 2848.71,
+   "end": 2856.93,
+   "speaker": null,
+   "text": "But you could certainly look at the Wall Street Journal or the local paper, and it would have a printout of thousands and thousands of ticker in very fine print."
+  },
+  {
+   "start": 2857.67,
+   "end": 2862.69,
+   "speaker": null,
+   "text": "And what their last close was, what the change was yesterday, and what the volume was, and a few other columns."
+  },
+  {
+   "start": 2863.97,
+   "end": 2866.87,
+   "speaker": null,
+   "text": "Folks like my dad have been doing that for a long time."
+  },
+  {
+   "start": 2866.87,
+   "end": 2875.51,
+   "speaker": null,
+   "text": "uh when the internet kind of boom happened in the late 90s and commensurate with that tech stock"
+  },
+  {
+   "start": 2875.51,
+   "end": 2885.09,
+   "speaker": null,
+   "text": "sort of ipos boomed and you know pets.com and and all that were out there um it's a now defunct"
+  },
+  {
+   "start": 2885.09,
+   "end": 2891.89,
+   "speaker": null,
+   "text": "company that sold like pet care products online you know there were a bunch of companies that went"
+  },
+  {
+   "start": 2891.89,
+   "end": 2897.99,
+   "speaker": null,
+   "text": "public and a lot of interest on those but also just in general on the markets because the market"
+  },
+  {
+   "start": 2897.99,
+   "end": 2902.23,
+   "speaker": null,
+   "text": "was rallying really hard and it was pretty easy to kind of quote unquote look like a genius you"
+  },
+  {
+   "start": 2902.23,
+   "end": 2908.97,
+   "speaker": null,
+   "text": "bought five internet companies and just were up like 100 a week or whatever the hell and so that"
+  },
+  {
+   "start": 2908.97,
+   "end": 2915.07,
+   "speaker": null,
+   "text": "dynamic really did lead to a pretty significant increase in the participation of retail investors"
+  },
+  {
+   "start": 2915.07,
+   "end": 2928.93,
+   "speaker": null,
+   "text": "When that crashed, that definitely took a big chunk of retail participation with it, because those folks realized, well, it turns out this is hard and I'm kind of shitty at it. And so they stopped."
+  },
+  {
+   "start": 2928.93,
+   "end": 2951.57,
+   "speaker": null,
+   "text": "That took another leg down just a few years later when the 2008 crisis happened. The first crisis ended in 2002, late 2002, I think, maybe even early 2003. And then the second crisis started in November of 2007. So you didn't even have five, six years between those two crises."
+  },
+  {
+   "start": 2951.57,
+   "end": 2956.93,
+   "speaker": null,
+   "text": "And that was two 50% drawdowns in U.S. equities in the space of 10 years."
+  },
+  {
+   "start": 2957.19,
+   "end": 2957.89,
+   "speaker": null,
+   "text": "It's pretty crazy."
+  },
+  {
+   "start": 2958.47,
+   "end": 2962.83,
+   "speaker": null,
+   "text": "And unsurprisingly, that turned off a lot of people to investing in stocks at all."
+  },
+  {
+   "start": 2963.63,
+   "end": 2966.35,
+   "speaker": null,
+   "text": "And if they were going to invest in stocks, it was just going to be passive."
+  },
+  {
+   "start": 2967.27,
+   "end": 2969.01,
+   "speaker": null,
+   "text": "So that kicked off that passive trend."
+  },
+  {
+   "start": 2969.07,
+   "end": 2972.99,
+   "speaker": null,
+   "text": "It also kicked off a de-retailization trend in the U.S."
+  },
+  {
+   "start": 2973.77,
+   "end": 2979.77,
+   "speaker": null,
+   "text": "In some other markets, retail investors have been more present for longer and more consistently,"
+  },
+  {
+   "start": 2979.77,
+   "end": 2987.49,
+   "speaker": null,
+   "text": "like in places like china and singapore and so on um korea but where there's and i don't know"
+  },
+  {
+   "start": 2987.49,
+   "end": 2991.55,
+   "speaker": null,
+   "text": "how to say this without it sounding politically incorrect but like folks just gamble like you go"
+  },
+  {
+   "start": 2991.55,
+   "end": 2995.45,
+   "speaker": null,
+   "text": "to the casino that's a completely normal thing to do in the u.s that's not like a completely"
+  },
+  {
+   "start": 2995.45,
+   "end": 3000.75,
+   "speaker": null,
+   "text": "normal thing to do casinos are like illegal in most of the states in america which is a funny"
+  },
+  {
+   "start": 3000.75,
+   "end": 3007.69,
+   "speaker": null,
+   "text": "thing there's just less of that kind of culture of just making bets and punting around um which"
+  },
+  {
+   "start": 3007.69,
+   "end": 3014.69,
+   "speaker": null,
+   "text": "for better or worse is what it is now we've had this crazy bull market and on top of that a lot"
+  },
+  {
+   "start": 3014.69,
+   "end": 3019.97,
+   "speaker": null,
+   "text": "more tech is available than has ever been before that is just the nature of things that same"
+  },
+  {
+   "start": 3019.97,
+   "end": 3027.91,
+   "speaker": null,
+   "text": "statement will be true like two years from now unless we truly devour ourselves so the platforms"
+  },
+  {
+   "start": 3027.91,
+   "end": 3035.21,
+   "speaker": null,
+   "text": "out there and i don't mean robin hood which is to me just sort of a joke uh i mean more uh like"
+  },
+  {
+   "start": 3035.21,
+   "end": 3041.01,
+   "speaker": null,
+   "text": "quantopian and other similar platforms where anyone can get out there and just"
+  },
+  {
+   "start": 3041.01,
+   "end": 3047.23,
+   "speaker": null,
+   "text": "code up trading systems and then there's brokers like interactive brokers where if you're like"
+  },
+  {
+   "start": 3047.23,
+   "end": 3053.93,
+   "speaker": null,
+   "text": "semi-pro you have a few hundred thousand dollars you can set up an account there and have some of"
+  },
+  {
+   "start": 3053.93,
+   "end": 3063.01,
+   "speaker": null,
+   "text": "the same tools and access as professionals have although it's definitely a far cry frankly cost"
+  },
+  {
+   "start": 3063.01,
+   "end": 3069.41,
+   "speaker": null,
+   "text": "wise especially yeah it's you know it's kind of cool so you can you can set up like a one person"
+  },
+  {
+   "start": 3069.41,
+   "end": 3073.51,
+   "speaker": null,
+   "text": "quant shop and i know lots of folks who do and in fact some of the folks we've allocated to"
+  },
+  {
+   "start": 3073.51,
+   "end": 3079.61,
+   "speaker": null,
+   "text": "come exactly from that lineage where they didn't go they weren't like ex-employees of two sigma"
+  },
+  {
+   "start": 3079.61,
+   "end": 3084.91,
+   "speaker": null,
+   "text": "maybe they've had some professional experience but what they really did was they're just homegrown"
+  },
+  {
+   "start": 3084.91,
+   "end": 3090.33,
+   "speaker": null,
+   "text": "hobbyists who are really good at it and go you know what we're gonna we're this i'm good at"
+  },
+  {
+   "start": 3090.33,
+   "end": 3095.25,
+   "speaker": null,
+   "text": "this. I want to do this professionally and scale up. And we've had some success with that model."
+  },
+  {
+   "start": 3095.45,
+   "end": 3098.93,
+   "speaker": null,
+   "text": "I mean, but, you know, we've also had some failure with that. It's not easy. But yeah,"
+  },
+  {
+   "start": 3098.93,
+   "end": 3105.35,
+   "speaker": null,
+   "text": "there's been this kind of combination or confluence of things where we have this"
+  },
+  {
+   "start": 3105.35,
+   "end": 3111.73,
+   "speaker": null,
+   "text": "protracted bull market that's encouraged retail participation and a lot of really specific brand"
+  },
+  {
+   "start": 3111.73,
+   "end": 3118.51,
+   "speaker": null,
+   "text": "excitement around names like Apple and Tesla. And then at the same time, the availability of"
+  },
+  {
+   "start": 3118.51,
+   "end": 3125.85,
+   "speaker": null,
+   "text": "technology to actually make it easy to code up strategies and back test them and implement them"
+  },
+  {
+   "start": 3125.85,
+   "end": 3134.37,
+   "speaker": null,
+   "text": "and enter competitions um and those things kind of combined to to make it pretty it's been yeah"
+  },
+  {
+   "start": 3134.37,
+   "end": 3141.25,
+   "speaker": null,
+   "text": "there's been like a big surge in that world yeah i remember last time when we spoke you you mentioned"
+  },
+  {
+   "start": 3141.25,
+   "end": 3147.39,
+   "speaker": null,
+   "text": "you had allocated to someone who was essentially just a one-man band working from his uh apartment"
+  },
+  {
+   "start": 3147.39,
+   "end": 3149.11,
+   "speaker": null,
+   "text": "I still have only with that same guy."
+  },
+  {
+   "start": 3149.49,
+   "end": 3153.83,
+   "speaker": null,
+   "text": "Yeah. I think you'd mentioned he was managing about $15 million. I'm not sure what that is"
+  },
+  {
+   "start": 3153.83,
+   "end": 3162.31,
+   "speaker": null,
+   "text": "today, but 70, 70 million. One guy from his apartment. That's incredible. That's not 70"
+  },
+  {
+   "start": 3162.31,
+   "end": 3165.11,
+   "speaker": null,
+   "text": "million from you. That's you're just a portion of that."
+  },
+  {
+   "start": 3165.25,
+   "end": 3166.03,
+   "speaker": null,
+   "text": "No, it's all from us."
+  },
+  {
+   "start": 3166.11,
+   "end": 3166.69,
+   "speaker": null,
+   "text": "All from you."
+  },
+  {
+   "start": 3167.07,
+   "end": 3167.33,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 3167.69,
+   "end": 3175.53,
+   "speaker": null,
+   "text": "Wow. That's, that's a quite incredible. Let me ask you this question and we'll wrap things up"
+  },
+  {
+   "start": 3175.53,
+   "end": 3180.05,
+   "speaker": null,
+   "text": "here. But let's say there is someone listening to this who kind of fits into that category of"
+  },
+  {
+   "start": 3180.05,
+   "end": 3187.51,
+   "speaker": null,
+   "text": "DIY quant, you know, retailer working at home. They've developed a quantitative strategy. They've"
+  },
+  {
+   "start": 3187.51,
+   "end": 3192.73,
+   "speaker": null,
+   "text": "been having a little bit of success with it, trading it for some time, real money. They like"
+  },
+  {
+   "start": 3192.73,
+   "end": 3198.99,
+   "speaker": null,
+   "text": "the idea of running more capital through that strategy, scaling it up. What would this trader"
+  },
+  {
+   "start": 3198.99,
+   "end": 3207.75,
+   "speaker": null,
+   "text": "need to do to be ready for investment that's a great great question aaron um so uh it depends"
+  },
+  {
+   "start": 3207.75,
+   "end": 3216.47,
+   "speaker": null,
+   "text": "is the answer um if they are willing to simply license their signal meaning they would once a"
+  },
+  {
+   "start": 3216.47,
+   "end": 3222.03,
+   "speaker": null,
+   "text": "day or on whatever right the right frequency is for that strategy send a list of trades that their"
+  },
+  {
+   "start": 3222.03,
+   "end": 3227.11,
+   "speaker": null,
+   "text": "model comes up with to someone who has all the infrastructure and compliance and operational"
+  },
+  {
+   "start": 3227.11,
+   "end": 3235.03,
+   "speaker": null,
+   "text": "aspects to do that, to put on those trades and do it correctly, then the bar is a lot lower"
+  },
+  {
+   "start": 3235.03,
+   "end": 3244.01,
+   "speaker": null,
+   "text": "because they don't really need much of anything. If they want to actually set up a fund or a firm"
+  },
+  {
+   "start": 3244.01,
+   "end": 3250.15,
+   "speaker": null,
+   "text": "that does this and you'll have to register with the relevant authorities as an investment advisor"
+  },
+  {
+   "start": 3250.15,
+   "end": 3256.41,
+   "speaker": null,
+   "text": "or whatever the equivalent is in your jurisdiction, you'll have to show to investors that you can"
+  },
+  {
+   "start": 3256.41,
+   "end": 3263.59,
+   "speaker": null,
+   "text": "actually process trades and all kinds of other things, that hurdle's a lot higher, like a lot"
+  },
+  {
+   "start": 3263.59,
+   "end": 3271.35,
+   "speaker": null,
+   "text": "higher. And it's expensive and not likely to work. So just to be clear, I think that the"
+  },
+  {
+   "start": 3271.35,
+   "end": 3279.11,
+   "speaker": null,
+   "text": "far more sensible path is to contract with someone who's already got a substantial operation"
+  },
+  {
+   "start": 3279.11,
+   "end": 3286.11,
+   "speaker": null,
+   "text": "and license your signals out. And then if it turns out you're really good at this in the long run,"
+  },
+  {
+   "start": 3286.41,
+   "end": 3289.13,
+   "speaker": null,
+   "text": "a you'll just make money doing it you may not have to quit your day job"
+  },
+  {
+   "start": 3290.33,
+   "end": 3293.77,
+   "speaker": null,
+   "text": "but b if you decide you really want to do it at least you'll have some track record"
+  },
+  {
+   "start": 3294.65,
+   "end": 3300.41,
+   "speaker": null,
+   "text": "of what your signals have done and then when you try to go out and get unreal size you know and"
+  },
+  {
+   "start": 3300.41,
+   "end": 3305.53,
+   "speaker": null,
+   "text": "then at least when you try to go out and get capital one of the big questions that investors"
+  },
+  {
+   "start": 3305.53,
+   "end": 3312.49,
+   "speaker": null,
+   "text": "ask which is is this thing scalable you know if i run a 500 billion dollar pension fund or a 10"
+  },
+  {
+   "start": 3312.49,
+   "end": 3319.77,
+   "speaker": null,
+   "text": "billion fund of hedge funds or family office or whatever, I'm not looking to make a $10 million"
+  },
+  {
+   "start": 3319.77,
+   "end": 3325.79,
+   "speaker": null,
+   "text": "investment in a hedge fund that might return 10% per year. Making a million dollars of P&L per year"
+  },
+  {
+   "start": 3325.79,
+   "end": 3333.34,
+   "speaker": null,
+   "text": "for someone at that size is not worth the effort, not worth the marginal cost. And so"
+  },
+  {
+   "start": 3333.34,
+   "end": 3339.9,
+   "speaker": null,
+   "text": "you've got to really demonstrate that you are able to scale. And if you can demonstrate that,"
+  },
+  {
+   "start": 3339.9,
+   "end": 3345.66,
+   "speaker": null,
+   "text": "oh no my signal generated 20 million of P&L admittedly it wasn't my firm that that put the"
+  },
+  {
+   "start": 3345.66,
+   "end": 3351.06,
+   "speaker": null,
+   "text": "trades on then yeah there's there's something there but the more realistic thing is that if"
+  },
+  {
+   "start": 3351.06,
+   "end": 3356.54,
+   "speaker": null,
+   "text": "you're a hobbyist stay a hobbyist frankly and license your signals to people who are doing this"
+  },
+  {
+   "start": 3356.54,
+   "end": 3364.0,
+   "speaker": null,
+   "text": "for real and um and you get paid uh and that's kind of cool what would be an example of someone"
+  },
+  {
+   "start": 3364.0,
+   "end": 3371.04,
+   "speaker": null,
+   "text": "who may be interested in in licensing signals though like would that be a fund manager or"
+  },
+  {
+   "start": 3371.04,
+   "end": 3377.64,
+   "speaker": null,
+   "text": "yeah so um and i think they've stopped doing this now but world quant used to do it and globally"
+  },
+  {
+   "start": 3377.64,
+   "end": 3385.16,
+   "speaker": null,
+   "text": "like they had farmers in vietnam who were contributors of signals right um but i think"
+  },
+  {
+   "start": 3385.16,
+   "end": 3390.92,
+   "speaker": null,
+   "text": "they've shut that practice down i'm not 100 sure yeah we know there's there's there's a few out"
+  },
+  {
+   "start": 3390.92,
+   "end": 3396.86,
+   "speaker": null,
+   "text": "there i mean some of them are looking for more like professional cvs like people who used to work"
+  },
+  {
+   "start": 3396.86,
+   "end": 3405.0,
+   "speaker": null,
+   "text": "at at firms that are doing this professionally and maybe have gone off on their own yeah there"
+  },
+  {
+   "start": 3405.0,
+   "end": 3410.14,
+   "speaker": null,
+   "text": "there are a few out there i'm not comfortable naming names to be honest just because no i"
+  },
+  {
+   "start": 3410.14,
+   "end": 3414.26,
+   "speaker": null,
+   "text": "wouldn't expect you to yeah i don't have but yeah these are professional quant hedge funds"
+  },
+  {
+   "start": 3414.26,
+   "end": 3420.32,
+   "speaker": null,
+   "text": "okay would you have any luck you know maybe with some smaller family offices do you think that's"
+  },
+  {
+   "start": 3420.32,
+   "end": 3425.8,
+   "speaker": null,
+   "text": "something they may be interested in sure if you have a relationship but you know as with so many"
+  },
+  {
+   "start": 3425.8,
+   "end": 3430.98,
+   "speaker": null,
+   "text": "things like these days there's so many people unemployed especially in the u.s that their"
+  },
+  {
+   "start": 3430.98,
+   "end": 3435.36,
+   "speaker": null,
+   "text": "resume is going into the inboxes of every person that every employer that's got a job opening"
+  },
+  {
+   "start": 3435.36,
+   "end": 3442.74,
+   "speaker": null,
+   "text": "it's not quite hopeless if you randomly send your resume into a vacuum but you definitely know it's"
+  },
+  {
+   "start": 3442.74,
+   "end": 3446.56,
+   "speaker": null,
+   "text": "a lot better if you have a connection well how much more so for something like this where you're"
+  },
+  {
+   "start": 3446.56,
+   "end": 3453.34,
+   "speaker": null,
+   "text": "asking for millions of dollars or tens of millions of dollars of risk capital and a budget um you"
+  },
+  {
+   "start": 3453.34,
+   "end": 3457.92,
+   "speaker": null,
+   "text": "know it's not just a normal job right that's a job with some real strings attached so if you have"
+  },
+  {
+   "start": 3457.92,
+   "end": 3461.5,
+   "speaker": null,
+   "text": "like a good relationship with someone then sure it's i think worth barking up that tree but"
+  },
+  {
+   "start": 3461.5,
+   "end": 3469.0,
+   "speaker": null,
+   "text": "i i honestly think it's like lower probability than a lottery ticket if you're just like casting"
+  },
+  {
+   "start": 3469.0,
+   "end": 3476.24,
+   "speaker": null,
+   "text": "your net out into the ether trust is a big part of this you know for sure yeah yeah i know you've"
+  },
+  {
+   "start": 3476.24,
+   "end": 3482.44,
+   "speaker": null,
+   "text": "got to run i was going to ask you really quickly uh about your involvement with darpa is that"
+  },
+  {
+   "start": 3482.44,
+   "end": 3487.82,
+   "speaker": null,
+   "text": "something you'd be interested in talking about yes but i'm not like under nda or anything and"
+  },
+  {
+   "start": 3487.82,
+   "end": 3493.4,
+   "speaker": null,
+   "text": "i can talk about it really briefly um so it was really cool and fun and interesting so basically"
+  },
+  {
+   "start": 3493.4,
+   "end": 3501.18,
+   "speaker": null,
+   "text": "uh some years ago i was approached by um a professor who's a friend of mine who is friends"
+  },
+  {
+   "start": 3501.18,
+   "end": 3506.82,
+   "speaker": null,
+   "text": "with some folks who are at DARPA or were at the time and said, hey, would you be interested in"
+  },
+  {
+   "start": 3506.82,
+   "end": 3513.52,
+   "speaker": null,
+   "text": "connecting with them? They're looking at financial warfare kind of things. And so this is part of the"
+  },
+  {
+   "start": 3513.52,
+   "end": 3519.3,
+   "speaker": null,
+   "text": "Department of Defense, the U.S. Department of Defense. And this was not an exercise in looking"
+  },
+  {
+   "start": 3519.3,
+   "end": 3527.04,
+   "speaker": null,
+   "text": "at, you know, aggressive tactics rather in defensive tactics and strategies for protecting"
+  },
+  {
+   "start": 3527.04,
+   "end": 3534.3,
+   "speaker": null,
+   "text": "American markets and financial systems from various parties that for either political"
+  },
+  {
+   "start": 3534.3,
+   "end": 3540.72,
+   "speaker": null,
+   "text": "or economic reasons may want to cause problems, right?"
+  },
+  {
+   "start": 3540.82,
+   "end": 3547.94,
+   "speaker": null,
+   "text": "So causing outages at exchanges or causing outages with, you know, payroll processing"
+  },
+  {
+   "start": 3547.94,
+   "end": 3551.48,
+   "speaker": null,
+   "text": "systems or any number of other vectors of threat."
+  },
+  {
+   "start": 3551.48,
+   "end": 3555.82,
+   "speaker": null,
+   "text": "And there are, of course, continuously both governmental and non-governmental parties"
+  },
+  {
+   "start": 3555.82,
+   "end": 3563.06,
+   "speaker": null,
+   "text": "that are very aggressive in, in that stuff. And so it's, you know, it was this super fun"
+  },
+  {
+   "start": 3563.06,
+   "end": 3567.18,
+   "speaker": null,
+   "text": "intellectual exercise of like, what are the vectors of threats and what could we do to"
+  },
+  {
+   "start": 3567.18,
+   "end": 3572.54,
+   "speaker": null,
+   "text": "detect them early, prevent them, mitigate the spread of the damage. Um, so, you know,"
+  },
+  {
+   "start": 3572.54,
+   "end": 3580.18,
+   "speaker": null,
+   "text": "we do things like war games and, um, and table exercises to, to sort of flesh out some of these"
+  },
+  {
+   "start": 3580.18,
+   "end": 3585.96,
+   "speaker": null,
+   "text": "things a little bit. And the part of the goal was to see, is there something measurable and"
+  },
+  {
+   "start": 3585.96,
+   "end": 3593.62,
+   "speaker": null,
+   "text": "quantifiable and within DARPA's remit to actually focus on to work on this problem? So the way"
+  },
+  {
+   "start": 3593.62,
+   "end": 3598.6,
+   "speaker": null,
+   "text": "DARPA works is it starts as a seedling, which is all this thing has been so far. And then it only"
+  },
+  {
+   "start": 3598.6,
+   "end": 3605.2,
+   "speaker": null,
+   "text": "becomes a program if the seedling shows that there is not only something to do here, but something"
+  },
+  {
+   "start": 3605.2,
+   "end": 3611.98,
+   "speaker": null,
+   "text": "for DARPA specifically to do, because DARPA doesn't have a completely carte blanche remit."
+  },
+  {
+   "start": 3612.06,
+   "end": 3617.98,
+   "speaker": null,
+   "text": "It has a specific remit. And so if there's stuff to do, but it's better for the Treasury Department"
+  },
+  {
+   "start": 3617.98,
+   "end": 3621.74,
+   "speaker": null,
+   "text": "to do, well, then that's fine. Hand that off to the Treasury Department, and they can decide what"
+  },
+  {
+   "start": 3621.74,
+   "end": 3629.72,
+   "speaker": null,
+   "text": "to do. If it's for DARPA, then it has to fit some criteria. So yeah, they're still in the"
+  },
+  {
+   "start": 3629.72,
+   "end": 3635.62,
+   "speaker": null,
+   "text": "evaluation phase it does appear that there's enough for some stuff to be done as a program"
+  },
+  {
+   "start": 3635.62,
+   "end": 3643.14,
+   "speaker": null,
+   "text": "but that has not been finalized it's super fun really interesting it does sound like an"
+  },
+  {
+   "start": 3643.14,
+   "end": 3647.08,
+   "speaker": null,
+   "text": "interesting project to be involved with so you're just sort of consulting on it at the"
+  },
+  {
+   "start": 3647.08,
+   "end": 3654.42,
+   "speaker": null,
+   "text": "for the time being yeah and i mean i'm not i'm like a volunteer uh so i'm consulting informally"
+  },
+  {
+   "start": 3654.42,
+   "end": 3659.9,
+   "speaker": null,
+   "text": "no security clearances no ndas i literally had one condition was that i get to put it on my"
+  },
+  {
+   "start": 3659.9,
+   "end": 3666.34,
+   "speaker": null,
+   "text": "linkedin because how cool is that yeah yeah exactly that's why i asked you about it yeah"
+  },
+  {
+   "start": 3666.34,
+   "end": 3671.76,
+   "speaker": null,
+   "text": "and i wasn't really sure the link between darpa because i just know them as creating the the"
+  },
+  {
+   "start": 3671.76,
+   "end": 3677.52,
+   "speaker": null,
+   "text": "robot dog and other crazy robots i wasn't really sure the link between that and financial markets"
+  },
+  {
+   "start": 3677.52,
+   "end": 3683.2,
+   "speaker": null,
+   "text": "but yeah it was a little bit surprising but you can see that it's you know economic defense and"
+  },
+  {
+   "start": 3683.2,
+   "end": 3688.18,
+   "speaker": null,
+   "text": "military defense they're sort of more interlinked than ever you know yeah yeah wars have been fought"
+  },
+  {
+   "start": 3688.18,
+   "end": 3694.54,
+   "speaker": null,
+   "text": "over economic interests i think far more than people generally realize right for sure well"
+  },
+  {
+   "start": 3694.54,
+   "end": 3699.52,
+   "speaker": null,
+   "text": "reishi i know you need to shoot off uh i just want to say it was really nice to catch up with"
+  },
+  {
+   "start": 3699.52,
+   "end": 3704.46,
+   "speaker": null,
+   "text": "you and uh thank you very much for coming on the podcast and um sharing a bit of an update on some"
+  },
+  {
+   "start": 3704.46,
+   "end": 3710.3,
+   "speaker": null,
+   "text": "of the things you've been seeing and what's been uh developing in markets so if someone wants to"
+  },
+  {
+   "start": 3710.3,
+   "end": 3715.4,
+   "speaker": null,
+   "text": "follow you uh would you like to share your twitter handle and maybe your website and also mention"
+  },
+  {
+   "start": 3715.4,
+   "end": 3722.64,
+   "speaker": null,
+   "text": "your book too sure aaron thanks a lot for having me again again good to catch up uh i'm on twitter"
+  },
+  {
+   "start": 3722.64,
+   "end": 3732.46,
+   "speaker": null,
+   "text": "not super actively but i am on twitter at rishi k narang and and i did write a book the second"
+  },
+  {
+   "start": 3732.46,
+   "end": 3738.88,
+   "speaker": null,
+   "text": "edition of which came out in 2013 called inside the black box that should be readily available"
+  },
+  {
+   "start": 3738.88,
+   "end": 3740.02,
+   "speaker": null,
+   "text": "on places like Amazon."
+  },
+  {
+   "start": 3741.16,
+   "end": 3743.04,
+   "speaker": null,
+   "text": "What was the other thing I was supposed to share?"
+  },
+  {
+   "start": 3743.8,
+   "end": 3744.64,
+   "speaker": null,
+   "text": "Your website."
+  },
+  {
+   "start": 3745.58,
+   "end": 3746.82,
+   "speaker": null,
+   "text": "I don't really have one."
+  },
+  {
+   "start": 3747.3,
+   "end": 3747.6,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 3748.04,
+   "end": 3749.64,
+   "speaker": null,
+   "text": "The T2 website, no?"
+  },
+  {
+   "start": 3750.44,
+   "end": 3752.04,
+   "speaker": null,
+   "text": "Yeah, there's nothing on there."
+  },
+  {
+   "start": 3752.48,
+   "end": 3755.84,
+   "speaker": null,
+   "text": "But yeah, my company is www.t2am.com."
+  },
+  {
+   "start": 3756.7,
+   "end": 3757.12,
+   "speaker": null,
+   "text": "Okay."
+  },
+  {
+   "start": 3757.34,
+   "end": 3760.38,
+   "speaker": null,
+   "text": "And Inside the Black Box is a fantastic book."
+  },
+  {
+   "start": 3760.44,
+   "end": 3762.22,
+   "speaker": null,
+   "text": "I've read it several times."
+  },
+  {
+   "start": 3762.48,
+   "end": 3763.56,
+   "speaker": null,
+   "text": "I have a copy myself."
+  },
+  {
+   "start": 3763.56,
+   "end": 3765.08,
+   "speaker": null,
+   "text": "I would definitely recommend it"
+  },
+  {
+   "start": 3765.08,
+   "end": 3766.72,
+   "speaker": null,
+   "text": "if you're interested in this type of thing."
+  },
+  {
+   "start": 3767.06,
+   "end": 3768.72,
+   "speaker": null,
+   "text": "So yeah, until next time, Rishi,"
+  },
+  {
+   "start": 3768.88,
+   "end": 3770.92,
+   "speaker": null,
+   "text": "we'll chat soon"
+  },
+  {
+   "start": 3770.92,
+   "end": 3772.18,
+   "speaker": null,
+   "text": "thanks Aaron"
+  },
+  {
+   "start": 3772.18,
+   "end": 3772.9,
+   "speaker": null,
+   "text": "stay safe man"
+  },
+  {
+   "start": 3772.9,
+   "end": 3773.4,
+   "speaker": null,
+   "text": "be good"
+  },
+  {
+   "start": 3773.4,
+   "end": 3776.73,
+   "speaker": null,
+   "text": "you've reached the end"
+  },
+  {
+   "start": 3776.73,
+   "end": 3777.53,
+   "speaker": null,
+   "text": "of this episode"
+  },
+  {
+   "start": 3777.53,
+   "end": 3778.59,
+   "speaker": null,
+   "text": "of Chat with Traders"
+  },
+  {
+   "start": 3778.59,
+   "end": 3779.91,
+   "speaker": null,
+   "text": "but rest assured"
+  },
+  {
+   "start": 3779.91,
+   "end": 3781.49,
+   "speaker": null,
+   "text": "there are more episodes"
+  },
+  {
+   "start": 3781.49,
+   "end": 3783.45,
+   "speaker": null,
+   "text": "loaded with real market insight"
+  },
+  {
+   "start": 3783.45,
+   "end": 3784.53,
+   "speaker": null,
+   "text": "and zero hype"
+  },
+  {
+   "start": 3784.53,
+   "end": 3785.83,
+   "speaker": null,
+   "text": "on the way soon"
+  },
+  {
+   "start": 3785.83,
+   "end": 3787.39,
+   "speaker": null,
+   "text": "so to stay updated"
+  },
+  {
+   "start": 3787.39,
+   "end": 3788.89,
+   "speaker": null,
+   "text": "with each great new release"
+  },
+  {
+   "start": 3788.89,
+   "end": 3790.45,
+   "speaker": null,
+   "text": "subscribe to the podcast"
+  },
+  {
+   "start": 3790.45,
+   "end": 3791.05,
+   "speaker": null,
+   "text": "on iTunes"
+  },
+  {
+   "start": 3791.05,
+   "end": 3792.13,
+   "speaker": null,
+   "text": "and we'd love it"
+  },
+  {
+   "start": 3792.13,
+   "end": 3793.09,
+   "speaker": null,
+   "text": "if you'd leave a rating"
+  },
+  {
+   "start": 3793.09,
+   "end": 3793.61,
+   "speaker": null,
+   "text": "and review"
+  },
+  {
+   "start": 3793.61,
+   "end": 3795.37,
+   "speaker": null,
+   "text": "we'll catch you next time"
+  },
+  {
+   "start": 3795.37,
+   "end": 3796.73,
+   "speaker": null,
+   "text": "on Chat with Traders"
+  },
+  {
+   "start": 3796.73,
+   "end": 3836.01,
+   "speaker": null,
+   "text": "Star Wars"
+  },
+  {
+   "start": 3836.01,
+   "end": 3837.51,
+   "speaker": null,
+   "text": "The Mandalorian and Grogu"
+  },
+  {
+   "start": 3837.51,
+   "end": 3839.31,
+   "speaker": null,
+   "text": "is now streaming on Disney+."
+  },
+  {
+   "start": 3839.31,
+   "end": 3842.29,
+   "speaker": null,
+   "text": "What are you waiting for? Hop on."
+  },
+  {
+   "start": 3842.85,
+   "end": 3846.67,
+   "speaker": null,
+   "text": "The must-see galactic adventure comes home on Disney+."
+  },
+  {
+   "start": 3846.67,
+   "end": 3847.79,
+   "speaker": null,
+   "text": "This is the way."
+  },
+  {
+   "start": 3848.31,
+   "end": 3850.57,
+   "speaker": null,
+   "text": "Our only chance is to work together."
+  },
+  {
+   "start": 3851.85,
+   "end": 3853.25,
+   "speaker": null,
+   "text": "I like this kid."
+  },
+  {
+   "start": 3853.77,
+   "end": 3855.19,
+   "speaker": null,
+   "text": "Always wear your seatbelt."
+  },
+  {
+   "start": 3856.77,
+   "end": 3859.33,
+   "speaker": null,
+   "text": "Star Wars The Mandalorian and Grogu"
+  },
+  {
+   "start": 3859.33,
+   "end": 3861.01,
+   "speaker": null,
+   "text": "now streaming on Disney+."
+  },
+  {
+   "start": 3861.01,
+   "end": 3862.31,
+   "speaker": null,
+   "text": "Rated PG-13."
+  }
+ ]
+}

@@ -1,0 +1,4716 @@
+{
+ "filename": "73c2d5561712b945",
+ "source": "faster-whisper large-v3-turbo",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: 313 · Doug Colkitt - When Crypto Markets Break: Liquidations, Leverage, and Markets Under Stress"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: In this episode, we examine what actually happens when crypto markets break — how leverage builds beneath the surface, liquidity disappears, and liquidation cascades turn volatility into systemic failure."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Doug Colkitt, a quantitative trader and DeFi builder whose experience spans both traditional finance and crypto market structure. Doug began his career on Wall Street at Citigroup before moving into high-frequency trading at Citadel during the 2008 financial crisis."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "He later built and traded his own systems across futures, volatility products, and international equities, including running a major market-making operation in Turkish stocks."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Today, Doug focuses on crypto and DeFi infrastructure, working with perpetual futures, liquidation mechanics, and exchange design."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "We discuss why traders still get wiped out when they think they’re hedged, how liquidation cascades accelerate, and what recent market failures reveal about leverage and market structure under stress."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Links +Resources: Ambient Finance on X (Twitter): @AmbientFinance Website: https://ambient.finance Sponsor of Chat With Traders Podcast: ● Trade The Pool: ⁠⁠http://www.tradethepool.com⁠⁠ Time Stamps: Please note: Exact times will vary depending on current ads."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "00:00:00 Intro and Background 00:03:43 Starting Individual Trading and High Frequency Systems 00:04:09 Focus on Index Futures and Competitive Markets 00:06:15 Michael Lewis's 'Flash Boys' and HFT Accuracy 00:07:00 Impact of HFT on Smaller Traders 00:09:13 Market Makers and Price Competition 00:09:37"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "HFT Evolution and Market Dynamics 00:11:24 Trading VIX Futures and Market Inefficiencies 00:13:08 Transitioning to Medium Frequency Trading 00:13:34 Trading Turkish Equities and Market Makings 00:15:35 Exploring Cryptocurrency Trading 00:18:32 Diving into Decentralized Finance (DeFi) 00:20:06"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Arbitrage Opportunities in Crypto Markets 00:22:00 Flash Loans and Risk-Free Trading 00:22:48 Adjustments to Trading Bots Over Time 00:25:11 Criteria for Trusting Decentralized Exchanges 00:28:46 Liquidity Providing and Yield Opportunities 00:29:16 Volatility and Risks in Liquidity Provisioning"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "00:31:47 Understanding Perpetual Contracts in Crypto 00:36:04 October 10, 2025 Crypto Massacre Overview 00:37:36 Leverage and Market Dynamics 00:41:23 Impact of Liquidations on Market Sentiment 00:41:43 Market Maker Behavior During Crises 00:43:45 Liquidity Issues in Centralized Exchanges 00:44:53"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Hyper Liquid Vault and Liquidation Dynamics 00:45:55 Market Making Strategies and Risk Management 00:49:15 Insurance Fund Models in DeFi 00:51:43 Ambient Finance Project Overview 00:53:08 Separation of Exchange and Clearinghouse 00:54:14 Innovations in Perpetual Trading 00:55:46 Takeaways from the"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "October 10th Massacre 00:57:03 Future Plans for Insurance Fund Integration 00:58:28 Real World Assets and Crypto Integration Trading Disclaimer: Trading in the financial markets involves a risk of loss."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episodes and other content produced by Chat With Traders are for informational or educational purposes only and do not constitute trading or investment recommendations or advice. Learn more about your ad choices. Visit megaphone.fm/adchoices"
+  },
+  {
+   "start": 0.11,
+   "end": 3.49,
+   "speaker": null,
+   "text": "What would your trading look like if capital wasn't the constraint?"
+  },
+  {
+   "start": 3.65,
+   "end": 5.17,
+   "speaker": null,
+   "text": "That's the reality for most traders."
+  },
+  {
+   "start": 5.45,
+   "end": 8.05,
+   "speaker": null,
+   "text": "It's not skill holding them back, it's size."
+  },
+  {
+   "start": 8.35,
+   "end": 10.01,
+   "speaker": null,
+   "text": "Trade the pool changes that."
+  },
+  {
+   "start": 10.01,
+   "end": 16.27,
+   "speaker": null,
+   "text": "Step into the U.S. equity markets with up to $200,000 in buying power without committing your own capital."
+  },
+  {
+   "start": 16.45,
+   "end": 19.39,
+   "speaker": null,
+   "text": "Full access to stocks and ETFs, long or short."
+  },
+  {
+   "start": 19.51,
+   "end": 22.75,
+   "speaker": null,
+   "text": "Executed with the precision and freedom serious traders expect."
+  },
+  {
+   "start": 23.01,
+   "end": 27.85,
+   "speaker": null,
+   "text": "Your performance is measured by one standard, disciplined risk management and consistent execution."
+  },
+  {
+   "start": 27.85,
+   "end": 30.67,
+   "speaker": null,
+   "text": "Meet that standard, and you operate at scale."
+  },
+  {
+   "start": 30.87,
+   "end": 34.91,
+   "speaker": null,
+   "text": "No subscriptions, no ongoing obligations, just a clear path forward."
+  },
+  {
+   "start": 35.45,
+   "end": 39.49,
+   "speaker": null,
+   "text": "For those ready to trade beyond limitations, this is the next level."
+  },
+  {
+   "start": 40.15,
+   "end": 45.99,
+   "speaker": null,
+   "text": "This episode of Chat with Traders is brought to you by SageTrader, a featured broker on Chat with Traders."
+  },
+  {
+   "start": 46.19,
+   "end": 48.17,
+   "speaker": null,
+   "text": "SageTrader gives traders two ways to trade."
+  },
+  {
+   "start": 48.51,
+   "end": 51.29,
+   "speaker": null,
+   "text": "Commission free U.S. equities through its web and mobile platform,"
+  },
+  {
+   "start": 51.49,
+   "end": 56.95,
+   "speaker": null,
+   "text": "or SageTrader Pro for day and swing traders who want low-cost commissions, advanced routing, and short locates."
+  },
+  {
+   "start": 56.95,
+   "end": 61.99,
+   "speaker": null,
+   "text": "plus SageTrader Lab with an AI stock screener, performance analytics, and risk controls built"
+  },
+  {
+   "start": 61.99,
+   "end": 66.51,
+   "speaker": null,
+   "text": "right in. With every trade, they give back to the SageTrader Foundation. Choose commission-free"
+  },
+  {
+   "start": 66.51,
+   "end": 71.79,
+   "speaker": null,
+   "text": "trading or enjoy five mils a share commissions on SageTrader Pro for your first month. Claim"
+  },
+  {
+   "start": 71.79,
+   "end": 77.53,
+   "speaker": null,
+   "text": "your offer at sagetrader.com slash cwt. SageTrader is a member of FINRA and SIPC. Trading involves"
+  },
+  {
+   "start": 77.53,
+   "end": 82.59,
+   "speaker": null,
+   "text": "risk, terms, and fees apply. Trading in the financial markets involves a risk of loss."
+  },
+  {
+   "start": 82.59,
+   "end": 86.71,
+   "speaker": null,
+   "text": "Podcast episodes and other content produced by Chat with Traders are for informational"
+  },
+  {
+   "start": 86.71,
+   "end": 92.39,
+   "speaker": null,
+   "text": "or educational purposes only and do not constitute trading or investment recommendations or advice."
+  },
+  {
+   "start": 95.62,
+   "end": 100.44,
+   "speaker": null,
+   "text": "Markets, speculation, and risk. This is the Chat with Traders podcast."
+  },
+  {
+   "start": 105.95,
+   "end": 111.35,
+   "speaker": null,
+   "text": "Hey there, how's it going? This is Tessa, your co-host, and you're tuning into Chat with Traders,"
+  },
+  {
+   "start": 111.35,
+   "end": 118.65,
+   "speaker": null,
+   "text": "episode 313. And wow, we're already at the end of another year. What a blessing though,"
+  },
+  {
+   "start": 118.73,
+   "end": 124.65,
+   "speaker": null,
+   "text": "to be able to say that. I hope 2025 has either been great or full of great lessons and growth"
+  },
+  {
+   "start": 124.65,
+   "end": 130.73,
+   "speaker": null,
+   "text": "for you. Well, let's get straight to our guest. Today, my co-host Ian's conversation is with"
+  },
+  {
+   "start": 130.73,
+   "end": 136.65,
+   "speaker": null,
+   "text": "Doug Colkett, a quantitative trader who works deep inside crypto and DeFi market structure."
+  },
+  {
+   "start": 136.65,
+   "end": 142.89,
+   "speaker": null,
+   "text": "This is actually a more technical conversation than most, but it's technical for a reason."
+  },
+  {
+   "start": 143.45,
+   "end": 149.03,
+   "speaker": null,
+   "text": "We spend time on how crypto markets actually behave when leverage builds up, liquidity"
+  },
+  {
+   "start": 149.03,
+   "end": 151.97,
+   "speaker": null,
+   "text": "vanishes, and liquidation cascades begin."
+  },
+  {
+   "start": 152.25,
+   "end": 157.11,
+   "speaker": null,
+   "text": "The mechanics that quietly determine who survives volatility and who doesn't."
+  },
+  {
+   "start": 157.21,
+   "end": 160.87,
+   "speaker": null,
+   "text": "Doug has traded and built systems across both traditional and crypto markets."
+  },
+  {
+   "start": 161.31,
+   "end": 166.63,
+   "speaker": null,
+   "text": "He worked in high-frequency trading at Citadel during the 2008 financial crisis, later traded"
+  },
+  {
+   "start": 166.63,
+   "end": 172.15,
+   "speaker": null,
+   "text": "futures and volatility products, ran a large market-making operation in international equities,"
+  },
+  {
+   "start": 172.45,
+   "end": 179.03,
+   "speaker": null,
+   "text": "and now focuses on DeFi, perpetual futures, and exchange design. We break down what really"
+  },
+  {
+   "start": 179.03,
+   "end": 184.35,
+   "speaker": null,
+   "text": "happened during the October crypto liquidation event, why traders who believed they were hedged"
+  },
+  {
+   "start": 184.35,
+   "end": 190.75,
+   "speaker": null,
+   "text": "still got wiped out, and how leverage, funding rates, and forced unwinds interact across centralized"
+  },
+  {
+   "start": 190.75,
+   "end": 196.23,
+   "speaker": null,
+   "text": "and decentralized venues. Doug also shares what he's building now in the perpdex space,"
+  },
+  {
+   "start": 196.51,
+   "end": 202.23,
+   "speaker": null,
+   "text": "including ideas around insurance mechanisms, clearing and market design, and what recent"
+  },
+  {
+   "start": 202.23,
+   "end": 206.61,
+   "speaker": null,
+   "text": "market failures revealed about where crypto infrastructure still falls short. You don't"
+  },
+  {
+   "start": 206.61,
+   "end": 212.25,
+   "speaker": null,
+   "text": "need to trade crypto or understand every technical detail to get value from this episode. The goal"
+  },
+  {
+   "start": 212.25,
+   "end": 218.91,
+   "speaker": null,
+   "text": "is to give you a clear mental model of how modern markets break. So when volatility shows up,"
+  },
+  {
+   "start": 218.91,
+   "end": 221.89,
+   "speaker": null,
+   "text": "You're reacting with insight instead of surprise."
+  },
+  {
+   "start": 222.49,
+   "end": 226.25,
+   "speaker": null,
+   "text": "We really hope you find value in this episode, and thank you for listening."
+  },
+  {
+   "start": 226.89,
+   "end": 231.39,
+   "speaker": null,
+   "text": "Ladies and gentlemen, we're so pleased to introduce Doug Colquitt."
+  },
+  {
+   "start": 234.24,
+   "end": 236.22,
+   "speaker": null,
+   "text": "Well, tell us a little bit about yourself, Doug."
+  },
+  {
+   "start": 236.3,
+   "end": 243.42,
+   "speaker": null,
+   "text": "I'd like to first welcome you to chat with traders and find out who you are and what got you interested in the financial markets."
+  },
+  {
+   "start": 243.42,
+   "end": 250.58,
+   "speaker": null,
+   "text": "Yeah, I spent most of my career as a quant in HFT and in the traditional market."
+  },
+  {
+   "start": 250.58,
+   "end": 256.88,
+   "speaker": null,
+   "text": "So I started out at Citadel in 2008, kind of right when the markets were going crazy."
+  },
+  {
+   "start": 257.02,
+   "end": 259.92,
+   "speaker": null,
+   "text": "So it was kind of a pretty interesting time to start in finance."
+  },
+  {
+   "start": 260.66,
+   "end": 266.48,
+   "speaker": null,
+   "text": "Around that time, everything was kind of collapsing besides high-frequency trading, especially at Citadel."
+  },
+  {
+   "start": 266.66,
+   "end": 269.4,
+   "speaker": null,
+   "text": "The group was doing well. It was pretty new then."
+  },
+  {
+   "start": 269.52,
+   "end": 277.34,
+   "speaker": null,
+   "text": "So I decided to kind of get into that vertical because it seemed like the one thing that was pretty stable in 2008."
+  },
+  {
+   "start": 277.34,
+   "end": 284.06,
+   "speaker": null,
+   "text": "did that for a few years um mainly focused on the asia pacific markets there um the equity markets"
+  },
+  {
+   "start": 284.06,
+   "end": 289.34,
+   "speaker": null,
+   "text": "that was there's an interesting time especially like seeing the space grow and kind of develop um"
+  },
+  {
+   "start": 289.98,
+   "end": 296.06,
+   "speaker": null,
+   "text": "then uh and then then i left uh left citadel and decided i wanted to kind of see see stuff more"
+  },
+  {
+   "start": 296.06,
+   "end": 302.14,
+   "speaker": null,
+   "text": "from uh kind of the ground up so well i get at a big firm like that you're always kind of one piece"
+  },
+  {
+   "start": 302.14,
+   "end": 306.54,
+   "speaker": null,
+   "text": "and in a larger puzzle which which is great because the uh the whole machine runs really"
+  },
+  {
+   "start": 306.54,
+   "end": 311.26,
+   "speaker": null,
+   "text": "great. So you can kind of see what, what the end state looks like, but kind of wanted to build"
+  },
+  {
+   "start": 311.26,
+   "end": 318.56,
+   "speaker": null,
+   "text": "something up myself and see all kind of all the moving pieces. And that was a lot more challenging"
+  },
+  {
+   "start": 318.56,
+   "end": 325.46,
+   "speaker": null,
+   "text": "than, than you would think it is. First, kind of what attracted you to Citadel and the financial"
+  },
+  {
+   "start": 325.46,
+   "end": 330.46,
+   "speaker": null,
+   "text": "markets in general? I mean, did you study this in school or did you have friends in the industry?"
+  },
+  {
+   "start": 330.46,
+   "end": 342.08,
+   "speaker": null,
+   "text": "Yeah, I was a computer science student by background, so I was always kind of more interested in the software side of things."
+  },
+  {
+   "start": 342.9,
+   "end": 353.58,
+   "speaker": null,
+   "text": "And so this was like kind of as I was like first looking into the industry, like being in school, this was like 2006, 2007."
+  },
+  {
+   "start": 353.58,
+   "end": 359.58,
+   "speaker": null,
+   "text": "And so obviously a big time in the, uh, the financial markets, a lot of interesting stuff"
+  },
+  {
+   "start": 359.58,
+   "end": 364.16,
+   "speaker": null,
+   "text": "going on and like quants were kind of getting big, I guess quants were big in the, you know,"
+  },
+  {
+   "start": 364.2,
+   "end": 368.0,
+   "speaker": null,
+   "text": "had, but, but we're getting like kind of really big, especially like derivatives."
+  },
+  {
+   "start": 368.0,
+   "end": 373.62,
+   "speaker": null,
+   "text": "And so, so actually technically my first job on wall street, uh, was for Citigroup."
+  },
+  {
+   "start": 373.62,
+   "end": 376.66,
+   "speaker": null,
+   "text": "And so I got to, and that was on the CDO desk."
+  },
+  {
+   "start": 376.82,
+   "end": 378.82,
+   "speaker": null,
+   "text": "Um, so it was just there very briefly."
+  },
+  {
+   "start": 378.82,
+   "end": 383.74,
+   "speaker": null,
+   "text": "So you get to see a lot of interesting things there."
+  },
+  {
+   "start": 383.88,
+   "end": 393.04,
+   "speaker": null,
+   "text": "So I saw kind of the whole mortgage securitization stuff happen up close and then kind of saw the beginning of stuff unwinding there."
+  },
+  {
+   "start": 393.96,
+   "end": 400.52,
+   "speaker": null,
+   "text": "But yeah, I guess from my perspective, I was always interested from the algorithmic quant side."
+  },
+  {
+   "start": 400.52,
+   "end": 409.4,
+   "speaker": null,
+   "text": "And so being a software person, it was kind of interesting to do like, you know, kind of take software and apply it, apply it to markets."
+  },
+  {
+   "start": 410.18,
+   "end": 416.04,
+   "speaker": null,
+   "text": "Now, did you trade yourself during that time before your job or while you had that job or were you allowed to trade?"
+  },
+  {
+   "start": 416.48,
+   "end": 417.84,
+   "speaker": null,
+   "text": "It was pretty, pretty restricted."
+  },
+  {
+   "start": 417.84,
+   "end": 424.92,
+   "speaker": null,
+   "text": "so very like you could trade some stuff but uh you know always sometimes you'd be you'd get it"
+  },
+  {
+   "start": 424.92,
+   "end": 428.86,
+   "speaker": null,
+   "text": "up to a position and then you could put on the restricted list and then you'd have to you know"
+  },
+  {
+   "start": 428.86,
+   "end": 435.84,
+   "speaker": null,
+   "text": "get get 30-day approval to get out of a position so never really uh never really put on too much"
+  },
+  {
+   "start": 435.84,
+   "end": 442.16,
+   "speaker": null,
+   "text": "size like trading trading for myself at least when i had that job what made you decide to move on"
+  },
+  {
+   "start": 442.16,
+   "end": 448.64,
+   "speaker": null,
+   "text": "from citadel kind of like what was the catalyst to uh want you to go on your own yeah i i think uh"
+  },
+  {
+   "start": 448.64,
+   "end": 453.5,
+   "speaker": null,
+   "text": "i think i learned a lot like i said when you're there you're kind of uh it's you know it's a very"
+  },
+  {
+   "start": 453.5,
+   "end": 458.04,
+   "speaker": null,
+   "text": "efficient machine but you're just one kind of piece in in a larger machine so you don't really"
+  },
+  {
+   "start": 458.04,
+   "end": 462.98,
+   "speaker": null,
+   "text": "even appreciate stuff like okay like just you got to get the market data right like you got a data"
+  },
+  {
+   "start": 462.98,
+   "end": 467.04,
+   "speaker": null,
+   "text": "has to be accurate and you have a whole team of people who do stuff like clean it and source it"
+  },
+  {
+   "start": 467.04,
+   "end": 470.36,
+   "speaker": null,
+   "text": "and obviously make sure if you're having words you're trading then it gets gets to you really"
+  },
+  {
+   "start": 470.36,
+   "end": 476.24,
+   "speaker": null,
+   "text": "fast um you kind of take that for granted so i wanted to uh i wanted to build out kind of"
+  },
+  {
+   "start": 476.24,
+   "end": 482.98,
+   "speaker": null,
+   "text": "something from scratch from the some the ground up which was uh kind of easier uh easier said"
+  },
+  {
+   "start": 482.98,
+   "end": 487.74,
+   "speaker": null,
+   "text": "than done so i learned a lot kind of doing it uh from that perspective so after citadel i just"
+  },
+  {
+   "start": 487.74,
+   "end": 493.56,
+   "speaker": null,
+   "text": "started trading individually um built out a high frequency system mostly focused on the cme and"
+  },
+  {
+   "start": 493.56,
+   "end": 500.18,
+   "speaker": null,
+   "text": "trading index futures and bond futures uh what year uh was that when you uh i left so this would"
+  },
+  {
+   "start": 500.18,
+   "end": 506.1,
+   "speaker": null,
+   "text": "be after i had a you know non-compete pretty long non-competes in the industry pretty standard so i"
+  },
+  {
+   "start": 506.1,
+   "end": 513.3,
+   "speaker": null,
+   "text": "started trading uh for myself in early early 2012 yeah and what tell us more about that well you"
+  },
+  {
+   "start": 513.3,
+   "end": 520.5,
+   "speaker": null,
+   "text": "were trading yeah so that was a pretty interesting time so i'd say uh you know i'd also kind of so"
+  },
+  {
+   "start": 520.5,
+   "end": 527.06,
+   "speaker": null,
+   "text": "mostly focused like i said mostly focused on index futures at the cme um and kind of a bit of hubris"
+  },
+  {
+   "start": 527.06,
+   "end": 532.58,
+   "speaker": null,
+   "text": "there because you feel like those are the if not the most competitive market one of the most"
+  },
+  {
+   "start": 532.58,
+   "end": 539.06,
+   "speaker": null,
+   "text": "competitive markets very liquid obviously um very active very competitive every every major trading"
+  },
+  {
+   "start": 539.06,
+   "end": 544.76,
+   "speaker": null,
+   "text": "firm uh you know is trading es or you know one wants to trade yes if they don't uh nobody's"
+  },
+  {
+   "start": 544.76,
+   "end": 550.82,
+   "speaker": null,
+   "text": "nobody's overlooking that one so i think uh right like what you learn is like as a smaller"
+  },
+  {
+   "start": 550.82,
+   "end": 556.98,
+   "speaker": null,
+   "text": "you know a smaller operation with a lot of big fish is like you try to find uh niches you try"
+  },
+  {
+   "start": 556.98,
+   "end": 564.02,
+   "speaker": null,
+   "text": "to find things that are overlooked and uh around that time i would say kind of like the bread and"
+  },
+  {
+   "start": 564.02,
+   "end": 570.98,
+   "speaker": null,
+   "text": "butter where uh you know it could could make money was identifying uh i think things a little bit"
+  },
+  {
+   "start": 570.98,
+   "end": 576.7,
+   "speaker": null,
+   "text": "more complex on uh you know what was like an hft world would be called like alpha which just"
+  },
+  {
+   "start": 576.7,
+   "end": 581.42,
+   "speaker": null,
+   "text": "meaning like signals and there's kind of this this inherent trade-off in hf key between um"
+  },
+  {
+   "start": 581.42,
+   "end": 586.72,
+   "speaker": null,
+   "text": "you want to either be very fast and when you're very fast you can't do that much uh you can't you"
+  },
+  {
+   "start": 586.72,
+   "end": 591.56,
+   "speaker": null,
+   "text": "can't do uh you can't do that much computation right computers only only go so fast so if you"
+  },
+  {
+   "start": 591.56,
+   "end": 596.42,
+   "speaker": null,
+   "text": "want to be the fastest person your signals have to be very simple now there's some nuance around"
+  },
+  {
+   "start": 596.42,
+   "end": 600.34,
+   "speaker": null,
+   "text": "there you can pre-compute things and like all but like in general there's this trade-off between"
+  },
+  {
+   "start": 600.34,
+   "end": 607.66,
+   "speaker": null,
+   "text": "very simple and fast and kind of more complex signals but you're slower and so uh somebody is"
+  },
+  {
+   "start": 607.66,
+   "end": 612.04,
+   "speaker": null,
+   "text": "faster than you they get all the easy opportunities so then you're you're kind of on the edge and in"
+  },
+  {
+   "start": 612.04,
+   "end": 618.36,
+   "speaker": null,
+   "text": "some sense you get uh you know kind of adverse selection uh from that end so i i'd say uh you"
+  },
+  {
+   "start": 618.36,
+   "end": 622.8,
+   "speaker": null,
+   "text": "know i kind of biased more towards the latter part of that spectrum a little bit more complex"
+  },
+  {
+   "start": 622.8,
+   "end": 628.96,
+   "speaker": null,
+   "text": "and the interesting thing there is as you get more complex you also kind of get uh different players"
+  },
+  {
+   "start": 628.96,
+   "end": 632.9,
+   "speaker": null,
+   "text": "have different ways that they approach that complexity so you can find kind of a niche and"
+  },
+  {
+   "start": 632.9,
+   "end": 638.2,
+   "speaker": null,
+   "text": "like something you know certain signals that people maybe they're doing a similar signal but"
+  },
+  {
+   "start": 638.2,
+   "end": 643.1,
+   "speaker": null,
+   "text": "like nobody's quite kind of constructing it the way you are like and then hopefully you know you're"
+  },
+  {
+   "start": 643.1,
+   "end": 646.8,
+   "speaker": null,
+   "text": "when you're when you're trading you're kind of trading when things are overlooked because if"
+  },
+  {
+   "start": 646.8,
+   "end": 653.0,
+   "speaker": null,
+   "text": "you're trading exactly the same time as citadel you're not going to be as fast as them um and uh"
+  },
+  {
+   "start": 653.0,
+   "end": 655.84,
+   "speaker": null,
+   "text": "most of the time you're probably not going to be as smart as them so you have to figure out"
+  },
+  {
+   "start": 655.84,
+   "end": 659.94,
+   "speaker": null,
+   "text": "a few things you can be smarter than them about and, and really lean, lean on those."
+  },
+  {
+   "start": 660.7,
+   "end": 666.3,
+   "speaker": null,
+   "text": "Um, uh, I, I, are you familiar with the, um, famous book by Michael Lewis called, uh, Flash"
+  },
+  {
+   "start": 666.3,
+   "end": 671.78,
+   "speaker": null,
+   "text": "Boys, uh, which painted, uh, high frequency trading as, uh, you know, front running institutions"
+  },
+  {
+   "start": 671.78,
+   "end": 677.32,
+   "speaker": null,
+   "text": "in microseconds. And then, uh, the institutions would get these horrible fills. Uh, what were"
+  },
+  {
+   "start": 677.32,
+   "end": 682.36,
+   "speaker": null,
+   "text": "you, so how accurate was this, uh, book do you feel from your vantage point?"
+  },
+  {
+   "start": 682.36,
+   "end": 692.68,
+   "speaker": null,
+   "text": "From my vantage point, I feel like the book, you know, I'm not going to say like high frequency trading is all all angels or all beneficial or even right."
+  },
+  {
+   "start": 692.68,
+   "end": 700.02,
+   "speaker": null,
+   "text": "Like it's a lot of people just making money. But I think the book definitely exaggerated a number, a number of things."
+  },
+  {
+   "start": 700.2,
+   "end": 708.76,
+   "speaker": null,
+   "text": "I think, you know, there are pretty, pretty strong, at least in the U.S. markets, pretty strong protections against like outright front running."
+  },
+  {
+   "start": 708.76,
+   "end": 715.62,
+   "speaker": null,
+   "text": "Some of the stuff the book talked about was how you would see a trade at, say, one equity."
+  },
+  {
+   "start": 715.96,
+   "end": 717.86,
+   "speaker": null,
+   "text": "So equity markets, I also have a caveat."
+  },
+  {
+   "start": 718.08,
+   "end": 719.14,
+   "speaker": null,
+   "text": "I traded futures markets."
+  },
+  {
+   "start": 719.32,
+   "end": 727.26,
+   "speaker": null,
+   "text": "The interesting thing about futures markets compared to equity markets from a microstructure standpoint is all futures trade at one venue."
+  },
+  {
+   "start": 727.42,
+   "end": 729.94,
+   "speaker": null,
+   "text": "So when you trade at ES, they all trade at the CME."
+  },
+  {
+   "start": 729.94,
+   "end": 736.28,
+   "speaker": null,
+   "text": "um when you trade like micro when microsoft trades you know msft stock it trades at nasdaq"
+  },
+  {
+   "start": 736.28,
+   "end": 742.36,
+   "speaker": null,
+   "text": "it trades at nisey it trades at you know a bunch of other venues so i i think one thing the book"
+  },
+  {
+   "start": 742.36,
+   "end": 746.96,
+   "speaker": null,
+   "text": "identified that's probably like the most accurate is like okay if you have a big trade come in and"
+  },
+  {
+   "start": 746.96,
+   "end": 751.9,
+   "speaker": null,
+   "text": "someone hits like nisey and they can see that there you can kind of do a certain type of front"
+  },
+  {
+   "start": 751.9,
+   "end": 756.1,
+   "speaker": null,
+   "text": "running where okay someone goes to nasdaq uh you don't see the trade at nisey and they know okay"
+  },
+  {
+   "start": 756.1,
+   "end": 760.6,
+   "speaker": null,
+   "text": "there's probably more trade coming to NASDAQ and someone who has a faster connection can kind of"
+  },
+  {
+   "start": 760.6,
+   "end": 766.16,
+   "speaker": null,
+   "text": "hit liquidity there. But that definitely doesn't apply to the guy sitting at home trading on his"
+  },
+  {
+   "start": 766.16,
+   "end": 771.48,
+   "speaker": null,
+   "text": "Robinhood account. You know, those are kind of institutions versus institutions. So I do feel"
+  },
+  {
+   "start": 771.48,
+   "end": 780.54,
+   "speaker": null,
+   "text": "like the book was a little bit exaggerated in terms of some of the stuff. I see. So do HFTs"
+  },
+  {
+   "start": 780.54,
+   "end": 784.7,
+   "speaker": null,
+   "text": "actually help the smaller trader because they're competing with each other to cut in front of each"
+  },
+  {
+   "start": 784.7,
+   "end": 790.94,
+   "speaker": null,
+   "text": "other to give the smaller trader a better fill? That's a great question. I guess I'd say the"
+  },
+  {
+   "start": 790.94,
+   "end": 800.52,
+   "speaker": null,
+   "text": "answer is it really depends. I think like the base case, they do compete. So when markets are"
+  },
+  {
+   "start": 800.52,
+   "end": 807.82,
+   "speaker": null,
+   "text": "based on price time priorities. So if you're a market maker and I'm a market maker and I want"
+  },
+  {
+   "start": 807.82,
+   "end": 814.62,
+   "speaker": null,
+   "text": "to get fills, I better quote a better price. I better put a better price than what you're"
+  },
+  {
+   "start": 814.62,
+   "end": 818.58,
+   "speaker": null,
+   "text": "providing right so like there's there should be right like that is the base case there should be"
+  },
+  {
+   "start": 818.58,
+   "end": 823.5,
+   "speaker": null,
+   "text": "competition the more uh kind of you know market makers are in there you know they they should"
+  },
+  {
+   "start": 823.5,
+   "end": 830.24,
+   "speaker": null,
+   "text": "compete on price does that happen all the time not completely because there are a lot of nuances"
+  },
+  {
+   "start": 830.24,
+   "end": 835.52,
+   "speaker": null,
+   "text": "here first thing is like tick size right like there are you can only quote so tight and in a"
+  },
+  {
+   "start": 835.52,
+   "end": 839.86,
+   "speaker": null,
+   "text": "lot of markets and a lot of markets are just that tight all the time so uh you know if it's like"
+  },
+  {
+   "start": 839.86,
+   "end": 845.44,
+   "speaker": null,
+   "text": "that i can't improve on your price all i can do is try to be you go to the second part of that price"
+  },
+  {
+   "start": 845.44,
+   "end": 851.38,
+   "speaker": null,
+   "text": "time priority i can just be faster than you so you know a lot of times hft then is why like a big"
+  },
+  {
+   "start": 851.38,
+   "end": 856.24,
+   "speaker": null,
+   "text": "reason latency is important is we both want to be the first people at a new price because you know"
+  },
+  {
+   "start": 856.24,
+   "end": 862.02,
+   "speaker": null,
+   "text": "it's just a lot better to be first um your fills are your fills are better as a market maker um you"
+  },
+  {
+   "start": 862.02,
+   "end": 867.6,
+   "speaker": null,
+   "text": "have less toxicity so does that really add anything not not really it doesn't really hurt people but"
+  },
+  {
+   "start": 867.6,
+   "end": 872.78,
+   "speaker": null,
+   "text": "like it's just kind of a kind of we're competing for the same rent and if you know one of us"
+  },
+  {
+   "start": 872.78,
+   "end": 878.36,
+   "speaker": null,
+   "text": "disappeared tomorrow it's not like consumers would be a lot worse off so that and then like"
+  },
+  {
+   "start": 878.36,
+   "end": 883.32,
+   "speaker": null,
+   "text": "you know hft do you know they're not all market makers a lot of hft is actually taking liquidity"
+  },
+  {
+   "start": 883.32,
+   "end": 889.32,
+   "speaker": null,
+   "text": "right i'm trying to hit quotes um you know when the price moves and to be honest right when i was"
+  },
+  {
+   "start": 889.32,
+   "end": 894.64,
+   "speaker": null,
+   "text": "an hft you know as an individual uh at least that phase of my career most of it most of what i was"
+  },
+  {
+   "start": 894.64,
+   "end": 899.06,
+   "speaker": null,
+   "text": "doing would be liquidity taking rather than market making and you're you're basically trying to see"
+  },
+  {
+   "start": 899.06,
+   "end": 904.82,
+   "speaker": null,
+   "text": "liquidity and be the you know price is stale or you think a price is about to move be the be the"
+  },
+  {
+   "start": 904.82,
+   "end": 909.58,
+   "speaker": null,
+   "text": "last person to kind of hit a price before before it goes up um you know that's i don't know how"
+  },
+  {
+   "start": 909.58,
+   "end": 913.94,
+   "speaker": null,
+   "text": "much that that might actually be harmful for consumers right because it makes more makes"
+  },
+  {
+   "start": 913.94,
+   "end": 918.32,
+   "speaker": null,
+   "text": "the job of market makers tougher market makers widen out their spreads everything's more expensive"
+  },
+  {
+   "start": 918.32,
+   "end": 925.32,
+   "speaker": null,
+   "text": "So, you know, like a lot of things, it depends. It depends the answer. More complex than it seems."
+  },
+  {
+   "start": 925.32,
+   "end": 934.06,
+   "speaker": null,
+   "text": "Right, right. So a decade later after the book, has HFTs evolved to the point? Are they a little more benign now?"
+  },
+  {
+   "start": 935.34,
+   "end": 945.9,
+   "speaker": null,
+   "text": "Yeah, I'd say it's definitely the biggest thing that's happened since that book is things have moved off lit exchanges to, you know, internalizers, dark pools."
+  },
+  {
+   "start": 945.9,
+   "end": 956.24,
+   "speaker": null,
+   "text": "I mean, that was definitely happening during the book and actually spent some time at Citadel doing that on the kind of very early when Citadel was buying order flow and internalizing that."
+  },
+  {
+   "start": 956.42,
+   "end": 965.9,
+   "speaker": null,
+   "text": "But even today, I think it's more to a certain extent, like even more extensive is that most stock trades don't even happen on a stock exchange, right?"
+  },
+  {
+   "start": 965.9,
+   "end": 970.2,
+   "speaker": null,
+   "text": "They just get routed to an internalizer or a dark pool and somebody fills it, right?"
+  },
+  {
+   "start": 970.2,
+   "end": 975.84,
+   "speaker": null,
+   "text": "because most the average we'll call it segmenting order flow like that's very profitable for market"
+  },
+  {
+   "start": 975.84,
+   "end": 980.0,
+   "speaker": null,
+   "text": "makers if i know who's sending me the order flow i can provide uh you know i can provide a lot"
+  },
+  {
+   "start": 980.0,
+   "end": 985.08,
+   "speaker": null,
+   "text": "better price to the average robin hood trader than i can provide to uh you know somebody who's"
+  },
+  {
+   "start": 985.08,
+   "end": 991.24,
+   "speaker": null,
+   "text": "very sharp flow or you know very sophisticated so uh as you can go up if you go upstream and"
+  },
+  {
+   "start": 991.24,
+   "end": 995.58,
+   "speaker": null,
+   "text": "you can see where the order flow is coming from you can kind of be more aggressive on your pricing"
+  },
+  {
+   "start": 995.58,
+   "end": 1006.48,
+   "speaker": null,
+   "text": "And so kind of you don't want, I think the equilibrium is like most order flow doesn't hit the stock market because the stock market is anonymized by its nature."
+  },
+  {
+   "start": 1006.66,
+   "end": 1011.26,
+   "speaker": null,
+   "text": "So I'd say it's almost like it's become less of an HFT market."
+  },
+  {
+   "start": 1011.42,
+   "end": 1014.1,
+   "speaker": null,
+   "text": "It's just more, it's much more, that's much more of a deal market, right?"
+  },
+  {
+   "start": 1014.12,
+   "end": 1018.1,
+   "speaker": null,
+   "text": "Like you're a big trader, you got to go to the brokers, you got to make deals."
+  },
+  {
+   "start": 1018.54,
+   "end": 1022.82,
+   "speaker": null,
+   "text": "So it's kind of more institutionalized from that perspective."
+  },
+  {
+   "start": 1022.82,
+   "end": 1028.42,
+   "speaker": null,
+   "text": "It's definitely harder for somebody who's coming in as an individual or like a small team to make."
+  },
+  {
+   "start": 1028.52,
+   "end": 1030.86,
+   "speaker": null,
+   "text": "And definitely a lot of consolidation into a few big firms."
+  },
+  {
+   "start": 1032.08,
+   "end": 1033.06,
+   "speaker": null,
+   "text": "So let's transition."
+  },
+  {
+   "start": 1033.26,
+   "end": 1035.56,
+   "speaker": null,
+   "text": "Tell us a little bit about trading VIX futures."
+  },
+  {
+   "start": 1036.68,
+   "end": 1036.88,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 1037.14,
+   "end": 1037.32,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 1037.5,
+   "end": 1041.52,
+   "speaker": null,
+   "text": "So like I said, ES was a very competitive market."
+  },
+  {
+   "start": 1042.06,
+   "end": 1047.94,
+   "speaker": null,
+   "text": "And at some point, it got too competitive for kind of just a single guy to make money there."
+  },
+  {
+   "start": 1047.94,
+   "end": 1054.16,
+   "speaker": null,
+   "text": "Um, and so this was right around like when the VIX complex ETFs were getting kind of"
+  },
+  {
+   "start": 1054.16,
+   "end": 1054.6,
+   "speaker": null,
+   "text": "getting off."
+  },
+  {
+   "start": 1054.74,
+   "end": 1059.24,
+   "speaker": null,
+   "text": "Well, I guess they've been there for a while, but like VXX, XIV, those were like really"
+  },
+  {
+   "start": 1059.24,
+   "end": 1063.36,
+   "speaker": null,
+   "text": "popular, uh, 2015, 2016 XIV."
+  },
+  {
+   "start": 1063.36,
+   "end": 1066.94,
+   "speaker": null,
+   "text": "And there, there were kind of a lot of inefficiencies in VIX futures."
+  },
+  {
+   "start": 1066.94,
+   "end": 1069.16,
+   "speaker": null,
+   "text": "There were a lot of inefficiencies in that whole complex."
+  },
+  {
+   "start": 1069.16,
+   "end": 1073.9,
+   "speaker": null,
+   "text": "So kind of transitioned more towards what I'd call like a medium frequency trader in"
+  },
+  {
+   "start": 1073.9,
+   "end": 1074.74,
+   "speaker": null,
+   "text": "those markets."
+  },
+  {
+   "start": 1074.74,
+   "end": 1077.02,
+   "speaker": null,
+   "text": "Uh, so that was pretty interesting."
+  },
+  {
+   "start": 1077.02,
+   "end": 1083.02,
+   "speaker": null,
+   "text": "i think there was just a massive amount of retail uh retail interest in those markets for a while"
+  },
+  {
+   "start": 1083.02,
+   "end": 1088.02,
+   "speaker": null,
+   "text": "it was like everyone had like some theory about how to how to trade vix and i think a lot of people"
+  },
+  {
+   "start": 1088.02,
+   "end": 1092.24,
+   "speaker": null,
+   "text": "got bit by it but yeah i mean it was really interesting especially around like brexit and"
+  },
+  {
+   "start": 1092.24,
+   "end": 1099.98,
+   "speaker": null,
+   "text": "stuff and then uh and then when some of the etfs blew up and so a lot kind of yeah those are those"
+  },
+  {
+   "start": 1099.98,
+   "end": 1104.6,
+   "speaker": null,
+   "text": "are definitely uh definitely i think a lot of people a lot of people got bit one way or another"
+  },
+  {
+   "start": 1105.32,
+   "end": 1110.84,
+   "speaker": null,
+   "text": "Luckily, it never got really hit hard, and it was a pretty good trade for a while."
+  },
+  {
+   "start": 1111.56,
+   "end": 1113.48,
+   "speaker": null,
+   "text": "There were a lot of very obvious inefficiencies."
+  },
+  {
+   "start": 1113.7,
+   "end": 1116.46,
+   "speaker": null,
+   "text": "A lot of those ETFs were just massive amounts to the market."
+  },
+  {
+   "start": 1117.2,
+   "end": 1123.92,
+   "speaker": null,
+   "text": "I think it would be something like 80%, 90% of the open interest in the VX futures, and"
+  },
+  {
+   "start": 1123.92,
+   "end": 1127.38,
+   "speaker": null,
+   "text": "then they had to mechanically rebalance at certain times of the day, right?"
+  },
+  {
+   "start": 1127.38,
+   "end": 1133.76,
+   "speaker": null,
+   "text": "So if you're XIV, you have to stay 1x short if your UVXY was like 2x."
+  },
+  {
+   "start": 1134.56,
+   "end": 1135.7,
+   "speaker": null,
+   "text": "So it had the mechanics."
+  },
+  {
+   "start": 1135.94,
+   "end": 1139.88,
+   "speaker": null,
+   "text": "So you'd have these huge trades, and they'd happen at the same time every single day."
+  },
+  {
+   "start": 1140.38,
+   "end": 1142.62,
+   "speaker": null,
+   "text": "And everyone would kind of know them ahead of time."
+  },
+  {
+   "start": 1142.72,
+   "end": 1151.34,
+   "speaker": null,
+   "text": "So it's kind of very easy to, for a certain period, very easy to kind of see, OK, this is, you know, VX futures are going to move up or down at a certain point."
+  },
+  {
+   "start": 1151.76,
+   "end": 1156.7,
+   "speaker": null,
+   "text": "So, yeah, when you get a market like that, you should definitely, it's not going to be like that forever."
+  },
+  {
+   "start": 1156.7,
+   "end": 1168.16,
+   "speaker": null,
+   "text": "So my advice to any trader who finds himself in a market like that is definitely size up and take advantage of it while it's there because you don't know how long these alphas are going to last."
+  },
+  {
+   "start": 1169.46,
+   "end": 1173.02,
+   "speaker": null,
+   "text": "So I understand that you got into trading Turkish equities."
+  },
+  {
+   "start": 1174.08,
+   "end": 1178.02,
+   "speaker": null,
+   "text": "What attracted you to that market and what were the unique challenges there?"
+  },
+  {
+   "start": 1178.76,
+   "end": 1179.08,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 1179.38,
+   "end": 1180.58,
+   "speaker": null,
+   "text": "So I wanted to go back."
+  },
+  {
+   "start": 1180.72,
+   "end": 1185.72,
+   "speaker": null,
+   "text": "So I did the kind of VIX thing for medium frequency trading for a while."
+  },
+  {
+   "start": 1185.72,
+   "end": 1191.72,
+   "speaker": null,
+   "text": "um i wanted to go back to something more classical like high frequency kind of kind of missed missed"
+  },
+  {
+   "start": 1191.72,
+   "end": 1198.36,
+   "speaker": null,
+   "text": "the excitement of uh kind of trading microsecond level trading um also kind of going back like"
+  },
+  {
+   "start": 1198.36,
+   "end": 1203.08,
+   "speaker": null,
+   "text": "it was a always been like a computer science software guy and uh you know high frequency"
+  },
+  {
+   "start": 1203.08,
+   "end": 1206.92,
+   "speaker": null,
+   "text": "trading has a lot of just interesting things trying to push the edge of performance so wanted"
+  },
+  {
+   "start": 1206.92,
+   "end": 1213.64,
+   "speaker": null,
+   "text": "to go back into that world um at the time like i'm still now right like the major u.s markets"
+  },
+  {
+   "start": 1213.64,
+   "end": 1220.5,
+   "speaker": null,
+   "text": "were very very competitive so hard for uh someone an individual or small team to compete so i was"
+  },
+  {
+   "start": 1220.5,
+   "end": 1224.4,
+   "speaker": null,
+   "text": "looking for kind of markets that were large enough that would still make sense to trade if the"
+  },
+  {
+   "start": 1224.4,
+   "end": 1229.42,
+   "speaker": null,
+   "text": "market's very small you might be the best person but maybe make ten dollars a day so it's not"
+  },
+  {
+   "start": 1229.42,
+   "end": 1235.86,
+   "speaker": null,
+   "text": "not worth it uh you know or at least without like i'm not high frequency profile um market's very"
+  },
+  {
+   "start": 1235.86,
+   "end": 1239.78,
+   "speaker": null,
+   "text": "large it's going to be competitive and the biggest players are going to be there so it's kind of just"
+  },
+  {
+   "start": 1239.78,
+   "end": 1244.66,
+   "speaker": null,
+   "text": "looking you know kind of thought exactly actually at the time was looking at both at like crypto was"
+  },
+  {
+   "start": 1244.66,
+   "end": 1249.86,
+   "speaker": null,
+   "text": "kind of getting larger um and looking different emerging markets um in retrospect probably should"
+  },
+  {
+   "start": 1249.86,
+   "end": 1253.82,
+   "speaker": null,
+   "text": "have done crypto because it would have kept getting larger but uh that that would be later"
+  },
+  {
+   "start": 1253.82,
+   "end": 1260.58,
+   "speaker": null,
+   "text": "um though uh yeah i mean i was looking at a bunch of different emerging markets um turkey had made"
+  },
+  {
+   "start": 1260.58,
+   "end": 1266.76,
+   "speaker": null,
+   "text": "a lot of sense because it was uh just had recently transitioned to like a fully electronic stack so"
+  },
+  {
+   "start": 1266.76,
+   "end": 1272.12,
+   "speaker": null,
+   "text": "okay that's something you can do as as an electronic trader um and kind of met some"
+  },
+  {
+   "start": 1272.12,
+   "end": 1277.56,
+   "speaker": null,
+   "text": "local partners there who kind of knew had kind of knew the layout um had had connections with"
+  },
+  {
+   "start": 1277.56,
+   "end": 1282.44,
+   "speaker": null,
+   "text": "local brokers kind of all that other stuff can handle the business regulatory side of it so"
+  },
+  {
+   "start": 1282.44,
+   "end": 1288.36,
+   "speaker": null,
+   "text": "yeah we we started on a market making operation so uh that was also somewhat of a different move"
+  },
+  {
+   "start": 1288.36,
+   "end": 1293.72,
+   "speaker": null,
+   "text": "like like i said before uh it was mostly on the taker side of liquidity back when administrating"
+  },
+  {
+   "start": 1293.72,
+   "end": 1300.36,
+   "speaker": null,
+   "text": "the cme um so this was as a market maker um we're actually pretty large percent of the market um at"
+  },
+  {
+   "start": 1300.36,
+   "end": 1307.12,
+   "speaker": null,
+   "text": "one point we were if not the largest close to the largest uh market maker in in uh in turkish"
+  },
+  {
+   "start": 1307.12,
+   "end": 1314.66,
+   "speaker": null,
+   "text": "equities um yeah we did that did that for a while uh the funny part is is like as an hft trader you"
+  },
+  {
+   "start": 1314.66,
+   "end": 1320.44,
+   "speaker": null,
+   "text": "really know nothing about the stocks that you're trading so you know i there are still there are"
+  },
+  {
+   "start": 1320.44,
+   "end": 1325.84,
+   "speaker": null,
+   "text": "still pickers that i remember vividly because for either you know up or down days but uh to be"
+  },
+  {
+   "start": 1325.84,
+   "end": 1331.32,
+   "speaker": null,
+   "text": "honest i don't even know like what the companies did um so when you're an hft teacher you just"
+  },
+  {
+   "start": 1331.32,
+   "end": 1336.94,
+   "speaker": null,
+   "text": "look at like order book and charts and flows and and kind of all the other stuff and uh so you know"
+  },
+  {
+   "start": 1336.94,
+   "end": 1342.98,
+   "speaker": null,
+   "text": "whether you're trading turkish equities or uh cryptocurrencies or es futures or bonds it's all"
+  },
+  {
+   "start": 1342.98,
+   "end": 1347.48,
+   "speaker": null,
+   "text": "kind of this it's all kind of the same thing which is the nice part about like hft it's it's all kind"
+  },
+  {
+   "start": 1347.48,
+   "end": 1352.72,
+   "speaker": null,
+   "text": "of the the same thing regardless of what you're trading so so tell us about what attracted you to"
+  },
+  {
+   "start": 1352.72,
+   "end": 1359.22,
+   "speaker": null,
+   "text": "get into uh cryptocurrencies i mean i hear the skeptics say that uh they have no value um so"
+  },
+  {
+   "start": 1359.22,
+   "end": 1366.04,
+   "speaker": null,
+   "text": "what attracted you to cryptos yeah that's a good question uh well whether they have value or not"
+  },
+  {
+   "start": 1366.04,
+   "end": 1372.74,
+   "speaker": null,
+   "text": "people were trading them quite a bit so uh you know as uh as a trader at least like as as a you"
+  },
+  {
+   "start": 1372.74,
+   "end": 1379.1,
+   "speaker": null,
+   "text": "not a short-term trader. You really don't care that much about whether something is going to"
+  },
+  {
+   "start": 1379.1,
+   "end": 1383.92,
+   "speaker": null,
+   "text": "hold its value. You just care, does it have activity? Does it have liquidity? Are there"
+  },
+  {
+   "start": 1383.92,
+   "end": 1390.94,
+   "speaker": null,
+   "text": "counterparties? Can you make money off of it? So this was around 2020. I think everybody remember"
+  },
+  {
+   "start": 1390.94,
+   "end": 1396.26,
+   "speaker": null,
+   "text": "kind of that COVID year when everyone was locked up inside. So couldn't go out, couldn't do anything."
+  },
+  {
+   "start": 1396.26,
+   "end": 1403.02,
+   "speaker": null,
+   "text": "So I was looking for kind of a hobby originally, decided to get into the DeFi side of things."
+  },
+  {
+   "start": 1403.12,
+   "end": 1414.18,
+   "speaker": null,
+   "text": "So I kind of skipped over all the centralized exchanges, started trading stuff on the on-chain exchanges, the DEXs and everything, the decentralized exchanges there."
+  },
+  {
+   "start": 1415.18,
+   "end": 1424.26,
+   "speaker": null,
+   "text": "Kind of did what people call like MEV-type trading, which is basically like the high-frequency equivalent for decentralized trading."
+  },
+  {
+   "start": 1424.26,
+   "end": 1430.26,
+   "speaker": null,
+   "text": "trading started that just as a hobby um just wanted to learn more about the technology and"
+  },
+  {
+   "start": 1430.26,
+   "end": 1435.82,
+   "speaker": null,
+   "text": "then uh actually though kind of the kind of similar theme here is is it was an early market"
+  },
+  {
+   "start": 1435.82,
+   "end": 1441.9,
+   "speaker": null,
+   "text": "it was very inefficient and uh it was easy easy to be profitable um so it kind of made sense and"
+  },
+  {
+   "start": 1441.9,
+   "end": 1447.0,
+   "speaker": null,
+   "text": "said i should just kind of devote devote myself full-time to uh to trading trading this market"
+  },
+  {
+   "start": 1447.0,
+   "end": 1453.54,
+   "speaker": null,
+   "text": "um so yeah it's kind of similar there especially early on uh i wasn't as deep in the in the kind"
+  },
+  {
+   "start": 1453.54,
+   "end": 1458.66,
+   "speaker": null,
+   "text": "community so i was trading a bunch of coins and to be honest still don't know what some of those"
+  },
+  {
+   "start": 1458.66,
+   "end": 1462.66,
+   "speaker": null,
+   "text": "coins did but uh you know you could they go up they go down you can trade them you can make money"
+  },
+  {
+   "start": 1462.66,
+   "end": 1467.82,
+   "speaker": null,
+   "text": "uh-huh so give us an example like kind of kind of a dive into a particular"
+  },
+  {
+   "start": 1467.82,
+   "end": 1474.44,
+   "speaker": null,
+   "text": "coins or types of trades how long you held on to them what did you look for when you entered"
+  },
+  {
+   "start": 1474.44,
+   "end": 1481.0,
+   "speaker": null,
+   "text": "a trade chat with traders is proud to collaborate with sage trader a featured broker on chat with"
+  },
+  {
+   "start": 1481.0,
+   "end": 1487.16,
+   "speaker": null,
+   "text": "traders as traders we know the little things add up commissions executions routing platform costs"
+  },
+  {
+   "start": 1487.16,
+   "end": 1491.46,
+   "speaker": null,
+   "text": "and even being able to locate the stock you actually want to trade sage trader gives traders"
+  },
+  {
+   "start": 1491.46,
+   "end": 1496.02,
+   "speaker": null,
+   "text": "two ways to trade you can trade commission free u.s equities through their web and mobile platform"
+  },
+  {
+   "start": 1496.02,
+   "end": 1501.82,
+   "speaker": null,
+   "text": "or step up to sage trader pro if you're a day or swing trader looking for low cost active trading"
+  },
+  {
+   "start": 1501.82,
+   "end": 1507.88,
+   "speaker": null,
+   "text": "advanced order routing short locates options and access to platforms including dos trader pro and"
+  },
+  {
+   "start": 1507.88,
+   "end": 1513.9,
+   "speaker": null,
+   "text": "black arrow for high volume traders sage trader pro offers equity commissions as low as three"
+  },
+  {
+   "start": 1513.9,
+   "end": 1519.7,
+   "speaker": null,
+   "text": "mils per share and options as low as 10 cents per contract and their sage trader lab an ai powered"
+  },
+  {
+   "start": 1519.7,
+   "end": 1524.82,
+   "speaker": null,
+   "text": "stock screener a full performance analytics dashboard and built-in risk controls so you're"
+  },
+  {
+   "start": 1524.82,
+   "end": 1529.5,
+   "speaker": null,
+   "text": "not just trading you're actually tracking and improving how you trade with every trade they"
+  },
+  {
+   "start": 1529.5,
+   "end": 1534.6,
+   "speaker": null,
+   "text": "give back to the sage trader foundation choose commission-free trading or enjoy five mils a"
+  },
+  {
+   "start": 1534.6,
+   "end": 1540.28,
+   "speaker": null,
+   "text": "share commissions on SageTrader Pro for your first month. Claim your offer at sagetrader.com"
+  },
+  {
+   "start": 1540.28,
+   "end": 1545.68,
+   "speaker": null,
+   "text": "slash CWT. SageTrader is a member of FINRA and SIPC. Trading involves substantial risk. Terms,"
+  },
+  {
+   "start": 1545.74,
+   "end": 1550.88,
+   "speaker": null,
+   "text": "fees, and eligibility requirements apply. Ever watch a stock rip and think,"
+  },
+  {
+   "start": 1550.88,
+   "end": 1556.4,
+   "speaker": null,
+   "text": "I could have nailed that if I had real capital. The truth is many capable traders never reach"
+  },
+  {
+   "start": 1556.4,
+   "end": 1561.66,
+   "speaker": null,
+   "text": "their potential, not due to lack of skill, but lack of scale. Trade the Pool was built to solve"
+  },
+  {
+   "start": 1561.66,
+   "end": 1566.94,
+   "speaker": null,
+   "text": "exactly that. A firm designed for serious individuals who want access to the U.S. equity"
+  },
+  {
+   "start": 1566.94,
+   "end": 1572.48,
+   "speaker": null,
+   "text": "markets with meaningful buying power up to $200,000 without committing their own capital."
+  },
+  {
+   "start": 1572.72,
+   "end": 1577.42,
+   "speaker": null,
+   "text": "Get access to virtually every stock and ETF. Go long or short freely with the flexibility"
+  },
+  {
+   "start": 1577.42,
+   "end": 1582.86,
+   "speaker": null,
+   "text": "professional traders expect. You're evaluated on one thing, your ability to manage risk and"
+  },
+  {
+   "start": 1582.86,
+   "end": 1588.46,
+   "speaker": null,
+   "text": "execute with consistency. Meet the standard and you trade at scale. No subscriptions,"
+  },
+  {
+   "start": 1588.46,
+   "end": 1593.18,
+   "speaker": null,
+   "text": "no ongoing commitments. Whether you're still refining your strategy, a trader with experience"
+  },
+  {
+   "start": 1593.18,
+   "end": 1598.42,
+   "speaker": null,
+   "text": "who hasn't yet broken through, or a seasoned professional simply looking for more capital,"
+  },
+  {
+   "start": 1599.0,
+   "end": 1603.4,
+   "speaker": null,
+   "text": "Trade the Pool is built to meet you where you are and take you that next step further."
+  },
+  {
+   "start": 1603.7,
+   "end": 1609.46,
+   "speaker": null,
+   "text": "The markets have evolved, access has evolved, now so has the way traders operate within them."
+  },
+  {
+   "start": 1609.78,
+   "end": 1616.9,
+   "speaker": null,
+   "text": "Trade the Pool. This episode is brought to you by Indeed. You're ready to level up your business,"
+  },
+  {
+   "start": 1616.9,
+   "end": 1622.56,
+   "speaker": null,
+   "text": "but the pressure to find the right person to make that happen is intense. Indeed Sponsored Jobs can"
+  },
+  {
+   "start": 1622.56,
+   "end": 1627.98,
+   "speaker": null,
+   "text": "help carry the load. It boosts your job post to help it reach quality talent fast. Cut through"
+  },
+  {
+   "start": 1627.98,
+   "end": 1634.34,
+   "speaker": null,
+   "text": "the chaos with Indeed Sponsored Jobs. Get a $75 sponsored job credit at indeed.com slash podcast."
+  },
+  {
+   "start": 1634.78,
+   "end": 1639.72,
+   "speaker": null,
+   "text": "Terms and conditions apply. Hiring now? Then this is a job for Indeed Sponsored Jobs."
+  },
+  {
+   "start": 1642.12,
+   "end": 1648.62,
+   "speaker": null,
+   "text": "Yeah, that's a great question. I mean, basically, so I was, this was really interesting."
+  },
+  {
+   "start": 1648.66,
+   "end": 1657.86,
+   "speaker": null,
+   "text": "A lot of trades you technically hold for zero seconds in the sense that, so even higher than high-frequency trading."
+  },
+  {
+   "start": 1658.24,
+   "end": 1664.7,
+   "speaker": null,
+   "text": "But what you're looking for are basically mispricings."
+  },
+  {
+   "start": 1664.94,
+   "end": 1668.68,
+   "speaker": null,
+   "text": "Say one coin trades on different venues."
+  },
+  {
+   "start": 1670.08,
+   "end": 1676.18,
+   "speaker": null,
+   "text": "And the interesting thing is all the venues are on the same, or a lot of times they'll be on the same blockchain."
+  },
+  {
+   "start": 1676.18,
+   "end": 1683.68,
+   "speaker": null,
+   "text": "So you can do it at different venues across different chains, but you have one decentralized exchange on the same blockchain as another decentralized exchange."
+  },
+  {
+   "start": 1684.24,
+   "end": 1692.88,
+   "speaker": null,
+   "text": "Technically, you can, and the prices are out of whack, technically you can arbitrage that in a single transaction."
+  },
+  {
+   "start": 1694.06,
+   "end": 1703.86,
+   "speaker": null,
+   "text": "So you don't actually technically need, and this is even different than HFT, because you can do something similar where I buy Microsoft at NYSE and I sell at NASDAQ because it's a mispriced."
+  },
+  {
+   "start": 1703.86,
+   "end": 1707.04,
+   "speaker": null,
+   "text": "but you still technically have to hold it and you have risk and the price could move"
+  },
+  {
+   "start": 1707.04,
+   "end": 1712.64,
+   "speaker": null,
+   "text": "or you can sell it. The, the really interesting thing about this is you can do it in a single"
+  },
+  {
+   "start": 1712.64,
+   "end": 1718.56,
+   "speaker": null,
+   "text": "transaction. Um, and you can arbitrage, you can, you know, you can arbitrage between prices and"
+  },
+  {
+   "start": 1718.56,
+   "end": 1723.54,
+   "speaker": null,
+   "text": "technically truly take, truly take no risk. Um, so maybe transaction costs, but like those are"
+  },
+  {
+   "start": 1723.54,
+   "end": 1727.12,
+   "speaker": null,
+   "text": "small. And if, you know, the price happens to go back in line before you get there, someone gets"
+  },
+  {
+   "start": 1727.12,
+   "end": 1733.22,
+   "speaker": null,
+   "text": "there before you, you just don't execute it. And the really interesting thing is you actually don't,"
+  },
+  {
+   "start": 1733.22,
+   "end": 1741.62,
+   "speaker": null,
+   "text": "For a lot of these trades, you actually don't even need the capital to do them because in blockchain, there's a concept of flash loans."
+  },
+  {
+   "start": 1742.12,
+   "end": 1750.96,
+   "speaker": null,
+   "text": "So if you do something in a single transaction, you'll borrow money, oftentimes for no interest or very low interest."
+  },
+  {
+   "start": 1751.04,
+   "end": 1754.76,
+   "speaker": null,
+   "text": "You can borrow capital from some on-chain protocol."
+  },
+  {
+   "start": 1755.06,
+   "end": 1759.56,
+   "speaker": null,
+   "text": "You can take that capital, and you can do some operation with it."
+  },
+  {
+   "start": 1759.56,
+   "end": 1766.42,
+   "speaker": null,
+   "text": "And as long as you return the capital by the end of the transaction, like there's, you know, that's the security."
+  },
+  {
+   "start": 1766.54,
+   "end": 1768.74,
+   "speaker": null,
+   "text": "So you don't need to post collateral or anything like that."
+  },
+  {
+   "start": 1768.74,
+   "end": 1776.48,
+   "speaker": null,
+   "text": "So it was kind of, you know, it's kind of a very interesting world, like a whole bunch of new things, which is kind of why I found it so fascinating."
+  },
+  {
+   "start": 1777.66,
+   "end": 1788.32,
+   "speaker": null,
+   "text": "So you're noticing, for example, XYZ token on one decentralized exchange is higher priced than that same token on a different decentralized exchange."
+  },
+  {
+   "start": 1788.32,
+   "end": 1794.08,
+   "speaker": null,
+   "text": "and so what you manually go through and you're able to get this flash loan and somehow combine"
+  },
+  {
+   "start": 1794.08,
+   "end": 1799.46,
+   "speaker": null,
+   "text": "all this in one yeah exactly you're on different dexes though right you're on different dexes but"
+  },
+  {
+   "start": 1799.46,
+   "end": 1804.32,
+   "speaker": null,
+   "text": "from the same from within the same transaction you're able to enter because these are all just"
+  },
+  {
+   "start": 1804.32,
+   "end": 1809.66,
+   "speaker": null,
+   "text": "smart contracts so you're able to actually interact with multiple smart well first of all"
+  },
+  {
+   "start": 1809.66,
+   "end": 1814.9,
+   "speaker": null,
+   "text": "i should say you're definitely not doing it manual um the markets weren't that inefficient but uh"
+  },
+  {
+   "start": 1814.9,
+   "end": 1819.18,
+   "speaker": null,
+   "text": "Yeah, so a bot would do it, but yeah, exactly."
+  },
+  {
+   "start": 1819.4,
+   "end": 1824.96,
+   "speaker": null,
+   "text": "So you would write a bot, a program, and you usually run your own smart contract on the"
+  },
+  {
+   "start": 1824.96,
+   "end": 1829.9,
+   "speaker": null,
+   "text": "chain, and that, you know, you'd send it, you'd scan constantly for these imbalances"
+  },
+  {
+   "start": 1829.9,
+   "end": 1834.82,
+   "speaker": null,
+   "text": "and try to be the first person to close them, and you could look at, you know, one DEX or"
+  },
+  {
+   "start": 1834.82,
+   "end": 1839.58,
+   "speaker": null,
+   "text": "another DEX, get a flash loan from somewhere else if you needed to, and so if, you know,"
+  },
+  {
+   "start": 1839.58,
+   "end": 1845.48,
+   "speaker": null,
+   "text": "if it's higher you buy you buy on venue a you sell on venue b um you sometimes also would be"
+  },
+  {
+   "start": 1845.48,
+   "end": 1851.06,
+   "speaker": null,
+   "text": "like a triangle trade or or you no longer right so it might be uh you know usually the liquidity"
+  },
+  {
+   "start": 1851.06,
+   "end": 1857.12,
+   "speaker": null,
+   "text": "pools are paired with uh the two tokens so you know you might go from trade token a to token b"
+  },
+  {
+   "start": 1857.12,
+   "end": 1862.42,
+   "speaker": null,
+   "text": "and then token b to token c and then token c back to token a and you you know you hope that you have"
+  },
+  {
+   "start": 1862.42,
+   "end": 1867.84,
+   "speaker": null,
+   "text": "more token a than you you started with at the beginning so uh you know it's it's the same kind"
+  },
+  {
+   "start": 1867.84,
+   "end": 1875.04,
+   "speaker": null,
+   "text": "concept of arbitrage and financial markets just kind of done a different way. I see. So was this"
+  },
+  {
+   "start": 1875.04,
+   "end": 1881.2,
+   "speaker": null,
+   "text": "operating while you were asleep? I mean, you had these bots running 24-7. That's the other"
+  },
+  {
+   "start": 1881.2,
+   "end": 1889.18,
+   "speaker": null,
+   "text": "challenging part of the crypto market is it's 24-7. So when you're in regular traditional"
+  },
+  {
+   "start": 1889.18,
+   "end": 1894.38,
+   "speaker": null,
+   "text": "markets, at least like you said, you can sleep. The markets open, they close. When I was trading"
+  },
+  {
+   "start": 1894.38,
+   "end": 1900.84,
+   "speaker": null,
+   "text": "turkey that was like usually 2 a.m to 10 a.m so uh i did get used to you know needing alerts and"
+  },
+  {
+   "start": 1900.84,
+   "end": 1905.72,
+   "speaker": null,
+   "text": "you know sometimes you wake up in the middle of the night because the the pnl is is bad and you"
+  },
+  {
+   "start": 1905.72,
+   "end": 1911.0,
+   "speaker": null,
+   "text": "get kind of the alert on your phone but i did get used to automating stuff uh at least to do stuff"
+  },
+  {
+   "start": 1911.0,
+   "end": 1916.92,
+   "speaker": null,
+   "text": "while i was asleep but man when it's when it's 24 7 you're uh it's never it's never a break right"
+  },
+  {
+   "start": 1916.92,
+   "end": 1922.92,
+   "speaker": null,
+   "text": "like it's there's no saturday afternoon to chill out it's always pnl is running so you know i think"
+  },
+  {
+   "start": 1922.92,
+   "end": 1929.76,
+   "speaker": null,
+   "text": "I think that's kind of the maybe one one negative of the crypto space for people don't appreciate"
+  },
+  {
+   "start": 1929.76,
+   "end": 1935.3,
+   "speaker": null,
+   "text": "till they're till they're in it. And did you have to make frequent adjustments to your bots"
+  },
+  {
+   "start": 1935.3,
+   "end": 1942.3,
+   "speaker": null,
+   "text": "over time? Oh, no, I mean, that's a great question. Yeah, it was, you know, it was when I started in"
+  },
+  {
+   "start": 1942.3,
+   "end": 1947.1,
+   "speaker": null,
+   "text": "and this was like summer, summer 2020. This was like right when like DeFi was like kind of taking"
+  },
+  {
+   "start": 1947.1,
+   "end": 1951.18,
+   "speaker": null,
+   "text": "off. So it was like very new. I think everyone was trying to figure out what was going on."
+  },
+  {
+   "start": 1951.18,
+   "end": 1957.84,
+   "speaker": null,
+   "text": "um and i that was that was very different um and then obviously things things got rapidly more"
+  },
+  {
+   "start": 1957.84,
+   "end": 1963.58,
+   "speaker": null,
+   "text": "competitive uh more people came in um you would make adjustment yeah you'd have to make adjustments"
+  },
+  {
+   "start": 1963.58,
+   "end": 1967.0,
+   "speaker": null,
+   "text": "to your bots you'd have to look at different and and even like the you know the different"
+  },
+  {
+   "start": 1967.0,
+   "end": 1973.74,
+   "speaker": null,
+   "text": "dexes that were active were changing over time um you know like this was ever at that point anyone"
+  },
+  {
+   "start": 1973.74,
+   "end": 1979.82,
+   "speaker": null,
+   "text": "could launch like a dex and you know smash some some food token to it and you get a bunch of"
+  },
+  {
+   "start": 1979.82,
+   "end": 1985.1,
+   "speaker": null,
+   "text": "liquidity there uh and kind of do do all kinds of crazy stuff so yeah you'd constantly kind of"
+  },
+  {
+   "start": 1985.1,
+   "end": 1989.58,
+   "speaker": null,
+   "text": "have to have to keep up with the market but the nice thing about like a good and bad thing about"
+  },
+  {
+   "start": 1989.58,
+   "end": 1994.66,
+   "speaker": null,
+   "text": "crypto is it moves very fast it's very easy to set up like new exchange it right like setting up a"
+  },
+  {
+   "start": 1994.66,
+   "end": 2000.2,
+   "speaker": null,
+   "text": "new exchange in in traditional world is very difficult like the regulators there are no people"
+  },
+  {
+   "start": 2000.2,
+   "end": 2006.16,
+   "speaker": null,
+   "text": "have to trust you uh and defy right setting up a new exchange is just hit a button and you got a"
+  },
+  {
+   "start": 2006.16,
+   "end": 2010.34,
+   "speaker": null,
+   "text": "new one. So yeah, you're constantly, you're constantly like have to kind of keep, keep on"
+  },
+  {
+   "start": 2010.34,
+   "end": 2018.16,
+   "speaker": null,
+   "text": "top of things. So I imagine you've traded on a range of DEXs. What is your selection criteria"
+  },
+  {
+   "start": 2018.16,
+   "end": 2025.6,
+   "speaker": null,
+   "text": "for trusting a particular DEX? Yeah, that's a, that's a good question. It depends what you're"
+  },
+  {
+   "start": 2025.6,
+   "end": 2031.88,
+   "speaker": null,
+   "text": "doing on them. If you, if you're swapping the nice part of your swapping is like, you really"
+  },
+  {
+   "start": 2031.88,
+   "end": 2037.48,
+   "speaker": null,
+   "text": "don't have to deposit any money on a decentralized exchange you just you know you send your token in"
+  },
+  {
+   "start": 2037.48,
+   "end": 2046.2,
+   "speaker": null,
+   "text": "you get your token out um you there may be uh maybe right like you can't i guess there could"
+  },
+  {
+   "start": 2046.2,
+   "end": 2051.72,
+   "speaker": null,
+   "text": "be like malicious things in terms of like it was really malicious it could you know send you a fake"
+  },
+  {
+   "start": 2051.72,
+   "end": 2056.92,
+   "speaker": null,
+   "text": "swap or you know take your take one side of swap and not send it out but that'd be pretty pretty"
+  },
+  {
+   "start": 2056.92,
+   "end": 2064.1,
+   "speaker": null,
+   "text": "rare like so like no north korean dexas um would be would be criteria one um if you're actually"
+  },
+  {
+   "start": 2064.1,
+   "end": 2068.82,
+   "speaker": null,
+   "text": "putting money into it right you're you're kind of trusting trusting them over the longer term so"
+  },
+  {
+   "start": 2068.82,
+   "end": 2071.96,
+   "speaker": null,
+   "text": "like if you're providing liquidity uh right because that's the other side of the equation"
+  },
+  {
+   "start": 2071.96,
+   "end": 2076.46,
+   "speaker": null,
+   "text": "is there are swappers and then there are people who actually you know deposit liquidity in one"
+  },
+  {
+   "start": 2076.46,
+   "end": 2082.14,
+   "speaker": null,
+   "text": "form or another and you know if these are automated market makers uh usually you you know you you know"
+  },
+  {
+   "start": 2082.14,
+   "end": 2087.6,
+   "speaker": null,
+   "text": "you're in a pool and kind of the whole pool provides liquidity um that's yeah that's that's"
+  },
+  {
+   "start": 2087.6,
+   "end": 2092.12,
+   "speaker": null,
+   "text": "a harder criteria and a lot of times like people are providing liquidity and in defy it's very"
+  },
+  {
+   "start": 2092.12,
+   "end": 2098.04,
+   "speaker": null,
+   "text": "common like call like liquidity mining which means right like there are usually the tokens of the"
+  },
+  {
+   "start": 2098.04,
+   "end": 2103.5,
+   "speaker": null,
+   "text": "decks uh are are going so so it almost be like if you were quoting at the cme and the cme was giving"
+  },
+  {
+   "start": 2103.5,
+   "end": 2109.42,
+   "speaker": null,
+   "text": "you stock in the cme for every day you were active uh there so you know a big criteria there is like"
+  },
+  {
+   "start": 2109.42,
+   "end": 2113.92,
+   "speaker": null,
+   "text": "how much how much do i believe uh in in the the decks itself is going to be around like is this"
+  },
+  {
+   "start": 2113.92,
+   "end": 2120.54,
+   "speaker": null,
+   "text": "token going to be worth something um is a is it worth being there um yeah i think those those are"
+  },
+  {
+   "start": 2120.54,
+   "end": 2125.48,
+   "speaker": null,
+   "text": "like the major criteria now now things have like moved on to like well i i guess perk dexus are"
+  },
+  {
+   "start": 2125.48,
+   "end": 2131.42,
+   "speaker": null,
+   "text": "bigger um those are those have right like now you're dealing with leverage and those have kind"
+  },
+  {
+   "start": 2131.42,
+   "end": 2136.38,
+   "speaker": null,
+   "text": "of their whole uh that's that's a whole other can of worms in terms of uh like what you're looking"
+  },
+  {
+   "start": 2136.38,
+   "end": 2143.8,
+   "speaker": null,
+   "text": "for further. I remember back in that time when I first got into it, the crazily high yields that"
+  },
+  {
+   "start": 2143.8,
+   "end": 2149.74,
+   "speaker": null,
+   "text": "I could get as a liquidity provider on Uniswap and some of the other ones. Were you ever tempted"
+  },
+  {
+   "start": 2149.74,
+   "end": 2155.72,
+   "speaker": null,
+   "text": "to be a liquidity provider, get those yields, or take positions short-term or long-term in any"
+  },
+  {
+   "start": 2155.72,
+   "end": 2164.92,
+   "speaker": null,
+   "text": "crypto? Yeah, yeah. No, definitely. I mean, definitely took positions. Well, all three,"
+  },
+  {
+   "start": 2164.92,
+   "end": 2168.46,
+   "speaker": null,
+   "text": "yes so like the thing about crypto is you get into one thing and then you get you get into"
+  },
+  {
+   "start": 2168.46,
+   "end": 2175.68,
+   "speaker": null,
+   "text": "everything else um so uh yeah definitely like for the first point being a liquidity provider i think"
+  },
+  {
+   "start": 2175.68,
+   "end": 2182.44,
+   "speaker": null,
+   "text": "i there's definitely an art to it um because like like you said you get the yields but like what a"
+  },
+  {
+   "start": 2182.44,
+   "end": 2188.52,
+   "speaker": null,
+   "text": "lot of people don't realize is on the other side um you kind of have this position that isn't fixed"
+  },
+  {
+   "start": 2188.52,
+   "end": 2194.02,
+   "speaker": null,
+   "text": "right so especially like if it's a pool with like because usually the pools pair two tokens so like"
+  },
+  {
+   "start": 2194.02,
+   "end": 2198.86,
+   "speaker": null,
+   "text": "let's say they pair like USD and Ethereum and like the values of those fluctuate."
+  },
+  {
+   "start": 2198.94,
+   "end": 2202.22,
+   "speaker": null,
+   "text": "So as a liquidity provider, your positions are fluctuating with those."
+  },
+  {
+   "start": 2202.24,
+   "end": 2205.12,
+   "speaker": null,
+   "text": "And they're usually fluctuating in the wrong direction."
+  },
+  {
+   "start": 2205.12,
+   "end": 2208.08,
+   "speaker": null,
+   "text": "Because if ETH goes down, right, like what are people going to do?"
+  },
+  {
+   "start": 2208.14,
+   "end": 2212.92,
+   "speaker": null,
+   "text": "They're going to sell ETH into the pool and USD is going to be going out of the pool."
+  },
+  {
+   "start": 2212.92,
+   "end": 2218.34,
+   "speaker": null,
+   "text": "So as a liquidity provider, you're getting more ETH as it's going down and vice versa."
+  },
+  {
+   "start": 2218.5,
+   "end": 2220.62,
+   "speaker": null,
+   "text": "When ETH is going up, you're losing, right?"
+  },
+  {
+   "start": 2221.96,
+   "end": 2223.02,
+   "speaker": null,
+   "text": "You're selling ETH."
+  },
+  {
+   "start": 2223.02,
+   "end": 2237.96,
+   "speaker": null,
+   "text": "So I think a lot of times, like, those yields were somewhat misleading in the sense that, like, people, oh, like, I got, you know, whatever, 300% APR, but, like, I'm not seeing the other side of this, which is, you know, meeting a lot of volatility on the wrong side."
+  },
+  {
+   "start": 2237.96,
+   "end": 2242.56,
+   "speaker": null,
+   "text": "But I think like for a while, if you were intelligent about kind of actually measuring"
+  },
+  {
+   "start": 2242.56,
+   "end": 2247.38,
+   "speaker": null,
+   "text": "those things, I think very like not a ton of people were at the time, or even not like"
+  },
+  {
+   "start": 2247.38,
+   "end": 2251.42,
+   "speaker": null,
+   "text": "with the token emissions, sometimes things were just, you know, during, during like those"
+  },
+  {
+   "start": 2251.42,
+   "end": 2256.76,
+   "speaker": null,
+   "text": "DeFi summer to game days, like the tokens were some of the tokens had a lot of value"
+  },
+  {
+   "start": 2256.76,
+   "end": 2259.86,
+   "speaker": null,
+   "text": "that you're like, Oh, why does this thing have any value?"
+  },
+  {
+   "start": 2259.86,
+   "end": 2262.3,
+   "speaker": null,
+   "text": "But, you know, you know, it was, it powered the ecosystem."
+  },
+  {
+   "start": 2262.56,
+   "end": 2265.98,
+   "speaker": null,
+   "text": "And then to your point of short-term or long-term positions."
+  },
+  {
+   "start": 2265.98,
+   "end": 2275.64,
+   "speaker": null,
+   "text": "Yeah, definitely, definitely, you know, will hunt around in crypto, I think, from a fundamental perspective, especially when you're in it, you kind of know the teams."
+  },
+  {
+   "start": 2275.64,
+   "end": 2288.8,
+   "speaker": null,
+   "text": "And, like, I feel like the biggest thing you bet on in crypto is, like, if you're taking a longer-term position, if you're not doing, like, arbitrage or liquidity providing or, like, short-term trading, you know, the biggest thing is just, like, the team behind it."
+  },
+  {
+   "start": 2288.8,
+   "end": 2299.62,
+   "speaker": null,
+   "text": "I guess some is like the category, what you think is going to be big or not big, but usually if teams execute well, the tokens tend to be good bets."
+  },
+  {
+   "start": 2299.84,
+   "end": 2305.12,
+   "speaker": null,
+   "text": "And so when you're in crypto bots, you kind of get familiar with – there's not really a ton of people in the industry."
+  },
+  {
+   "start": 2305.36,
+   "end": 2309.98,
+   "speaker": null,
+   "text": "So you know, OK, these guys running this are pretty legit, so tokens are probably a good bet."
+  },
+  {
+   "start": 2309.98,
+   "end": 2318.82,
+   "speaker": null,
+   "text": "You mentioned the word perpetual. What are perpetuals or perps, and what do they offer the typical trader?"
+  },
+  {
+   "start": 2318.82,
+   "end": 2326.62,
+   "speaker": null,
+   "text": "perps are a crypto specific uh innovation um and it goes back to i guess technically somebody came"
+  },
+  {
+   "start": 2326.62,
+   "end": 2331.32,
+   "speaker": null,
+   "text": "up with the idea like way back in the 90s or 80s but they never really uh they never really got like"
+  },
+  {
+   "start": 2331.32,
+   "end": 2336.84,
+   "speaker": null,
+   "text": "um that day and i think there was like a number of implementation problems but but the idea with"
+  },
+  {
+   "start": 2336.84,
+   "end": 2345.18,
+   "speaker": null,
+   "text": "perpetual is it's uh it's it's a future that never expires so uh you know typically you know we all"
+  },
+  {
+   "start": 2345.18,
+   "end": 2350.24,
+   "speaker": null,
+   "text": "know and love futures and trading futures and those have obviously especially like financial"
+  },
+  {
+   "start": 2350.24,
+   "end": 2356.2,
+   "speaker": null,
+   "text": "futures have been a big part of uh of the you know the traditional financial markets is where"
+  },
+  {
+   "start": 2356.2,
+   "end": 2362.8,
+   "speaker": null,
+   "text": "we all trade es or nq or the you know the index futures instead of uh instead of the other we"
+  },
+  {
+   "start": 2362.8,
+   "end": 2366.22,
+   "speaker": null,
+   "text": "still trade the underlying stocks but right it's a lot easier to trade the futures especially if"
+  },
+  {
+   "start": 2366.22,
+   "end": 2371.46,
+   "speaker": null,
+   "text": "you want to do you know short-term swing trades or leverage or all that stuff um so perpetual"
+  },
+  {
+   "start": 2371.46,
+   "end": 2377.08,
+   "speaker": null,
+   "text": "is basically a future that never expires so i think like uh well originally it was bitmex i"
+  },
+  {
+   "start": 2377.08,
+   "end": 2385.22,
+   "speaker": null,
+   "text": "think it was introduced in 2016 so uh it was basically bitmex wanted to run an exchange uh"
+  },
+  {
+   "start": 2385.22,
+   "end": 2390.64,
+   "speaker": null,
+   "text": "they wanted to run a crypto exchange they didn't actually want to deal with dollars going in or"
+  },
+  {
+   "start": 2390.64,
+   "end": 2395.2,
+   "speaker": null,
+   "text": "out um right because like and you have to have banking relationships and all that stuff and"
+  },
+  {
+   "start": 2395.2,
+   "end": 2402.22,
+   "speaker": null,
+   "text": "that's fraught with all kinds of stuff. So there was just a Bitcoin-only exchange. You could only"
+  },
+  {
+   "start": 2402.22,
+   "end": 2407.02,
+   "speaker": null,
+   "text": "deposit Bitcoin, but you could take levered bets on Bitcoin. So that was kind of their book,"
+  },
+  {
+   "start": 2407.1,
+   "end": 2410.72,
+   "speaker": null,
+   "text": "because this is the first time you could really, I mean, you could kind of lever up at some of the"
+  },
+  {
+   "start": 2410.72,
+   "end": 2416.24,
+   "speaker": null,
+   "text": "other, but it was messy. So you take levered bets on Bitcoin, and their big thing was you put Bitcoin"
+  },
+  {
+   "start": 2416.24,
+   "end": 2423.18,
+   "speaker": null,
+   "text": "as margin, and now you could go long, lever short. And so it was huge. And so Perpetual is basically,"
+  },
+  {
+   "start": 2423.18,
+   "end": 2425.3,
+   "speaker": null,
+   "text": "Yeah, it was basically, and that was what they offered."
+  },
+  {
+   "start": 2425.4,
+   "end": 2429.34,
+   "speaker": null,
+   "text": "It was just an instrument where it never expires."
+  },
+  {
+   "start": 2429.44,
+   "end": 2430.18,
+   "speaker": null,
+   "text": "So it's like a future."
+  },
+  {
+   "start": 2430.4,
+   "end": 2431.92,
+   "speaker": null,
+   "text": "It trades linear."
+  },
+  {
+   "start": 2432.22,
+   "end": 2434.12,
+   "speaker": null,
+   "text": "So Bitcoin goes up, Bitcoin goes down."
+  },
+  {
+   "start": 2434.2,
+   "end": 2435.5,
+   "speaker": null,
+   "text": "There's a marked price to it."
+  },
+  {
+   "start": 2436.26,
+   "end": 2438.66,
+   "speaker": null,
+   "text": "It aims to just give linear exposure."
+  },
+  {
+   "start": 2438.66,
+   "end": 2446.04,
+   "speaker": null,
+   "text": "So if you're 50x levered on a perpetual, you have fifth, and Bitcoin goes up 1%, you should be up 50%."
+  },
+  {
+   "start": 2446.04,
+   "end": 2447.16,
+   "speaker": null,
+   "text": "That's the goal."
+  },
+  {
+   "start": 2448.42,
+   "end": 2449.44,
+   "speaker": null,
+   "text": "Similar to future."
+  },
+  {
+   "start": 2449.44,
+   "end": 2462.82,
+   "speaker": null,
+   "text": "The difference being futures have fixed expiries. Perpetuals don't because dealing with expiries are hard. People have to rule their positions. Once you do settlement, you have to deliver stuff, mark stuff."
+  },
+  {
+   "start": 2462.82,
+   "end": 2468.72,
+   "speaker": null,
+   "text": "So a perp just works by every hour, eight hours, 24 hours."
+  },
+  {
+   "start": 2468.86,
+   "end": 2471.4,
+   "speaker": null,
+   "text": "It depends, like, the specific exchange and their rules."
+  },
+  {
+   "start": 2471.66,
+   "end": 2477.32,
+   "speaker": null,
+   "text": "But every, you know, we'll call it every hour to every day about, there's a funding rate"
+  },
+  {
+   "start": 2477.32,
+   "end": 2482.92,
+   "speaker": null,
+   "text": "mechanism, and that basically works where the exchange will look at the price of the"
+  },
+  {
+   "start": 2482.92,
+   "end": 2486.2,
+   "speaker": null,
+   "text": "perp, or, you know, maybe we'll use some volume, you know, time-weighted thing, and we'll"
+  },
+  {
+   "start": 2486.2,
+   "end": 2487.62,
+   "speaker": null,
+   "text": "look at the price of the underline."
+  },
+  {
+   "start": 2487.62,
+   "end": 2489.1,
+   "speaker": null,
+   "text": "We'll see the difference."
+  },
+  {
+   "start": 2489.1,
+   "end": 2497.54,
+   "speaker": null,
+   "text": "and if the perp is more expensive than the underlying then uh longs have to pay shorts"
+  },
+  {
+   "start": 2497.54,
+   "end": 2502.74,
+   "speaker": null,
+   "text": "uh so right like like any any derivative there's equal amount of longs and shorts so uh right it's"
+  },
+  {
+   "start": 2502.74,
+   "end": 2506.76,
+   "speaker": null,
+   "text": "perfectly balanced so you know a million dollars is open interest there's a million dollars long"
+  },
+  {
+   "start": 2506.76,
+   "end": 2510.86,
+   "speaker": null,
+   "text": "million dollars short um it looks at the difference and it determines the funding rate"
+  },
+  {
+   "start": 2510.86,
+   "end": 2516.76,
+   "speaker": null,
+   "text": "and it says uh you know if the if the difference between the two is positive we want to push the"
+  },
+  {
+   "start": 2516.76,
+   "end": 2520.9,
+   "speaker": null,
+   "text": "price down right because like the goal was the perp should match you know be as close to the"
+  },
+  {
+   "start": 2520.9,
+   "end": 2527.1,
+   "speaker": null,
+   "text": "spot price as possible uh we want to push the price down so therefore uh longs are going to pay"
+  },
+  {
+   "start": 2527.1,
+   "end": 2532.98,
+   "speaker": null,
+   "text": "shorts um right so it's more costly to be a long the more dislocated is going up and and kind of"
+  },
+  {
+   "start": 2532.98,
+   "end": 2538.14,
+   "speaker": null,
+   "text": "more attractive is to be a short and and vice versa if the price of the perp is below the price"
+  },
+  {
+   "start": 2538.14,
+   "end": 2543.68,
+   "speaker": null,
+   "text": "of the spot then uh shorts shorts pay long right because like the mark you want to incentivize"
+  },
+  {
+   "start": 2543.68,
+   "end": 2548.9,
+   "speaker": null,
+   "text": "people to take the direction that pushes it back and this has actually been like very it's a kind"
+  },
+  {
+   "start": 2548.9,
+   "end": 2553.8,
+   "speaker": null,
+   "text": "of simple system has been very very successful um you know you put these funding things in and"
+  },
+  {
+   "start": 2553.8,
+   "end": 2558.64,
+   "speaker": null,
+   "text": "and perps do tend to track like track their underlying like pretty closely uh most of the"
+  },
+  {
+   "start": 2558.64,
+   "end": 2564.92,
+   "speaker": null,
+   "text": "time you know within as for the majors like bitcoin uh eth you know within a few basis points"
+  },
+  {
+   "start": 2564.92,
+   "end": 2570.4,
+   "speaker": null,
+   "text": "so um you know there's been a very successful system and it's kind of allows a very simple"
+  },
+  {
+   "start": 2570.4,
+   "end": 2577.12,
+   "speaker": null,
+   "text": "way for traders to get leverage um on a very wide variety of coins and simple implementing you don't"
+  },
+  {
+   "start": 2577.12,
+   "end": 2583.48,
+   "speaker": null,
+   "text": "have to worry about like expiries and stuff so i i arguably uh you know the biggest innovation"
+  },
+  {
+   "start": 2583.48,
+   "end": 2590.04,
+   "speaker": null,
+   "text": "that's actually come out of uh crypto in general oh wow hey interesting so uh let's talk about the"
+  },
+  {
+   "start": 2590.04,
+   "end": 2598.38,
+   "speaker": null,
+   "text": "october 10th 2025 crypto massacre uh where it was the largest liquidation event ever in crypto"
+  },
+  {
+   "start": 2598.38,
+   "end": 2604.48,
+   "speaker": null,
+   "text": "history with supposedly close to 20 billion dollars liquidated in a single day um what"
+  },
+  {
+   "start": 2604.48,
+   "end": 2612.5,
+   "speaker": null,
+   "text": "on earth caused this i mean how could this happen yeah that's uh yeah that's i that's uh i i think"
+  },
+  {
+   "start": 2612.5,
+   "end": 2618.9,
+   "speaker": null,
+   "text": "a lot of people nobody really knows for sure to to to be honest um there's been a lot of uh"
+  },
+  {
+   "start": 2618.9,
+   "end": 2624.38,
+   "speaker": null,
+   "text": "you know speculating about what's you know what the underlying thing is what broke a lot of"
+  },
+  {
+   "start": 2624.38,
+   "end": 2629.58,
+   "speaker": null,
+   "text": "conspiracy theories but uh what we do know is like you said it was a massive amount of liquidations"
+  },
+  {
+   "start": 2629.58,
+   "end": 2635.08,
+   "speaker": null,
+   "text": "uh largest ever i mean to be fair crypto is a lot more expensive you know a lot higher market cap"
+  },
+  {
+   "start": 2635.08,
+   "end": 2640.18,
+   "speaker": null,
+   "text": "than it was four years ago so there you know there were large liquidations then but on a smaller"
+  },
+  {
+   "start": 2640.18,
+   "end": 2645.86,
+   "speaker": null,
+   "text": "market cap uh but but pretty large people weren't expecting it wasn't on a ton of news it was on"
+  },
+  {
+   "start": 2645.86,
+   "end": 2651.5,
+   "speaker": null,
+   "text": "some like rare earth tariff type thing um but the market just kind of broke down and i think i think"
+  },
+  {
+   "start": 2651.5,
+   "end": 2657.2,
+   "speaker": null,
+   "text": "what happened is a lot of leverage had built up in the system for up from perps um so we're kind"
+  },
+  {
+   "start": 2657.2,
+   "end": 2664.7,
+   "speaker": null,
+   "text": "of going through a period where there's a lot of new um dexus specifically focused on perps um so"
+  },
+  {
+   "start": 2664.7,
+   "end": 2670.08,
+   "speaker": null,
+   "text": "like perp dexus so for a while it was you know spot dexus and kind of uniswap and what we talked"
+  },
+  {
+   "start": 2670.08,
+   "end": 2675.3,
+   "speaker": null,
+   "text": "talked about earlier now uh now kind of the technology is getting there where dexus can do"
+  },
+  {
+   "start": 2675.3,
+   "end": 2683.06,
+   "speaker": null,
+   "text": "perps um and then like a lot of dexes um if you're trading there you people can you know are getting"
+  },
+  {
+   "start": 2683.06,
+   "end": 2688.16,
+   "speaker": null,
+   "text": "tokens uh tokens from the you know the dex token are expecting to get the token or farming the"
+  },
+  {
+   "start": 2688.16,
+   "end": 2693.6,
+   "speaker": null,
+   "text": "airdrop so there's a lot of synthetic leverage built up into the system where people would who"
+  },
+  {
+   "start": 2693.6,
+   "end": 2699.1,
+   "speaker": null,
+   "text": "don't naturally have like a view on something would just you know we're taking positions on"
+  },
+  {
+   "start": 2699.1,
+   "end": 2704.74,
+   "speaker": null,
+   "text": "perps uh sometimes very levered uh you know just take a position because i said you know i'm"
+  },
+  {
+   "start": 2704.74,
+   "end": 2708.38,
+   "speaker": null,
+   "text": "hopefully going to get a token for this so i don't know i don't really know if bitcoin's going to go"
+  },
+  {
+   "start": 2708.38,
+   "end": 2713.34,
+   "speaker": null,
+   "text": "up or down but you know what i'm going to open a 5x long on it and on this exchange and you know"
+  },
+  {
+   "start": 2713.34,
+   "end": 2717.7,
+   "speaker": null,
+   "text": "they're probably gonna have a token soon and i'll get some tokens um and a lot of people were doing"
+  },
+  {
+   "start": 2717.7,
+   "end": 2721.7,
+   "speaker": null,
+   "text": "oh you know i'll open a 5x here and i'll short 5x here and i'm a hedge and i'm on different"
+  },
+  {
+   "start": 2721.7,
+   "end": 2727.38,
+   "speaker": null,
+   "text": "exchanges and you know i'm naturally balanced i'm learning tokens on both but the problem is uh"
+  },
+  {
+   "start": 2727.38,
+   "end": 2733.3,
+   "speaker": null,
+   "text": "yes you are hedged but your margins on two different clearinghouses so in a situation"
+  },
+  {
+   "start": 2733.3,
+   "end": 2737.86,
+   "speaker": null,
+   "text": "where things move very fast uh just because you have a profit over here doesn't mean you're not"
+  },
+  {
+   "start": 2737.86,
+   "end": 2744.5,
+   "speaker": null,
+   "text": "going to liquidate it over over here so uh a lot of a lot of leverage had built up into the system"
+  },
+  {
+   "start": 2744.5,
+   "end": 2748.82,
+   "speaker": null,
+   "text": "and i think when things started going and this was also true uncentralized exchanges as well"
+  },
+  {
+   "start": 2748.82,
+   "end": 2754.98,
+   "speaker": null,
+   "text": "as to think like binance had a huge amount of liquidations um when uh right like when stud"
+  },
+  {
+   "start": 2754.98,
+   "end": 2760.58,
+   "speaker": null,
+   "text": "started unwinding you kind of get this this feedback loop where uh a lot of people were um"
+  },
+  {
+   "start": 2760.58,
+   "end": 2764.92,
+   "speaker": null,
+   "text": "you know selling selling into a thinner and thinner book um a lot of order books just had"
+  },
+  {
+   "start": 2764.92,
+   "end": 2770.74,
+   "speaker": null,
+   "text": "no liquidity on one side uh and then when that happens there's technically something called like"
+  },
+  {
+   "start": 2770.74,
+   "end": 2775.52,
+   "speaker": null,
+   "text": "auto adl or auto deleveraging which was kind of really what shocked a lot of people because this"
+  },
+  {
+   "start": 2775.52,
+   "end": 2781.2,
+   "speaker": null,
+   "text": "this happens rare enough it happens every couple years it's one of those things that's rare enough"
+  },
+  {
+   "start": 2781.2,
+   "end": 2787.14,
+   "speaker": null,
+   "text": "people totally forget about it um it happens people totally forget about it it happens and"
+  },
+  {
+   "start": 2787.14,
+   "end": 2791.9,
+   "speaker": null,
+   "text": "then it takes a while and then people totally forget about it again and then it happens and"
+  },
+  {
+   "start": 2791.9,
+   "end": 2796.92,
+   "speaker": null,
+   "text": "you always have to relearn it just it just never uh you'll never remember it so basically the"
+  },
+  {
+   "start": 2796.92,
+   "end": 2803.62,
+   "speaker": null,
+   "text": "ideas on on these perp decks is one way they can support so much leverage um is because if the they"
+  },
+  {
+   "start": 2803.62,
+   "end": 2810.04,
+   "speaker": null,
+   "text": "have these liquidation mechanisms where uh you know if if there's ever too many people getting"
+  },
+  {
+   "start": 2810.04,
+   "end": 2814.26,
+   "speaker": null,
+   "text": "liquidated on one side there's just not enough liquidity in the market to absorb it uh what"
+  },
+  {
+   "start": 2814.26,
+   "end": 2819.88,
+   "speaker": null,
+   "text": "will happen is remember this derivative that's always balanced so there are you know if the"
+  },
+  {
+   "start": 2819.88,
+   "end": 2823.76,
+   "speaker": null,
+   "text": "loans are getting liquidated there are shorts on the other side and so if there's no liquidity"
+  },
+  {
+   "start": 2823.76,
+   "end": 2828.74,
+   "speaker": null,
+   "text": "naturally in the market what happens is they start forced closing winners a lot of people were kind"
+  },
+  {
+   "start": 2828.74,
+   "end": 2833.34,
+   "speaker": null,
+   "text": "of shocked because they didn't realize they thought they were really in profit uh their"
+  },
+  {
+   "start": 2833.34,
+   "end": 2838.44,
+   "speaker": null,
+   "text": "positions got forced closed sometimes at prices that you know were they didn't expect right they"
+  },
+  {
+   "start": 2838.44,
+   "end": 2843.42,
+   "speaker": null,
+   "text": "they thought okay bitcoin you know i'm short bitcoin it's at 102 wait what the hell like"
+  },
+  {
+   "start": 2843.42,
+   "end": 2849.88,
+   "speaker": null,
+   "text": "the system closed me out at you know 109 uh where's all my money um and then also going back"
+  },
+  {
+   "start": 2849.88,
+   "end": 2855.46,
+   "speaker": null,
+   "text": "to the people who are doing kind of those delta neutral trades um if you're getting forced closed"
+  },
+  {
+   "start": 2855.46,
+   "end": 2860.26,
+   "speaker": null,
+   "text": "out on one side on one exchange and you have a you know you're short on one exchange you're"
+  },
+  {
+   "start": 2860.26,
+   "end": 2864.56,
+   "speaker": null,
+   "text": "closed down and you're long on another you're getting you're not hedged anymore um so now now"
+  },
+  {
+   "start": 2864.56,
+   "end": 2871.36,
+   "speaker": null,
+   "text": "you have like losses so i think what the biggest takeaway from october 10th was a lot of people"
+  },
+  {
+   "start": 2871.36,
+   "end": 2876.98,
+   "speaker": null,
+   "text": "who thought they were safe from the perspective of maybe they're in these altcoins and they were"
+  },
+  {
+   "start": 2876.98,
+   "end": 2881.1,
+   "speaker": null,
+   "text": "comfortable with the leverage or they were heads between venues and they thought they could manage"
+  },
+  {
+   "start": 2881.1,
+   "end": 2887.34,
+   "speaker": null,
+   "text": "that ended up getting kind of burned and you know typically in a lot of like financial stuff"
+  },
+  {
+   "start": 2887.34,
+   "end": 2892.1,
+   "speaker": null,
+   "text": "it's not so much the amount of losses is when people feel like they're safe and they get you"
+  },
+  {
+   "start": 2892.1,
+   "end": 2897.16,
+   "speaker": null,
+   "text": "know burned then they tend to be you know those tend to be worse for like financial markets people"
+  },
+  {
+   "start": 2897.16,
+   "end": 2901.82,
+   "speaker": null,
+   "text": "get a lot more skiddy. But the thing is, is that weren't the perps, I mean, the perps are"
+  },
+  {
+   "start": 2901.82,
+   "end": 2906.24,
+   "speaker": null,
+   "text": "influenced by what happens in the spot market, right? Like at the big centralized exchanges."
+  },
+  {
+   "start": 2906.24,
+   "end": 2913.38,
+   "speaker": null,
+   "text": "And I noticed that some of these well-known coins would go down 60, 70, 80% in minutes."
+  },
+  {
+   "start": 2914.22,
+   "end": 2919.2,
+   "speaker": null,
+   "text": "So what happened there? Did the market makers on the centralized exchanges just pull back"
+  },
+  {
+   "start": 2919.2,
+   "end": 2925.72,
+   "speaker": null,
+   "text": "suddenly? I mean, I don't understand why, how could they drop so much in such a short period"
+  },
+  {
+   "start": 2925.72,
+   "end": 2935.28,
+   "speaker": null,
+   "text": "of time. Do the perps wag the dog? Yeah, yeah. So it seems like, yeah, two things there. One"
+  },
+  {
+   "start": 2935.28,
+   "end": 2941.4,
+   "speaker": null,
+   "text": "you touched on is, one, there are, you know, most coins have market makers, and that's very"
+  },
+  {
+   "start": 2941.4,
+   "end": 2947.16,
+   "speaker": null,
+   "text": "typical. You know, you have formal market making agreements. So, you know, if you're an altcoin"
+  },
+  {
+   "start": 2947.16,
+   "end": 2953.66,
+   "speaker": null,
+   "text": "and you're listing on Binance or whatever, you know, you'll typically retain a market maker."
+  },
+  {
+   "start": 2953.66,
+   "end": 2958.68,
+   "speaker": null,
+   "text": "and uh you know the model there is typically like what's called the call loan model so uh the"
+  },
+  {
+   "start": 2958.68,
+   "end": 2963.96,
+   "speaker": null,
+   "text": "project will you know loan one two percent whatever some some person some small percent of"
+  },
+  {
+   "start": 2963.96,
+   "end": 2968.34,
+   "speaker": null,
+   "text": "the token supply to the market maker and the market maker comes in and uses that to make sure"
+  },
+  {
+   "start": 2968.34,
+   "end": 2975.18,
+   "speaker": null,
+   "text": "there's always liquidity um in the order book and you know uh they kind of have requirements they"
+  },
+  {
+   "start": 2975.18,
+   "end": 2980.64,
+   "speaker": null,
+   "text": "have to have you know 99 uptime or you know within 99 of the time they have to have so much depth in"
+  },
+  {
+   "start": 2980.64,
+   "end": 2986.84,
+   "speaker": null,
+   "text": "the order book um but you know they have that one percent wiggle room so uh you know they tend to"
+  },
+  {
+   "start": 2986.84,
+   "end": 2992.6,
+   "speaker": null,
+   "text": "use that one percent wiggle room during the periods kind of when when you need the most so"
+  },
+  {
+   "start": 2992.6,
+   "end": 2997.58,
+   "speaker": null,
+   "text": "i think what happened is you know a lot of market makers just you know earned like even though they"
+  },
+  {
+   "start": 2997.58,
+   "end": 3003.38,
+   "speaker": null,
+   "text": "had obligations they earned off and who knows who's people speculate but like you might just"
+  },
+  {
+   "start": 3003.38,
+   "end": 3008.3,
+   "speaker": null,
+   "text": "say hey like this coin is way too much volatility it's not worth for me to quote uh you meet my"
+  },
+  {
+   "start": 3008.3,
+   "end": 3012.34,
+   "speaker": null,
+   "text": "quoting obligations right now. I'm just going to go offline. I've got other problems, great,"
+  },
+  {
+   "start": 3012.42,
+   "end": 3015.14,
+   "speaker": null,
+   "text": "because usually they're trading a bunch. They're big trading firms. They trade other things."
+  },
+  {
+   "start": 3015.48,
+   "end": 3020.2,
+   "speaker": null,
+   "text": "I got enough other problems. I'm just going to turn off this system for an hour or whatever."
+  },
+  {
+   "start": 3020.9,
+   "end": 3026.54,
+   "speaker": null,
+   "text": "As long as I quote 100 hours for the rest of the week, I'll be fine. I'll meet my obligations."
+  },
+  {
+   "start": 3027.44,
+   "end": 3033.18,
+   "speaker": null,
+   "text": "So that was one. Like you said, the other thing is on Binance and a lot of the centralized"
+  },
+  {
+   "start": 3033.18,
+   "end": 3040.1,
+   "speaker": null,
+   "text": "exchanges, you can use your spot holding as collateral for the perps. So, you know, like"
+  },
+  {
+   "start": 3040.1,
+   "end": 3047.24,
+   "speaker": null,
+   "text": "you said, the kind of the tail can wag the dog there because, you know, normally it should be"
+  },
+  {
+   "start": 3047.24,
+   "end": 3051.4,
+   "speaker": null,
+   "text": "the spot markets kind of determine the pricing on the perps. But, you know, what can happen is"
+  },
+  {
+   "start": 3051.4,
+   "end": 3056.84,
+   "speaker": null,
+   "text": "if somebody is putting, you know, and somebody is on Binance that has spot holdings and they're"
+  },
+  {
+   "start": 3056.84,
+   "end": 3060.58,
+   "speaker": null,
+   "text": "using that as collateral on their perps and their perps are underwater because they're leveraged"
+  },
+  {
+   "start": 3060.58,
+   "end": 3065.54,
+   "speaker": null,
+   "text": "on that finance is going to come in and say okay i'm liquidating your coins and a lot of times"
+  },
+  {
+   "start": 3065.54,
+   "end": 3070.1,
+   "speaker": null,
+   "text": "i'm going to liquidate your most illiquid coins first because i you know i want to"
+  },
+  {
+   "start": 3070.1,
+   "end": 3073.54,
+   "speaker": null,
+   "text": "i want to get that out of my system like i don't want that collateral like i want to push that"
+  },
+  {
+   "start": 3073.54,
+   "end": 3079.62,
+   "speaker": null,
+   "text": "collateral out out of the door first um so yeah i think that's what happened on on a lot of coins"
+  },
+  {
+   "start": 3079.62,
+   "end": 3084.9,
+   "speaker": null,
+   "text": "is that you know if you a big whale got liquidated and happened to be holding that coin like you get"
+  },
+  {
+   "start": 3084.9,
+   "end": 3090.34,
+   "speaker": null,
+   "text": "slammed into the into the order book plus right no liquidity because the market makers are gone"
+  },
+  {
+   "start": 3090.34,
+   "end": 3092.9,
+   "speaker": null,
+   "text": "So kind of recipe for disaster there."
+  },
+  {
+   "start": 3093.4,
+   "end": 3110.52,
+   "speaker": null,
+   "text": "So I noticed that on the hyperliquid decks, one of the largest decks out there, on this day, their liquidity vault, one can invest in, had its largest single jump on that day when everyone gets liquidated."
+  },
+  {
+   "start": 3111.0,
+   "end": 3118.56,
+   "speaker": null,
+   "text": "How can their vault – what is that exactly, and how can it go up so much on a day where everyone gets cleaned out?"
+  },
+  {
+   "start": 3118.56,
+   "end": 3125.34,
+   "speaker": null,
+   "text": "yeah that's a good that's a good question um well i guess the first thing to keep in mind"
+  },
+  {
+   "start": 3125.34,
+   "end": 3131.92,
+   "speaker": null,
+   "text": "is that uh you know these are zero-sum markets so anytime uh somebody's making losing money"
+  },
+  {
+   "start": 3131.92,
+   "end": 3137.72,
+   "speaker": null,
+   "text": "there's always somebody sitting on the other side right like if there's btc perps uh for every long"
+  },
+  {
+   "start": 3137.72,
+   "end": 3143.42,
+   "speaker": null,
+   "text": "there's a short uh there's no actual btc underneath it so somebody's getting cleaned out somebody's"
+  },
+  {
+   "start": 3143.42,
+   "end": 3147.26,
+   "speaker": null,
+   "text": "somebody's making money and it doesn't necessarily mean it's the vault but uh it doesn't mean like"
+  },
+  {
+   "start": 3147.26,
+   "end": 3152.84,
+   "speaker": null,
+   "text": "usually when when people are losing there's there's somebody winning on the other side"
+  },
+  {
+   "start": 3152.84,
+   "end": 3158.32,
+   "speaker": null,
+   "text": "or always and it just is who that is so so the vault and hyperliquid's pretty interesting"
+  },
+  {
+   "start": 3158.32,
+   "end": 3167.44,
+   "speaker": null,
+   "text": "it does two things one one it's a market maker so it originally started because right like coins"
+  },
+  {
+   "start": 3167.44,
+   "end": 3172.64,
+   "speaker": null,
+   "text": "need liquidity when when markets get bootstrapped and so it was kind of the the standard market"
+  },
+  {
+   "start": 3172.64,
+   "end": 3176.32,
+   "speaker": null,
+   "text": "maker and it was kind of interesting because it was the first time like you could really deposit"
+  },
+  {
+   "start": 3176.32,
+   "end": 3181.82,
+   "speaker": null,
+   "text": "into a market making strategy as like a retail user um you know market makers tend to can have"
+  },
+  {
+   "start": 3181.82,
+   "end": 3186.3,
+   "speaker": null,
+   "text": "very good returns at least like in terms of risk adjusted uh returns so it's pretty attractive"
+  },
+  {
+   "start": 3186.3,
+   "end": 3191.16,
+   "speaker": null,
+   "text": "um over time it's kind of stepped back from that role because other market makers have come in"
+  },
+  {
+   "start": 3191.16,
+   "end": 3196.82,
+   "speaker": null,
+   "text": "to the into hyperliquid it's obviously been very successful um other market makers have come in"
+  },
+  {
+   "start": 3196.82,
+   "end": 3201.76,
+   "speaker": null,
+   "text": "have gotten comfortable with the system um and they can kind of do a better job than like this"
+  },
+  {
+   "start": 3201.76,
+   "end": 3208.32,
+   "speaker": null,
+   "text": "relatively simple system that the vault was using. So they don't make a ton of markets anymore. But"
+  },
+  {
+   "start": 3208.32,
+   "end": 3214.96,
+   "speaker": null,
+   "text": "what they do do is they provide a backstop for liquidation. So going back to what we were talking"
+  },
+  {
+   "start": 3214.96,
+   "end": 3222.02,
+   "speaker": null,
+   "text": "about before, there is this liquidation cascade when positions are liquidated on hyperliquid"
+  },
+  {
+   "start": 3222.02,
+   "end": 3228.32,
+   "speaker": null,
+   "text": "specifically. And then a lot of both centralized exchanges and DEXs work basically this way."
+  },
+  {
+   "start": 3228.32,
+   "end": 3231.2,
+   "speaker": null,
+   "text": "First, they'll take the liquidated position."
+  },
+  {
+   "start": 3231.62,
+   "end": 3237.22,
+   "speaker": null,
+   "text": "They will try to – you obviously got to close it out, so they'll try to sell it through the order book."
+  },
+  {
+   "start": 3238.56,
+   "end": 3244.1,
+   "speaker": null,
+   "text": "If there's not enough liquidity in the order book, the next step is there's a backstop."
+  },
+  {
+   "start": 3244.2,
+   "end": 3246.4,
+   "speaker": null,
+   "text": "In this case, it's the vault and some other exchanges."
+  },
+  {
+   "start": 3246.58,
+   "end": 3247.8,
+   "speaker": null,
+   "text": "It might be an insurance fund."
+  },
+  {
+   "start": 3249.06,
+   "end": 3252.84,
+   "speaker": null,
+   "text": "FTX actually had an interesting model here, and I did other things wrong, obviously."
+  },
+  {
+   "start": 3252.98,
+   "end": 3256.1,
+   "speaker": null,
+   "text": "But they had an interesting model here where they had special backstop providers."
+  },
+  {
+   "start": 3256.1,
+   "end": 3261.86,
+   "speaker": null,
+   "text": "But they all have like some sort of backstop provider because sometimes things will just won't be enough in the order book."
+  },
+  {
+   "start": 3262.26,
+   "end": 3269.14,
+   "speaker": null,
+   "text": "That will step in and kind of absorb the liquidation at a pretty disadvantageous price."
+  },
+  {
+   "start": 3270.54,
+   "end": 3272.8,
+   "speaker": null,
+   "text": "So it tends to be very profitable, right?"
+  },
+  {
+   "start": 3272.84,
+   "end": 3278.84,
+   "speaker": null,
+   "text": "Because you are absorbing kind of these liquidations that obviously they're not informed."
+  },
+  {
+   "start": 3278.94,
+   "end": 3280.26,
+   "speaker": null,
+   "text": "They're not like informed traders."
+  },
+  {
+   "start": 3280.52,
+   "end": 3281.98,
+   "speaker": null,
+   "text": "They're not telling you anything."
+  },
+  {
+   "start": 3282.16,
+   "end": 3284.34,
+   "speaker": null,
+   "text": "So you're kind of sitting on the other side of liquidation."
+  },
+  {
+   "start": 3284.34,
+   "end": 3289.92,
+   "speaker": null,
+   "text": "you're getting pretty good fills um the hyper liquid vault does do that it's the only like"
+  },
+  {
+   "start": 3289.92,
+   "end": 3295.82,
+   "speaker": null,
+   "text": "system that does that uh the problem is that the vault basically fills up or takes too many losses"
+  },
+  {
+   "start": 3295.82,
+   "end": 3300.96,
+   "speaker": null,
+   "text": "or can't uh or can't absorb it even with its own collateral because it is just another trader in"
+  },
+  {
+   "start": 3300.96,
+   "end": 3306.38,
+   "speaker": null,
+   "text": "the system can absorb in its own collateral then you go over to the adl mechanism so i think what"
+  },
+  {
+   "start": 3306.38,
+   "end": 3312.58,
+   "speaker": null,
+   "text": "was interesting about the hyper liquid vault and i think the vault itself got liquidated a couple"
+  },
+  {
+   "start": 3312.58,
+   "end": 3318.4,
+   "speaker": null,
+   "text": "times that night so it's p&l was up and down it's like it definitely it was taking risk right like"
+  },
+  {
+   "start": 3318.4,
+   "end": 3324.4,
+   "speaker": null,
+   "text": "it wasn't like just kind of printing money it was the vault itself was taking risk um but what it"
+  },
+  {
+   "start": 3324.4,
+   "end": 3331.14,
+   "speaker": null,
+   "text": "did do i think is it got to absorb a lot of liquidations um both as they were coming like"
+  },
+  {
+   "start": 3331.14,
+   "end": 3337.02,
+   "speaker": null,
+   "text": "on coins that before they kind of got totally wiped out so so got it basically bought the"
+  },
+  {
+   "start": 3337.02,
+   "end": 3340.98,
+   "speaker": null,
+   "text": "bottom for a bunch of coins because it was kind of there and then like when it kept going down"
+  },
+  {
+   "start": 3340.98,
+   "end": 3345.84,
+   "speaker": null,
+   "text": "who got ADL'd out. And then, and then as coins went back up, it also got some liquidations on"
+  },
+  {
+   "start": 3345.84,
+   "end": 3352.12,
+   "speaker": null,
+   "text": "the other side. So, uh, yeah, it was, it's kind of when a lot of people are getting liquidated,"
+  },
+  {
+   "start": 3352.16,
+   "end": 3357.5,
+   "speaker": null,
+   "text": "you would expect like these systems to mostly do. Okay. You know, it depends a lot of chaos"
+  },
+  {
+   "start": 3357.5,
+   "end": 3365.88,
+   "speaker": null,
+   "text": "in the system, but, but yeah. So have you found any, uh, DEXs which have, um, I imagine each"
+  },
+  {
+   "start": 3365.88,
+   "end": 3372.12,
+   "speaker": null,
+   "text": "dex has its own adl parameters right and do you know of ones uh that are better than the others"
+  },
+  {
+   "start": 3372.12,
+   "end": 3380.22,
+   "speaker": null,
+   "text": "or that are quote more fair or have a better mechanism for doing this i mean the reality is"
+  },
+  {
+   "start": 3380.22,
+   "end": 3387.68,
+   "speaker": null,
+   "text": "that all dexes have to socialize or i'll say socialize loss or force loss at one point so"
+  },
+  {
+   "start": 3387.68,
+   "end": 3393.08,
+   "speaker": null,
+   "text": "like the ultimate would be like this just didn't exist at all but like unfortunately just the"
+  },
+  {
+   "start": 3393.08,
+   "end": 3397.64,
+   "speaker": null,
+   "text": "mechanics if you're gonna have leverage in the system you're gonna have people who are uh"
+  },
+  {
+   "start": 3397.64,
+   "end": 3403.42,
+   "speaker": null,
+   "text": "insufficient there are some moves that are so big that they're gonna have insufficient uh capital"
+  },
+  {
+   "start": 3403.42,
+   "end": 3408.9,
+   "speaker": null,
+   "text": "to cover those moves and right like you do have to have some mechanism the worst thing would be"
+  },
+  {
+   "start": 3408.9,
+   "end": 3414.78,
+   "speaker": null,
+   "text": "if you don't have it at all um and then the system could actually be insolvent so um even though like"
+  },
+  {
+   "start": 3414.78,
+   "end": 3421.34,
+   "speaker": null,
+   "text": "we'd all love it if that could never happen like you do need it to exist um i mean we we i'm"
+  },
+  {
+   "start": 3421.34,
+   "end": 3426.6,
+   "speaker": null,
+   "text": "building we're building a perplex in our project so like i am opinionated here um about like i think"
+  },
+  {
+   "start": 3426.6,
+   "end": 3431.48,
+   "speaker": null,
+   "text": "our approach is right but like we do think like the insurance fund model kind of makes sense and"
+  },
+  {
+   "start": 3431.48,
+   "end": 3436.76,
+   "speaker": null,
+   "text": "that is one problem with like hyper liquid doesn't have an insurance fund it has a vault but the vault"
+  },
+  {
+   "start": 3436.76,
+   "end": 3442.98,
+   "speaker": null,
+   "text": "itself doesn't take uh the vault itself doesn't take uh loss the vault will never take a fill"
+  },
+  {
+   "start": 3442.98,
+   "end": 3447.62,
+   "speaker": null,
+   "text": "that's a lot it can take a loss if it fills and the price goes against it but the vault itself"
+  },
+  {
+   "start": 3447.62,
+   "end": 3454.34,
+   "speaker": null,
+   "text": "will never actually take a loss into a liquidation so if a liquidation happens just too bad the vault"
+  },
+  {
+   "start": 3454.34,
+   "end": 3462.46,
+   "speaker": null,
+   "text": "will pass it on and can just not not fill it um and i think that's fine but uh like the insurance"
+  },
+  {
+   "start": 3462.46,
+   "end": 3467.64,
+   "speaker": null,
+   "text": "fund model makes sense where you're building up reserves and capital based on fees being the other"
+  },
+  {
+   "start": 3467.64,
+   "end": 3471.3,
+   "speaker": null,
+   "text": "thing is when there's when there's a lot of volatility there's a lot of fees right and like"
+  },
+  {
+   "start": 3471.3,
+   "end": 3476.3,
+   "speaker": null,
+   "text": "as those fees build up uh yeah like some should go to the exchange but you should also those are"
+  },
+  {
+   "start": 3476.3,
+   "end": 3481.06,
+   "speaker": null,
+   "text": "natural buffers or uh to kind of prevent these things so if you can add a little bit more buffer"
+  },
+  {
+   "start": 3481.06,
+   "end": 3490.0,
+   "speaker": null,
+   "text": "um buffer room i think that makes a lot of sense binance does have uh an insurance fund there's a"
+  },
+  {
+   "start": 3490.0,
+   "end": 3494.54,
+   "speaker": null,
+   "text": "lot of centralized exchanges perp dexas don't as much but the problem is centralized exchanges you"
+  },
+  {
+   "start": 3494.54,
+   "end": 3498.42,
+   "speaker": null,
+   "text": "really don't know what's happening uh the rules aren't clear and at least the nice part about"
+  },
+  {
+   "start": 3498.42,
+   "end": 3503.56,
+   "speaker": null,
+   "text": "perp dexas are you can see what's happening even if you disagree you can see what's happening um"
+  },
+  {
+   "start": 3503.56,
+   "end": 3507.38,
+   "speaker": null,
+   "text": "the centralized exchange. There were a lot of weird, there were a lot of undocumented things"
+  },
+  {
+   "start": 3507.38,
+   "end": 3513.3,
+   "speaker": null,
+   "text": "at Binance as well. Certain people had special ADL exemptions, um, and that didn't come out"
+  },
+  {
+   "start": 3513.3,
+   "end": 3518.94,
+   "speaker": null,
+   "text": "until that night. So, uh, you know, it's, it's, it's kind of pick your poison, I guess."
+  },
+  {
+   "start": 3519.74,
+   "end": 3526.64,
+   "speaker": null,
+   "text": "Ah, um, so what, what are you working on? Are you, you mentioned that you're working on something?"
+  },
+  {
+   "start": 3526.64,
+   "end": 3538.2,
+   "speaker": null,
+   "text": "Yeah, so we have a project, Ambient Finance, which was – we still do spot DEXs on Ethereum-based things."
+  },
+  {
+   "start": 3538.3,
+   "end": 3548.86,
+   "speaker": null,
+   "text": "But now we're building a PERP DEX on a new chain FOGO, which is kind of optimized to be a trader-specific chain, so much shorter block times, much higher scalability."
+  },
+  {
+   "start": 3548.86,
+   "end": 3554.84,
+   "speaker": null,
+   "text": "um the perk decks itself i think we have we have an interesting model where we kind of separate the"
+  },
+  {
+   "start": 3554.84,
+   "end": 3560.22,
+   "speaker": null,
+   "text": "clearinghouse from the exchange part and that that often hasn't been done in crypto the exchange and"
+  },
+  {
+   "start": 3560.22,
+   "end": 3565.44,
+   "speaker": null,
+   "text": "the clearinghouse tend to be uh you know unified into a single system which has some advantages"
+  },
+  {
+   "start": 3565.44,
+   "end": 3569.8,
+   "speaker": null,
+   "text": "but also some disadvantages especially like in this type of system there's not like clear"
+  },
+  {
+   "start": 3569.8,
+   "end": 3575.86,
+   "speaker": null,
+   "text": "clear delineation on credit and insurance and things like that um and yeah and just general"
+  },
+  {
+   "start": 3575.86,
+   "end": 3582.5,
+   "speaker": null,
+   "text": "working around uh kind of minimizing some of the toxic hft behavior as well so you hope to accomplish"
+  },
+  {
+   "start": 3582.5,
+   "end": 3587.44,
+   "speaker": null,
+   "text": "um kind of what are the main things you mentioned insurance fund and so tell us a little bit about"
+  },
+  {
+   "start": 3587.44,
+   "end": 3592.18,
+   "speaker": null,
+   "text": "that i mean oh yeah yeah so yeah i'd say like we're focusing on a couple things so one is uh"
+  },
+  {
+   "start": 3592.18,
+   "end": 3598.16,
+   "speaker": null,
+   "text": "we're trying to separate out the exchange from the clearinghouse so um you know traditionally"
+  },
+  {
+   "start": 3598.16,
+   "end": 3603.54,
+   "speaker": null,
+   "text": "in crypto the the model in crypto has always been clearing settlement exchange all happen"
+  },
+  {
+   "start": 3603.54,
+   "end": 3608.22,
+   "speaker": null,
+   "text": "at the same place and as we all know from like uh you know traditional finance those roles tend to"
+  },
+  {
+   "start": 3608.22,
+   "end": 3616.06,
+   "speaker": null,
+   "text": "be separated um separated out more which is uh you know kind of in addition right you like one"
+  },
+  {
+   "start": 3616.06,
+   "end": 3620.68,
+   "speaker": null,
+   "text": "thing is you can have clear clear lines of responsibility okay like where does stuff like"
+  },
+  {
+   "start": 3620.68,
+   "end": 3625.16,
+   "speaker": null,
+   "text": "insurance fund or like how do the rules work around that um and they're pretty clear clear"
+  },
+  {
+   "start": 3625.16,
+   "end": 3630.92,
+   "speaker": null,
+   "text": "layouts you can build a very uh without being tied to the exchange you can build kind of a much more"
+  },
+  {
+   "start": 3630.92,
+   "end": 3636.94,
+   "speaker": null,
+   "text": "uh security into into the clearinghouse side um the other interesting thing is like other people"
+  },
+  {
+   "start": 3636.94,
+   "end": 3641.26,
+   "speaker": null,
+   "text": "once you have a clearinghouse well one problem that's held back herp dexus is unlike like spot"
+  },
+  {
+   "start": 3641.26,
+   "end": 3646.14,
+   "speaker": null,
+   "text": "dexus they can't interoperate kind of in the way uh you know what we're talking about before with"
+  },
+  {
+   "start": 3646.14,
+   "end": 3650.52,
+   "speaker": null,
+   "text": "like the arbitrage between exchanges that's a lot harder herp dexus because you actually have to"
+  },
+  {
+   "start": 3650.52,
+   "end": 3656.3,
+   "speaker": null,
+   "text": "move the collateral over um things don't seamlessly interoperate but you know one interesting thing is"
+  },
+  {
+   "start": 3656.3,
+   "end": 3661.2,
+   "speaker": null,
+   "text": "if we have a clearinghouse that's kind of this base layer um you know even if we have an exchange"
+  },
+  {
+   "start": 3661.2,
+   "end": 3667.22,
+   "speaker": null,
+   "text": "uh vertical other people can hook their exchanges into into our clearinghouse um and so like"
+  },
+  {
+   "start": 3667.22,
+   "end": 3672.76,
+   "speaker": null,
+   "text": "ultimately right like the nice thing is people can experiment with different uh exchange models"
+  },
+  {
+   "start": 3672.76,
+   "end": 3677.24,
+   "speaker": null,
+   "text": "without having to build everything from scratch and kind of can innovate on that side and you"
+  },
+  {
+   "start": 3677.24,
+   "end": 3682.42,
+   "speaker": null,
+   "text": "know we can plug and play um and and then the other thing we're trying to accomplish on on the"
+  },
+  {
+   "start": 3682.42,
+   "end": 3690.74,
+   "speaker": null,
+   "text": "exchange side is being kind of avoiding some of the toxic HFT behavior that we talked about"
+  },
+  {
+   "start": 3690.74,
+   "end": 3697.22,
+   "speaker": null,
+   "text": "earlier in the interview. We're experimenting with kind of this, we've kind of been working"
+  },
+  {
+   "start": 3697.22,
+   "end": 3704.34,
+   "speaker": null,
+   "text": "on it with jump trading, which obviously a very big HFT firm is like huge in both crypto and"
+  },
+  {
+   "start": 3704.34,
+   "end": 3710.82,
+   "speaker": null,
+   "text": "traditional markets, but it's called what we call dual flow batch auction, similar to, it's pretty"
+  },
+  {
+   "start": 3710.82,
+   "end": 3716.0,
+   "speaker": null,
+   "text": "similar to traditional order book but it tries to uh use these kind of micro batch options to"
+  },
+  {
+   "start": 3716.0,
+   "end": 3721.96,
+   "speaker": null,
+   "text": "where takers compete more on price rather than speed so i think especially in a blockchain"
+  },
+  {
+   "start": 3721.96,
+   "end": 3727.48,
+   "speaker": null,
+   "text": "context that makes sense because blocks can't be faster than a certain speed um and we think like"
+  },
+  {
+   "start": 3727.48,
+   "end": 3732.74,
+   "speaker": null,
+   "text": "basically that takes a lot of the predatory trading out of the market makes things a lot easier for"
+  },
+  {
+   "start": 3732.74,
+   "end": 3737.66,
+   "speaker": null,
+   "text": "uh you know ordinary traders to you know if not make money it makes it harder for them to lose"
+  },
+  {
+   "start": 3737.66,
+   "end": 3744.86,
+   "speaker": null,
+   "text": "money at the very least. So yeah, I think we're just trying to kind of reinvent kind of a lot"
+  },
+  {
+   "start": 3744.86,
+   "end": 3750.4,
+   "speaker": null,
+   "text": "of the things in PerpDex space. Did you have any takeaways from the October 10th massacre"
+  },
+  {
+   "start": 3750.4,
+   "end": 3757.56,
+   "speaker": null,
+   "text": "and what happened on, say, Hyperliquid and others, kind of new lessons that you can incorporate into"
+  },
+  {
+   "start": 3757.56,
+   "end": 3764.44,
+   "speaker": null,
+   "text": "your system? And if so, was there kind of any takeaways that you got? This is Kevin. We hope"
+  },
+  {
+   "start": 3764.44,
+   "end": 3769.54,
+   "speaker": null,
+   "text": "you're enjoying this episode so far if you are take a second to leave a comment we read them all"
+  },
+  {
+   "start": 3769.54,
+   "end": 3773.94,
+   "speaker": null,
+   "text": "and truly care about what you think and if you haven't yet subscribed to our email list visit"
+  },
+  {
+   "start": 3773.94,
+   "end": 3779.1,
+   "speaker": null,
+   "text": "chatwithtraders.com and click subscribe so we can keep you posted on information that matters"
+  },
+  {
+   "start": 3779.1,
+   "end": 3784.8,
+   "speaker": null,
+   "text": "now back to the chat with our guest yeah i i mean i think the biggest takeaway is like number one"
+  },
+  {
+   "start": 3784.8,
+   "end": 3792.16,
+   "speaker": null,
+   "text": "like transparency about stuff ahead of time um and that's the uh you know if whatever the rules"
+  },
+  {
+   "start": 3792.16,
+   "end": 3798.0,
+   "speaker": null,
+   "text": "are if they're not clear ahead of time then people are going to be unhappy and i think even even some"
+  },
+  {
+   "start": 3798.0,
+   "end": 3804.48,
+   "speaker": null,
+   "text": "of the perp decks has had unexpected behavior and the documentation around them wasn't fantastic um"
+  },
+  {
+   "start": 3805.04,
+   "end": 3808.8,
+   "speaker": null,
+   "text": "maybe maybe if they were documented and the other thing about like a lot of these perp decks are"
+  },
+  {
+   "start": 3808.8,
+   "end": 3813.6,
+   "speaker": null,
+   "text": "they're they're closed source so you know that's something we're also trying to avoid so i don't"
+  },
+  {
+   "start": 3813.6,
+   "end": 3820.0,
+   "speaker": null,
+   "text": "know like how decentralized you can be um if you're if you're not open source um right because"
+  },
+  {
+   "start": 3820.0,
+   "end": 3824.16,
+   "speaker": null,
+   "text": "Because ultimately, if you're open source, everyone can check the code to see what happens."
+  },
+  {
+   "start": 3824.42,
+   "end": 3829.22,
+   "speaker": null,
+   "text": "But whether it was centralized exchanges or decentralized exchanges, I definitely think"
+  },
+  {
+   "start": 3829.22,
+   "end": 3834.4,
+   "speaker": null,
+   "text": "the biggest takeaway is just when things weren't transparent or ambiguous or behavior didn't"
+  },
+  {
+   "start": 3834.4,
+   "end": 3840.08,
+   "speaker": null,
+   "text": "quite match up with what people said they did, that hurts trust in the system, and that"
+  },
+  {
+   "start": 3840.08,
+   "end": 3841.76,
+   "speaker": null,
+   "text": "hurts your brand long-term."
+  },
+  {
+   "start": 3841.76,
+   "end": 3849.54,
+   "speaker": null,
+   "text": "At least one perpdex I found allows investors to actually invest in an insurance fund and"
+  },
+  {
+   "start": 3849.54,
+   "end": 3853.72,
+   "speaker": null,
+   "text": "to take the other side of that kind of trade and earn yield from that."
+  },
+  {
+   "start": 3854.08,
+   "end": 3860.66,
+   "speaker": null,
+   "text": "Do you anticipate offering any type of ability for people to invest in an insurance fund"
+  },
+  {
+   "start": 3860.66,
+   "end": 3862.9,
+   "speaker": null,
+   "text": "and take the more opposite side of the trade?"
+  },
+  {
+   "start": 3862.98,
+   "end": 3865.96,
+   "speaker": null,
+   "text": "Yeah, we actually think that's a pretty interesting model."
+  },
+  {
+   "start": 3866.92,
+   "end": 3870.44,
+   "speaker": null,
+   "text": "And we also think, you know, one thing that we're doing,"
+  },
+  {
+   "start": 3870.44,
+   "end": 3875.34,
+   "speaker": null,
+   "text": "a lot of perplexes basically live on like siloed systems."
+  },
+  {
+   "start": 3875.56,
+   "end": 3877.36,
+   "speaker": null,
+   "text": "So they're not technically on a blockchain."
+  },
+  {
+   "start": 3877.36,
+   "end": 3882.96,
+   "speaker": null,
+   "text": "they're they settle to a blockchain but a lot of times the the system runs off chain on a server"
+  },
+  {
+   "start": 3883.6,
+   "end": 3888.0,
+   "speaker": null,
+   "text": "so we're trying to put all of our systems very very on chain so so even something like an insurance"
+  },
+  {
+   "start": 3888.0,
+   "end": 3892.24,
+   "speaker": null,
+   "text": "but like we would be able to offer that um we could even take it a step further and say okay"
+  },
+  {
+   "start": 3892.24,
+   "end": 3898.16,
+   "speaker": null,
+   "text": "you can tokenize shares in the insurance fund potentially use that as collateral for uh you"
+  },
+  {
+   "start": 3898.16,
+   "end": 3902.48,
+   "speaker": null,
+   "text": "know for other things in the defy ecosystem potentially trunch it out so somebody says"
+  },
+  {
+   "start": 3902.48,
+   "end": 3908.22,
+   "speaker": null,
+   "text": "is, you know what, I'm very, you know, I want to be, you know, I want to be, you know, once the"
+  },
+  {
+   "start": 3908.22,
+   "end": 3912.3,
+   "speaker": null,
+   "text": "safer part, if someone else takes the first 10% of losses on the insurance bond, and I'll do the"
+  },
+  {
+   "start": 3912.3,
+   "end": 3918.86,
+   "speaker": null,
+   "text": "90% and get lower yield. So you can kind of turn those into the DeFi Legos that we all know and"
+  },
+  {
+   "start": 3918.86,
+   "end": 3926.66,
+   "speaker": null,
+   "text": "love. Oh, great. And when do you anticipate being able to launch your new platform for traders to"
+  },
+  {
+   "start": 3927.4,
+   "end": 3932.3,
+   "speaker": null,
+   "text": "Yeah, we should be out at the end of this year, if not very early next year."
+  },
+  {
+   "start": 3933.16,
+   "end": 3933.88,
+   "speaker": null,
+   "text": "Okay, great."
+  },
+  {
+   "start": 3934.18,
+   "end": 3936.76,
+   "speaker": null,
+   "text": "And just a couple other questions before we wrap up."
+  },
+  {
+   "start": 3937.36,
+   "end": 3941.16,
+   "speaker": null,
+   "text": "What are your thoughts on real-world assets and the tokenization?"
+  },
+  {
+   "start": 3941.52,
+   "end": 3944.36,
+   "speaker": null,
+   "text": "Is it a lot of hype, or is this the future of finance?"
+  },
+  {
+   "start": 3944.46,
+   "end": 3952.12,
+   "speaker": null,
+   "text": "And then the last part would be convertibility of crypto in the crypto sphere to be able to use it in day-to-day life."
+  },
+  {
+   "start": 3952.28,
+   "end": 3954.18,
+   "speaker": null,
+   "text": "Like, can I use it with a debit card?"
+  },
+  {
+   "start": 3954.18,
+   "end": 3959.56,
+   "speaker": null,
+   "text": "Can I know of any way that we can practically and easily use it on a day-to-day basis?"
+  },
+  {
+   "start": 3960.24,
+   "end": 3961.56,
+   "speaker": null,
+   "text": "Pay my mortgage with it."
+  },
+  {
+   "start": 3962.68,
+   "end": 3966.22,
+   "speaker": null,
+   "text": "Yeah, let me, I guess I'll answer the second question."
+  },
+  {
+   "start": 3966.58,
+   "end": 3967.56,
+   "speaker": null,
+   "text": "I'll go backwards."
+  },
+  {
+   "start": 3968.5,
+   "end": 3974.38,
+   "speaker": null,
+   "text": "Yeah, I think the biggest thing is getting integration into the banking system."
+  },
+  {
+   "start": 3975.14,
+   "end": 3979.26,
+   "speaker": null,
+   "text": "There's a lot of interesting things now with like crypto cards and a lot of the rails."
+  },
+  {
+   "start": 3979.26,
+   "end": 3985.5,
+   "speaker": null,
+   "text": "And obviously, the regulatory climate has changed, at least in the US, I think other places."
+  },
+  {
+   "start": 3986.02,
+   "end": 3994.4,
+   "speaker": null,
+   "text": "So banks are, I can't tell you, like two years ago, even just being a developer, like a developer, right?"
+  },
+  {
+   "start": 3994.92,
+   "end": 4002.56,
+   "speaker": null,
+   "text": "Like our banks would ask you for all, just having a checking account for your company was risky."
+  },
+  {
+   "start": 4002.56,
+   "end": 4009.0,
+   "speaker": null,
+   "text": "But now I think the financial system kind of wants to interoperate with cryptones, figuring out how to do that."
+  },
+  {
+   "start": 4009.0,
+   "end": 4012.96,
+   "speaker": null,
+   "text": "And obviously, things in traditional finance don't move quick."
+  },
+  {
+   "start": 4013.8,
+   "end": 4015.62,
+   "speaker": null,
+   "text": "There are lots of compliance things."
+  },
+  {
+   "start": 4015.92,
+   "end": 4020.82,
+   "speaker": null,
+   "text": "But once you kind of get moving, the ship is large."
+  },
+  {
+   "start": 4021.32,
+   "end": 4023.6,
+   "speaker": null,
+   "text": "So you just got to get it moving in the right direction."
+  },
+  {
+   "start": 4023.78,
+   "end": 4026.2,
+   "speaker": null,
+   "text": "I think we're moving there now."
+  },
+  {
+   "start": 4027.54,
+   "end": 4030.86,
+   "speaker": null,
+   "text": "That, I guess, kind of ties in with real-world assets as well."
+  },
+  {
+   "start": 4030.94,
+   "end": 4036.48,
+   "speaker": null,
+   "text": "I think for a while, those weren't on the blockchain because it was just way too much"
+  },
+  {
+   "start": 4036.48,
+   "end": 4041.12,
+   "speaker": null,
+   "text": "regulatory risk that the kind of regulators who are actually responsible for those real world"
+  },
+  {
+   "start": 4041.12,
+   "end": 4046.56,
+   "speaker": null,
+   "text": "assets would say like no way um to any type of tokenization i i think it's i think it's really"
+  },
+  {
+   "start": 4046.56,
+   "end": 4050.88,
+   "speaker": null,
+   "text": "useful like crypto rails are fantastic for it is why stable coins are so big because they're just"
+  },
+  {
+   "start": 4050.88,
+   "end": 4057.36,
+   "speaker": null,
+   "text": "easy to send easy to store um you know easy to move around um you know if you bring that same"
+  },
+  {
+   "start": 4057.36,
+   "end": 4065.04,
+   "speaker": null,
+   "text": "type of convenience and and mobility and uh low friction to you know stocks or bonds or other"
+  },
+  {
+   "start": 4065.04,
+   "end": 4072.82,
+   "speaker": null,
+   "text": "types of assets, I don't see why those aren't strictly better. How much of a pain right now"
+  },
+  {
+   "start": 4072.82,
+   "end": 4077.88,
+   "speaker": null,
+   "text": "is it to move stocks between brokerages versus just opening your wallets and here or there?"
+  },
+  {
+   "start": 4078.72,
+   "end": 4085.84,
+   "speaker": null,
+   "text": "So yeah, I think once it gets off the ground, it should, I think, take a lot of market share"
+  },
+  {
+   "start": 4085.84,
+   "end": 4090.56,
+   "speaker": null,
+   "text": "quickly. Great. Well, Doug, I'd like to thank you for coming on and chat with traders."
+  },
+  {
+   "start": 4091.14,
+   "end": 4091.7,
+   "speaker": null,
+   "text": "Thanks, Ian."
+  },
+  {
+   "start": 4091.9,
+   "end": 4092.36,
+   "speaker": null,
+   "text": "That was great."
+  },
+  {
+   "start": 4093.32,
+   "end": 4093.54,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 4093.72,
+   "end": 4095.8,
+   "speaker": null,
+   "text": "So how can our listeners reach you?"
+  },
+  {
+   "start": 4095.94,
+   "end": 4099.34,
+   "speaker": null,
+   "text": "And what's your website for your new platform?"
+  },
+  {
+   "start": 4100.22,
+   "end": 4100.42,
+   "speaker": null,
+   "text": "Yeah."
+  },
+  {
+   "start": 4100.68,
+   "end": 4103.0,
+   "speaker": null,
+   "text": "So they can reach us."
+  },
+  {
+   "start": 4103.44,
+   "end": 4105.88,
+   "speaker": null,
+   "text": "The biggest, I guess, easiest way is follow us on Twitter."
+  },
+  {
+   "start": 4106.02,
+   "end": 4110.56,
+   "speaker": null,
+   "text": "So we're at ambient finance, at ambient underscore finance."
+  },
+  {
+   "start": 4110.56,
+   "end": 4114.4,
+   "speaker": null,
+   "text": "And our website is ambient.finance."
+  },
+  {
+   "start": 4115.26,
+   "end": 4117.36,
+   "speaker": null,
+   "text": "And that's where our platform will be."
+  },
+  {
+   "start": 4118.22,
+   "end": 4118.54,
+   "speaker": null,
+   "text": "Great."
+  },
+  {
+   "start": 4118.92,
+   "end": 4119.58,
+   "speaker": null,
+   "text": "Thanks for coming."
+  },
+  {
+   "start": 4120.3,
+   "end": 4120.64,
+   "speaker": null,
+   "text": "Thanks, Ian."
+  },
+  {
+   "start": 4122.93,
+   "end": 4125.93,
+   "speaker": null,
+   "text": "You've reached the end of this episode of Chat with Traders,"
+  },
+  {
+   "start": 4126.29,
+   "end": 4130.81,
+   "speaker": null,
+   "text": "but rest assured there are more episodes loaded with real market insight"
+  },
+  {
+   "start": 4130.81,
+   "end": 4133.19,
+   "speaker": null,
+   "text": "and zero hype on the way soon."
+  },
+  {
+   "start": 4133.69,
+   "end": 4136.25,
+   "speaker": null,
+   "text": "So to stay updated with each great new release,"
+  },
+  {
+   "start": 4136.61,
+   "end": 4138.41,
+   "speaker": null,
+   "text": "subscribe to the podcast on iTunes,"
+  },
+  {
+   "start": 4138.69,
+   "end": 4140.97,
+   "speaker": null,
+   "text": "and we'd love it if you'd leave a rating and review."
+  },
+  {
+   "start": 4141.45,
+   "end": 4143.99,
+   "speaker": null,
+   "text": "We'll catch you next time on Chat with Traders."
+  },
+  {
+   "start": 4182.46,
+   "end": 4183.94,
+   "speaker": null,
+   "text": "AI is incredible."
+  },
+  {
+   "start": 4184.34,
+   "end": 4187.5,
+   "speaker": null,
+   "text": "It can teach you how to fry an egg and even write a poem."
+  },
+  {
+   "start": 4187.98,
+   "end": 4195.12,
+   "speaker": null,
+   "text": "pirate style. But it knows nothing about your work. Slackbot is different. It doesn't just"
+  },
+  {
+   "start": 4195.12,
+   "end": 4201.3,
+   "speaker": null,
+   "text": "know the facts. It knows your schedule. It can turn a brainstorm into a brief. And it doesn't"
+  },
+  {
+   "start": 4201.3,
+   "end": 4207.34,
+   "speaker": null,
+   "text": "need to be taught. Because Slackbot isn't just another AI. It's AI that knows your work as well"
+  },
+  {
+   "start": 4207.34,
+   "end": 4211.74,
+   "speaker": null,
+   "text": "as you do. Visit slack.com forward slash meet Slackbot to learn more."
+  }
+ ]
+}
