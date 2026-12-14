@@ -75,7 +75,7 @@ Every transcript starts with **header lines** at 0:00 (speaker `Episode info`): 
 
 - **VTT:** one segment per cue, with the speaker if the feed names one (`SPEAKER_00`). A cue over 300 characters is split into sentences. The feed only times the whole cue, so each sentence's time is **estimated** from where it sits in the cue. (Heart Rate Variability's cues can be 7 minutes long.)
 - **SRT:** Top Traders Unplugged's cues are fragments of a sentence, so they are **joined into sentences** (up to 300 characters), keeping exact times. No speakers.
-- **Whisper:** `faster-whisper`, with `large-v3-turbo` on an NVIDIA GPU or `small.en` on a CPU. No speakers. If a GPU is found but its CUDA libraries are missing, s3 says so and switches to the CPU.
+- **Whisper:** `faster-whisper`, with `large-v3-turbo` on an NVIDIA GPU or `small.en` on a CPU. No speakers. If a GPU is found but its CUDA library (cuBLAS) isn't installed, s3 says so and uses the CPU, without downloading the GPU model first.
 
 Whisper only runs on audio you downloaded with `s2_download.py <podcast> --audio`, so teammates without audio only convert. Install it with `pip install -r requirements.txt`.
 
@@ -87,6 +87,7 @@ Whisper only runs on audio you downloaded with `s2_download.py <podcast> --audio
 | `--limit N` | Transcribe at most N episodes. |
 | `--force` | Redo transcripts that already exist. |
 | `--model NAME` | Use another Whisper model, like `tiny.en` for a quick test. |
+| `--device cuda` or `cpu` | Run Whisper there instead of choosing automatically. |
 
 ### Examples
 

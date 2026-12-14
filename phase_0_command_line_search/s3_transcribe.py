@@ -26,8 +26,10 @@ Ctrl-C finishes the current episode, then stops. Rerun to continue.
 """
 
 import argparse
+import ctypes
 import html
 import json
+import os
 import re
 import signal
 import sys
@@ -205,6 +207,24 @@ def convert_srt(path):
     return [piece for seg in join_fragments(cues) for piece in split_long(seg)]
 
 
+# The NVIDIA math library Whisper needs on a GPU, under its Windows and Linux names.
+CUBLAS_LIBRARY = "cublas64_12.dll" if os.name == "nt" else "libcublas.so.12"
+
+
+def gpu_libraries_load():
+    """Return True if NVIDIA's cuBLAS library can be loaded.
+
+    A GPU can be found while cuBLAS isn't installed (common on Windows laptops). Checking first
+    avoids downloading the 1.6 GB GPU model only to fall back to the CPU. ctypes looks for the
+    library by name the same way ctranslate2 does, after ctranslate2 is imported.
+    """
+    try:
+        ctypes.CDLL(CUBLAS_LIBRARY)
+        return True
+    except OSError:
+        return False
+
+
 def load_whisper(model_override, device=None):
     """Load the Whisper model once: on the GPU if there is one, else on the CPU.
 
@@ -217,7 +237,13 @@ def load_whisper(model_override, device=None):
     from faster_whisper import WhisperModel
 
     if device is None:
-        device = "cuda" if ctranslate2.get_cuda_device_count() > 0 else "cpu"
+        device = "cpu"
+        if ctranslate2.get_cuda_device_count() > 0:
+            if gpu_libraries_load():
+                device = "cuda"
+            else:
+                print(f"Found an NVIDIA GPU, but its {CUBLAS_LIBRARY} library isn't installed: using the CPU. "
+                      "(--device cuda to try the GPU anyway.)")
     model_name, compute_type = WHISPER_SETTINGS[device]
     model_name = model_override or model_name
     print(f"Loading Whisper {model_name} on {device} ({compute_type}). The first time downloads the model.")
@@ -244,13 +270,13 @@ def run_whisper(path):
     return spoken, info.duration
 
 
-def transcribe_audio(path, model_override):
+def transcribe_audio(path, model_override, device_override=None):
     """Run Whisper on one audio file. Returns (segments, audio seconds, seconds spent transcribing).
 
     Falls back to the CPU if the GPU's CUDA libraries are missing.
     """
     global whisper_model
-    load_whisper(model_override)
+    load_whisper(model_override, device_override)
     started = time.monotonic()  # after loading, so model download time isn't counted
     try:
         segments, duration = run_whisper(path)
@@ -305,6 +331,8 @@ def parse_args(podcast_names):
     parser.add_argument("--force", action="store_true", help="redo transcripts that already exist")
     parser.add_argument("--model", help="Whisper model to use instead of the default for this device "
                                         "(large-v3-turbo on a GPU, small.en on a CPU), e.g. tiny.en")
+    parser.add_argument("--device", choices=["cuda", "cpu"],
+                        help="run Whisper on this device instead of choosing automatically")
     args = parser.parse_args()
     if args.podcast and args.podcast not in podcast_names:
         print(f"Unknown podcast '{args.podcast}'. Valid names:")
@@ -378,7 +406,7 @@ def main():
                 segments, label = convert_srt(source), "feed_srt"
             else:
                 print(f"{prefix} running Whisper on {source.name}...")
-                segments, duration, seconds = transcribe_audio(source, args.model)
+                segments, duration, seconds = transcribe_audio(source, args.model, args.device)
                 label = whisper_label
                 label_note = f" ({duration / max(seconds, 0.01):.0f}x realtime)"
         except ImportError:
