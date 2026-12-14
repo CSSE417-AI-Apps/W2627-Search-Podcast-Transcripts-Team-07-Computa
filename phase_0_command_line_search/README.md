@@ -60,3 +60,43 @@ caffeinate -i python -u phase_0_command_line_search/s2_download.py chat-with-tra
 ```
 
 `-u` makes Python print right away, so the log fills in live. Stopped anyway? Rerun: it skips what's already downloaded.
+
+## s3_transcribe.py
+
+Turns each downloaded file into `data/<podcast>/transcripts/<filename>.json`, which **is committed**:
+
+| Downloaded by s2 | What s3 does | `source` in the JSON |
+|---|---|---|
+| `raw_transcripts/<filename>.vtt` | Converts it (seconds) | `feed_vtt` |
+| `raw_transcripts/<filename>.srt` | Converts it (seconds) | `feed_srt` |
+| `audio/<filename>.mp3` | Runs Whisper (minutes) | `faster-whisper <model>` |
+
+Every transcript starts with **header lines** at 0:00 (speaker `Episode info`): the episode's title and description, so searches for a title or a guest find the episode.
+
+- **VTT:** one segment per cue, with the speaker if the feed names one (`SPEAKER_00`). A cue over 300 characters is split into sentences. The feed only times the whole cue, so each sentence's time is **estimated** from where it sits in the cue. (Heart Rate Variability's cues can be 7 minutes long.)
+- **SRT:** Top Traders Unplugged's cues are fragments of a sentence, so they are **joined into sentences** (up to 300 characters), keeping exact times. No speakers.
+- **Whisper:** `faster-whisper`, with `large-v3-turbo` on an NVIDIA GPU or `small.en` on a CPU. No speakers. If a GPU is found but its CUDA libraries are missing, s3 says so and switches to the CPU.
+
+Whisper only runs on audio you downloaded with `s2_download.py <podcast> --audio`, so teammates without audio only convert. Install it with `pip install -r requirements.txt`.
+
+### Options
+
+| Option | What it does |
+|---|---|
+| *(podcast name)* | Only this podcast. |
+| `--limit N` | Transcribe at most N episodes. |
+| `--force` | Redo transcripts that already exist. |
+| `--model NAME` | Use another Whisper model, like `tiny.en` for a quick test. |
+
+### Examples
+
+```powershell
+python phase_0_command_line_search/s3_transcribe.py                                          # convert everything downloaded
+python phase_0_command_line_search/s3_transcribe.py tech-wont-save-us --limit 2              # quick test
+python phase_0_command_line_search/s3_transcribe.py chat-with-traders --limit 1 --model tiny.en  # quick Whisper test
+python phase_0_command_line_search/s3_transcribe.py chat-with-traders                        # the long Whisper run
+```
+
+The summary shows, per podcast: converted, Whisper, skipped (transcript already there), not downloaded (run s2 first) and failed.
+
+**Ctrl-C** finishes the current episode and stops; press it again to stop right away. Rerun the same command to continue. The long-run advice for s2 above applies here too (log to `data/logs/s3_transcribe.log`).

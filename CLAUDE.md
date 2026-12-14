@@ -38,6 +38,10 @@ Phase 0 is RSS → transcripts → chunks → ChromaDB → command-line search. 
 - **Transcript links are stored as `transcript_url` and `transcript_type`** (`vtt` or `srt`; both `null` when there's none) instead of the slides' `vtt_url`. s2 and s3 check the type, so a new format won't need a new field.
 - **`s1_discover` always re-downloads the feeds** and rewrites `show.json` and `episodes.json`, like the course's example. Skipping would hide new episodes.
 - **Commit a podcast's `feed.xml`, `show.json` and `episodes.json` together or not at all.** After an s1 run, discard them unless you mean to pick up new episodes. Each commit of the Top Traders feed adds about 13 MB to the repo's history, and an `episodes.json` must match the `feed.xml` next to it.
+- **Transcripts use `filename`** (not the slides' `slug`), and SRT transcripts have `source` `feed_srt`.
+- **Long VTT cues (Heart Rate Variability: up to 7 minutes) are split into ≤300-character sentences with times estimated by character position.** The feed only times the whole cue.
+- **TTU's SRT fragments are joined into sentences** (≤300 characters), keeping the first cue's start and the last cue's end.
+- **PyAV must stay below 19** (`requirements.txt`): PyAV 19 removed an option that faster-whisper 1.2.1 uses, and every audio file fails.
 - **Whisper device:** the slides' `device="mps"` is Apple-only; use `device="auto"`, and `small.en` on a CPU (as the slides' notes say).
 
 ## Environment and secrets

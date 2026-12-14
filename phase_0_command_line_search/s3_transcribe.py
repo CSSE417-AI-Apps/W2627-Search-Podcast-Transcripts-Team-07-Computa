@@ -17,6 +17,10 @@ Usage (from the repo root):
     python phase_0_command_line_search/s3_transcribe.py tech-wont-save-us    # one podcast
     python phase_0_command_line_search/s3_transcribe.py --limit 5            # quick test
     python phase_0_command_line_search/s3_transcribe.py --force              # redo existing transcripts
+    python phase_0_command_line_search/s3_transcribe.py chat-with-traders --limit 1 --model tiny.en   # quick Whisper test
+
+Whisper runs only on episodes whose audio you downloaded (s2 --audio), so a teammate without
+audio only converts. It uses large-v3-turbo on an NVIDIA GPU and small.en on a CPU (--model to change).
 
 Ctrl-C finishes the current episode, then stops. Rerun to continue.
 """
@@ -45,7 +49,17 @@ VOICE_TAG = re.compile(r"<v(?:\.[^ >]*)?\s+([^>]+)>")  # <v SPEAKER_00> or <v.lo
 ANY_TAG = re.compile(r"<[^>]+>")
 SENTENCE_END = re.compile(r"(?<=[.!?])\s+")
 
+# Whisper model and number type for each device (see CLAUDE.md and the slides' notes):
+# on an NVIDIA GPU the big accurate model; on a CPU a smaller English-only one that's fast enough.
+WHISPER_SETTINGS = {
+    "cuda": ("large-v3-turbo", "float16"),
+    "cpu": ("small.en", "int8"),
+}
+
 stop_requested = False
+whisper_model = None  # loaded the first time an episode needs Whisper
+whisper_label = None
+whisper_device = None
 
 
 def request_stop(signum, frame):
@@ -187,6 +201,58 @@ def convert_srt(path):
     return [piece for seg in join_fragments(cues) for piece in split_long(seg)]
 
 
+def load_whisper(model_override, device=None):
+    """Load the Whisper model once: on the GPU if there is one, else on the CPU.
+
+    Imported here, not at the top, so converting VTT/SRT works without faster-whisper installed.
+    """
+    global whisper_model, whisper_label, whisper_device
+    if whisper_model is not None:
+        return
+    import ctranslate2
+    from faster_whisper import WhisperModel
+
+    if device is None:
+        device = "cuda" if ctranslate2.get_cuda_device_count() > 0 else "cpu"
+    model_name, compute_type = WHISPER_SETTINGS[device]
+    model_name = model_override or model_name
+    print(f"Loading Whisper {model_name} on {device} ({compute_type}). The first time downloads the model.")
+    whisper_model = WhisperModel(model_name, device=device, compute_type=compute_type)
+    whisper_label = f"faster-whisper {model_name}"
+    whisper_device = device
+
+
+def run_whisper(path):
+    """Transcribe one audio file with the loaded model and the slides' settings."""
+    segments, info = whisper_model.transcribe(
+        str(path),
+        language="en",                     # skip language detection
+        vad_filter=True,                   # skip silence and music: fewer made-up lines
+        beam_size=5,                       # try 5 candidate texts at each step, keep the best
+        condition_on_previous_text=False,  # avoid the same line repeated forever
+    )
+    # transcribe() returns a generator: the real work happens in this loop, segment by segment.
+    return [{"start": s.start, "end": s.end, "speaker": None, "text": s.text.strip()}
+            for s in segments if s.text.strip()]
+
+
+def transcribe_audio(path, model_override):
+    """Run Whisper on one audio file. Falls back to the CPU if the GPU's CUDA libraries are missing."""
+    global whisper_model
+    load_whisper(model_override)
+    try:
+        return run_whisper(path)
+    except RuntimeError as e:
+        # A GPU can be found while NVIDIA's libraries (cuBLAS, cuDNN) aren't installed;
+        # that only shows up here, on the first real use. Then switch to the CPU for the rest of the run.
+        if whisper_device != "cuda" or not re.search(r"cublas|cudnn|cuda", str(e), re.IGNORECASE):
+            raise
+        print(f"  GPU unavailable ({e}). Switching to the CPU, which is much slower.")
+        whisper_model = None
+        load_whisper(model_override, device="cpu")
+        return run_whisper(path)
+
+
 def header_segments(episode):
     """The episode's title and description as segments at 0:00, "read out" by "Episode info"."""
     lines = []
@@ -221,6 +287,8 @@ def parse_args(podcast_names):
     parser.add_argument("podcast", nargs="?", help="only this podcast (its folder_name)")
     parser.add_argument("--limit", type=int, help="transcribe at most N episodes in total")
     parser.add_argument("--force", action="store_true", help="redo transcripts that already exist")
+    parser.add_argument("--model", help="Whisper model to use instead of the default for this device "
+                                        "(large-v3-turbo on a GPU, small.en on a CPU), e.g. tiny.en")
     args = parser.parse_args()
     if args.podcast and args.podcast not in podcast_names:
         print(f"Unknown podcast '{args.podcast}'. Valid names:")
@@ -293,10 +361,18 @@ def main():
             elif kind == "srt":
                 segments, label = convert_srt(source), "feed_srt"
             else:
-                print(f"{prefix} skipped: Whisper isn't added to s3 yet")
-                stats[name]["not_downloaded"] += 1
-                continue
-        except (OSError, ValueError, UnicodeDecodeError) as e:
+                print(f"{prefix} running Whisper on {source.name}...")
+                episode_start = time.monotonic()
+                segments = transcribe_audio(source, args.model)
+                label = whisper_label
+                speed = (segments[-1]["end"] if segments else 0) / max(time.monotonic() - episode_start, 1)
+                label_note = f" ({speed:.0f}x realtime)"
+        except ImportError:
+            print(f"{prefix} FAILED: faster-whisper isn't installed. Run: pip install -r requirements.txt")
+            stats[name]["failed"] += 1
+            continue
+        except (OSError, ValueError, UnicodeDecodeError, RuntimeError) as e:
+            # RuntimeError: Whisper couldn't load the model or read the audio.
             print(f"{prefix} FAILED: {e}")
             stats[name]["failed"] += 1
             continue
@@ -307,8 +383,9 @@ def main():
         transcript = {"filename": episode["filename"], "source": label,
                       "segments": tidy(header_segments(episode) + segments)}
         write_json(transcript, out_path)
-        stats[name]["converted"] += 1
-        print(f"{prefix} {label} {len(segments)} segments  {episode['title'][:60]}")
+        stats[name]["whisper" if kind == "audio" else "converted"] += 1
+        note = label_note if kind == "audio" else ""
+        print(f"{prefix} {label} {len(segments)} segments{note}  {episode['title'][:60]}")
 
     print_summary(stats, time.monotonic() - start)
 

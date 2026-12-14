@@ -1,2 +1,7 @@
 # Python dependencies for this project. Install with: pip install -r requirements.txt
-# phase_0_command_line_search/s1_discover.py uses only the standard library, so nothing is needed yet.
+# s1_discover.py and s2_download.py use only the standard library.
+
+# s3_transcribe.py: Whisper speech-to-text (only needed to transcribe audio, not to convert VTT/SRT)
+faster-whisper==1.2.1
+# PyAV 19 removed an option faster-whisper 1.2.1 still uses ("metadata_errors"), so stay below 19.
+av>=11,<19
