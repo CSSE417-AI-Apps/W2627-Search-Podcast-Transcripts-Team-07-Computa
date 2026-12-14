@@ -41,7 +41,10 @@ CHUNK_BYTES = 1024 * 1024  # stream downloads 1 MB at a time
 
 # Which episodes we use (see CLAUDE.md, "Pipeline: where we differ from the slides").
 TRANSCRIPT_ONLY_PODCASTS = {"top-traders-unplugged"}  # skip episodes with no SRT
-NEWEST_ONLY = {"chat-with-traders": 150}  # only the newest N episodes
+# Only episodes published in this date range (inclusive, "YYYY-MM-DD"). A fixed range, not
+# "the newest N", so a new episode in the feed never pushes a transcribed one out.
+# chat-with-traders: the newest 150 when we chose them, #189 (2020-02-28) to #338 (2026-12-09).
+DATE_RANGES = {"chat-with-traders": ("2020-02-28", "2026-12-09")}
 
 # audio_type -> file extension. Anything else falls back to mimetypes, then the URL.
 AUDIO_EXTENSIONS = {
@@ -80,9 +83,9 @@ def select_episodes(name, episodes):
     """Apply our team's per-podcast rules: which episodes this pipeline uses at all."""
     if name in TRANSCRIPT_ONLY_PODCASTS:
         episodes = [e for e in episodes if e.get("transcript_url")]
-    if name in NEWEST_ONLY:
-        episodes = sorted(episodes, key=lambda e: e.get("date") or "", reverse=True)
-        episodes = episodes[: NEWEST_ONLY[name]]
+    if name in DATE_RANGES:
+        first, last = DATE_RANGES[name]
+        episodes = [e for e in episodes if first <= (e.get("date") or "")[:10] <= last]
     return episodes
 
 

@@ -33,8 +33,8 @@ Phase 0 is RSS → transcripts → chunks → ChromaDB → command-line search. 
 - **Podcast folders use `folder_name`** from `podcasts.json` (the slides call this the podcast slug).
 - **Episode files are named by a hash of the RSS `guid`, not a title slug**: `hashlib.blake2b(guid.encode("utf-8"), digest_size=8).hexdigest()`, stored as `filename` in `episodes.json`. Titles get edited; a guid never changes. Never use Python's built-in `hash()`, which changes every run.
 - **Top Traders Unplugged: only the episodes with SRT** (229 on 2026-12-10). With the other two shows that's ~480 episodes, past the slides' 200+.
-- **Chat With Traders: only the newest 150 episodes**, to keep the Whisper work manageable.
-- **These two rules are hardcoded in `s2_download.py`** (`TRANSCRIPT_ONLY_PODCASTS` and `NEWEST_ONLY`). Change them there.
+- **Chat With Traders: only the 150 episodes from 2020-02-28 to 2026-12-09** (the newest 150 on 2026-12-13), to keep the Whisper work manageable. A fixed date range, not "newest N", so rerunning s1 never drops an episode that already has a transcript.
+- **These two rules are hardcoded in `s2_download.py`** (`TRANSCRIPT_ONLY_PODCASTS` and `DATE_RANGES`). Change them there.
 - **Transcript links are stored as `transcript_url` and `transcript_type`** (`vtt` or `srt`; both `null` when there's none) instead of the slides' `vtt_url`. s2 and s3 check the type, so a new format won't need a new field.
 - **`s1_discover` always re-downloads the feeds** and rewrites `show.json` and `episodes.json`, like the course's example. Skipping would hide new episodes.
 - **Commit a podcast's `feed.xml`, `show.json` and `episodes.json` together or not at all.** After an s1 run, discard them unless you mean to pick up new episodes. Each commit of the Top Traders feed adds about 13 MB to the repo's history, and an `episodes.json` must match the `feed.xml` next to it.

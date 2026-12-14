@@ -26,6 +26,7 @@ Ctrl-C finishes the current episode, then stops. Rerun to continue.
 """
 
 import argparse
+import html
 import json
 import re
 import signal
@@ -33,7 +34,7 @@ import sys
 import time
 from pathlib import Path
 
-# s2 decides which episodes we use (TTU: SRT only, CWT: newest 150); s3 uses the same rule.
+# s2 decides which episodes we use (TTU: SRT only, CWT: a fixed date range); s3 uses the same rule.
 from s2_download import select_episodes
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -48,6 +49,8 @@ TIME_LINE = re.compile(r"((?:\d+:)?\d{1,2}:\d{2}[.,]\d{1,3})\s*-->\s*((?:\d+:)?\
 VOICE_TAG = re.compile(r"<v(?:\.[^ >]*)?\s+([^>]+)>")  # <v SPEAKER_00> or <v.loud Bob>
 ANY_TAG = re.compile(r"<[^>]+>")
 SENTENCE_END = re.compile(r"(?<=[.!?])\s+")
+# How ctranslate2 reports a missing NVIDIA library, e.g. "Library cublas64_12.dll is not found or cannot be loaded".
+MISSING_GPU_LIBRARY = re.compile(r"(cublas|cudnn).*(not found|cannot be loaded)", re.IGNORECASE)
 
 # Whisper model and number type for each device (see CLAUDE.md and the slides' notes):
 # on an NVIDIA GPU the big accurate model; on a CPU a smaller English-only one that's fast enough.
@@ -112,12 +115,13 @@ def parse_cues(text):
             continue  # no time line: header, NOTE or STYLE block
         raw = " ".join(lines[i + 1:])
         voice = VOICE_TAG.search(raw)
-        cue_text = re.sub(r"\s+", " ", ANY_TAG.sub("", raw)).strip()
+        # VTT writes & < > as &amp; &lt; &gt;, so decode them after removing the tags.
+        cue_text = re.sub(r"\s+", " ", html.unescape(ANY_TAG.sub("", raw))).strip()
         if cue_text:
             cues.append({
                 "start": to_seconds(match.group(1)),
                 "end": to_seconds(match.group(2)),
-                "speaker": voice.group(1).strip() if voice else None,
+                "speaker": html.unescape(voice.group(1).strip()) if voice else None,
                 "text": cue_text,
             })
     return cues
@@ -223,7 +227,10 @@ def load_whisper(model_override, device=None):
 
 
 def run_whisper(path):
-    """Transcribe one audio file with the loaded model and the slides' settings."""
+    """Transcribe one audio file with the loaded model and the slides' settings.
+
+    Returns (segments, audio length in seconds).
+    """
     segments, info = whisper_model.transcribe(
         str(path),
         language="en",                     # skip language detection
@@ -232,25 +239,34 @@ def run_whisper(path):
         condition_on_previous_text=False,  # avoid the same line repeated forever
     )
     # transcribe() returns a generator: the real work happens in this loop, segment by segment.
-    return [{"start": s.start, "end": s.end, "speaker": None, "text": s.text.strip()}
-            for s in segments if s.text.strip()]
+    spoken = [{"start": s.start, "end": s.end, "speaker": None, "text": s.text.strip()}
+              for s in segments if s.text.strip()]
+    return spoken, info.duration
 
 
 def transcribe_audio(path, model_override):
-    """Run Whisper on one audio file. Falls back to the CPU if the GPU's CUDA libraries are missing."""
+    """Run Whisper on one audio file. Returns (segments, audio seconds, seconds spent transcribing).
+
+    Falls back to the CPU if the GPU's CUDA libraries are missing.
+    """
     global whisper_model
     load_whisper(model_override)
+    started = time.monotonic()  # after loading, so model download time isn't counted
     try:
-        return run_whisper(path)
+        segments, duration = run_whisper(path)
     except RuntimeError as e:
         # A GPU can be found while NVIDIA's libraries (cuBLAS, cuDNN) aren't installed;
         # that only shows up here, on the first real use. Then switch to the CPU for the rest of the run.
-        if whisper_device != "cuda" or not re.search(r"cublas|cudnn|cuda", str(e), re.IGNORECASE):
+        # Only for a missing library: any other GPU error (like out of memory) fails just this episode,
+        # so a long run never quietly switches to a slower device and a different model.
+        if whisper_device != "cuda" or not MISSING_GPU_LIBRARY.search(str(e)):
             raise
         print(f"  GPU unavailable ({e}). Switching to the CPU, which is much slower.")
         whisper_model = None
         load_whisper(model_override, device="cpu")
-        return run_whisper(path)
+        started = time.monotonic()
+        segments, duration = run_whisper(path)
+    return segments, duration, time.monotonic() - started
 
 
 def header_segments(episode):
@@ -362,22 +378,26 @@ def main():
                 segments, label = convert_srt(source), "feed_srt"
             else:
                 print(f"{prefix} running Whisper on {source.name}...")
-                episode_start = time.monotonic()
-                segments = transcribe_audio(source, args.model)
+                segments, duration, seconds = transcribe_audio(source, args.model)
                 label = whisper_label
-                speed = (segments[-1]["end"] if segments else 0) / max(time.monotonic() - episode_start, 1)
-                label_note = f" ({speed:.0f}x realtime)"
+                label_note = f" ({duration / max(seconds, 0.01):.0f}x realtime)"
         except ImportError:
             print(f"{prefix} FAILED: faster-whisper isn't installed. Run: pip install -r requirements.txt")
             stats[name]["failed"] += 1
             continue
-        except (OSError, ValueError, UnicodeDecodeError, RuntimeError) as e:
-            # RuntimeError: Whisper couldn't load the model or read the audio.
+        except (OSError, ValueError, UnicodeDecodeError) as e:
             print(f"{prefix} FAILED: {e}")
             stats[name]["failed"] += 1
             continue
+        except Exception as e:
+            # Whisper and its audio decoder (PyAV) raise many kinds of errors, and one bad audio file
+            # must not end an overnight run. Ctrl-C is a KeyboardInterrupt, not an Exception, so it still stops.
+            print(f"{prefix} FAILED: {type(e).__name__}: {e}")
+            stats[name]["failed"] += 1
+            continue
         if not segments:
-            print(f"{prefix} FAILED: no cues found in {source.name}")
+            problem = "Whisper heard no speech" if kind == "audio" else f"no cues found in {source.name}"
+            print(f"{prefix} FAILED: {problem}")
             stats[name]["failed"] += 1
             continue
         transcript = {"filename": episode["filename"], "source": label,
