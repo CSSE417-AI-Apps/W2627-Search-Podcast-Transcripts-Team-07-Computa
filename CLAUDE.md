@@ -17,7 +17,7 @@ Phase 0 is RSS → transcripts → chunks → ChromaDB → command-line search. 
 
 | Podcast (`folder_name`) | Episodes | Transcripts in the feed |
 |---|---|---|
-| Top Traders Unplugged (`top-traders-unplugged`) | 989 | 228 have **SRT**; 134 HTML only; the rest none |
+| Top Traders Unplugged (`top-traders-unplugged`) | 989 | 228 have **SRT**, but with wrong timestamps, so we don't use them |
 | Heart Rate Variability Podcast (`heart-rate-variability-podcast`) | 106 | 105 **VTT**; 1 has none (20 min) |
 | Chat With Traders (`chat-with-traders`) | 341 | None: audio only, so Whisper |
 | Tech Won't Save Us (`tech-wont-save-us`) | 375 | 374 **VTT**; 1 has none (checked 2026-12-11) |
@@ -32,15 +32,15 @@ Phase 0 is RSS → transcripts → chunks → ChromaDB → command-line search. 
 - **Run scripts by path** from the repo root (`python phase_0_command_line_search/s1_discover.py`), not `python -m`, so the VS Code Run button works.
 - **Podcast folders use `folder_name`** from `podcasts.json` (the slides call this the podcast slug).
 - **Episode files are named by a hash of the RSS `guid`, not a title slug**: `hashlib.blake2b(guid.encode("utf-8"), digest_size=8).hexdigest()`, stored as `filename` in `episodes.json`. Titles get edited; a guid never changes. Never use Python's built-in `hash()`, which changes every run.
-- **Top Traders Unplugged: only the episodes with SRT** (229 on 2026-12-10). With the other two shows that's ~480 episodes, past the slides' 200+.
+- **Top Traders Unplugged: the 230 episodes from 2024-10-05 to 2026-12-09, all through Whisper.** That's when its feed started having SRTs, but the SRT timestamps are wrong: checked against the audio on 2026-12-14, lines were often 20-30 s off, and 178 of 228 SRTs jump backwards in time. So s2 downloads TTU's audio and s3 ignores its SRT (`WHISPER_PODCASTS`).
 - **Chat With Traders: only the 150 episodes from 2020-02-28 to 2026-12-09** (the newest 150 on 2026-12-13), to keep the Whisper work manageable. A fixed date range, not "newest N", so rerunning s1 never drops an episode that already has a transcript.
-- **These two rules are hardcoded in `s2_download.py`** (`TRANSCRIPT_ONLY_PODCASTS` and `DATE_RANGES`). Change them there.
+- **These rules are hardcoded in `s2_download.py`** (`WHISPER_PODCASTS` and `DATE_RANGES`). Change them there.
 - **Transcript links are stored as `transcript_url` and `transcript_type`** (`vtt` or `srt`; both `null` when there's none) instead of the slides' `vtt_url`. s2 and s3 check the type, so a new format won't need a new field.
 - **`s1_discover` always re-downloads the feeds** and rewrites `show.json` and `episodes.json`, like the course's example. Skipping would hide new episodes.
 - **Commit a podcast's `feed.xml`, `show.json` and `episodes.json` together or not at all.** After an s1 run, discard them unless you mean to pick up new episodes. Each commit of the Top Traders feed adds about 13 MB to the repo's history, and an `episodes.json` must match the `feed.xml` next to it.
 - **Transcripts use `filename`** (not the slides' `slug`), and SRT transcripts have `source` `feed_srt`.
 - **Long VTT cues (Heart Rate Variability: up to 7 minutes) are split into ≤300-character sentences with times estimated by character position.** The feed only times the whole cue.
-- **TTU's SRT fragments are joined into sentences** (≤300 characters), keeping the first cue's start and the last cue's end.
+- **SRT fragments are joined into sentences** (≤300 characters), keeping the first cue's start and the last cue's end. No podcast uses SRT now, but s3 still reads it.
 - **PyAV must stay below 19** (`requirements.txt`): PyAV 19 removed an option that faster-whisper 1.2.1 uses, and every audio file fails.
 - **Whisper device:** the slides' `device="mps"` is Apple-only; use `device="auto"`, and `small.en` on a CPU (as the slides' notes say).
 

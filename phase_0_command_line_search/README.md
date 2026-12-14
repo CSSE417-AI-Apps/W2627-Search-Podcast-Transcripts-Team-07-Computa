@@ -15,7 +15,7 @@ Run `s1_discover.py` first: s2 reads `data/<podcast>/episodes.json`. The list of
 
 It never redoes work. An episode is skipped if `transcripts/<filename>.json` exists, or if its raw transcript or audio is already downloaded. Downloads go to a `.part` file that is renamed only when complete, so a stopped run never leaves a half file that looks finished. Just rerun it.
 
-Not every episode is used (see `CLAUDE.md`): Top Traders Unplugged only downloads its episodes with an SRT, and Chat With Traders only the 150 episodes from 2020-02-28 to 2026-12-09 (a fixed range, so new episodes don't change it).
+Not every episode is used (see `CLAUDE.md`). Fixed date ranges, so new episodes don't change them: Chat With Traders uses its 150 episodes from 2020-02-28 to 2026-12-09, and Top Traders Unplugged its 230 from 2024-10-05 to 2026-12-09. Top Traders Unplugged's SRT timestamps are wrong, so s2 downloads its **audio** (with `--audio`) and s3 runs Whisper, ignoring the SRT.
 
 ### Options
 

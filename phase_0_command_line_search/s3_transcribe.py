@@ -37,7 +37,7 @@ import time
 from pathlib import Path
 
 # s2 decides which episodes we use (TTU: SRT only, CWT: a fixed date range); s3 uses the same rule.
-from s2_download import select_episodes
+from s2_download import WHISPER_PODCASTS, select_episodes
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data"
@@ -315,7 +315,7 @@ def find_source(folder, stem):
     """Return (kind, path) for the downloaded file to transcribe, or (None, None)."""
     for kind in ("vtt", "srt"):
         path = folder / "raw_transcripts" / f"{stem}.{kind}"
-        if path.exists():
+        if path.exists() and folder.name not in WHISPER_PODCASTS:
             return kind, path
     for path in sorted((folder / "audio").glob(f"{stem}.*")):
         if path.suffix != ".part":

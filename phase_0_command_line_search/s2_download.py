@@ -5,6 +5,7 @@ For each podcast in data/podcasts.json, for each episode in data/<folder_name>/e
   - raw transcript or audio already downloaded -> skip
   - the feed links a transcript (VTT or SRT)   -> raw_transcripts/<filename>.vtt (or .srt)
   - otherwise, only with --audio               -> audio/<filename>.mp3 (or .m4a, from audio_type)
+Podcasts in WHISPER_PODCASTS always take the audio path: their feed transcripts are ignored.
 
 Audio is big, and only a podcast's owner needs it (to run Whisper), so it is
 downloaded only when you ask for it with --audio.
@@ -40,11 +41,15 @@ TIMEOUT_SECONDS = 60
 CHUNK_BYTES = 1024 * 1024  # stream downloads 1 MB at a time
 
 # Which episodes we use (see CLAUDE.md, "Pipeline: where we differ from the slides").
-TRANSCRIPT_ONLY_PODCASTS = {"top-traders-unplugged"}  # skip episodes with no SRT
+# Ignore the feed's transcripts and run Whisper on the audio. TTU's SRT timestamps are wrong:
+# checked against the audio, lines are often 20-30 s off, and 178 of 228 SRTs jump backwards.
+WHISPER_PODCASTS = {"top-traders-unplugged"}
 # Only episodes published in this date range (inclusive, "YYYY-MM-DD"). A fixed range, not
 # "the newest N", so a new episode in the feed never pushes a transcribed one out.
 # chat-with-traders: the newest 150 when we chose them, #189 (2020-02-28) to #338 (2026-12-09).
-DATE_RANGES = {"chat-with-traders": ("2020-02-28", "2026-12-09")}
+# top-traders-unplugged: 230 episodes, from when its feed started having transcripts (SI316).
+DATE_RANGES = {"chat-with-traders": ("2020-02-28", "2026-12-09"),
+               "top-traders-unplugged": ("2024-10-05", "2026-12-09")}
 
 # audio_type -> file extension. Anything else falls back to mimetypes, then the URL.
 AUDIO_EXTENSIONS = {
@@ -81,8 +86,6 @@ def parse_args(podcast_names):
 
 def select_episodes(name, episodes):
     """Apply our team's per-podcast rules: which episodes this pipeline uses at all."""
-    if name in TRANSCRIPT_ONLY_PODCASTS:
-        episodes = [e for e in episodes if e.get("transcript_url")]
     if name in DATE_RANGES:
         first, last = DATE_RANGES[name]
         episodes = [e for e in episodes if first <= (e.get("date") or "")[:10] <= last]
@@ -106,9 +109,10 @@ def already_have(folder, episode):
     stem = episode["filename"]
     if (folder / "transcripts" / f"{stem}.json").exists():
         return "transcript done"
-    for raw in (folder / "raw_transcripts").glob(f"{stem}.*"):
-        if raw.suffix != ".part":
-            return "raw transcript there"
+    if folder.name not in WHISPER_PODCASTS:
+        for raw in (folder / "raw_transcripts").glob(f"{stem}.*"):
+            if raw.suffix != ".part":
+                return "raw transcript there"
     for audio in (folder / "audio").glob(f"{stem}.*"):
         if audio.suffix != ".part":
             return "audio there"
@@ -118,7 +122,7 @@ def already_have(folder, episode):
 def plan_download(folder, episode):
     """Return (kind, url, destination path) for one episode, or None if it has no URL."""
     stem = episode["filename"]
-    if episode.get("transcript_url"):
+    if episode.get("transcript_url") and folder.name not in WHISPER_PODCASTS:
         ext = "." + episode["transcript_type"]  # s1 always sets it with transcript_url
         return "transcript", episode["transcript_url"], folder / "raw_transcripts" / f"{stem}{ext}"
     if episode.get("audio_url"):
