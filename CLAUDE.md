@@ -13,18 +13,27 @@ Phase 0 is RSS → transcripts → chunks → ChromaDB → command-line search. 
 
 ## Podcasts
 
-`data/podcasts.json` lists them, with fields `folder_name`, `title`, `feed_url` (no `enabled`: to skip a podcast, remove it). Checked against the live feeds on 2026-12-08:
+`data/podcasts.json` lists them, with fields `folder_name`, `title`, `feed_url` (no `enabled`: to skip a podcast, remove it). Counts are from the committed `episodes.json` files; transcripts were finished on 2026-12-14:
 
-| Podcast (`folder_name`) | Episodes | Transcripts in the feed |
-|---|---|---|
-| Top Traders Unplugged (`top-traders-unplugged`) | 989 | 228 have **SRT**; 134 HTML only; the rest none |
-| Heart Rate Variability Podcast (`heart-rate-variability-podcast`) | 106 | 105 **VTT**; 1 has none (20 min) |
-| Chat With Traders (`chat-with-traders`) | 341 | None: audio only, so Whisper |
-| Tech Won't Save Us (`tech-wont-save-us`) | 375 | 374 **VTT**; 1 has none (checked 2026-12-11) |
+| Podcast (`folder_name`) | In the feed | Transcripts in the feed | We use | Our transcripts come from |
+|---|---|---|---|---|
+| Chat With Traders (`chat-with-traders`) | 342 | None | 150 (2020-02-28 to 2026-12-09) | Whisper |
+| Top Traders Unplugged (`top-traders-unplugged`) | 990 | 229 link an **SRT** (1 link is dead), with wrong timestamps | 230 (2024-10-05 to 2026-12-09) | Whisper |
+| Heart Rate Variability Podcast (`heart-rate-variability-podcast`) | 106 | 105 **VTT** | 106 | 105 VTT, 1 Whisper |
+| Tech Won't Save Us (`tech-wont-save-us`) | 375 | 374 **VTT** | 375 | 374 VTT, 1 Whisper |
+| **Total** | | | **861** | 382 Whisper, 479 VTT |
 
-- **The slides only handle VTT.** Top Traders Unplugged's SRT needs its own reader in s3 that produces the same segments as the VTT reader. Its SRT uses commas in timestamps (`00:00:01,360`), wraps a cue over several lines, and has no speaker names.
+- **These 861 transcripts are committed** in `data/<podcast>/transcripts/` (Whisper by rhit-mclemoew on the Rose GPU cluster, `large-v3-turbo`, about 6 GPU-hours). How to run Whisper there: `phase_0_command_line_search/README.md`.
+- **Whisper owners.** Lab 1 requires each of us to download the audio, run Whisper and merge the transcripts for our own share. Only the owner downloads a block's audio and runs Whisper on it; each owner moves their podcast's start date in `DATE_RANGES` and merges the transcripts in their own PR:
+
+  | Owner | Episodes |
+  |---|---|
+  | rhit-mclemoew | The 861 above |
+  | John-p-Webster | CWT #139–#188 (2017-08-24 to 2020-02-12) |
+  | aadev151 | TTU 2024-04-13 to 2024-10-02 |
+  | rhit-wellsdm | TTU 2023-10-21 to 2024-04-10 |
 - One Heart Rate Variability episode is `audio/x-m4a`. Take the file extension from `audio_type`, as the slides say.
-- Every episode in all three feeds has a unique `<guid>`.
+- Every episode in all four feeds has a unique `<guid>`.
 
 ## Pipeline: where we differ from the slides
 
@@ -32,13 +41,17 @@ Phase 0 is RSS → transcripts → chunks → ChromaDB → command-line search. 
 - **Run scripts by path** from the repo root (`python phase_0_command_line_search/s1_discover.py`), not `python -m`, so the VS Code Run button works.
 - **Podcast folders use `folder_name`** from `podcasts.json` (the slides call this the podcast slug).
 - **Episode files are named by a hash of the RSS `guid`, not a title slug**: `hashlib.blake2b(guid.encode("utf-8"), digest_size=8).hexdigest()`, stored as `filename` in `episodes.json`. Titles get edited; a guid never changes. Never use Python's built-in `hash()`, which changes every run.
-- **Top Traders Unplugged: only the episodes with SRT** (229 on 2026-12-10). With the other two shows that's ~480 episodes, past the slides' 200+.
-- **Chat With Traders: only the newest 150 episodes**, to keep the Whisper work manageable.
-- **These two rules are hardcoded in `s2_download.py`** (`TRANSCRIPT_ONLY_PODCASTS` and `NEWEST_ONLY`). Change them there.
+- **Top Traders Unplugged: the 230 episodes from 2024-10-05 to 2026-12-09, all through Whisper.** That's when its feed started having SRTs, but the SRT timestamps are wrong: checked against the audio on 2026-12-14, lines were often 20-30 s off, and 178 of 228 SRTs jump backwards in time. So s2 downloads TTU's audio and s3 ignores its SRT (`WHISPER_PODCASTS`).
+- **Chat With Traders: only the 150 episodes from 2020-02-28 to 2026-12-09** (the newest 150 on 2026-12-13), to keep the Whisper work manageable. A fixed date range, not "newest N", so rerunning s1 never drops an episode that already has a transcript.
+- **These rules are hardcoded in `s2_download.py`** (`WHISPER_PODCASTS` and `DATE_RANGES`). Change them there.
 - **Transcript links are stored as `transcript_url` and `transcript_type`** (`vtt` or `srt`; both `null` when there's none) instead of the slides' `vtt_url`. s2 and s3 check the type, so a new format won't need a new field.
 - **`s1_discover` always re-downloads the feeds** and rewrites `show.json` and `episodes.json`, like the course's example. Skipping would hide new episodes.
 - **Commit a podcast's `feed.xml`, `show.json` and `episodes.json` together or not at all.** After an s1 run, discard them unless you mean to pick up new episodes. Each commit of the Top Traders feed adds about 13 MB to the repo's history, and an `episodes.json` must match the `feed.xml` next to it.
-- **Whisper device:** the slides' `device="mps"` is Apple-only; use `device="auto"`, and `small.en` on a CPU (as the slides' notes say).
+- **Transcripts use `filename`** (not the slides' `slug`), and SRT transcripts have `source` `feed_srt`.
+- **Long VTT cues (Heart Rate Variability: up to 7 minutes) are split into ≤300-character sentences with times estimated by character position.** The feed only times the whole cue.
+- **s3 also reads SRT** (commas in timestamps, cues wrapped over several lines, no speakers), joining the fragments into sentences (≤300 characters) and keeping the first cue's start and the last cue's end. No podcast uses SRT now.
+- **PyAV is pinned to 15.1.0** (`requirements.txt`, from the course's Whisper setup guide). Newer PyAV breaks faster-whisper 1.2.1: PyAV 19 removed an option it uses, and every audio file fails.
+- **Whisper device:** the slides' `device="mps"` is Apple-only. s3 uses `large-v3-turbo` on an NVIDIA GPU and `small.en` on a CPU (as the slides' notes say), and checks that cuBLAS loads before choosing the GPU; `--device` overrides it.
 
 ## Environment and secrets
 
